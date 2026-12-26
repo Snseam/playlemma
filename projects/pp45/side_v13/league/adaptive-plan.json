@@ -1,0 +1,13 @@
+{
+  "start": 757052001,
+  "n": 1024,
+  "control": "Adaptive(safe)",
+  "variant": "Adaptive plus robust when own > 3 versus 2/3",
+  "sha": {
+    "side_v13/league/robust.json": "1ff468deef7dc6d29e2f98316340f39f3588b36617ff6a9b487a8e22989a41a8",
+    "side_v13/league/adapt.py": "225e26b7d5845c3a7d3c1d26a2cff39cc1625d694c8690168b6a1245c9c6f0b5",
+    "side_v13/league/matches.py": "f4748b6b292a192a7276031d8c8624271fdbea5a6a94e06fd60441a87d6e53a7",
+    "league13/adaptive.py": "5275580ed692f700db84f901bc376dc074cdacfd3e8b6921062c0f325a65226c",
+    "league13_data/safe.npz": "bb4339230241a5e8259a9b53564eb899a9370da083652ef81f6caa20b25ef5e6"
+  }
+}

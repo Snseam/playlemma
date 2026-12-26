@@ -1,0 +1,17 @@
+{
+  "job": "reverse2-cn2",
+  "archive": "3fa2f169d7eed1bc18a0663bdb186991bd67c2b41b4ff0270f34ae07ad7cf157",
+  "bytes": 120826,
+  "totals": {
+    "deals": 3072,
+    "rescored_games": 32,
+    "games": 6144
+  },
+  "compute_s": 39.27087098296033,
+  "ci_polls": 49,
+  "ci_peak": 0,
+  "pauses": 0,
+  "min_memory_mb": 11930,
+  "checks_sha256": "77eba52af6027d0e0412784413eb5446afe581c7a866d46e1e6770989c334e2c",
+  "verified": true
+}

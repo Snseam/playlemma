@@ -1,0 +1,24 @@
+{
+  "name": "four-parity",
+  "op": "V9",
+  "n": 4096,
+  "win": [
+    0.506226,
+    0.503622,
+    0.508829
+  ],
+  "net": [
+    0.05127,
+    0.033345,
+    0.069194
+  ],
+  "audit": {
+    "deals": 4096,
+    "games": 8192,
+    "model_or_policy_choices": 58059,
+    "forced": 52870,
+    "actions": 110929,
+    "verified": true
+  },
+  "elapsed": 16.97
+}

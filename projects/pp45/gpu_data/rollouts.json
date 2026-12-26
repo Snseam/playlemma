@@ -1,0 +1,31 @@
+{
+  "backend": "cuda-sm75",
+  "positions": 100,
+  "strata": {
+    "middle/lead": 22,
+    "late/lead": 11,
+    "early/reply": 20,
+    "middle/reply": 13,
+    "early/lead": 28,
+    "late/reply": 2
+  },
+  "trajectories": 14297,
+  "matched": 14297,
+  "reference_seconds": 0.5882556779999959,
+  "batch_seconds": [
+    0.2052019290001681,
+    0.16649513800007298,
+    0.16798310100011804
+  ],
+  "median_seconds": 0.16798310100011804,
+  "trajectories_per_second": 85109.75160525196,
+  "speedup": 3.5018741438734513,
+  "comparison": "Exact integer final scores and signs for every action and hypothetical hand.",
+  "scope": "Includes Python validation, packing, allocation and CPU/GPU copies. Excludes corpus generation and model loading.",
+  "source_sha256": {
+    "rollouts.cu": "4fb1de2e0ec52df4b34dde3a2f2033e7319930083b3c67efc747238b67e4aa4b",
+    "rollouts.py": "c38b906a2d95202ca30bcc3e096e4255579fdeb39bf39c91f221f9cd71a37119",
+    "test_rollouts.py": "125ce58eaa97033d1c14e146bd07729c7f2f68d37e8a44e9d63c46ec9ebde7be"
+  },
+  "weights_sha256": "7ed04df6ae849e28214c922231b9108a7cd7989935344b4b1911ce5f9dc541a5"
+}

@@ -1,0 +1,97 @@
+{
+  "example": {
+    "hand": "66QQQQ",
+    "opponent": 15,
+    "v7": "四带66QQQQ主Q",
+    "fix": "炸QQQQ",
+    "v7_score": 30,
+    "fix_score": 40
+  },
+  "seed": 88300217,
+  "attempted": 1000,
+  "excluded_legal_reply": 0,
+  "checked": 1000,
+  "examples": [
+    {
+      "hand": "33QQQQ",
+      "opponent": 15,
+      "v7": "四带33QQQQ主Q",
+      "fix": "炸QQQQ",
+      "v7_score": 30,
+      "fix_score": 40
+    },
+    {
+      "hand": "44QQQQ",
+      "opponent": 15,
+      "v7": "四带44QQQQ主Q",
+      "fix": "炸QQQQ",
+      "v7_score": 30,
+      "fix_score": 40
+    },
+    {
+      "hand": "55QQQQ",
+      "opponent": 15,
+      "v7": "四带55QQQQ主Q",
+      "fix": "炸QQQQ",
+      "v7_score": 30,
+      "fix_score": 40
+    },
+    {
+      "hand": "66QQQQ",
+      "opponent": 15,
+      "v7": "四带66QQQQ主Q",
+      "fix": "炸QQQQ",
+      "v7_score": 30,
+      "fix_score": 40
+    },
+    {
+      "hand": "77QQQQ",
+      "opponent": 15,
+      "v7": "四带77QQQQ主Q",
+      "fix": "炸QQQQ",
+      "v7_score": 30,
+      "fix_score": 40
+    },
+    {
+      "hand": "88QQQQ",
+      "opponent": 15,
+      "v7": "四带88QQQQ主Q",
+      "fix": "炸QQQQ",
+      "v7_score": 30,
+      "fix_score": 40
+    },
+    {
+      "hand": "99QQQQ",
+      "opponent": 15,
+      "v7": "四带99QQQQ主Q",
+      "fix": "炸QQQQ",
+      "v7_score": 30,
+      "fix_score": 40
+    },
+    {
+      "hand": "TTQQQQ",
+      "opponent": 15,
+      "v7": "四带TTQQQQ主Q",
+      "fix": "炸QQQQ",
+      "v7_score": 30,
+      "fix_score": 40
+    },
+    {
+      "hand": "JJQQQQ",
+      "opponent": 15,
+      "v7": "四带JJQQQQ主Q",
+      "fix": "炸QQQQ",
+      "v7_score": 30,
+      "fix_score": 40
+    },
+    {
+      "hand": "QQQQKK",
+      "opponent": 15,
+      "v7": "四带QQQQKK主Q",
+      "fix": "炸QQQQ",
+      "v7_score": 30,
+      "fix_score": 40
+    }
+  ],
+  "interpretation": "Constructed conditional exercise only. No population effect estimate."
+}

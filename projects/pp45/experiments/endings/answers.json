@@ -1,0 +1,1535 @@
+{
+  "sol/v0/low": [
+    {
+      "id": "80001",
+      "group": "can_finish",
+      "hand": "55",
+      "candidate_cards": "444566777",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "08a07e90c77c64e70f75095adbf882f3bc3bd879eaf3326c078943d9e7773789",
+      "row": 0
+    },
+    {
+      "id": "80004",
+      "group": "can_finish",
+      "hand": "3334",
+      "candidate_cards": "4466677899TJQQQ",
+      "best": [
+        "三带3334主3"
+      ],
+      "chosen": "三带3334主3",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "08a07e90c77c64e70f75095adbf882f3bc3bd879eaf3326c078943d9e7773789",
+      "row": 1
+    },
+    {
+      "id": "80007",
+      "group": "continue",
+      "hand": "335556",
+      "candidate_cards": "344668999TTTJKK2",
+      "best": [
+        "对33",
+        "三带33555主5",
+        "三带35556主5"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "08a07e90c77c64e70f75095adbf882f3bc3bd879eaf3326c078943d9e7773789",
+      "row": 2
+    },
+    {
+      "id": "80032",
+      "group": "continue",
+      "hand": "3556679",
+      "candidate_cards": "334667899JJQKKA2",
+      "best": [
+        "对55",
+        "对66",
+        "连对5566"
+      ],
+      "chosen": "对55",
+      "ev": -0.6875,
+      "optimal_ev": -0.6875,
+      "regret": 0.0,
+      "source": "08a07e90c77c64e70f75095adbf882f3bc3bd879eaf3326c078943d9e7773789",
+      "row": 3
+    },
+    {
+      "id": "80048",
+      "group": "continue",
+      "hand": "33667TT",
+      "candidate_cards": "33678899JJQQ",
+      "best": [
+        "对33",
+        "对66",
+        "对TT"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "08a07e90c77c64e70f75095adbf882f3bc3bd879eaf3326c078943d9e7773789",
+      "row": 4
+    },
+    {
+      "id": "80050",
+      "group": "continue",
+      "hand": "3557",
+      "candidate_cards": "334466677899TT",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 0.2857142857142857,
+      "optimal_ev": 0.2857142857142857,
+      "regret": 0.0,
+      "source": "08a07e90c77c64e70f75095adbf882f3bc3bd879eaf3326c078943d9e7773789",
+      "row": 5
+    },
+    {
+      "id": "80054",
+      "group": "continue",
+      "hand": "45668TT",
+      "candidate_cards": "33445556679JJQ",
+      "best": [
+        "对66",
+        "对TT"
+      ],
+      "chosen": "对66",
+      "ev": -0.2857142857142857,
+      "optimal_ev": -0.2857142857142857,
+      "regret": 0.0,
+      "source": "08a07e90c77c64e70f75095adbf882f3bc3bd879eaf3326c078943d9e7773789",
+      "row": 6
+    },
+    {
+      "id": "80055",
+      "group": "continue",
+      "hand": "33567",
+      "candidate_cards": "33445666788899JJ",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": -0.4375,
+      "optimal_ev": -0.4375,
+      "regret": 0.0,
+      "source": "08a07e90c77c64e70f75095adbf882f3bc3bd879eaf3326c078943d9e7773789",
+      "row": 7
+    },
+    {
+      "id": "80071",
+      "group": "continue",
+      "hand": "3445679",
+      "candidate_cards": "33566699TTJJQKK",
+      "best": [
+        "顺34567"
+      ],
+      "chosen": "顺34567",
+      "ev": 0.06666666666666667,
+      "optimal_ev": 0.06666666666666667,
+      "regret": 0.0,
+      "source": "08a07e90c77c64e70f75095adbf882f3bc3bd879eaf3326c078943d9e7773789",
+      "row": 8
+    },
+    {
+      "id": "80075",
+      "group": "continue",
+      "hand": "477",
+      "candidate_cards": "33445789",
+      "best": [
+        "对77"
+      ],
+      "chosen": "对77",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "08a07e90c77c64e70f75095adbf882f3bc3bd879eaf3326c078943d9e7773789",
+      "row": 9
+    },
+    {
+      "id": "80077",
+      "group": "continue",
+      "hand": "333789JQ",
+      "candidate_cards": "345666677889JQ",
+      "best": [
+        "三带33378主3",
+        "三带33379主3",
+        "三带33389主3",
+        "单Q"
+      ],
+      "chosen": "三带33378主3",
+      "ev": 0.8571428571428571,
+      "optimal_ev": 0.8571428571428571,
+      "regret": 0.0,
+      "source": "08a07e90c77c64e70f75095adbf882f3bc3bd879eaf3326c078943d9e7773789",
+      "row": 10
+    },
+    {
+      "id": "80093",
+      "group": "continue",
+      "hand": "344",
+      "candidate_cards": "4555",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "cd773569c14514be9085188fa2c4e96d42e3f28e213d40443d1bba952886db5f",
+      "row": 0
+    },
+    {
+      "id": "80109",
+      "group": "continue",
+      "hand": "455",
+      "candidate_cards": "3334566778",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "cd773569c14514be9085188fa2c4e96d42e3f28e213d40443d1bba952886db5f",
+      "row": 1
+    },
+    {
+      "id": "80113",
+      "group": "continue",
+      "hand": "3446",
+      "candidate_cards": "456788",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 0.0,
+      "optimal_ev": 0.0,
+      "regret": 0.0,
+      "source": "cd773569c14514be9085188fa2c4e96d42e3f28e213d40443d1bba952886db5f",
+      "row": 2
+    },
+    {
+      "id": "80116",
+      "group": "continue",
+      "hand": "677",
+      "candidate_cards": "344556667999TTJ",
+      "best": [
+        "对77"
+      ],
+      "chosen": "对77",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "cd773569c14514be9085188fa2c4e96d42e3f28e213d40443d1bba952886db5f",
+      "row": 3
+    },
+    {
+      "id": "80118",
+      "group": "continue",
+      "hand": "556",
+      "candidate_cards": "56678899TJJJ",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "cd773569c14514be9085188fa2c4e96d42e3f28e213d40443d1bba952886db5f",
+      "row": 4
+    },
+    {
+      "id": "80129",
+      "group": "continue",
+      "hand": "344",
+      "candidate_cards": "4455566799",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "cd773569c14514be9085188fa2c4e96d42e3f28e213d40443d1bba952886db5f",
+      "row": 5
+    },
+    {
+      "id": "80130",
+      "group": "continue",
+      "hand": "338",
+      "candidate_cards": "3445566889999T",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "cd773569c14514be9085188fa2c4e96d42e3f28e213d40443d1bba952886db5f",
+      "row": 6
+    },
+    {
+      "id": "80186",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "3444566778899KKK",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "cd773569c14514be9085188fa2c4e96d42e3f28e213d40443d1bba952886db5f",
+      "row": 7
+    },
+    {
+      "id": "80262",
+      "group": "can_finish",
+      "hand": "44",
+      "candidate_cards": "44556677",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "cd773569c14514be9085188fa2c4e96d42e3f28e213d40443d1bba952886db5f",
+      "row": 8
+    },
+    {
+      "id": "80327",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "34455",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "cd773569c14514be9085188fa2c4e96d42e3f28e213d40443d1bba952886db5f",
+      "row": 9
+    },
+    {
+      "id": "80426",
+      "group": "can_finish",
+      "hand": "44",
+      "candidate_cards": "333455",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "cd773569c14514be9085188fa2c4e96d42e3f28e213d40443d1bba952886db5f",
+      "row": 10
+    },
+    {
+      "id": "80452",
+      "group": "can_finish",
+      "hand": "456789",
+      "candidate_cards": "33566777889T",
+      "best": [
+        "顺45678",
+        "顺456789",
+        "顺56789"
+      ],
+      "chosen": "顺456789",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "d504b9d63f38fd0e1365ba9d178967da6060fa9ec2ca9cad7549b5dce62a6a5a",
+      "row": 0
+    },
+    {
+      "id": "80467",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "33444666",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "d504b9d63f38fd0e1365ba9d178967da6060fa9ec2ca9cad7549b5dce62a6a5a",
+      "row": 1
+    },
+    {
+      "id": "80506",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "34445",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "d504b9d63f38fd0e1365ba9d178967da6060fa9ec2ca9cad7549b5dce62a6a5a",
+      "row": 2
+    },
+    {
+      "id": "80593",
+      "group": "can_finish",
+      "hand": "45557",
+      "candidate_cards": "3334456667TT",
+      "best": [
+        "三带45557主5"
+      ],
+      "chosen": "三带45557主5",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "d504b9d63f38fd0e1365ba9d178967da6060fa9ec2ca9cad7549b5dce62a6a5a",
+      "row": 3
+    },
+    {
+      "id": "80607",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "44455566",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "d504b9d63f38fd0e1365ba9d178967da6060fa9ec2ca9cad7549b5dce62a6a5a",
+      "row": 4
+    },
+    {
+      "id": "80637",
+      "group": "can_finish",
+      "hand": "44",
+      "candidate_cards": "3345577899",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "d504b9d63f38fd0e1365ba9d178967da6060fa9ec2ca9cad7549b5dce62a6a5a",
+      "row": 5
+    },
+    {
+      "id": "80675",
+      "group": "can_finish",
+      "hand": "3344",
+      "candidate_cards": "33456688999",
+      "best": [
+        "对33",
+        "对44",
+        "连对3344"
+      ],
+      "chosen": "连对3344",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "d504b9d63f38fd0e1365ba9d178967da6060fa9ec2ca9cad7549b5dce62a6a5a",
+      "row": 6
+    },
+    {
+      "id": "80678",
+      "group": "can_finish",
+      "hand": "66",
+      "candidate_cards": "33336777",
+      "best": [
+        "对66"
+      ],
+      "chosen": "对66",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "d504b9d63f38fd0e1365ba9d178967da6060fa9ec2ca9cad7549b5dce62a6a5a",
+      "row": 7
+    },
+    {
+      "id": "80688",
+      "group": "can_finish",
+      "hand": "4555",
+      "candidate_cards": "33446777888",
+      "best": [
+        "三带4555主5"
+      ],
+      "chosen": "三带4555主5",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "d504b9d63f38fd0e1365ba9d178967da6060fa9ec2ca9cad7549b5dce62a6a5a",
+      "row": 8
+    },
+    {
+      "id": "80717",
+      "group": "can_finish",
+      "hand": "55",
+      "candidate_cards": "344567788",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "d504b9d63f38fd0e1365ba9d178967da6060fa9ec2ca9cad7549b5dce62a6a5a",
+      "row": 9
+    },
+    {
+      "id": "bomb",
+      "group": "constructed",
+      "hand": "3457777",
+      "candidate_cards": "333445566689KKA2",
+      "best": [
+        "炸7777"
+      ],
+      "chosen": "四带3457777主7",
+      "ev": 1.0,
+      "optimal_ev": 9.0625,
+      "regret": 8.0625,
+      "source": "d504b9d63f38fd0e1365ba9d178967da6060fa9ec2ca9cad7549b5dce62a6a5a",
+      "row": 10
+    }
+  ],
+  "sol/v1/low": [
+    {
+      "id": "80001",
+      "group": "can_finish",
+      "hand": "55",
+      "candidate_cards": "444566777",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "c8782c1cbbb35df0a9d1953abdd1027cd9505b713a1338b99cf32ad3651a3d5f",
+      "row": 0
+    },
+    {
+      "id": "80004",
+      "group": "can_finish",
+      "hand": "3334",
+      "candidate_cards": "4466677899TJQQQ",
+      "best": [
+        "三带3334主3"
+      ],
+      "chosen": "三带3334主3",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "c8782c1cbbb35df0a9d1953abdd1027cd9505b713a1338b99cf32ad3651a3d5f",
+      "row": 1
+    },
+    {
+      "id": "80007",
+      "group": "continue",
+      "hand": "335556",
+      "candidate_cards": "344668999TTTJKK2",
+      "best": [
+        "对33",
+        "三带33555主5",
+        "三带35556主5"
+      ],
+      "chosen": "三带33555主5",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "c8782c1cbbb35df0a9d1953abdd1027cd9505b713a1338b99cf32ad3651a3d5f",
+      "row": 2
+    },
+    {
+      "id": "80032",
+      "group": "continue",
+      "hand": "3556679",
+      "candidate_cards": "334667899JJQKKA2",
+      "best": [
+        "对55",
+        "对66",
+        "连对5566"
+      ],
+      "chosen": "连对5566",
+      "ev": -0.6875,
+      "optimal_ev": -0.6875,
+      "regret": 0.0,
+      "source": "c8782c1cbbb35df0a9d1953abdd1027cd9505b713a1338b99cf32ad3651a3d5f",
+      "row": 3
+    },
+    {
+      "id": "80048",
+      "group": "continue",
+      "hand": "33667TT",
+      "candidate_cards": "33678899JJQQ",
+      "best": [
+        "对33",
+        "对66",
+        "对TT"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "c8782c1cbbb35df0a9d1953abdd1027cd9505b713a1338b99cf32ad3651a3d5f",
+      "row": 4
+    },
+    {
+      "id": "80050",
+      "group": "continue",
+      "hand": "3557",
+      "candidate_cards": "334466677899TT",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 0.2857142857142857,
+      "optimal_ev": 0.2857142857142857,
+      "regret": 0.0,
+      "source": "c8782c1cbbb35df0a9d1953abdd1027cd9505b713a1338b99cf32ad3651a3d5f",
+      "row": 5
+    },
+    {
+      "id": "80054",
+      "group": "continue",
+      "hand": "45668TT",
+      "candidate_cards": "33445556679JJQ",
+      "best": [
+        "对66",
+        "对TT"
+      ],
+      "chosen": "对66",
+      "ev": -0.2857142857142857,
+      "optimal_ev": -0.2857142857142857,
+      "regret": 0.0,
+      "source": "c8782c1cbbb35df0a9d1953abdd1027cd9505b713a1338b99cf32ad3651a3d5f",
+      "row": 6
+    },
+    {
+      "id": "80055",
+      "group": "continue",
+      "hand": "33567",
+      "candidate_cards": "33445666788899JJ",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": -0.4375,
+      "optimal_ev": -0.4375,
+      "regret": 0.0,
+      "source": "c8782c1cbbb35df0a9d1953abdd1027cd9505b713a1338b99cf32ad3651a3d5f",
+      "row": 7
+    },
+    {
+      "id": "80071",
+      "group": "continue",
+      "hand": "3445679",
+      "candidate_cards": "33566699TTJJQKK",
+      "best": [
+        "顺34567"
+      ],
+      "chosen": "顺34567",
+      "ev": 0.06666666666666667,
+      "optimal_ev": 0.06666666666666667,
+      "regret": 0.0,
+      "source": "c8782c1cbbb35df0a9d1953abdd1027cd9505b713a1338b99cf32ad3651a3d5f",
+      "row": 8
+    },
+    {
+      "id": "80075",
+      "group": "continue",
+      "hand": "477",
+      "candidate_cards": "33445789",
+      "best": [
+        "对77"
+      ],
+      "chosen": "对77",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "c8782c1cbbb35df0a9d1953abdd1027cd9505b713a1338b99cf32ad3651a3d5f",
+      "row": 9
+    },
+    {
+      "id": "80077",
+      "group": "continue",
+      "hand": "333789JQ",
+      "candidate_cards": "345666677889JQ",
+      "best": [
+        "三带33378主3",
+        "三带33379主3",
+        "三带33389主3",
+        "单Q"
+      ],
+      "chosen": "三带33378主3",
+      "ev": 0.8571428571428571,
+      "optimal_ev": 0.8571428571428571,
+      "regret": 0.0,
+      "source": "c8782c1cbbb35df0a9d1953abdd1027cd9505b713a1338b99cf32ad3651a3d5f",
+      "row": 10
+    },
+    {
+      "id": "80093",
+      "group": "continue",
+      "hand": "344",
+      "candidate_cards": "4555",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "a80687e7d6e268fb410d12d6adbdcc6d5f75af117b61943e1b5933dc7b948d60",
+      "row": 0
+    },
+    {
+      "id": "80109",
+      "group": "continue",
+      "hand": "455",
+      "candidate_cards": "3334566778",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "a80687e7d6e268fb410d12d6adbdcc6d5f75af117b61943e1b5933dc7b948d60",
+      "row": 1
+    },
+    {
+      "id": "80113",
+      "group": "continue",
+      "hand": "3446",
+      "candidate_cards": "456788",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 0.0,
+      "optimal_ev": 0.0,
+      "regret": 0.0,
+      "source": "a80687e7d6e268fb410d12d6adbdcc6d5f75af117b61943e1b5933dc7b948d60",
+      "row": 2
+    },
+    {
+      "id": "80116",
+      "group": "continue",
+      "hand": "677",
+      "candidate_cards": "344556667999TTJ",
+      "best": [
+        "对77"
+      ],
+      "chosen": "对77",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "a80687e7d6e268fb410d12d6adbdcc6d5f75af117b61943e1b5933dc7b948d60",
+      "row": 3
+    },
+    {
+      "id": "80118",
+      "group": "continue",
+      "hand": "556",
+      "candidate_cards": "56678899TJJJ",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "a80687e7d6e268fb410d12d6adbdcc6d5f75af117b61943e1b5933dc7b948d60",
+      "row": 4
+    },
+    {
+      "id": "80129",
+      "group": "continue",
+      "hand": "344",
+      "candidate_cards": "4455566799",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "a80687e7d6e268fb410d12d6adbdcc6d5f75af117b61943e1b5933dc7b948d60",
+      "row": 5
+    },
+    {
+      "id": "80130",
+      "group": "continue",
+      "hand": "338",
+      "candidate_cards": "3445566889999T",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "a80687e7d6e268fb410d12d6adbdcc6d5f75af117b61943e1b5933dc7b948d60",
+      "row": 6
+    },
+    {
+      "id": "80186",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "3444566778899KKK",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "a80687e7d6e268fb410d12d6adbdcc6d5f75af117b61943e1b5933dc7b948d60",
+      "row": 7
+    },
+    {
+      "id": "80262",
+      "group": "can_finish",
+      "hand": "44",
+      "candidate_cards": "44556677",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "a80687e7d6e268fb410d12d6adbdcc6d5f75af117b61943e1b5933dc7b948d60",
+      "row": 8
+    },
+    {
+      "id": "80327",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "34455",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "a80687e7d6e268fb410d12d6adbdcc6d5f75af117b61943e1b5933dc7b948d60",
+      "row": 9
+    },
+    {
+      "id": "80426",
+      "group": "can_finish",
+      "hand": "44",
+      "candidate_cards": "333455",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "a80687e7d6e268fb410d12d6adbdcc6d5f75af117b61943e1b5933dc7b948d60",
+      "row": 10
+    },
+    {
+      "id": "80452",
+      "group": "can_finish",
+      "hand": "456789",
+      "candidate_cards": "33566777889T",
+      "best": [
+        "顺45678",
+        "顺456789",
+        "顺56789"
+      ],
+      "chosen": "顺456789",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "56d0038f783e6ab62922899c4eedd4b7125369a9cc5197a2c08b5146165ce7d4",
+      "row": 0
+    },
+    {
+      "id": "80467",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "33444666",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "56d0038f783e6ab62922899c4eedd4b7125369a9cc5197a2c08b5146165ce7d4",
+      "row": 1
+    },
+    {
+      "id": "80506",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "34445",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "56d0038f783e6ab62922899c4eedd4b7125369a9cc5197a2c08b5146165ce7d4",
+      "row": 2
+    },
+    {
+      "id": "80593",
+      "group": "can_finish",
+      "hand": "45557",
+      "candidate_cards": "3334456667TT",
+      "best": [
+        "三带45557主5"
+      ],
+      "chosen": "三带45557主5",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "56d0038f783e6ab62922899c4eedd4b7125369a9cc5197a2c08b5146165ce7d4",
+      "row": 3
+    },
+    {
+      "id": "80607",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "44455566",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "56d0038f783e6ab62922899c4eedd4b7125369a9cc5197a2c08b5146165ce7d4",
+      "row": 4
+    },
+    {
+      "id": "80637",
+      "group": "can_finish",
+      "hand": "44",
+      "candidate_cards": "3345577899",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "56d0038f783e6ab62922899c4eedd4b7125369a9cc5197a2c08b5146165ce7d4",
+      "row": 5
+    },
+    {
+      "id": "80675",
+      "group": "can_finish",
+      "hand": "3344",
+      "candidate_cards": "33456688999",
+      "best": [
+        "对33",
+        "对44",
+        "连对3344"
+      ],
+      "chosen": "连对3344",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "56d0038f783e6ab62922899c4eedd4b7125369a9cc5197a2c08b5146165ce7d4",
+      "row": 6
+    },
+    {
+      "id": "80678",
+      "group": "can_finish",
+      "hand": "66",
+      "candidate_cards": "33336777",
+      "best": [
+        "对66"
+      ],
+      "chosen": "对66",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "56d0038f783e6ab62922899c4eedd4b7125369a9cc5197a2c08b5146165ce7d4",
+      "row": 7
+    },
+    {
+      "id": "80688",
+      "group": "can_finish",
+      "hand": "4555",
+      "candidate_cards": "33446777888",
+      "best": [
+        "三带4555主5"
+      ],
+      "chosen": "三带4555主5",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "56d0038f783e6ab62922899c4eedd4b7125369a9cc5197a2c08b5146165ce7d4",
+      "row": 8
+    },
+    {
+      "id": "80717",
+      "group": "can_finish",
+      "hand": "55",
+      "candidate_cards": "344567788",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "56d0038f783e6ab62922899c4eedd4b7125369a9cc5197a2c08b5146165ce7d4",
+      "row": 9
+    },
+    {
+      "id": "bomb",
+      "group": "constructed",
+      "hand": "3457777",
+      "candidate_cards": "333445566689KKA2",
+      "best": [
+        "炸7777"
+      ],
+      "chosen": "四带3457777主7",
+      "ev": 1.0,
+      "optimal_ev": 9.0625,
+      "regret": 8.0625,
+      "source": "56d0038f783e6ab62922899c4eedd4b7125369a9cc5197a2c08b5146165ce7d4",
+      "row": 10
+    }
+  ],
+  "sol/v2/low": [
+    {
+      "id": "80001",
+      "group": "can_finish",
+      "hand": "55",
+      "candidate_cards": "444566777",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "46daa48804416dbe98abe1e75b5d0653607f429ca77f05d5a6a8b35916ae3af2",
+      "row": 0
+    },
+    {
+      "id": "80004",
+      "group": "can_finish",
+      "hand": "3334",
+      "candidate_cards": "4466677899TJQQQ",
+      "best": [
+        "三带3334主3"
+      ],
+      "chosen": "三带3334主3",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "46daa48804416dbe98abe1e75b5d0653607f429ca77f05d5a6a8b35916ae3af2",
+      "row": 1
+    },
+    {
+      "id": "80007",
+      "group": "continue",
+      "hand": "335556",
+      "candidate_cards": "344668999TTTJKK2",
+      "best": [
+        "对33",
+        "三带33555主5",
+        "三带35556主5"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "46daa48804416dbe98abe1e75b5d0653607f429ca77f05d5a6a8b35916ae3af2",
+      "row": 2
+    },
+    {
+      "id": "80032",
+      "group": "continue",
+      "hand": "3556679",
+      "candidate_cards": "334667899JJQKKA2",
+      "best": [
+        "对55",
+        "对66",
+        "连对5566"
+      ],
+      "chosen": "连对5566",
+      "ev": -0.6875,
+      "optimal_ev": -0.6875,
+      "regret": 0.0,
+      "source": "46daa48804416dbe98abe1e75b5d0653607f429ca77f05d5a6a8b35916ae3af2",
+      "row": 3
+    },
+    {
+      "id": "80048",
+      "group": "continue",
+      "hand": "33667TT",
+      "candidate_cards": "33678899JJQQ",
+      "best": [
+        "对33",
+        "对66",
+        "对TT"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "46daa48804416dbe98abe1e75b5d0653607f429ca77f05d5a6a8b35916ae3af2",
+      "row": 4
+    },
+    {
+      "id": "80050",
+      "group": "continue",
+      "hand": "3557",
+      "candidate_cards": "334466677899TT",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 0.2857142857142857,
+      "optimal_ev": 0.2857142857142857,
+      "regret": 0.0,
+      "source": "46daa48804416dbe98abe1e75b5d0653607f429ca77f05d5a6a8b35916ae3af2",
+      "row": 5
+    },
+    {
+      "id": "80054",
+      "group": "continue",
+      "hand": "45668TT",
+      "candidate_cards": "33445556679JJQ",
+      "best": [
+        "对66",
+        "对TT"
+      ],
+      "chosen": "对66",
+      "ev": -0.2857142857142857,
+      "optimal_ev": -0.2857142857142857,
+      "regret": 0.0,
+      "source": "46daa48804416dbe98abe1e75b5d0653607f429ca77f05d5a6a8b35916ae3af2",
+      "row": 6
+    },
+    {
+      "id": "80055",
+      "group": "continue",
+      "hand": "33567",
+      "candidate_cards": "33445666788899JJ",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": -0.4375,
+      "optimal_ev": -0.4375,
+      "regret": 0.0,
+      "source": "46daa48804416dbe98abe1e75b5d0653607f429ca77f05d5a6a8b35916ae3af2",
+      "row": 7
+    },
+    {
+      "id": "80071",
+      "group": "continue",
+      "hand": "3445679",
+      "candidate_cards": "33566699TTJJQKK",
+      "best": [
+        "顺34567"
+      ],
+      "chosen": "顺34567",
+      "ev": 0.06666666666666667,
+      "optimal_ev": 0.06666666666666667,
+      "regret": 0.0,
+      "source": "46daa48804416dbe98abe1e75b5d0653607f429ca77f05d5a6a8b35916ae3af2",
+      "row": 8
+    },
+    {
+      "id": "80075",
+      "group": "continue",
+      "hand": "477",
+      "candidate_cards": "33445789",
+      "best": [
+        "对77"
+      ],
+      "chosen": "对77",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "46daa48804416dbe98abe1e75b5d0653607f429ca77f05d5a6a8b35916ae3af2",
+      "row": 9
+    },
+    {
+      "id": "80077",
+      "group": "continue",
+      "hand": "333789JQ",
+      "candidate_cards": "345666677889JQ",
+      "best": [
+        "三带33378主3",
+        "三带33379主3",
+        "三带33389主3",
+        "单Q"
+      ],
+      "chosen": "三带33378主3",
+      "ev": 0.8571428571428571,
+      "optimal_ev": 0.8571428571428571,
+      "regret": 0.0,
+      "source": "46daa48804416dbe98abe1e75b5d0653607f429ca77f05d5a6a8b35916ae3af2",
+      "row": 10
+    },
+    {
+      "id": "80093",
+      "group": "continue",
+      "hand": "344",
+      "candidate_cards": "4555",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "35dddfe6cc4b4196bb6ee5c8546be9d6dee84170ed9cf3dd99c4310aedc2c083",
+      "row": 0
+    },
+    {
+      "id": "80109",
+      "group": "continue",
+      "hand": "455",
+      "candidate_cards": "3334566778",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "35dddfe6cc4b4196bb6ee5c8546be9d6dee84170ed9cf3dd99c4310aedc2c083",
+      "row": 1
+    },
+    {
+      "id": "80113",
+      "group": "continue",
+      "hand": "3446",
+      "candidate_cards": "456788",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 0.0,
+      "optimal_ev": 0.0,
+      "regret": 0.0,
+      "source": "35dddfe6cc4b4196bb6ee5c8546be9d6dee84170ed9cf3dd99c4310aedc2c083",
+      "row": 2
+    },
+    {
+      "id": "80116",
+      "group": "continue",
+      "hand": "677",
+      "candidate_cards": "344556667999TTJ",
+      "best": [
+        "对77"
+      ],
+      "chosen": "对77",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "35dddfe6cc4b4196bb6ee5c8546be9d6dee84170ed9cf3dd99c4310aedc2c083",
+      "row": 3
+    },
+    {
+      "id": "80118",
+      "group": "continue",
+      "hand": "556",
+      "candidate_cards": "56678899TJJJ",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "35dddfe6cc4b4196bb6ee5c8546be9d6dee84170ed9cf3dd99c4310aedc2c083",
+      "row": 4
+    },
+    {
+      "id": "80129",
+      "group": "continue",
+      "hand": "344",
+      "candidate_cards": "4455566799",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "35dddfe6cc4b4196bb6ee5c8546be9d6dee84170ed9cf3dd99c4310aedc2c083",
+      "row": 5
+    },
+    {
+      "id": "80130",
+      "group": "continue",
+      "hand": "338",
+      "candidate_cards": "3445566889999T",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "35dddfe6cc4b4196bb6ee5c8546be9d6dee84170ed9cf3dd99c4310aedc2c083",
+      "row": 6
+    },
+    {
+      "id": "80186",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "3444566778899KKK",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "35dddfe6cc4b4196bb6ee5c8546be9d6dee84170ed9cf3dd99c4310aedc2c083",
+      "row": 7
+    },
+    {
+      "id": "80262",
+      "group": "can_finish",
+      "hand": "44",
+      "candidate_cards": "44556677",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "35dddfe6cc4b4196bb6ee5c8546be9d6dee84170ed9cf3dd99c4310aedc2c083",
+      "row": 8
+    },
+    {
+      "id": "80327",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "34455",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "35dddfe6cc4b4196bb6ee5c8546be9d6dee84170ed9cf3dd99c4310aedc2c083",
+      "row": 9
+    },
+    {
+      "id": "80426",
+      "group": "can_finish",
+      "hand": "44",
+      "candidate_cards": "333455",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "35dddfe6cc4b4196bb6ee5c8546be9d6dee84170ed9cf3dd99c4310aedc2c083",
+      "row": 10
+    },
+    {
+      "id": "80452",
+      "group": "can_finish",
+      "hand": "456789",
+      "candidate_cards": "33566777889T",
+      "best": [
+        "顺45678",
+        "顺456789",
+        "顺56789"
+      ],
+      "chosen": "顺456789",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "f08d79d4bdb79aea0dd439bee3aa6c159b5b36b04836fd24c86ccece892e39e9",
+      "row": 0
+    },
+    {
+      "id": "80467",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "33444666",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "f08d79d4bdb79aea0dd439bee3aa6c159b5b36b04836fd24c86ccece892e39e9",
+      "row": 1
+    },
+    {
+      "id": "80506",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "34445",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "f08d79d4bdb79aea0dd439bee3aa6c159b5b36b04836fd24c86ccece892e39e9",
+      "row": 2
+    },
+    {
+      "id": "80593",
+      "group": "can_finish",
+      "hand": "45557",
+      "candidate_cards": "3334456667TT",
+      "best": [
+        "三带45557主5"
+      ],
+      "chosen": "三带45557主5",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "f08d79d4bdb79aea0dd439bee3aa6c159b5b36b04836fd24c86ccece892e39e9",
+      "row": 3
+    },
+    {
+      "id": "80607",
+      "group": "can_finish",
+      "hand": "33",
+      "candidate_cards": "44455566",
+      "best": [
+        "对33"
+      ],
+      "chosen": "对33",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "f08d79d4bdb79aea0dd439bee3aa6c159b5b36b04836fd24c86ccece892e39e9",
+      "row": 4
+    },
+    {
+      "id": "80637",
+      "group": "can_finish",
+      "hand": "44",
+      "candidate_cards": "3345577899",
+      "best": [
+        "对44"
+      ],
+      "chosen": "对44",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "f08d79d4bdb79aea0dd439bee3aa6c159b5b36b04836fd24c86ccece892e39e9",
+      "row": 5
+    },
+    {
+      "id": "80675",
+      "group": "can_finish",
+      "hand": "3344",
+      "candidate_cards": "33456688999",
+      "best": [
+        "对33",
+        "对44",
+        "连对3344"
+      ],
+      "chosen": "连对3344",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "f08d79d4bdb79aea0dd439bee3aa6c159b5b36b04836fd24c86ccece892e39e9",
+      "row": 6
+    },
+    {
+      "id": "80678",
+      "group": "can_finish",
+      "hand": "66",
+      "candidate_cards": "33336777",
+      "best": [
+        "对66"
+      ],
+      "chosen": "对66",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "f08d79d4bdb79aea0dd439bee3aa6c159b5b36b04836fd24c86ccece892e39e9",
+      "row": 7
+    },
+    {
+      "id": "80688",
+      "group": "can_finish",
+      "hand": "4555",
+      "candidate_cards": "33446777888",
+      "best": [
+        "三带4555主5"
+      ],
+      "chosen": "三带4555主5",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "f08d79d4bdb79aea0dd439bee3aa6c159b5b36b04836fd24c86ccece892e39e9",
+      "row": 8
+    },
+    {
+      "id": "80717",
+      "group": "can_finish",
+      "hand": "55",
+      "candidate_cards": "344567788",
+      "best": [
+        "对55"
+      ],
+      "chosen": "对55",
+      "ev": 1.0,
+      "optimal_ev": 1.0,
+      "regret": 0.0,
+      "source": "f08d79d4bdb79aea0dd439bee3aa6c159b5b36b04836fd24c86ccece892e39e9",
+      "row": 9
+    },
+    {
+      "id": "bomb",
+      "group": "constructed",
+      "hand": "3457777",
+      "candidate_cards": "333445566689KKA2",
+      "best": [
+        "炸7777"
+      ],
+      "chosen": "炸7777",
+      "ev": 9.0625,
+      "optimal_ev": 9.0625,
+      "regret": 0.0,
+      "source": "f08d79d4bdb79aea0dd439bee3aa6c159b5b36b04836fd24c86ccece892e39e9",
+      "row": 10
+    }
+  ]
+}

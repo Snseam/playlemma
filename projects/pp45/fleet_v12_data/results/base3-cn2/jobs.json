@@ -1,0 +1,10 @@
+{
+ "mode": "contest",
+ "start": 716004001,
+ "deals": 4096,
+ "worlds": 192,
+ "shard": 32,
+ "node": 2,
+ "name": "base3-cn2",
+ "cpus": 8
+}

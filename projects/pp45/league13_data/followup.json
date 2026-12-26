@@ -1,0 +1,75 @@
+{
+  "files": {
+    "league13/arena.py": "a1446e79b3c3d88c5dbcc383bd1d6fc899411bc2a2e3ead2412e6250946c5ad2",
+    "league13/stats.py": "ae97a700a943a8005ea1b70bcd4f70c5f930ecbb20503d04a9687e8e740e42c1",
+    "league13/player.py": "75480f3af6148b32a8da3c3c2e0c8e836841f005b8e79dd6a5bdb44674635889",
+    "league13/encode.py": "db1c8438b14c6093116bebe32a2cc1464ee0d74b9dd38bfbb80baa72e68cfb5a",
+    "league13/formal.py": "34d2a97002267f1d2769a1b63f0d89de7deb3fb39ac8de7edb44f8426a458c7c",
+    "league13/testgame.py": "6bd2e71478a135c4733768b436a02e4d3f5e5e923cb660f595b4e47386b05e46",
+    "league13/trees.py": "8c7722ce649de41361c7b339bb0d82a7891a2f00fae2f60b0da57ecb81c7c2fd",
+    "league13/audit.py": "32dbb7c4d09a5d9a1ada1489844f0bc32e5f59c50af305a95736258ba3e9dce0",
+    "league13/gpu_train.py": "92205ad684da24e763ed601535cd820fd7173fcdbbd4ab4579d0ab16e0a57bcb",
+    "league13_data/choice.json": "75b9f16a5c1ff89712693488e6037294a943cff8117727298480b2f5d0e8449b",
+    "league13_data/test.json": "d80c52b7ec1c2ec273837de4ca7038f97f6588d26ac047025de472b26ade00c0",
+    "league13_data/cal.json": "419154df14842e8db7e540a4f7757bf88a3d68bd107a75fc8e15e5b1136d2990",
+    "league13_data/gpu.json": "79383c4c97314981eb51812a4ff86f6200dceb0886aeb741ddab163e4063141e",
+    "league13_data/safe.npz": "bb4339230241a5e8259a9b53564eb899a9370da083652ef81f6caa20b25ef5e6",
+    "league13_data/pool.npz": "7299d50332e79b955896139368089b1e53044b2ef4c811043da21ddee274c50f",
+    "league13_data/guard.npz": "545cb2ac8fa7e0c0378765c8ce0575e51b5b36b3cbaffddade223247fe48ca9a",
+    "side_v13/endgame.py": "aee56274394c29bf18e214ab81e5b66f555c640c51c20f3e4163757bb0d7d465",
+    "v13_data/protocol.json": "2ed88376733cbf5ffc53be80d3246aa2195b4226fcb673f297dc511dc9e2d69c",
+    "league13/adaptive.py": "5275580ed692f700db84f901bc376dc074cdacfd3e8b6921062c0f325a65226c",
+    "league13/followup.py": "07f09acbe407b638cb7ab226966f00e5c5db1f13c417b6b606d52d52577fb8e0",
+    "league13/paired_local.py": "713119600f52aa0fed3eb79f3e7dabdb205d9c95686eb19a728b196a0cbb6551"
+  },
+  "config": {
+    "tag": "safe"
+  },
+  "pairs": [
+    [
+      "C",
+      758000001,
+      1024
+    ],
+    [
+      "D",
+      759000001,
+      1024
+    ]
+  ],
+  "scope": "Exploratory follow-up. Predefined TV 0.25; independent new paired decks. Do not pool with A/B. Same separate reporting. No equal cost claim.",
+  "prefixes": [
+    760000008,
+    760000020,
+    760000024,
+    760000026,
+    760000038,
+    760000047,
+    760000048,
+    760000057,
+    760000069,
+    760000073,
+    760000076,
+    760000090,
+    760000096,
+    760000108,
+    760000120,
+    760000123,
+    760000125,
+    760000127,
+    760000128,
+    760000135,
+    760000136,
+    760000141,
+    760000143,
+    760000146,
+    760000148,
+    760000152,
+    760000160,
+    760000163,
+    760000170,
+    760000182,
+    760000183,
+    760000192
+  ]
+}

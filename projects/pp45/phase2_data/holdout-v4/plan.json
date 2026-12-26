@@ -1,0 +1,34 @@
+{
+  "players": [
+    "v4",
+    "v2max"
+  ],
+  "seed": 600001,
+  "deals": 600,
+  "sha256": {
+    "pp45/__init__.py": "c2a332cd80875482714d4d229580566b4f857dadc281dd6f949b02bb7645a1ac",
+    "pp45/arena.py": "397e8ede71261c7edbaf8f316b0f3a9741859d934a901bc2c592eb7ce0963da0",
+    "pp45/audit.py": "1d01aa5e66d92092249620a4981b2d0f7ff929042b9bffe435bd8e36db57b517",
+    "pp45/belief.py": "754b81adc7424a69f96227b0c2e9f5ea45ace61dd26aff0d7a91c766e3dd02c3",
+    "pp45/endings.py": "83586e3ea5d570bd1f67ad720363d95d76bb27f9c67ef845800cf8d2d9fd1abe",
+    "pp45/engine.py": "364b660c5373469aa642756b72e13eaea057afd7182427708d08ef57777e19db",
+    "pp45/features.py": "645f35779d4b7693c0c056bd574643138891fed4058a9a4acce4874c56c26045",
+    "pp45/forecast.py": "361cde4186818bfe592776a141d07367419a6ade90c46738b8813202b4c17c4a",
+    "pp45/metrics.py": "92720e58210f75c28d1c5465afb62d6da104cb478e72bb32c8e11c3da16d05ad",
+    "pp45/oracle.py": "eb688cb718eea591694fbb80d1d399a1a14aad52fc0371be6d4dc1d8e9627cea",
+    "pp45/player.py": "6b52e46eb20d848ee26cff25b44e96bd1cdc32e6fa1ed3c619a9a20028e0bb6d",
+    "pp45/publish.py": "c6cc57ca47a713e55aa194be65d67e0a0103e6e58dc05a0621d854c04e329a22",
+    "pp45/review.py": "2c94ccd52251e09a67142a501c82b4ed486682d924a99fb1b42a8b190b17a534",
+    "pp45/verify.py": "5125215920ef5f69d005ff3f9878efec10bc4a9ac07cd2ccc5545bef8c8ade77",
+    "phase2/value.py": "21e8858b2f999c281483c1e155b247c178649ff11b8622b7baac54e9c7c8baf1",
+    "phase2/opponent.py": "f713b2478d2d9d5520f70b1acd19699fb2935d0c01e1815dcaef9dc3959b7683",
+    "phase2/late.py": "9f9c65c27da2907f711425a53f3d7e7610eebbd34b5f2acad6aa1530d9b2e36e",
+    "phase2/strategy.py": "c73f7f14437a04cd4611149f365a9923e063d3c484794c15cc73462a3b93ae35",
+    "phase2/matches.py": "43365df6362581c3769943390352724d7f0a01c3be7adf4fa4d641ec430ebace",
+    "phase2/train.py": "4bab9ee4996345abdbe602d257a55de672e8b5eaf72bfba905bbad4bbcd81a5e",
+    "phase2_data/value_1.json": "67303a1894b47187428a921f11ba66ba3362c313daab9adb98b835c145206e4b",
+    "phase2_data/value_2.json": "636e1dd47de32da8c16c6582c875286d9750052768bbe5ab9626321955af2438",
+    "phase2_data/opponent_model.json": "7e1488179493e81fc7312c892fa3b5234b3b14d4e88e3e069e98db23d79cc39d",
+    "phase2/stronger.py": "80a2c98f376694a4aa455acd074f11252479cb97559aa81ab9b20c6c3dbed53f"
+  }
+}

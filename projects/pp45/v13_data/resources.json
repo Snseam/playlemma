@@ -1,0 +1,32 @@
+{
+  "artifacts": 31,
+  "rollouts": 47875899,
+  "public_rollouts": 47504768,
+  "training_only_truth": 371131,
+  "groups": 77573,
+  "total_s": 333.5553506740007,
+  "rollouts_per_second": 143532.09715646674,
+  "telemetry": 661,
+  "utilization": 93.73827534039334,
+  "zero": 0.02118003025718608,
+  "peak_MiB": 5007,
+  "power_W": 66.87652042360061,
+  "selected": {
+    "groups": 798,
+    "rollouts": 366951,
+    "seconds": 2.3530414329998166,
+    "games_per_s": 108.79536433560962,
+    "rollouts_per_s": 155947.53022779798,
+    "worker_seconds": [
+      0.5735951309989105,
+      8.374041149000732
+    ],
+    "hash": "397a02ca0c8320687e5742c7ecfb3f1c0339889fd2707657619a1590a1264c5a",
+    "workers": 4,
+    "deals_per_job": 16,
+    "chunk": 8192
+  },
+  "fast_epoch": 4,
+  "nll_before": 1.9875578880310059,
+  "nll_after": 1.94069504737854
+}

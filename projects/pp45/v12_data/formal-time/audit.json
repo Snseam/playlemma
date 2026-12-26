@@ -1,0 +1,333 @@
+{
+  "matches": {
+    "K48-A": {
+      "name": "K48-A",
+      "mode": "time",
+      "games": 8192,
+      "wins": 4110,
+      "total_net": -957,
+      "win": {
+        "n": 4096,
+        "mean": 0.501708984375,
+        "ci95": [
+          0.4964599609375,
+          0.507080078125
+        ],
+        "se": 0.0027243122457661236
+      },
+      "net": {
+        "n": 4096,
+        "mean": -0.1168212890625,
+        "ci95": [
+          -0.191650390625,
+          -0.0433349609375
+        ],
+        "se": 0.03786323039833395
+      },
+      "passed": false,
+      "win_adjusted": [
+        0.4932861328125,
+        0.510009765625
+      ],
+      "net_adjusted": [
+        -0.23445663452148438,
+        -0.00014228820800887831
+      ],
+      "adjusted_pass": false,
+      "counts": [
+        {
+          "rollouts": 3830399,
+          "searches": 24249,
+          "exact": 608
+        },
+        {
+          "rollouts": 5329673,
+          "searches": 26907
+        }
+      ],
+      "sha256": "b1bce881fd2d2391dc54280fcd81bb67268a41aebb7d812683a6cd8e76a26fe8",
+      "replay": {
+        "deals": 4096,
+        "games": 8192,
+        "model_or_policy_choices": 57824,
+        "forced": 53088,
+        "actions": 110912,
+        "verified": true
+      },
+      "rescored": 24
+    },
+    "K48-B": {
+      "name": "K48-B",
+      "mode": "time",
+      "games": 8192,
+      "wins": 4162,
+      "total_net": -96,
+      "win": {
+        "n": 4096,
+        "mean": 0.508056640625,
+        "ci95": [
+          0.502685546875,
+          0.5135498046875
+        ],
+        "se": 0.002797154612562319
+      },
+      "net": {
+        "n": 4096,
+        "mean": -0.01171875,
+        "ci95": [
+          -0.0859375,
+          0.0618896484375
+        ],
+        "se": 0.037853062265409534
+      },
+      "passed": false,
+      "win_adjusted": [
+        0.4993896484375,
+        0.5166015625
+      ],
+      "net_adjusted": [
+        -0.12900810241699218,
+        0.1041259765625
+      ],
+      "adjusted_pass": false,
+      "counts": [
+        {
+          "rollouts": 3832099,
+          "searches": 24202,
+          "exact": 626
+        },
+        {
+          "rollouts": 5318616,
+          "searches": 26876
+        }
+      ],
+      "sha256": "40fe257e19afc4beb83c599179c79800e5ed5999183a6120110f2ae1a02f36fd",
+      "replay": {
+        "deals": 4096,
+        "games": 8192,
+        "model_or_policy_choices": 57807,
+        "forced": 52621,
+        "actions": 110428,
+        "verified": true
+      },
+      "rescored": 24
+    },
+    "V11-A": {
+      "name": "V11-A",
+      "mode": "time",
+      "games": 8192,
+      "wins": 4084,
+      "total_net": -162,
+      "win": {
+        "n": 4096,
+        "mean": 0.49853515625,
+        "ci95": [
+          0.4940185546875,
+          0.5030517578125
+        ],
+        "se": 0.002277355137954613
+      },
+      "net": {
+        "n": 4096,
+        "mean": -0.019775390625,
+        "ci95": [
+          -0.0782470703125,
+          0.03955078125
+        ],
+        "se": 0.030045762770600226
+      },
+      "passed": false,
+      "win_adjusted": [
+        0.491455078125,
+        0.505615234375
+      ],
+      "net_adjusted": [
+        -0.11216239929199219,
+        0.07212333679199112
+      ],
+      "adjusted_pass": false,
+      "counts": [
+        {
+          "rollouts": 3743312,
+          "searches": 24179,
+          "exact": 599
+        },
+        {
+          "rollouts": 4400214,
+          "searches": 24415,
+          "exact": 608
+        }
+      ],
+      "sha256": "e0ea4e8d2a55c1b6a09c51e8e2602ac103dbf4d794f19ffa24aea4796179f382",
+      "replay": {
+        "deals": 4096,
+        "games": 8192,
+        "model_or_policy_choices": 57944,
+        "forced": 52442,
+        "actions": 110386,
+        "verified": true
+      },
+      "rescored": 24
+    },
+    "V11-B": {
+      "name": "V11-B",
+      "mode": "time",
+      "games": 8192,
+      "wins": 4124,
+      "total_net": 727,
+      "win": {
+        "n": 4096,
+        "mean": 0.50341796875,
+        "ci95": [
+          0.4990234375,
+          0.5076904296875
+        ],
+        "se": 0.0022104120765453973
+      },
+      "net": {
+        "n": 4096,
+        "mean": 0.0887451171875,
+        "ci95": [
+          0.033203125,
+          0.1448974609375
+        ],
+        "se": 0.02854966494554427
+      },
+      "passed": false,
+      "win_adjusted": [
+        0.49658203125,
+        0.5103759765625
+      ],
+      "net_adjusted": [
+        0.0010986328125,
+        0.17586288452148224
+      ],
+      "adjusted_pass": false,
+      "counts": [
+        {
+          "rollouts": 3815095,
+          "searches": 24340,
+          "exact": 622
+        },
+        {
+          "rollouts": 4387663,
+          "searches": 24411,
+          "exact": 602
+        }
+      ],
+      "sha256": "41cfcd9af141f38ab5185e5be659213c1b7852d358d6330578c1053d352c0243",
+      "replay": {
+        "deals": 4096,
+        "games": 8192,
+        "model_or_policy_choices": 58088,
+        "forced": 52560,
+        "actions": 110648,
+        "verified": true
+      },
+      "rescored": 24
+    }
+  },
+  "passed": false,
+  "verified": true,
+  "timing": {
+    "V12": {
+      "n": 1200,
+      "wall_ms": {
+        "n": 1200,
+        "mean_ms": 1.50884962,
+        "p50_ms": 1.142417,
+        "p95_ms": 3.749292,
+        "p99_ms": 5.107958,
+        "maximum_ms": 41.60975,
+        "over_limit": 1,
+        "over_limit_rate": 0.0008333333333333334
+      },
+      "thread_cpu_ms": {
+        "n": 1200,
+        "mean_ms": 1.4213464725,
+        "p50_ms": 1.135084,
+        "p95_ms": 3.600916,
+        "p99_ms": 4.46725,
+        "maximum_ms": 6.166083,
+        "over_limit": 0,
+        "over_limit_rate": 0.0
+      },
+      "process_cpu_ms": {
+        "n": 1200,
+        "mean_ms": 1.4187441666666667,
+        "p50_ms": 1.133,
+        "p95_ms": 3.596,
+        "p99_ms": 4.465,
+        "maximum_ms": 6.162,
+        "over_limit": 0,
+        "over_limit_rate": 0.0
+      }
+    },
+    "V11": {
+      "n": 1200,
+      "wall_ms": {
+        "n": 1200,
+        "mean_ms": 1.6113203716666666,
+        "p50_ms": 1.236208,
+        "p95_ms": 3.801,
+        "p99_ms": 5.40675,
+        "maximum_ms": 22.169458,
+        "over_limit": 1,
+        "over_limit_rate": 0.0008333333333333334
+      },
+      "thread_cpu_ms": {
+        "n": 1200,
+        "mean_ms": 1.5377119791666667,
+        "p50_ms": 1.217792,
+        "p95_ms": 3.739292,
+        "p99_ms": 4.639792,
+        "maximum_ms": 7.971833,
+        "over_limit": 0,
+        "over_limit_rate": 0.0
+      },
+      "process_cpu_ms": {
+        "n": 1200,
+        "mean_ms": 1.5351116666666667,
+        "p50_ms": 1.215,
+        "p95_ms": 3.737,
+        "p99_ms": 4.635,
+        "maximum_ms": 7.967,
+        "over_limit": 0,
+        "over_limit_rate": 0.0
+      }
+    },
+    "K48": {
+      "n": 1200,
+      "wall_ms": {
+        "n": 1200,
+        "mean_ms": 18.423857695833334,
+        "p50_ms": 8.45025,
+        "p95_ms": 68.593417,
+        "p99_ms": 102.350792,
+        "maximum_ms": 153.8075,
+        "over_limit": 369,
+        "over_limit_rate": 0.3075
+      },
+      "thread_cpu_ms": {
+        "n": 1200,
+        "mean_ms": 17.5514547775,
+        "p50_ms": 8.306375,
+        "p95_ms": 65.654584,
+        "p99_ms": 85.8205,
+        "maximum_ms": 135.508292,
+        "over_limit": 362,
+        "over_limit_rate": 0.3016666666666667
+      },
+      "process_cpu_ms": {
+        "n": 1200,
+        "mean_ms": 17.547241666666665,
+        "p50_ms": 8.304,
+        "p95_ms": 65.652,
+        "p99_ms": 85.815,
+        "maximum_ms": 135.503,
+        "over_limit": 362,
+        "over_limit_rate": 0.3016666666666667
+      }
+    }
+  }
+}

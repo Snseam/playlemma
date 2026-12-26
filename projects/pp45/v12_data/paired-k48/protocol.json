@@ -1,0 +1,181 @@
+{
+  "spec": {
+    "budget": "K48-only",
+    "category": "secondary paired budget, not the common cap or strict",
+    "criteria": "Both new batches, each paired bootstrap 95% lower bounds above 50% wins and 0 net. Sensitivity over all 28 endpoints. No repeats.",
+    "files": {
+      "challenge/cache/model.js": "dd11df77382d07a45c7ff7c7c696ed3690dec8fb71f7596b750828523228823d",
+      "challenge/cache/sim.so": "68ba8cab2bf1fdfb1d5c4e395afde33463311b39b73936359f29820b43a873b0",
+      "challenge/encode.hpp": "cacafddf6743f36449125c9a0198410744425ac68aea33e526695eca2e638db0",
+      "challenge/match.py": "fd1e4662bd1432057fc2d805cdd9c90caed50fa1ab1a78975edacf11d87d56d1",
+      "challenge/model.py": "64054c0f03193090836faa5cdbc415e83b88a49a57abbe16d895fa5752fbcd47",
+      "challenge/rules.hpp": "bdafa82ff92ad34807bdd25c95100d4ec595bf36185fd4a65740a63b0252214e",
+      "challenge/sim.cpp": "33fcc9cdeebf28dd72d1feb271922125cd0a446dd2891b21893455ee952bbf2f",
+      "challenge/stats.py": "fc4c350dd786a480de269c222a48c956d3e2514959928e54c2581c9223018e41",
+      "challenge/student.cpp": "eb4ab6bfc684f8e7d171fa291448a037686965d13a530c76ae9f0381a6af7cfa",
+      "challenge/student.py": "af3a74d98a9222343cc003a91b5082ad87f4eae8ac84163fa03c142e80f8e59d",
+      "compact/cache/player.so": "e05f80e97b1d253cdad0dd305b77ec4ca8c7e73df8957445af00d54fa0170a10",
+      "compact/fast.cpp": "442f1cbc2a8b4f0e94b1362598bc9724abad1fd05c6708785f06bd0e25288189",
+      "compact/nine.py": "52d835c1e63b521c02f83455a39762681e1f1897208bf3339b0facbcf2eadb56",
+      "compact/policy.py": "97a390fc26b087e095f7866603a67cb6813c5232cb873878eb96b3223723ee60",
+      "compact_data/small-5.bin": "7ed04df6ae849e28214c922231b9108a7cd7989935344b4b1911ce5f9dc541a5",
+      "compact_data/v8-6.bin": "cf2234283c513bd4fa18b71ee6df2d83fd9f82f330846a2127ce89d1da9f63a1",
+      "compute/timing.py": "d431a71d7dc7eede5e3a285e3b41060f186d0729e84c0dba6947d82315933307",
+      "gpu/cache/sample_fast.so": "b3e23ed4ba55961d35174f1e2c75b71e54a30d80148935bd86721125b8f0ddba",
+      "gpu/sample_fast.py": "d7957520876e4aa62feffc85f6a35ef5e0349b9044e1e5ff24827e72a87adf86",
+      "pp45/belief.py": "754b81adc7424a69f96227b0c2e9f5ea45ace61dd26aff0d7a91c766e3dd02c3",
+      "pp45/engine.py": "364b660c5373469aa642756b72e13eaea057afd7182427708d08ef57777e19db",
+      "pp45/player.py": "6b52e46eb20d848ee26cff25b44e96bd1cdc32e6fa1ed3c619a9a20028e0bb6d",
+      "v10/measure.py": "a3cde57ead8230c0044680ca41dced2dca6ea5f69efeff7e2f5cb8322e8d9029",
+      "v11/cache/ending.so": "307ef8eb6d6d15b7654809a791de2d8232f9150b30b71691bb3bcb267687fdd9",
+      "v11/cache/fast11-d919adbea5574758.so": "c6e6d2f3e574c30e767a2de509c26600441d18a6de3b2fc4027da32286eaf025",
+      "v11/cache/posterior-32f124709710c32e.so": "ec065793e4b15d65ec4e2b9b7ca5a33560bc6beeb5ba217fef6638f915808b23",
+      "v11/cache/root11.so": "e2769aeab5874662cf0446efd2641b7ae6e077b1325ad205db30a119de0b2e0f",
+      "v11/ending.cpp": "372597e3bb6d2d1419fe382a3f79399ca8a253dc5bada3d4af9856a2e4a96cfd",
+      "v11/ending.py": "1aa5bd3abe7c2ad385b59b0d22687db566fb59258934265f5ce8ef76f4358b8b",
+      "v11/fast11.cpp": "ebd9d5628c9b49416c22170ffa8ef70e2d65bdfb1ce0a7d09d18cbf5ea89549c",
+      "v11/fast11.py": "805ac4c3f8df29ba8efe12c8241235ab17e26a9956d2143c78a15b0f830dedf5",
+      "v11/filter.py": "d7feebdccf430267eb707abdcfdb2414596a04e7fa60891e9af4760a23b8bcb2",
+      "v11/policy.py": "f084decd1547b86a1925c0b31ee64b915c7eb6ca1816ed0b304c949addc47152",
+      "v11/posterior.cpp": "32f124709710c32e5dbc4e1ae7e4000aa3c6cecfec25fda2a0f3909378c27202",
+      "v11/posterior.py": "bd68fc457508804f4fe06d9072d54bb3b694d715dc7345cb993ddc19b0942168",
+      "v11_data/selected/filter.npz": "7e8290eadbc809fbd049a878a43ee1fd74ab974c2c93d678176f578391f33888",
+      "v11_data/selected/player.json": "3b62b7809ec422f7619cf9e03c9b58f19d01dbca5467ebd78e3e3fb5e6a3148c",
+      "v12/accelerator.cpp": "541ee8a6355afd07260c19f422595f9e85b07c73b904010b1d37e6910bc0459d",
+      "v12/accelerator.py": "012bb234d81ceb54c5ee51fdfb51a07465f24b5af91f97b38657d5824a8964d8",
+      "v12/cache/accel-71e335530f5b439e.so": "f7ef5c65cc4c0207331a07122266979643652d684a89abffb1446357968fdbc0",
+      "v12/campaign.py": "e558e94347169fdd534116616b6a83a16dc59d5212ed75aa76e01e20b761d35e",
+      "v12/contest.py": "c8d33e49d7ca5b693c45e4642b48479a3902155cb3a1eb4cb7bf46bc30425383",
+      "v12/dev.py": "8c194bcb7c4a6a80e3a88255d8075c68bc13b1b0bb0161ce8943eae9a3ee0248",
+      "v12/lock.py": "51b7f896e1d921e0d8efeb0fa719323f6236c1ed89a4c8be67eaf3555a5a4a8e",
+      "v12/match.py": "1ca9069184f0cd53f3aacb0451e1d375969021cae5daa556068c9ddc870780d1",
+      "v12/paired_time.py": "f77358af97e2e80ced4fba27c2ee5c9cc121e3ebdc0b2d1ff17d47f3dfe446db",
+      "v12/policy.py": "e6e6726a997f179df90cd176600c010fd30ce718e6eb45cec3b94dd2e12add50",
+      "v12/reverse.cpp": "ab31073886bfef52758a9c55f6b8a9c38e0bb53735984ed398aa762d1e509779",
+      "v12/reverse.py": "f0dc7babca2383ac7e1b8702803635b3ee9cf897516fc44d838c2acb5668012a",
+      "v12/search.py": "5602ce17d2bb68817aaace6474188b97160c08b2376e5dfb89f019b8f7726b8d",
+      "v12_data/imit/e7.bin": "d0b48569860a6edaf0aec18b3af3a30d9c0adf02a837457f2eae5970fb4e7a9f",
+      "v12_data/roller/e11.bin": "ad66d4dab22a6c50db21e7c06a0892fa3fe5e14fa213a6ad598f8824418a3e29"
+    },
+    "matches": [
+      {
+        "batch": "A",
+        "deals": 3072,
+        "first": {
+          "alt": {
+            "follow": {
+              "bonus": 2.0,
+              "cut": 0.205,
+              "n": 544,
+              "power": 0.8,
+              "prior": 4.5,
+              "top": 6
+            },
+            "late": {
+              "bonus": 2.0,
+              "cut": 0.205,
+              "n": 576,
+              "power": 0.88,
+              "prior": 2.0,
+              "top": 6
+            },
+            "open": {
+              "bonus": 1.8,
+              "cut": 0.205,
+              "n": 576,
+              "power": 0,
+              "prior": 6.0,
+              "top": 6
+            },
+            "renew": {
+              "bonus": 2.0,
+              "cut": 0.205,
+              "n": 544,
+              "power": 0.8,
+              "prior": 4.5,
+              "top": 6
+            }
+          },
+          "mode": "time",
+          "model": "V12",
+          "opening_blend": 1,
+          "roller": "v12_data/roller/e11.bin",
+          "roller_sha": "ad66d4dab22a6c50db21e7c06a0892fa3fe5e14fa213a6ad598f8824418a3e29",
+          "root": "v12_data/imit/e7.bin",
+          "sha256": "d0b48569860a6edaf0aec18b3af3a30d9c0adf02a837457f2eae5970fb4e7a9f",
+          "threshold": 15
+        },
+        "name": "K48-A",
+        "second": {
+          "mode": "time",
+          "model": "K48"
+        },
+        "seed": 731000001
+      },
+      {
+        "batch": "B",
+        "deals": 3072,
+        "first": {
+          "alt": {
+            "follow": {
+              "bonus": 2.0,
+              "cut": 0.205,
+              "n": 544,
+              "power": 0.8,
+              "prior": 4.5,
+              "top": 6
+            },
+            "late": {
+              "bonus": 2.0,
+              "cut": 0.205,
+              "n": 576,
+              "power": 0.88,
+              "prior": 2.0,
+              "top": 6
+            },
+            "open": {
+              "bonus": 1.8,
+              "cut": 0.205,
+              "n": 576,
+              "power": 0,
+              "prior": 6.0,
+              "top": 6
+            },
+            "renew": {
+              "bonus": 2.0,
+              "cut": 0.205,
+              "n": 544,
+              "power": 0.8,
+              "prior": 4.5,
+              "top": 6
+            }
+          },
+          "mode": "time",
+          "model": "V12",
+          "opening_blend": 1,
+          "roller": "v12_data/roller/e11.bin",
+          "roller_sha": "ad66d4dab22a6c50db21e7c06a0892fa3fe5e14fa213a6ad598f8824418a3e29",
+          "root": "v12_data/imit/e7.bin",
+          "sha256": "d0b48569860a6edaf0aec18b3af3a30d9c0adf02a837457f2eae5970fb4e7a9f",
+          "threshold": 15
+        },
+        "name": "K48-B",
+        "second": {
+          "mode": "time",
+          "model": "K48"
+        },
+        "seed": 732000001
+      }
+    ],
+    "purpose": "formal",
+    "timing": {
+      "criteria": "mean thread CPU and wall at most complete K48, after warmup on 1200 fixed public views",
+      "n": 200,
+      "seed": 730000001
+    }
+  },
+  "contest_sha256": "1ca9069184f0cd53f3aacb0451e1d375969021cae5daa556068c9ddc870780d1",
+  "schema": "v12-search-v2",
+  "threads": 1,
+  "start_method": "spawn"
+}

@@ -1,0 +1,2965 @@
+{
+  "rows": [
+    {
+      "seed": 220001,
+      "hand": "56689",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220002,
+      "hand": "3479Q",
+      "opponent": 2,
+      "chosen": "单4",
+      "optimal": [
+        "单4",
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.06493506493506496
+    },
+    {
+      "seed": 220003,
+      "hand": "33589",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.19259259259259265,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220005,
+      "hand": "4489T",
+      "opponent": 2,
+      "chosen": "单9",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.3421052631578947,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220008,
+      "hand": "39",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220010,
+      "hand": "355TK",
+      "opponent": 3,
+      "chosen": "单T",
+      "optimal": [
+        "单3",
+        "单T",
+        "单K"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220012,
+      "hand": "JA",
+      "opponent": 2,
+      "chosen": "单A",
+      "optimal": [
+        "单A"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220013,
+      "hand": "467",
+      "opponent": 3,
+      "chosen": "单6",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220016,
+      "hand": "36",
+      "opponent": 3,
+      "chosen": "单3",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.02409638554216864,
+      "v2_loss": 0.02409638554216864
+    },
+    {
+      "seed": 220018,
+      "hand": "6679",
+      "opponent": 3,
+      "chosen": "对66",
+      "optimal": [
+        "对66"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220019,
+      "hand": "33578",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.2279411764705883,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220021,
+      "hand": "5577J",
+      "opponent": 3,
+      "chosen": "对55",
+      "optimal": [
+        "对55",
+        "对77"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220022,
+      "hand": "3445Q",
+      "opponent": 3,
+      "chosen": "单5",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220023,
+      "hand": "44577",
+      "opponent": 3,
+      "chosen": "对44",
+      "optimal": [
+        "对44"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220024,
+      "hand": "357TQ",
+      "opponent": 3,
+      "chosen": "单7",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.6213235294117647,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220026,
+      "hand": "6899Q",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220028,
+      "hand": "3456",
+      "opponent": 3,
+      "chosen": "单5",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220029,
+      "hand": "55",
+      "opponent": 3,
+      "chosen": "对55",
+      "optimal": [
+        "对55"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220034,
+      "hand": "3558",
+      "opponent": 2,
+      "chosen": "对55",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.04761904761904767,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220035,
+      "hand": "3349K",
+      "opponent": 2,
+      "chosen": "对33",
+      "optimal": [
+        "对33"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.11764705882352944
+    },
+    {
+      "seed": 220039,
+      "hand": "358T",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.1333333333333333,
+      "v2_loss": 0.27777777777777773
+    },
+    {
+      "seed": 220042,
+      "hand": "356JK",
+      "opponent": 3,
+      "chosen": "单J",
+      "optimal": [
+        "单K"
+      ],
+      "v9_loss": 0.3529411764705882,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220046,
+      "hand": "55678",
+      "opponent": 3,
+      "chosen": "对55",
+      "optimal": [
+        "对55"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220047,
+      "hand": "9TQKK",
+      "opponent": 2,
+      "chosen": "单K",
+      "optimal": [
+        "单T",
+        "单Q",
+        "单K"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220048,
+      "hand": "36T",
+      "opponent": 3,
+      "chosen": "单6",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220049,
+      "hand": "4566T",
+      "opponent": 3,
+      "chosen": "单5",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220051,
+      "hand": "467J",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.09230769230769242,
+      "v2_loss": 0.3846153846153846
+    },
+    {
+      "seed": 220054,
+      "hand": "378Q",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220060,
+      "hand": "56799",
+      "opponent": 3,
+      "chosen": "单7",
+      "optimal": [
+        "单6",
+        "单7",
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220063,
+      "hand": "357T",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.31818181818181823
+    },
+    {
+      "seed": 220065,
+      "hand": "445T",
+      "opponent": 2,
+      "chosen": "对44",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.18181818181818188,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220069,
+      "hand": "338JK",
+      "opponent": 3,
+      "chosen": "单J",
+      "optimal": [
+        "单J"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220072,
+      "hand": "5568T",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220076,
+      "hand": "389T",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.05024509803921573,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220077,
+      "hand": "47TQQ",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单7",
+        "单Q"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220078,
+      "hand": "34799",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.45833333333333337,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220079,
+      "hand": "379QA",
+      "opponent": 2,
+      "chosen": "单A",
+      "optimal": [
+        "单9",
+        "单Q",
+        "单A"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220080,
+      "hand": "567Q",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.17582417582417587,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220082,
+      "hand": "3569T",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单5",
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.21978021978021978
+    },
+    {
+      "seed": 220083,
+      "hand": "3559J",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220084,
+      "hand": "45668",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单5",
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220089,
+      "hand": "46",
+      "opponent": 3,
+      "chosen": "单6",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220090,
+      "hand": "48TQA",
+      "opponent": 3,
+      "chosen": "单T",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.05624999999999991,
+      "v2_loss": 0.31499999999999995
+    },
+    {
+      "seed": 220091,
+      "hand": "3445T",
+      "opponent": 2,
+      "chosen": "对44",
+      "optimal": [
+        "对44"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220093,
+      "hand": "34556",
+      "opponent": 3,
+      "chosen": "对55",
+      "optimal": [
+        "对55"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220094,
+      "hand": "TJA",
+      "opponent": 3,
+      "chosen": "单J",
+      "optimal": [
+        "单J"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220095,
+      "hand": "4599",
+      "opponent": 3,
+      "chosen": "单5",
+      "optimal": [
+        "单5",
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220096,
+      "hand": "457J",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.1428571428571428
+    },
+    {
+      "seed": 220097,
+      "hand": "3447",
+      "opponent": 3,
+      "chosen": "对44",
+      "optimal": [
+        "对44"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220099,
+      "hand": "33467",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220100,
+      "hand": "477TK",
+      "opponent": 3,
+      "chosen": "单T",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220102,
+      "hand": "48J",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220103,
+      "hand": "58QQK",
+      "opponent": 3,
+      "chosen": "对QQ",
+      "optimal": [
+        "单8",
+        "单Q",
+        "对QQ"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220104,
+      "hand": "39JQK",
+      "opponent": 3,
+      "chosen": "单J",
+      "optimal": [
+        "单Q"
+      ],
+      "v9_loss": 0.36979166666666663,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220106,
+      "hand": "369JQ",
+      "opponent": 2,
+      "chosen": "单9",
+      "optimal": [
+        "单Q"
+      ],
+      "v9_loss": 0.29292929292929293,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220107,
+      "hand": "389T",
+      "opponent": 3,
+      "chosen": "单T",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220110,
+      "hand": "89JQ",
+      "opponent": 3,
+      "chosen": "单J",
+      "optimal": [
+        "单9",
+        "单J"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220112,
+      "hand": "899TA",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "对99",
+        "单T",
+        "单A"
+      ],
+      "v9_loss": 0.44881889763779537,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220114,
+      "hand": "368JJ",
+      "opponent": 2,
+      "chosen": "单6",
+      "optimal": [
+        "单3",
+        "单6",
+        "单8",
+        "单J",
+        "对JJ"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220116,
+      "hand": "45689",
+      "opponent": 2,
+      "chosen": "单6",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.07619047619047614,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220117,
+      "hand": "777JQ",
+      "opponent": 2,
+      "chosen": "单Q",
+      "optimal": [
+        "单J",
+        "单Q"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220119,
+      "hand": "3399",
+      "opponent": 3,
+      "chosen": "对99",
+      "optimal": [
+        "对99"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220121,
+      "hand": "358T",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.13333333333333336
+    },
+    {
+      "seed": 220122,
+      "hand": "4468J",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220124,
+      "hand": "5789K",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.2616541353383459,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220130,
+      "hand": "367TJ",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单6",
+        "单7",
+        "单T"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.14529914529914534
+    },
+    {
+      "seed": 220132,
+      "hand": "4489",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "对44"
+      ],
+      "v9_loss": 0.24835164835164847,
+      "v2_loss": 0.24835164835164847
+    },
+    {
+      "seed": 220133,
+      "hand": "3478",
+      "opponent": 3,
+      "chosen": "单7",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.016666666666666607,
+      "v2_loss": 0.016666666666666607
+    },
+    {
+      "seed": 220134,
+      "hand": "45JJK",
+      "opponent": 3,
+      "chosen": "单J",
+      "optimal": [
+        "单J",
+        "单K"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220135,
+      "hand": "33JK",
+      "opponent": 2,
+      "chosen": "单J",
+      "optimal": [
+        "单J",
+        "单K"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220138,
+      "hand": "338TQ",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "单8",
+        "单T",
+        "单Q"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220139,
+      "hand": "69QKA",
+      "opponent": 3,
+      "chosen": "单K",
+      "optimal": [
+        "单9",
+        "单Q",
+        "单K",
+        "单A"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220141,
+      "hand": "5889T",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "对88"
+      ],
+      "v9_loss": 0.45864661654135336,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220142,
+      "hand": "4467Q",
+      "opponent": 3,
+      "chosen": "对44",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.47037701974865365,
+      "v2_loss": 0.03231597845601453
+    },
+    {
+      "seed": 220145,
+      "hand": "3337Q",
+      "opponent": 3,
+      "chosen": "三带3337Q主3",
+      "optimal": [
+        "三带3337Q主3",
+        "单Q"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220147,
+      "hand": "99TQQ",
+      "opponent": 3,
+      "chosen": "单Q",
+      "optimal": [
+        "单Q"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220150,
+      "hand": "5578",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "对55"
+      ],
+      "v9_loss": 0.41666666666666674,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220151,
+      "hand": "449TT",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单9",
+        "单T",
+        "对TT"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220152,
+      "hand": "3556T",
+      "opponent": 2,
+      "chosen": "单6",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220153,
+      "hand": "446TK",
+      "opponent": 3,
+      "chosen": "单T",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220154,
+      "hand": "6699K",
+      "opponent": 3,
+      "chosen": "对66",
+      "optimal": [
+        "对66",
+        "对99",
+        "单K"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220156,
+      "hand": "56882",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220159,
+      "hand": "78JQK",
+      "opponent": 2,
+      "chosen": "单Q",
+      "optimal": [
+        "单Q"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220160,
+      "hand": "34457",
+      "opponent": 2,
+      "chosen": "对44",
+      "optimal": [
+        "对44"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220161,
+      "hand": "46JQ2",
+      "opponent": 3,
+      "chosen": "单2",
+      "optimal": [
+        "单6",
+        "单J",
+        "单Q",
+        "单2"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.4285714285714284
+    },
+    {
+      "seed": 220162,
+      "hand": "344K",
+      "opponent": 2,
+      "chosen": "对44",
+      "optimal": [
+        "单K"
+      ],
+      "v9_loss": 0.05185185185185204,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220163,
+      "hand": "389TJ",
+      "opponent": 2,
+      "chosen": "单9",
+      "optimal": [
+        "单8",
+        "单T"
+      ],
+      "v9_loss": 0.1558441558441559,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220164,
+      "hand": "45699",
+      "opponent": 3,
+      "chosen": "对99",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 1.0127551020408163,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220168,
+      "hand": "7JQ",
+      "opponent": 3,
+      "chosen": "单J",
+      "optimal": [
+        "单J"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220170,
+      "hand": "378TJ",
+      "opponent": 2,
+      "chosen": "单T",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220172,
+      "hand": "789T",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单8",
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.18045112781954886
+    },
+    {
+      "seed": 220173,
+      "hand": "3466A",
+      "opponent": 3,
+      "chosen": "对66",
+      "optimal": [
+        "单3",
+        "单4",
+        "对66"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220174,
+      "hand": "334",
+      "opponent": 3,
+      "chosen": "对33",
+      "optimal": [
+        "对33"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220176,
+      "hand": "677JJ",
+      "opponent": 2,
+      "chosen": "对77",
+      "optimal": [
+        "对JJ"
+      ],
+      "v9_loss": 0.0219780219780219,
+      "v2_loss": 0.0219780219780219
+    },
+    {
+      "seed": 220177,
+      "hand": "89JJQ",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220178,
+      "hand": "477",
+      "opponent": 3,
+      "chosen": "对77",
+      "optimal": [
+        "对77"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220179,
+      "hand": "359JK",
+      "opponent": 3,
+      "chosen": "单3",
+      "optimal": [
+        "单3"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.10892857142857149
+    },
+    {
+      "seed": 220180,
+      "hand": "445TT",
+      "opponent": 2,
+      "chosen": "对TT",
+      "optimal": [
+        "单T",
+        "对TT"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220182,
+      "hand": "5779T",
+      "opponent": 2,
+      "chosen": "单9",
+      "optimal": [
+        "单9",
+        "单T"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220184,
+      "hand": "56T",
+      "opponent": 3,
+      "chosen": "单6",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220186,
+      "hand": "3589",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单5",
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220187,
+      "hand": "3458",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220188,
+      "hand": "355",
+      "opponent": 2,
+      "chosen": "对55",
+      "optimal": [
+        "对55"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220190,
+      "hand": "3379J",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "对33",
+        "单9",
+        "单J"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220194,
+      "hand": "58TT",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "对TT"
+      ],
+      "v9_loss": 0.4742268041237113,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220198,
+      "hand": "78TJQ",
+      "opponent": 2,
+      "chosen": "单T",
+      "optimal": [
+        "单7",
+        "单8",
+        "单J"
+      ],
+      "v9_loss": 0.044117647058823484,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220199,
+      "hand": "36669",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.04691358024691361,
+      "v2_loss": 0.04691358024691361
+    },
+    {
+      "seed": 220202,
+      "hand": "56JJ",
+      "opponent": 3,
+      "chosen": "单J",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.06334841628959276,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220203,
+      "hand": "569",
+      "opponent": 3,
+      "chosen": "单6",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.004615384615384615
+    },
+    {
+      "seed": 220205,
+      "hand": "45569",
+      "opponent": 3,
+      "chosen": "单6",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220207,
+      "hand": "34455",
+      "opponent": 3,
+      "chosen": "连对4455",
+      "optimal": [
+        "连对4455"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220210,
+      "hand": "3379",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.050000000000000044,
+      "v2_loss": 0.050000000000000044
+    },
+    {
+      "seed": 220214,
+      "hand": "33446",
+      "opponent": 2,
+      "chosen": "连对3344",
+      "optimal": [
+        "连对3344"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220215,
+      "hand": "479J",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.28888888888888875
+    },
+    {
+      "seed": 220220,
+      "hand": "59Q",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220222,
+      "hand": "3347",
+      "opponent": 3,
+      "chosen": "单4",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.41176470588235303,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220223,
+      "hand": "335T",
+      "opponent": 2,
+      "chosen": "单T",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220224,
+      "hand": "5778",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "对77"
+      ],
+      "v9_loss": 0.8470588235294118,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220225,
+      "hand": "3789Q",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.02857142857142858,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220226,
+      "hand": "455",
+      "opponent": 3,
+      "chosen": "对55",
+      "optimal": [
+        "对55"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220228,
+      "hand": "345J",
+      "opponent": 3,
+      "chosen": "单4",
+      "optimal": [
+        "单4"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220230,
+      "hand": "3377",
+      "opponent": 3,
+      "chosen": "对77",
+      "optimal": [
+        "对77"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220232,
+      "hand": "4589",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "单8",
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220234,
+      "hand": "3449",
+      "opponent": 3,
+      "chosen": "单3",
+      "optimal": [
+        "对44"
+      ],
+      "v9_loss": 0.28671328671328666,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220237,
+      "hand": "4569Q",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.007352941176470562
+    },
+    {
+      "seed": 220242,
+      "hand": "3488J",
+      "opponent": 3,
+      "chosen": "对88",
+      "optimal": [
+        "对88"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220243,
+      "hand": "344",
+      "opponent": 3,
+      "chosen": "对44",
+      "optimal": [
+        "对44"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220247,
+      "hand": "33Q",
+      "opponent": 2,
+      "chosen": "对33",
+      "optimal": [
+        "对33"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220248,
+      "hand": "4788Q",
+      "opponent": 2,
+      "chosen": "对88",
+      "optimal": [
+        "对88"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220252,
+      "hand": "578K",
+      "opponent": 3,
+      "chosen": "单5",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.019823788546255328,
+      "v2_loss": 0.019823788546255328
+    },
+    {
+      "seed": 220253,
+      "hand": "37TQK",
+      "opponent": 3,
+      "chosen": "单T",
+      "optimal": [
+        "单7",
+        "单T",
+        "单Q",
+        "单K"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220260,
+      "hand": "345Q",
+      "opponent": 3,
+      "chosen": "单5",
+      "optimal": [
+        "单3"
+      ],
+      "v9_loss": 0.6619318181818181,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220261,
+      "hand": "3779",
+      "opponent": 2,
+      "chosen": "单9",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220263,
+      "hand": "799QA",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单Q",
+        "单A"
+      ],
+      "v9_loss": 0.6703296703296702,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220264,
+      "hand": "55TJJ",
+      "opponent": 2,
+      "chosen": "单T",
+      "optimal": [
+        "单T",
+        "单J"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220267,
+      "hand": "337TT",
+      "opponent": 2,
+      "chosen": "对TT",
+      "optimal": [
+        "对TT"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.1282051282051282
+    },
+    {
+      "seed": 220271,
+      "hand": "357A2",
+      "opponent": 3,
+      "chosen": "单A",
+      "optimal": [
+        "单A",
+        "单2"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220273,
+      "hand": "459JJ",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单5",
+        "单9",
+        "单J",
+        "对JJ"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220274,
+      "hand": "7899",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.19780219780219777,
+      "v2_loss": 0.19780219780219777
+    },
+    {
+      "seed": 220275,
+      "hand": "79QQ",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单9",
+        "单Q"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220276,
+      "hand": "44556",
+      "opponent": 3,
+      "chosen": "连对4455",
+      "optimal": [
+        "连对4455"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220277,
+      "hand": "4667T",
+      "opponent": 3,
+      "chosen": "单7",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.1474201474201473
+    },
+    {
+      "seed": 220279,
+      "hand": "34556",
+      "opponent": 2,
+      "chosen": "单6",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220280,
+      "hand": "479TT",
+      "opponent": 3,
+      "chosen": "单7",
+      "optimal": [
+        "单7",
+        "单9",
+        "单T",
+        "对TT"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220283,
+      "hand": "556",
+      "opponent": 3,
+      "chosen": "对55",
+      "optimal": [
+        "对55"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220284,
+      "hand": "39JA",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220286,
+      "hand": "599T",
+      "opponent": 3,
+      "chosen": "对99",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.0759803921568627,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220287,
+      "hand": "669JK",
+      "opponent": 2,
+      "chosen": "单9",
+      "optimal": [
+        "单J",
+        "单K"
+      ],
+      "v9_loss": 0.17142857142857149,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220288,
+      "hand": "4557",
+      "opponent": 2,
+      "chosen": "对55",
+      "optimal": [
+        "对55"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220289,
+      "hand": "45567",
+      "opponent": 2,
+      "chosen": "对55",
+      "optimal": [
+        "对55"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220290,
+      "hand": "33Q",
+      "opponent": 2,
+      "chosen": "单Q",
+      "optimal": [
+        "单Q"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220291,
+      "hand": "5557J",
+      "opponent": 2,
+      "chosen": "三带5557J主5",
+      "optimal": [
+        "三带5557J主5",
+        "单J"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220293,
+      "hand": "3566",
+      "opponent": 3,
+      "chosen": "单5",
+      "optimal": [
+        "单5",
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220295,
+      "hand": "3QA",
+      "opponent": 3,
+      "chosen": "单Q",
+      "optimal": [
+        "单Q"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220296,
+      "hand": "37TJ",
+      "opponent": 3,
+      "chosen": "单T",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.06198347107438018,
+      "v2_loss": 0.11363636363636365
+    },
+    {
+      "seed": 220297,
+      "hand": "3567T",
+      "opponent": 2,
+      "chosen": "单6",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.22058823529411775,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220298,
+      "hand": "66QQ",
+      "opponent": 2,
+      "chosen": "对QQ",
+      "optimal": [
+        "单Q",
+        "对QQ"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220300,
+      "hand": "477JJ",
+      "opponent": 2,
+      "chosen": "对JJ",
+      "optimal": [
+        "对JJ"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220301,
+      "hand": "35579",
+      "opponent": 2,
+      "chosen": "单9",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220304,
+      "hand": "3366",
+      "opponent": 2,
+      "chosen": "对66",
+      "optimal": [
+        "对66"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220305,
+      "hand": "36QK2",
+      "opponent": 2,
+      "chosen": "单K",
+      "optimal": [
+        "单6",
+        "单Q",
+        "单K",
+        "单2"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.36263736263736246
+    },
+    {
+      "seed": 220306,
+      "hand": "44668",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.06787330316742085,
+      "v2_loss": 0.06787330316742085
+    },
+    {
+      "seed": 220307,
+      "hand": "3345T",
+      "opponent": 3,
+      "chosen": "对33",
+      "optimal": [
+        "对33"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220308,
+      "hand": "3359A",
+      "opponent": 2,
+      "chosen": "单9",
+      "optimal": [
+        "单9",
+        "单A"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220309,
+      "hand": "56KA",
+      "opponent": 3,
+      "chosen": "单A",
+      "optimal": [
+        "单K",
+        "单A"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220310,
+      "hand": "44569",
+      "opponent": 3,
+      "chosen": "单6",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220311,
+      "hand": "89TTJ",
+      "opponent": 2,
+      "chosen": "单T",
+      "optimal": [
+        "单J"
+      ],
+      "v9_loss": 0.17948717948717952,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220314,
+      "hand": "3557",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220315,
+      "hand": "4JK",
+      "opponent": 3,
+      "chosen": "单J",
+      "optimal": [
+        "单J",
+        "单K"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220318,
+      "hand": "458K2",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "单5",
+        "单8",
+        "单K",
+        "单2"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.30000000000000004
+    },
+    {
+      "seed": 220319,
+      "hand": "3589",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单5",
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220323,
+      "hand": "44569",
+      "opponent": 3,
+      "chosen": "单6",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0703296703296703
+    },
+    {
+      "seed": 220327,
+      "hand": "449T",
+      "opponent": 2,
+      "chosen": "单9",
+      "optimal": [
+        "单9",
+        "单T"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220328,
+      "hand": "4J",
+      "opponent": 2,
+      "chosen": "单J",
+      "optimal": [
+        "单J"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220329,
+      "hand": "33668",
+      "opponent": 2,
+      "chosen": "对66",
+      "optimal": [
+        "对66"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.02564102564102555
+    },
+    {
+      "seed": 220330,
+      "hand": "4599",
+      "opponent": 2,
+      "chosen": "单4",
+      "optimal": [
+        "对99"
+      ],
+      "v9_loss": 0.5288461538461539,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220331,
+      "hand": "677T",
+      "opponent": 3,
+      "chosen": "单6",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.036363636363636154
+    },
+    {
+      "seed": 220332,
+      "hand": "39TTQ",
+      "opponent": 2,
+      "chosen": "对TT",
+      "optimal": [
+        "单9",
+        "单T",
+        "对TT",
+        "单Q"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220337,
+      "hand": "347",
+      "opponent": 3,
+      "chosen": "单4",
+      "optimal": [
+        "单3"
+      ],
+      "v9_loss": 0.011764705882352941,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220342,
+      "hand": "4579J",
+      "opponent": 2,
+      "chosen": "单9",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220343,
+      "hand": "355T",
+      "opponent": 2,
+      "chosen": "对55",
+      "optimal": [
+        "对55"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220345,
+      "hand": "3478",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单4",
+        "单7"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0641025641025641
+    },
+    {
+      "seed": 220346,
+      "hand": "9T",
+      "opponent": 3,
+      "chosen": "单T",
+      "optimal": [
+        "单9",
+        "单T"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220348,
+      "hand": "566TT",
+      "opponent": 2,
+      "chosen": "对66",
+      "optimal": [
+        "单T",
+        "对TT"
+      ],
+      "v9_loss": 0.10909090909090913,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220351,
+      "hand": "3JJ",
+      "opponent": 3,
+      "chosen": "对JJ",
+      "optimal": [
+        "单J",
+        "对JJ"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220354,
+      "hand": "3334",
+      "opponent": 3,
+      "chosen": "三带3334主3",
+      "optimal": [
+        "三带3334主3"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220355,
+      "hand": "3345T",
+      "opponent": 2,
+      "chosen": "对33",
+      "optimal": [
+        "对33"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220358,
+      "hand": "379TT",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.1208791208791209,
+      "v2_loss": 0.1208791208791209
+    },
+    {
+      "seed": 220359,
+      "hand": "338J",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220360,
+      "hand": "55Q",
+      "opponent": 2,
+      "chosen": "单Q",
+      "optimal": [
+        "单Q"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220365,
+      "hand": "3449J",
+      "opponent": 2,
+      "chosen": "单9",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220366,
+      "hand": "344TJ",
+      "opponent": 2,
+      "chosen": "单T",
+      "optimal": [
+        "单J"
+      ],
+      "v9_loss": 0.3626373626373627,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220367,
+      "hand": "89",
+      "opponent": 2,
+      "chosen": "单9",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220368,
+      "hand": "3456T",
+      "opponent": 3,
+      "chosen": "单3",
+      "optimal": [
+        "单3"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.17575757575757578
+    },
+    {
+      "seed": 220369,
+      "hand": "366TJ",
+      "opponent": 2,
+      "chosen": "单T",
+      "optimal": [
+        "对66",
+        "单T",
+        "单J"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220372,
+      "hand": "369TA",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220375,
+      "hand": "348",
+      "opponent": 3,
+      "chosen": "单4",
+      "optimal": [
+        "单3",
+        "单4"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220376,
+      "hand": "4459T",
+      "opponent": 2,
+      "chosen": "单T",
+      "optimal": [
+        "单9",
+        "单T"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220379,
+      "hand": "9QQK",
+      "opponent": 3,
+      "chosen": "单K",
+      "optimal": [
+        "单K"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220380,
+      "hand": "3458T",
+      "opponent": 3,
+      "chosen": "单5",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.7084078711985686,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220381,
+      "hand": "466TQ",
+      "opponent": 2,
+      "chosen": "对66",
+      "optimal": [
+        "对66"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.09999999999999998
+    },
+    {
+      "seed": 220384,
+      "hand": "368J",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220385,
+      "hand": "336TQ",
+      "opponent": 3,
+      "chosen": "对33",
+      "optimal": [
+        "对33"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220386,
+      "hand": "3679",
+      "opponent": 3,
+      "chosen": "单7",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.05208333333333337,
+      "v2_loss": 0.07291666666666663
+    },
+    {
+      "seed": 220387,
+      "hand": "3567T",
+      "opponent": 3,
+      "chosen": "单6",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.16959798994974884,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220388,
+      "hand": "367K2",
+      "opponent": 3,
+      "chosen": "单7",
+      "optimal": [
+        "单6",
+        "单7"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.29132791327913266
+    },
+    {
+      "seed": 220389,
+      "hand": "356TT",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单5",
+        "单6",
+        "单T",
+        "对TT"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220391,
+      "hand": "4458",
+      "opponent": 3,
+      "chosen": "单5",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220392,
+      "hand": "89",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220393,
+      "hand": "67788",
+      "opponent": 3,
+      "chosen": "连对7788",
+      "optimal": [
+        "连对7788"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220399,
+      "hand": "3348K",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220404,
+      "hand": "33459",
+      "opponent": 2,
+      "chosen": "单4",
+      "optimal": [
+        "单4",
+        "单5"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220407,
+      "hand": "3356",
+      "opponent": 2,
+      "chosen": "对33",
+      "optimal": [
+        "对33"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220408,
+      "hand": "568TJ",
+      "opponent": 2,
+      "chosen": "单T",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220410,
+      "hand": "4469T",
+      "opponent": 2,
+      "chosen": "单T",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220411,
+      "hand": "477T",
+      "opponent": 2,
+      "chosen": "对77",
+      "optimal": [
+        "单T"
+      ],
+      "v9_loss": 0.01904761904761898,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220414,
+      "hand": "446Q",
+      "opponent": 3,
+      "chosen": "单Q",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.7724770642201835,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220416,
+      "hand": "48TJ",
+      "opponent": 2,
+      "chosen": "单J",
+      "optimal": [
+        "单J"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220420,
+      "hand": "468",
+      "opponent": 3,
+      "chosen": "单6",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.01904761904761898
+    },
+    {
+      "seed": 220423,
+      "hand": "348T",
+      "opponent": 3,
+      "chosen": "单8",
+      "optimal": [
+        "单4"
+      ],
+      "v9_loss": 0.32704402515723274,
+      "v2_loss": 0.003144654088050425
+    },
+    {
+      "seed": 220424,
+      "hand": "3355",
+      "opponent": 2,
+      "chosen": "对55",
+      "optimal": [
+        "对55"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220425,
+      "hand": "57T",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.09375,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220427,
+      "hand": "356JJ",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单5",
+        "单J"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220430,
+      "hand": "3TJQ",
+      "opponent": 3,
+      "chosen": "单T",
+      "optimal": [
+        "单T",
+        "单J",
+        "单Q"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.47058823529411775
+    },
+    {
+      "seed": 220433,
+      "hand": "5779K",
+      "opponent": 2,
+      "chosen": "对77",
+      "optimal": [
+        "对77",
+        "单9",
+        "单K"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220434,
+      "hand": "34566",
+      "opponent": 3,
+      "chosen": "对66",
+      "optimal": [
+        "对66"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220435,
+      "hand": "33348",
+      "opponent": 2,
+      "chosen": "三带33348主3",
+      "optimal": [
+        "三带33348主3",
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220437,
+      "hand": "4467",
+      "opponent": 3,
+      "chosen": "单6",
+      "optimal": [
+        "单6"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220439,
+      "hand": "357T",
+      "opponent": 3,
+      "chosen": "单5",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.01538461538461533
+    },
+    {
+      "seed": 220440,
+      "hand": "356",
+      "opponent": 3,
+      "chosen": "单5",
+      "optimal": [
+        "单3"
+      ],
+      "v9_loss": 0.03160270880361171,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220441,
+      "hand": "368TJ",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "单6",
+        "单T"
+      ],
+      "v9_loss": 0.25,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220442,
+      "hand": "689QK",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单K"
+      ],
+      "v9_loss": 0.5567282321899737,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220443,
+      "hand": "4457T",
+      "opponent": 2,
+      "chosen": "对44",
+      "optimal": [
+        "对44"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220446,
+      "hand": "459TQ",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.01538461538461533
+    },
+    {
+      "seed": 220447,
+      "hand": "4569K",
+      "opponent": 3,
+      "chosen": "单5",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.4125000000000001
+    },
+    {
+      "seed": 220448,
+      "hand": "4579",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220449,
+      "hand": "3567Q",
+      "opponent": 2,
+      "chosen": "单6",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.13186813186813184,
+      "v2_loss": 0.09890109890109888
+    },
+    {
+      "seed": 220450,
+      "hand": "3558T",
+      "opponent": 3,
+      "chosen": "对55",
+      "optimal": [
+        "对55"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220451,
+      "hand": "568",
+      "opponent": 3,
+      "chosen": "单6",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.00366300366300365,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220453,
+      "hand": "469J",
+      "opponent": 3,
+      "chosen": "单9",
+      "optimal": [
+        "单9"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220455,
+      "hand": "6678Q",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "单Q"
+      ],
+      "v9_loss": 0.08208955223880596,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220456,
+      "hand": "355TK",
+      "opponent": 2,
+      "chosen": "单T",
+      "optimal": [
+        "单T",
+        "单K"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220459,
+      "hand": "3459T",
+      "opponent": 2,
+      "chosen": "单5",
+      "optimal": [
+        "单4",
+        "单9",
+        "单T"
+      ],
+      "v9_loss": 0.33333333333333337,
+      "v2_loss": 0.08333333333333337
+    },
+    {
+      "seed": 220460,
+      "hand": "345",
+      "opponent": 2,
+      "chosen": "单3",
+      "optimal": [
+        "单5"
+      ],
+      "v9_loss": 0.4285714285714287,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220462,
+      "hand": "57J",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220463,
+      "hand": "4578",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单5",
+        "单7",
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.30000000000000004
+    },
+    {
+      "seed": 220467,
+      "hand": "68TJK",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "单8",
+        "单T",
+        "单J",
+        "单K"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.3181818181818181
+    },
+    {
+      "seed": 220478,
+      "hand": "378",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "单7",
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220479,
+      "hand": "567TT",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单6",
+        "单7",
+        "单T"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220482,
+      "hand": "346TJ",
+      "opponent": 2,
+      "chosen": "单6",
+      "optimal": [
+        "单4",
+        "单6",
+        "单T",
+        "单J"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.23809523809523814
+    },
+    {
+      "seed": 220484,
+      "hand": "5789J",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.15441176470588236
+    },
+    {
+      "seed": 220486,
+      "hand": "3568",
+      "opponent": 2,
+      "chosen": "单8",
+      "optimal": [
+        "单8"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220490,
+      "hand": "33567",
+      "opponent": 2,
+      "chosen": "单6",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.13186813186813184,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220493,
+      "hand": "45579",
+      "opponent": 2,
+      "chosen": "对55",
+      "optimal": [
+        "对55"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220501,
+      "hand": "33366",
+      "opponent": 2,
+      "chosen": "三带33366主3",
+      "optimal": [
+        "三带33366主3",
+        "对66"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.0
+    },
+    {
+      "seed": 220502,
+      "hand": "678Q",
+      "opponent": 2,
+      "chosen": "单7",
+      "optimal": [
+        "单7"
+      ],
+      "v9_loss": 0.0,
+      "v2_loss": 0.1428571428571428
+    }
+  ],
+  "summary": {
+    "2": {
+      "v9_loss": {
+        "optimal": 92,
+        "mean": 0.06495590729962489,
+        "maximum": 0.8470588235294118
+      },
+      "v2_loss": {
+        "optimal": 99,
+        "mean": 0.037680306315416606,
+        "maximum": 0.3846153846153846
+      }
+    },
+    "3": {
+      "v9_loss": {
+        "optimal": 96,
+        "mean": 0.06836086771628129,
+        "maximum": 1.0127551020408163
+      },
+      "v2_loss": {
+        "optimal": 104,
+        "mean": 0.0259533200053095,
+        "maximum": 0.47058823529411775
+      }
+    }
+  }
+}

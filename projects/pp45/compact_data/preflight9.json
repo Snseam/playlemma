@@ -1,0 +1,10 @@
+{
+  "positions": 300,
+  "actions": 2510,
+  "small_network_max_abs": 3.0547380447387695e-07,
+  "small_top1_diff": 0,
+  "rollouts": 8248,
+  "small_rollout_diff": 0,
+  "kuapao_max_abs": 0.0,
+  "kuapao_trajectory_or_choice_diff": 0
+}

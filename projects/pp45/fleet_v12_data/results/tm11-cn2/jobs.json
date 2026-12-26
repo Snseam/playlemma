@@ -1,0 +1,31 @@
+{
+ "mode": "arena",
+ "start": 716120001,
+ "deals": 12288,
+ "shard": 48,
+ "fixtures": {
+  "tm11": [
+   {
+    "model": "V12",
+    "mode": "time",
+    "root": "v12_data/imit/e7.bin",
+    "sha256": "d0b48569860a6edaf0aec18b3af3a30d9c0adf02a837457f2eae5970fb4e7a9f",
+    "rollfile": "v12_data/roller/e11.bin",
+    "rollsha": "ad66d4dab22a6c50db21e7c06a0892fa3fe5e14fa213a6ad598f8824418a3e29",
+    "worlds": 32,
+    "late_n": 92,
+    "threshold": 8,
+    "power": 0,
+    "prior": 6,
+    "bonus": 1
+   },
+   {
+    "model": "V11",
+    "mode": "time"
+   }
+  ]
+ },
+ "node": 2,
+ "name": "tm11-cn2",
+ "cpus": 8
+}

@@ -1,0 +1,40 @@
+{
+  "players": [
+    "v4",
+    "v2max"
+  ],
+  "pairs": 200,
+  "games": 400,
+  "wins": 199,
+  "net": 165,
+  "mean": 0.4125,
+  "ci95": [
+    0.035,
+    0.812
+  ],
+  "win_pct": 49.75,
+  "wdl": [
+    49,
+    120,
+    31
+  ],
+  "without_best": 0.34673366834170855,
+  "without_shutouts": 0.0783132530120482,
+  "non_shut_pairs": 166,
+  "shutouts": [
+    34,
+    26
+  ],
+  "bombs": [
+    34,
+    35
+  ],
+  "modes": {
+    "pass-search": 1390,
+    "v2max": 1480,
+    "forced": 2677,
+    "late3": 29,
+    "late2": 30,
+    "one": 25
+  }
+}

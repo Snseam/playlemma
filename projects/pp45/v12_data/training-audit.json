@@ -1,0 +1,22 @@
+{
+  "receipts": 6,
+  "files": 87,
+  "models": {
+    "challenge_data/v6-4.bin": 1811,
+    "compact_data/v8-6.bin": 4275,
+    "challenge_data/student-8.bin": 1792,
+    "v12_data/league/r0/e5.bin": 6188,
+    "v12_data/league/r0/e1.bin": 1179,
+    "v12_data/league/r1/e1.bin": 757,
+    "v12_data/league/r2/e1.bin": 382
+  },
+  "train": 80164,
+  "valid": 11367,
+  "games": 16384,
+  "rollouts": 24527716,
+  "selfplay": 9234,
+  "gpu_samples": 177,
+  "gpu_mean": 86.24858757062147,
+  "peak_mib": 2571,
+  "passed": true
+}

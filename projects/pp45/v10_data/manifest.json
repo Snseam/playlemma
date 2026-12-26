@@ -1,0 +1,560 @@
+{
+  "events": 3933568,
+  "groups": 567554,
+  "plan": {
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+    "layout": "little-endian raw; q=Kuapao,V9; sizes=T,A",
+    "options": {
+      "deals": 12000,
+      "exploration": 0.14,
+      "max_actions": 24,
+      "root_fraction": 0.5,
+      "root_sha256": "cf2234283c513bd4fa18b71ee6df2d83fd9f82f330846a2127ce89d1da9f63a1",
+      "source_sha256": {
+        "challenge/encode.hpp": "cacafddf6743f36449125c9a0198410744425ac68aea33e526695eca2e638db0",
+        "challenge/rules.hpp": "bdafa82ff92ad34807bdd25c95100d4ec595bf36185fd4a65740a63b0252214e",
+        "challenge/sim.cpp": "33fcc9cdeebf28dd72d1feb271922125cd0a446dd2891b21893455ee952bbf2f",
+        "challenge/student.cpp": "eb4ab6bfc684f8e7d171fa291448a037686965d13a530c76ae9f0381a6af7cfa",
+        "v10/features.hpp": "0068484dbd1b5020c6a325b77b970babe25da245f175b86abed8d5b85ccb636e",
+        "v10/generate.cpp": "eaa3e31ff52684b72cadcc1df7444b14aa6949876e83dfb0e8d092ae11754beb"
+      },
+      "teacher_sha256": "434a8e3d8b2ac3cfd19774a656c5769bd15c693c832f142177b5957110d03407"
+    },
+    "paths": [
+      "shard-00000",
+      "shard-00001",
+      "shard-00002",
+      "shard-00003",
+      "shard-00004",
+      "shard-00005"
+    ],
+    "seed": 310000001,
+    "shards": 6,
+    "workers": 6
+  },
+  "rows": 5600721,
+  "shards": [
+    {
+      "arrays": {
+        "actions.bin": {
+          "dtype": "<f4",
+          "shape": [
+            941243,
+            128
+          ]
+        },
+        "global.bin": {
+          "dtype": "<f4",
+          "shape": [
+            95271,
+            32
+          ]
+        },
+        "hist.bin": {
+          "dtype": "<f4",
+          "shape": [
+            664391,
+            64
+          ]
+        },
+        "q.bin": {
+          "dtype": "<f4",
+          "shape": [
+            941243,
+            2
+          ]
+        },
+        "ranks.bin": {
+          "dtype": "<f4",
+          "shape": [
+            95271,
+            13,
+            16
+          ]
+        },
+        "sizes.bin": {
+          "dtype": "<i4",
+          "shape": [
+            95271,
+            2
+          ]
+        }
+      },
+      "deals": 12000,
+      "endianness": "little",
+      "events": 664391,
+      "exploration": 0.14,
+      "explored_decisions": 13445,
+      "float_dtype": "float32",
+      "forced_passes": 58856,
+      "full_legal_candidates": 1570528,
+      "groups": 95271,
+      "longest_history": 35,
+      "max_actions": 24,
+      "path": "shard-00000",
+      "provenance": {
+        "deals": 12000,
+        "exploration": 0.14,
+        "max_actions": 24,
+        "root_fraction": 0.5,
+        "root_sha256": "cf2234283c513bd4fa18b71ee6df2d83fd9f82f330846a2127ce89d1da9f63a1",
+        "seed": 310000001,
+        "source_sha256": {
+          "challenge/encode.hpp": "cacafddf6743f36449125c9a0198410744425ac68aea33e526695eca2e638db0",
+          "challenge/rules.hpp": "bdafa82ff92ad34807bdd25c95100d4ec595bf36185fd4a65740a63b0252214e",
+          "challenge/sim.cpp": "33fcc9cdeebf28dd72d1feb271922125cd0a446dd2891b21893455ee952bbf2f",
+          "challenge/student.cpp": "eb4ab6bfc684f8e7d171fa291448a037686965d13a530c76ae9f0381a6af7cfa",
+          "v10/features.hpp": "0068484dbd1b5020c6a325b77b970babe25da245f175b86abed8d5b85ccb636e",
+          "v10/generate.cpp": "eaa3e31ff52684b72cadcc1df7444b14aa6949876e83dfb0e8d092ae11754beb"
+        },
+        "teacher_sha256": "434a8e3d8b2ac3cfd19774a656c5769bd15c693c832f142177b5957110d03407"
+      },
+      "q_order": [
+        "kuapao",
+        "v9_root"
+      ],
+      "root_decisions": 48221,
+      "root_fraction": 0.5,
+      "root_seats": 12101,
+      "rows": 941243,
+      "seed": 310000001,
+      "sizes_dtype": "int32",
+      "teacher_seats": 11899
+    },
+    {
+      "arrays": {
+        "actions.bin": {
+          "dtype": "<f4",
+          "shape": [
+            930297,
+            128
+          ]
+        },
+        "global.bin": {
+          "dtype": "<f4",
+          "shape": [
+            94825,
+            32
+          ]
+        },
+        "hist.bin": {
+          "dtype": "<f4",
+          "shape": [
+            658178,
+            64
+          ]
+        },
+        "q.bin": {
+          "dtype": "<f4",
+          "shape": [
+            930297,
+            2
+          ]
+        },
+        "ranks.bin": {
+          "dtype": "<f4",
+          "shape": [
+            94825,
+            13,
+            16
+          ]
+        },
+        "sizes.bin": {
+          "dtype": "<i4",
+          "shape": [
+            94825,
+            2
+          ]
+        }
+      },
+      "deals": 12000,
+      "endianness": "little",
+      "events": 658178,
+      "exploration": 0.14,
+      "explored_decisions": 13273,
+      "float_dtype": "float32",
+      "forced_passes": 58587,
+      "full_legal_candidates": 1544208,
+      "groups": 94825,
+      "longest_history": 33,
+      "max_actions": 24,
+      "path": "shard-00001",
+      "provenance": {
+        "deals": 12000,
+        "exploration": 0.14,
+        "max_actions": 24,
+        "root_fraction": 0.5,
+        "root_sha256": "cf2234283c513bd4fa18b71ee6df2d83fd9f82f330846a2127ce89d1da9f63a1",
+        "seed": 310000002,
+        "source_sha256": {
+          "challenge/encode.hpp": "cacafddf6743f36449125c9a0198410744425ac68aea33e526695eca2e638db0",
+          "challenge/rules.hpp": "bdafa82ff92ad34807bdd25c95100d4ec595bf36185fd4a65740a63b0252214e",
+          "challenge/sim.cpp": "33fcc9cdeebf28dd72d1feb271922125cd0a446dd2891b21893455ee952bbf2f",
+          "challenge/student.cpp": "eb4ab6bfc684f8e7d171fa291448a037686965d13a530c76ae9f0381a6af7cfa",
+          "v10/features.hpp": "0068484dbd1b5020c6a325b77b970babe25da245f175b86abed8d5b85ccb636e",
+          "v10/generate.cpp": "eaa3e31ff52684b72cadcc1df7444b14aa6949876e83dfb0e8d092ae11754beb"
+        },
+        "teacher_sha256": "434a8e3d8b2ac3cfd19774a656c5769bd15c693c832f142177b5957110d03407"
+      },
+      "q_order": [
+        "kuapao",
+        "v9_root"
+      ],
+      "root_decisions": 47346,
+      "root_fraction": 0.5,
+      "root_seats": 11975,
+      "rows": 930297,
+      "seed": 310000002,
+      "sizes_dtype": "int32",
+      "teacher_seats": 12025
+    },
+    {
+      "arrays": {
+        "actions.bin": {
+          "dtype": "<f4",
+          "shape": [
+            931371,
+            128
+          ]
+        },
+        "global.bin": {
+          "dtype": "<f4",
+          "shape": [
+            94075,
+            32
+          ]
+        },
+        "hist.bin": {
+          "dtype": "<f4",
+          "shape": [
+            649195,
+            64
+          ]
+        },
+        "q.bin": {
+          "dtype": "<f4",
+          "shape": [
+            931371,
+            2
+          ]
+        },
+        "ranks.bin": {
+          "dtype": "<f4",
+          "shape": [
+            94075,
+            13,
+            16
+          ]
+        },
+        "sizes.bin": {
+          "dtype": "<i4",
+          "shape": [
+            94075,
+            2
+          ]
+        }
+      },
+      "deals": 12000,
+      "endianness": "little",
+      "events": 649195,
+      "exploration": 0.14,
+      "explored_decisions": 13132,
+      "float_dtype": "float32",
+      "forced_passes": 58643,
+      "full_legal_candidates": 1557144,
+      "groups": 94075,
+      "longest_history": 35,
+      "max_actions": 24,
+      "path": "shard-00002",
+      "provenance": {
+        "deals": 12000,
+        "exploration": 0.14,
+        "max_actions": 24,
+        "root_fraction": 0.5,
+        "root_sha256": "cf2234283c513bd4fa18b71ee6df2d83fd9f82f330846a2127ce89d1da9f63a1",
+        "seed": 310000003,
+        "source_sha256": {
+          "challenge/encode.hpp": "cacafddf6743f36449125c9a0198410744425ac68aea33e526695eca2e638db0",
+          "challenge/rules.hpp": "bdafa82ff92ad34807bdd25c95100d4ec595bf36185fd4a65740a63b0252214e",
+          "challenge/sim.cpp": "33fcc9cdeebf28dd72d1feb271922125cd0a446dd2891b21893455ee952bbf2f",
+          "challenge/student.cpp": "eb4ab6bfc684f8e7d171fa291448a037686965d13a530c76ae9f0381a6af7cfa",
+          "v10/features.hpp": "0068484dbd1b5020c6a325b77b970babe25da245f175b86abed8d5b85ccb636e",
+          "v10/generate.cpp": "eaa3e31ff52684b72cadcc1df7444b14aa6949876e83dfb0e8d092ae11754beb"
+        },
+        "teacher_sha256": "434a8e3d8b2ac3cfd19774a656c5769bd15c693c832f142177b5957110d03407"
+      },
+      "q_order": [
+        "kuapao",
+        "v9_root"
+      ],
+      "root_decisions": 47196,
+      "root_fraction": 0.5,
+      "root_seats": 12038,
+      "rows": 931371,
+      "seed": 310000003,
+      "sizes_dtype": "int32",
+      "teacher_seats": 11962
+    },
+    {
+      "arrays": {
+        "actions.bin": {
+          "dtype": "<f4",
+          "shape": [
+            932952,
+            128
+          ]
+        },
+        "global.bin": {
+          "dtype": "<f4",
+          "shape": [
+            94479,
+            32
+          ]
+        },
+        "hist.bin": {
+          "dtype": "<f4",
+          "shape": [
+            653844,
+            64
+          ]
+        },
+        "q.bin": {
+          "dtype": "<f4",
+          "shape": [
+            932952,
+            2
+          ]
+        },
+        "ranks.bin": {
+          "dtype": "<f4",
+          "shape": [
+            94479,
+            13,
+            16
+          ]
+        },
+        "sizes.bin": {
+          "dtype": "<i4",
+          "shape": [
+            94479,
+            2
+          ]
+        }
+      },
+      "deals": 12000,
+      "endianness": "little",
+      "events": 653844,
+      "exploration": 0.14,
+      "explored_decisions": 13156,
+      "float_dtype": "float32",
+      "forced_passes": 58495,
+      "full_legal_candidates": 1555148,
+      "groups": 94479,
+      "longest_history": 34,
+      "max_actions": 24,
+      "path": "shard-00003",
+      "provenance": {
+        "deals": 12000,
+        "exploration": 0.14,
+        "max_actions": 24,
+        "root_fraction": 0.5,
+        "root_sha256": "cf2234283c513bd4fa18b71ee6df2d83fd9f82f330846a2127ce89d1da9f63a1",
+        "seed": 310000004,
+        "source_sha256": {
+          "challenge/encode.hpp": "cacafddf6743f36449125c9a0198410744425ac68aea33e526695eca2e638db0",
+          "challenge/rules.hpp": "bdafa82ff92ad34807bdd25c95100d4ec595bf36185fd4a65740a63b0252214e",
+          "challenge/sim.cpp": "33fcc9cdeebf28dd72d1feb271922125cd0a446dd2891b21893455ee952bbf2f",
+          "challenge/student.cpp": "eb4ab6bfc684f8e7d171fa291448a037686965d13a530c76ae9f0381a6af7cfa",
+          "v10/features.hpp": "0068484dbd1b5020c6a325b77b970babe25da245f175b86abed8d5b85ccb636e",
+          "v10/generate.cpp": "eaa3e31ff52684b72cadcc1df7444b14aa6949876e83dfb0e8d092ae11754beb"
+        },
+        "teacher_sha256": "434a8e3d8b2ac3cfd19774a656c5769bd15c693c832f142177b5957110d03407"
+      },
+      "q_order": [
+        "kuapao",
+        "v9_root"
+      ],
+      "root_decisions": 47678,
+      "root_fraction": 0.5,
+      "root_seats": 12058,
+      "rows": 932952,
+      "seed": 310000004,
+      "sizes_dtype": "int32",
+      "teacher_seats": 11942
+    },
+    {
+      "arrays": {
+        "actions.bin": {
+          "dtype": "<f4",
+          "shape": [
+            931990,
+            128
+          ]
+        },
+        "global.bin": {
+          "dtype": "<f4",
+          "shape": [
+            94643,
+            32
+          ]
+        },
+        "hist.bin": {
+          "dtype": "<f4",
+          "shape": [
+            657561,
+            64
+          ]
+        },
+        "q.bin": {
+          "dtype": "<f4",
+          "shape": [
+            931990,
+            2
+          ]
+        },
+        "ranks.bin": {
+          "dtype": "<f4",
+          "shape": [
+            94643,
+            13,
+            16
+          ]
+        },
+        "sizes.bin": {
+          "dtype": "<i4",
+          "shape": [
+            94643,
+            2
+          ]
+        }
+      },
+      "deals": 12000,
+      "endianness": "little",
+      "events": 657561,
+      "exploration": 0.14,
+      "explored_decisions": 13287,
+      "float_dtype": "float32",
+      "forced_passes": 58305,
+      "full_legal_candidates": 1552145,
+      "groups": 94643,
+      "longest_history": 34,
+      "max_actions": 24,
+      "path": "shard-00004",
+      "provenance": {
+        "deals": 12000,
+        "exploration": 0.14,
+        "max_actions": 24,
+        "root_fraction": 0.5,
+        "root_sha256": "cf2234283c513bd4fa18b71ee6df2d83fd9f82f330846a2127ce89d1da9f63a1",
+        "seed": 310000005,
+        "source_sha256": {
+          "challenge/encode.hpp": "cacafddf6743f36449125c9a0198410744425ac68aea33e526695eca2e638db0",
+          "challenge/rules.hpp": "bdafa82ff92ad34807bdd25c95100d4ec595bf36185fd4a65740a63b0252214e",
+          "challenge/sim.cpp": "33fcc9cdeebf28dd72d1feb271922125cd0a446dd2891b21893455ee952bbf2f",
+          "challenge/student.cpp": "eb4ab6bfc684f8e7d171fa291448a037686965d13a530c76ae9f0381a6af7cfa",
+          "v10/features.hpp": "0068484dbd1b5020c6a325b77b970babe25da245f175b86abed8d5b85ccb636e",
+          "v10/generate.cpp": "eaa3e31ff52684b72cadcc1df7444b14aa6949876e83dfb0e8d092ae11754beb"
+        },
+        "teacher_sha256": "434a8e3d8b2ac3cfd19774a656c5769bd15c693c832f142177b5957110d03407"
+      },
+      "q_order": [
+        "kuapao",
+        "v9_root"
+      ],
+      "root_decisions": 48036,
+      "root_fraction": 0.5,
+      "root_seats": 12089,
+      "rows": 931990,
+      "seed": 310000005,
+      "sizes_dtype": "int32",
+      "teacher_seats": 11911
+    },
+    {
+      "arrays": {
+        "actions.bin": {
+          "dtype": "<f4",
+          "shape": [
+            932868,
+            128
+          ]
+        },
+        "global.bin": {
+          "dtype": "<f4",
+          "shape": [
+            94261,
+            32
+          ]
+        },
+        "hist.bin": {
+          "dtype": "<f4",
+          "shape": [
+            650399,
+            64
+          ]
+        },
+        "q.bin": {
+          "dtype": "<f4",
+          "shape": [
+            932868,
+            2
+          ]
+        },
+        "ranks.bin": {
+          "dtype": "<f4",
+          "shape": [
+            94261,
+            13,
+            16
+          ]
+        },
+        "sizes.bin": {
+          "dtype": "<i4",
+          "shape": [
+            94261,
+            2
+          ]
+        }
+      },
+      "deals": 12000,
+      "endianness": "little",
+      "events": 650399,
+      "exploration": 0.14,
+      "explored_decisions": 13182,
+      "float_dtype": "float32",
+      "forced_passes": 58560,
+      "full_legal_candidates": 1559006,
+      "groups": 94261,
+      "longest_history": 33,
+      "max_actions": 24,
+      "path": "shard-00005",
+      "provenance": {
+        "deals": 12000,
+        "exploration": 0.14,
+        "max_actions": 24,
+        "root_fraction": 0.5,
+        "root_sha256": "cf2234283c513bd4fa18b71ee6df2d83fd9f82f330846a2127ce89d1da9f63a1",
+        "seed": 310000006,
+        "source_sha256": {
+          "challenge/encode.hpp": "cacafddf6743f36449125c9a0198410744425ac68aea33e526695eca2e638db0",
+          "challenge/rules.hpp": "bdafa82ff92ad34807bdd25c95100d4ec595bf36185fd4a65740a63b0252214e",
+          "challenge/sim.cpp": "33fcc9cdeebf28dd72d1feb271922125cd0a446dd2891b21893455ee952bbf2f",
+          "challenge/student.cpp": "eb4ab6bfc684f8e7d171fa291448a037686965d13a530c76ae9f0381a6af7cfa",
+          "v10/features.hpp": "0068484dbd1b5020c6a325b77b970babe25da245f175b86abed8d5b85ccb636e",
+          "v10/generate.cpp": "eaa3e31ff52684b72cadcc1df7444b14aa6949876e83dfb0e8d092ae11754beb"
+        },
+        "teacher_sha256": "434a8e3d8b2ac3cfd19774a656c5769bd15c693c832f142177b5957110d03407"
+      },
+      "q_order": [
+        "kuapao",
+        "v9_root"
+      ],
+      "root_decisions": 47300,
+      "root_fraction": 0.5,
+      "root_seats": 11990,
+      "rows": 932868,
+      "seed": 310000006,
+      "sizes_dtype": "int32",
+      "teacher_seats": 12010
+    }
+  ]
+}

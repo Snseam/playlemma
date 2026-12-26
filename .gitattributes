@@ -1,0 +1,9 @@
+* text=auto eol=lf
+# Frozen protocols and audit manifests depend on the original bytes.
+projects/pp45/** -text
+*.npz binary
+*.bin binary
+*.gz binary
+*.zst binary
+*.png binary
+*.jsonl -diff

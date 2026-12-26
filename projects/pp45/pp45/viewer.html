@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:;connect-src 'none'">
+<title>跑得快 · 实战复盘</title>
+<style>
+:root{color-scheme:light;--ink:#142e2b;--faint:#62736e;--line:#d8dfd9;--bg:#f6f5ef;--jade:#12614c;--amber:#ffe5a4;--rose:#a13c34}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{max-width:1240px;margin:auto;padding:0 30px}
+header{background:#fffefa;border-bottom:1px solid var(--line)}
+header>div,.line,.controls,.cards,.heading{display:flex;align-items:center;gap:10px}
+header>div{padding-block:15px}
+h1,h2,p{margin:0}
+h1{font-size:19px;letter-spacing:.4px}
+h2{font-size:16px}
+.brand{background:var(--ink);color:var(--amber);padding:5px 9px;border-radius:7px;font:bold 16px/1.5 Georgia;letter-spacing:1px}
+.sub,.muted,small{font-size:13px;color:var(--faint)}
+.end{margin-left:auto}
+main{padding-block:21px 28px}
+select,button{font:inherit;color:inherit;cursor:pointer;border:1px solid #c9d1cb;border-radius:7px;padding:8px 12px;background:#fffefa}
+button:hover:not(:disabled),select:hover{border-color:var(--jade);background:#eef5ed}
+button.active,button.go{color:white;background:var(--jade);border-color:var(--jade)}
+button.active:hover:not(:disabled),button.go:hover:not(:disabled){background:#0e4a3b}
+button:disabled{opacity:.42;cursor:default}
+:focus-visible{outline:3px solid #d59719;outline-offset:2px}
+.controls{flex-wrap:wrap;gap:9px 16px}
+.controls label{display:flex;align-items:center;gap:8px;color:var(--faint)}
+.controls select{color:var(--ink)}
+.group{display:flex;gap:4px}
+#summary{display:flex;gap:6px 26px;flex-wrap:wrap;color:var(--faint);padding:13px 2px 16px;font-size:13px}
+#summary strong{color:var(--ink);margin-right:7px;font-size:14px}
+.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(360px,1fr);gap:20px;align-items:start}
+.box{border-radius:14px;border:1px solid var(--line);background:#fffefa;overflow:hidden}
+.board{background:radial-gradient(ellipse at center,#20614e,#123c34 88%);color:#fffefa;padding:20px 24px 22px}
+.board .line{font-size:14px;flex-wrap:wrap;gap:5px 12px}
+.board small{color:#c6ddd3}
+.cards{gap:4px;min-height:67px;margin-top:8px}
+.card{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;flex:0 1 42px;min-width:0;aspect-ratio: .68;background:#fffef7;color:#1a3431;border:1px solid #ebece4;box-shadow:0 3px 3px #001a1d32;border-radius:6px;font:600 clamp(16px,2.2vw,24px)/1.1 Georgia,serif}
+.card.lit{background:var(--amber);border-color:var(--amber);color:#422912;transform:translateY(-7px)}
+.card.back{background:repeating-linear-gradient(45deg,#31685a 0 3px,#265b4f 3px 6px);border-color:#8baea4}
+.card.back:before{content:"";position:absolute;inset:3px;border:1px solid #aac8bd70;border-radius:3px}
+.middle{padding:18px 0 22px;margin:16px 0 24px;border-block:1px solid #d5e7da44}
+.middle .action{font-size:clamp(22px,2.3vw,30px);font-weight:600;letter-spacing:1px;margin-top:4px;overflow-wrap:anywhere}
+.tag{background:#e2f0e7;color:#15503c;font-size:12px;font-weight:500;border-radius:5px;padding:3px 7px}
+.board .tag{background:var(--amber);color:#47320f}
+.board label{cursor:pointer;color:#d8e8e1;font-size:13px;display:flex;align-items:center;gap:4px}
+input{accent-color:var(--jade)}
+.transport{padding:16px 19px 19px}
+.transport input{width:100%;margin:15px 0 0}
+#timeline{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+#timeline button{padding:4px 8px;font-size:12px;overflow-wrap:anywhere;max-width:100%}
+#timeline button.future{color:#71817b;background:#f6f7f2}
+.panel{padding:18px 20px}
+.heading{justify-content:space-between;margin-bottom:12px;flex-wrap:wrap}
+#why{padding:11px 14px;background:#f2f4eb;border-left:3px solid #81a899;border-radius:3px;font-size:13px;line-height:1.7;margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{position:sticky;top:0;font-weight:500;color:var(--faint);background:#fffefa;z-index:1}
+td,th{padding:9px 6px;text-align:right;white-space:nowrap}
+td{border-top:1px solid #e7eae2}
+td:first-child,th:first-child{text-align:left;white-space:normal;overflow-wrap:anywhere}
+tr.selected{background:#fff2d1;color:#553711;font-weight:600}
+.scroll{max-height:311px;overflow:auto}
+.positive{color:var(--jade)}
+.negative{color:var(--rose)}
+.foot{border-top:1px solid var(--line);padding-top:12px;margin-top:10px;font-size:12px;color:var(--faint);line-height:1.8}
+#final{display:none;margin-top:12px;padding:14px 18px}
+#final.open{display:block}
+#final .line{justify-content:space-between;flex-wrap:wrap}
+#final b{font-size:18px}
+.picks{margin:15px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:var(--faint);font-size:13px}
+.picks button{padding:5px 10px;border-color:#d6ded7;background:transparent;color:var(--ink)}
+footer{padding-top:16px;font-size:12px;color:var(--faint)}
+@media(max-width:920px){.layout{grid-template-columns:1fr}.controls .end{margin-left:0}.cards{min-height:51px}.card{font-size:22px}#summary{gap:5px 14px}.panel{padding:16px}}
+@media(max-width:560px){main,header>div{padding-inline:12px}.board{padding:16px 12px}.sub{display:none}.controls{gap:8px}.controls label{gap:4px;font-size:13px}.card{font-size:clamp(13px,4vw,19px);border-radius:4px}.cards{gap:2px;min-height:43px}.middle{margin:12px 0 19px;padding:10px 0 13px}select,button{padding:7px 8px}h1{font-size:17px}.transport{padding:12px}.transport .line{gap:6px}.muted{font-size:12px}#summary{padding-bottom:12px}#count{font-size:12px}td,th{padding:9px 4px}}
+</style>
+<header><div><span class="brand">PP 45</span><h1>跑得快 · 实战复盘</h1><span class="end sub" id="total"></span></div></header>
+<main>
+<div class="controls">
+<label>实验<select id="run"></select></label>
+<label>牌局<select id="seed"></select></label>
+<div class="group"><button id="one">原座</button><button id="two">换座</button></div>
+<button class="end" id="result">查看结算</button>
+</div>
+<div id="summary"></div>
+<div class="layout">
+<div>
+<section class="box">
+<div class="board">
+<div class="line"><strong id="opp"></strong><small id="oppcount"></small><label class="end"><input type="checkbox" id="reveal">复盘时明牌</label></div>
+<div class="cards" id="them"></div>
+<div class="middle" aria-live="polite"><div class="line"><small id="target"></small><span class="tag end" id="type"></span></div><div class="action" id="play"></div></div>
+<div class="line"><strong id="me"></strong><small id="mycount"></small><small class="end">金色为本手打出的牌</small></div>
+<div class="cards" id="us"></div>
+</div>
+<div class="transport">
+<div class="line"><button id="prev">← 上一手</button><strong id="count"></strong><button class="go end" id="next">下一手 →</button></div>
+<input aria-label="选择手次" type="range" min="1" id="range">
+<div id="timeline"></div></div></section>
+<section id="final" class="box"></section>
+</div>
+<aside class="box panel">
+<div class="heading"><h2>当时的决策依据</h2><span id="legal" class="tag"></span></div>
+<p id="why"></p>
+<div class="scroll"><table><thead><tr><th>合法动作</th><th>余手</th><th>可回压</th><th>估计净分</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="foot" id="guide"></div>
+</aside>
+</div>
+<nav class="picks" aria-label="精选牌局"><strong>精选牌局</strong>
+<button data-run="holdout" data-seed="51041" data-leg="1">四带三抢全关</button>
+<button data-run="tiers" data-seed="14021" data-leg="0">先出完却输分</button>
+<button data-run="improvement" data-seed="21005" data-leg="1">拆炸拼顺的代价</button>
+<button data-run="league" data-seed="92006" data-leg="0">同样估分，不同选择</button></nav>
+<footer>只展示本地实验记录。底部始终是当前出牌方，明牌仅用于事后复盘。用键盘左右键逐手查看，T 代表 10。</footer>
+</main>
+<script>
+const runs=__EXPERIMENTS__;
+const $=id=>document.getElementById(id);
+const nameOf=p=>p.charAt(0).toUpperCase()+p.slice(1).split("/").slice(0,2).join(" ");
+const signed=n=>(n>0?"+":"")+n;
+const tone=n=>n>0?"positive":n<0?"negative":"";
+const pretty=text=>text.replace(/^(飞机|四带|三带|单|对|顺|炸|连对)/,"$1 ").replace("主"," · 主牌 ");
+let leg=1, idx=0, final=false;
+const current=()=>runs[$("run").value];
+const match=()=>current().games[Number($("seed").value)+leg];
+const cardRow=(text,hidden,chosen="")=>[...text].map(c=>{
+ const lit=chosen.includes(c);
+ if(lit)chosen=chosen.replace(c,"");
+ return '<span class="card'+(hidden?' back':lit?' lit':'')+'">'+(hidden?'':c==="T"?"10":c)+'</span>';
+}).join("");
+function jump(step,show=false){
+ const g=match();
+ idx=Math.max(0,Math.min(step,g.steps.length-1));final=show;
+ const s=g.steps[idx], me=s.p, opp=1-me;
+ const played=s.cells[s.a], forced=s.cells.length===1;
+ $("one").classList.toggle("active",leg===0);$("two").classList.toggle("active",leg===1);
+ $("one").setAttribute("aria-pressed",leg===0);$("two").setAttribute("aria-pressed",leg===1);
+ $("opp").textContent=nameOf(g.players[opp]);
+ $("me").textContent=nameOf(g.players[me]);
+ $("oppcount").textContent="余 "+s.hands[opp].length+" 张 · 有效炸 "+s.bombs[opp];
+ $("mycount").textContent="余 "+s.hands[me].length+" 张 · 有效炸 "+s.bombs[me];
+ $("them").innerHTML=cardRow(s.hands[opp],!$("reveal").checked);
+ $("us").innerHTML=cardRow(s.hands[me],false,s.cards);
+ $("target").textContent=s.target?"上家出 "+pretty(s.target):"自由领出";
+ $("type").textContent=forced?"规则强制":"模型选择";
+ $("play").textContent=played[0]==="过"?"无牌可压，过牌":pretty(played[0]);
+ $("prev").disabled=idx===0;$("next").disabled=final;
+ $("next").textContent=idx===g.steps.length-1?"结算 →":"下一手 →";
+ $("count").textContent="第 "+(idx+1)+" / "+g.steps.length+" 手";
+ $("range").max=g.steps.length;$("range").value=idx+1;
+ $("timeline").innerHTML=g.steps.map((m,i)=>'<button data-step="'+i+'" class="'+(i===idx?'active':i>idx?'future':'')+'">'+(i+1)+' · '+(i<=idx?m.cells[m.a][0]:'···')+'</button>').join("");
+ $("legal").textContent=s.cells.length+" 个动作";
+ let choices=s.cells.map((c,i)=>[c,i]);
+ const ev=played[3]!==undefined, odds=played[2]!==undefined;
+ if(ev)choices.sort((a,b)=>Number(b[0][3])-Number(a[0][3]));
+ const best=choices[0][0][3];
+ const rank=ev?choices.filter(([c])=>Number(c[3])>Number(played[3])).length+1:0;
+ let hint=forced?(played[0]==="过"?"这一步没有能压住上家的牌，裁判自动过牌。":"只有这一种合法出法，裁判直接执行。"):
+  ev?(rank===1?"模型选择了当前估分最高的动作。":"模型选择的动作按估分排第 "+rank+"，与最高估分相差 "+(Number(best)-Number(played[3])).toFixed(2)+" 分。"):
+  odds?"模型可以比较拆牌后的手数和对手的回压概率。":"模型只看到规则、手牌、公开经过和合法选项。";
+ if(g.seed===51041&&idx===0&&leg===1)hint+=" 四张 Q 和 4、6、10 一起出，放弃炸分，留下 4 到 10 的顺子和一张 A。";
+ if(g.seed===51041&&idx===0&&leg===0)hint+=" 先出长顺，保留四张 Q。可切到换座比较同一手牌。";
+ if(g.seed===14021&&leg===0&&idx<3)hint+=" 这局的四个 5 被四个 6 盖住。最后先走完的一方只收 1 分，还要付 10 分炸分。";
+ if(g.seed===21005&&idx===0&&leg===1)hint+=" 这手顺子拆掉了四个 6。换回原座可以看另一种保炸的走法。";
+ if(g.seed===92006&&idx===0)hint+=" 两个模型看到相同的估分。Luna 拆 J 三带二，最终全关得 30 分。Sol 保留炸弹，先出对 8，最终得 11 分。";
+ $("why").textContent=hint;
+ $("rows").innerHTML=choices.map(([c,i])=>'<tr class="'+(i===s.a?'selected':'')+'"><td>'+(i===s.a?'✓ ':'')+c[0]+'</td><td>'+(c[1]??'—')+'</td><td>'+(c[2]===undefined?'—':c[2]==='?'?'?':c[2]+'%')+'</td><td class="'+tone(Number(c[3]))+'">'+(c[3]??'—')+'</td></tr>').join("");
+ const scroll=$("rows").closest(".scroll"), pick=$("rows").querySelector(".selected");
+ scroll.scrollTop=0;
+ const delta=pick.getBoundingClientRect().bottom-scroll.getBoundingClientRect().bottom;
+ if(delta>0)scroll.scrollTop=delta+60;
+ $("guide").textContent=s.note+"。"+(odds?"余手是假设连续自由领出时的最少出牌次数。可回压表示对手存在合法回应的比例。":"")+(ev?"净分为从当前起的估计增量，不含已落袋的炸分。报单精算基于符合规则的等权实体牌，其他推演依赖模拟打法。":"")+"横线表示当时未提供该项。";
+ $("result").textContent=final?"回到开局":"查看结算";
+ $("final").classList.toggle("open",final);
+ $("final").innerHTML=final?'<h2>结算 · '+nameOf(g.players[g.winner])+' 先出完</h2>'+g.players.map((p,i)=>'<div class="line"><span>'+nameOf(p)+'　余 '+g.left[i].length+' 张　有效炸 '+g.bombs[i]+'</span><b class="'+tone(g.scores[i])+'">'+signed(g.scores[i])+' 分</b></div>').join(""):"";
+}
+function loadRun(){
+ const r=current();
+ $("summary").innerHTML=Object.entries(r.summary).map(([p,s])=>'<span><strong>'+nameOf(p)+'</strong>'+s.wins+' 胜 '+(s.games-s.wins)+' 负　场均 '+signed(s.mean.toFixed(2))+' 分</span>').join("");
+ $("seed").replaceChildren();
+ r.games.forEach((g,i)=>{if(i%2===0)$("seed").add(new Option('#'+g.seed,i))});
+ leg=$("run").value==="holdout"?1:0;jump(0);
+}
+for(const [key,r] of Object.entries(runs))$("run").add(new Option(r.title+" · "+r.games.length+" 局",key));
+$("total").textContent=Object.values(runs).reduce((sum,r)=>sum+r.games.length,0)+" 局 · 同牌换座 · 离线记录";
+$("run").onchange=loadRun;$("seed").onchange=()=>jump(0);
+$("one").onclick=()=>{leg=0;jump(0)};$("two").onclick=()=>{leg=1;jump(0)};
+$("prev").onclick=()=>jump(idx-1);$("next").onclick=()=>jump(idx+1,idx===match().steps.length-1);
+$("reveal").onchange=()=>jump(idx,final);
+$("range").oninput=()=>jump(Number($("range").value)-1);
+$("timeline").onclick=e=>{if(e.target.dataset.step!==undefined)jump(Number(e.target.dataset.step))};
+$("result").onclick=()=>jump(final?0:match().steps.length-1,!final);
+document.querySelector(".picks").onclick=e=>{
+ const x=e.target.dataset;if(!x.run)return;
+ $("run").value=x.run;loadRun();
+ $("seed").value=current().games.findIndex(g=>g.seed===Number(x.seed));
+ leg=Number(x.leg);jump(0);window.scrollTo(0,0);
+};
+document.onkeydown=e=>{
+ if(["INPUT","SELECT"].includes(e.target.tagName)||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.key==="ArrowLeft")$("prev").click();
+ if(e.key==="ArrowRight")$("next").click();
+};
+loadRun();
+</script>
+</html>

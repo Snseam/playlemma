@@ -1,0 +1,173 @@
+{
+  "primary": {
+    "deals": 28000,
+    "games": 56000,
+    "wins": 28608,
+    "losses": 27392,
+    "total_net": 4687,
+    "win_rate": {
+      "n": 28000,
+      "mean": 0.5108571428571429,
+      "ci95": [
+        0.5086607142857142,
+        0.5130892857142857
+      ],
+      "se": 0.0011266908906657485
+    },
+    "net": {
+      "n": 28000,
+      "mean": 0.08369642857142857,
+      "ci95": [
+        0.051625,
+        0.11578571428571428
+      ],
+      "se": 0.016340059831435338
+    },
+    "passed": true,
+    "sign": {
+      "win_sweeps": 2301,
+      "split_pairs": 24006,
+      "loss_sweeps": 1693,
+      "p_two_sided": 6.383972696793158e-22,
+      "net_positive_pairs": 7087,
+      "net_zero_pairs": 14287,
+      "net_negative_pairs": 6626,
+      "net_p_two_sided": 8.54679160794062e-05
+    },
+    "without_shutouts": {
+      "deals": 23693,
+      "games": 47386,
+      "wins": 24277,
+      "losses": 23109,
+      "total_net": 3523,
+      "win_rate": {
+        "n": 23693,
+        "mean": 0.5123243151985819,
+        "ci95": [
+          0.5097497151057274,
+          0.5149622251297852
+        ],
+        "se": 0.0013137988582078272
+      },
+      "net": {
+        "n": 23693,
+        "mean": 0.07434685350103407,
+        "ci95": [
+          0.04307179335668763,
+          0.10572743004262862
+        ],
+        "se": 0.016102946222113983
+      },
+      "passed": true,
+      "removed_pairs": 4307
+    },
+    "initiative": {
+      "first": {
+        "games": 28000,
+        "wins": 17775,
+        "win_rate": {
+          "n": 28000,
+          "mean": 0.6348214285714285,
+          "ci95": [
+            0.6291785714285715,
+            0.6405
+          ],
+          "se": 0.00287744592907516
+        },
+        "net": {
+          "n": 28000,
+          "mean": 5.941214285714286,
+          "ci95": [
+            5.7880714285714285,
+            6.0941785714285714
+          ],
+          "se": 0.07743974906410016
+        }
+      },
+      "second": {
+        "games": 28000,
+        "wins": 10833,
+        "win_rate": {
+          "n": 28000,
+          "mean": 0.38689285714285715,
+          "ci95": [
+            0.3811785714285714,
+            0.3926071428571429
+          ],
+          "se": 0.002910665401390037
+        },
+        "net": {
+          "n": 28000,
+          "mean": -5.773821428571429,
+          "ci95": [
+            -5.925642857142857,
+            -5.6220357142857145
+          ],
+          "se": 0.07751172423656454
+        }
+      }
+    },
+    "shutouts": {
+      "ours": 4082,
+      "opponent": 4045
+    },
+    "bombs": {
+      "ours": 4082,
+      "opponent": 4113
+    },
+    "winner_with_negative_net_games": 3790,
+    "largest_pair": {
+      "seed": 131179291,
+      "net_contribution": 42.0,
+      "pair_mean_net": 21.0,
+      "mean_without": 0.08294939104968034,
+      "win_rate_without": 0.5108396728454587
+    },
+    "smallest_pair": {
+      "seed": 132505933,
+      "net_contribution": -41.0,
+      "pair_mean_net": -20.5,
+      "mean_without": 0.08443158684238723,
+      "win_rate_without": 0.5108753884067289
+    },
+    "largest_absolute_pair": {
+      "seed": 131179291,
+      "net_contribution": 42.0,
+      "pair_mean_net": 21.0,
+      "mean_without": 0.08294939104968034,
+      "win_rate_without": 0.5108396728454587
+    },
+    "bootstrap": {
+      "unit": "whole shuffled deal, both swapped-seat games",
+      "draws": 20000,
+      "seed": 551311,
+      "interval": "percentile 95%"
+    },
+    "pass_criteria": {
+      "win_rate_lower_strictly_above": 0.5,
+      "mean_net_lower_strictly_above": 0
+    }
+  },
+  "ratios": {
+    "K8": {
+      "thread_cpu_ms": 0.5793573431106708,
+      "wall_ms": 0.5972089276375961
+    },
+    "K8fast": {
+      "thread_cpu_ms": 0.8171777101539195,
+      "wall_ms": 0.8503655072052646
+    }
+  },
+  "matched": true,
+  "passed": true,
+  "timing_sha256": "da33a24b6f76bf3fcffb408bbe8c3463dad6cdc9de88fb1adebd3135cf3cc539",
+  "journals": {
+    "v9-A": "73bac73cb47446d94f5ee0f5cbe9e9fd67930e6e55d4f322e4f7082ed97b08b9",
+    "v9-B": "d8677448322d49a74aeb12cbfbb9152af1ab7c3453040a474fa5e38ef42a9cb7",
+    "v9-strict": "2aab52819738c337f6704c19ea7c9b7c3e17b6ab19aca563b89da0653a67db7b",
+    "v9-pure": "628b0407fea3c37c6209ec23eb1bcc351a0fc2fb544091b63978d41accc38f64",
+    "v9-runfast": "f611f5bfbc4385a5cc8643701b8802b812015f2c577ac4f82f3bcc765fb363f2",
+    "v9-v2max": "72d1cd938e69ad1f72e2f765ce9981f1c1bd7949b2079a99a26e442a613e27d1",
+    "v9-k48": "06e17e4dbe734fe22e1338dd6bef5ac7f2f04f1ff28d2f6eceab61d86b4802e3"
+  }
+}

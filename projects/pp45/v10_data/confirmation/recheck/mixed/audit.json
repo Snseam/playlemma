@@ -1,0 +1,274 @@
+{
+  "K8": {
+    "changed": 0,
+    "n": 1500,
+    "wall_ms": {
+      "n": 1500,
+      "mean_ms": 3.0123068913333335,
+      "p50_ms": 1.547667,
+      "p95_ms": 10.494125,
+      "p99_ms": 15.415791,
+      "maximum_ms": 29.550958,
+      "over_limit": 4,
+      "over_limit_rate": 0.0026666666666666666
+    },
+    "thread_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 3.006597094,
+      "p50_ms": 1.547041,
+      "p95_ms": 10.43275,
+      "p99_ms": 15.340584,
+      "maximum_ms": 29.550125,
+      "over_limit": 4,
+      "over_limit_rate": 0.0026666666666666666
+    },
+    "process_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 3.0052459999999996,
+      "p50_ms": 1.546,
+      "p95_ms": 10.432,
+      "p99_ms": 15.335,
+      "maximum_ms": 29.544,
+      "over_limit": 4,
+      "over_limit_rate": 0.0026666666666666666
+    }
+  },
+  "K8fast": {
+    "changed": 0,
+    "n": 1500,
+    "wall_ms": {
+      "n": 1500,
+      "mean_ms": 2.1799923386666666,
+      "p50_ms": 1.229334,
+      "p95_ms": 7.168584,
+      "p99_ms": 9.830375,
+      "maximum_ms": 17.883959,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "thread_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 2.1704262313333333,
+      "p50_ms": 1.223583,
+      "p95_ms": 7.15475,
+      "p99_ms": 9.797,
+      "maximum_ms": 17.883542,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "process_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 2.16907,
+      "p50_ms": 1.223,
+      "p95_ms": 7.153,
+      "p99_ms": 9.793,
+      "maximum_ms": 17.882,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    }
+  },
+  "L-deep": {
+    "changed": 0,
+    "n": 1500,
+    "wall_ms": {
+      "n": 1500,
+      "mean_ms": 1.3015621013333334,
+      "p50_ms": 0.977208,
+      "p95_ms": 3.324417,
+      "p99_ms": 4.155542,
+      "maximum_ms": 5.876375,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "thread_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.2970931593333332,
+      "p50_ms": 0.976666,
+      "p95_ms": 3.316583,
+      "p99_ms": 4.106208,
+      "maximum_ms": 5.8655,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "process_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.2951393333333334,
+      "p50_ms": 0.976,
+      "p95_ms": 3.316,
+      "p99_ms": 4.105,
+      "maximum_ms": 5.861,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    }
+  },
+  "L-wide": {
+    "changed": 0,
+    "n": 1500,
+    "wall_ms": {
+      "n": 1500,
+      "mean_ms": 1.2630074733333332,
+      "p50_ms": 0.942375,
+      "p95_ms": 3.215958,
+      "p99_ms": 4.115375,
+      "maximum_ms": 6.927208,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "thread_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.258156512,
+      "p50_ms": 0.941792,
+      "p95_ms": 3.213834,
+      "p99_ms": 4.111958,
+      "maximum_ms": 6.404416,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "process_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.2562126666666666,
+      "p50_ms": 0.939,
+      "p95_ms": 3.211,
+      "p99_ms": 4.11,
+      "maximum_ms": 6.399,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    }
+  },
+  "M-deep": {
+    "changed": 0,
+    "n": 1500,
+    "wall_ms": {
+      "n": 1500,
+      "mean_ms": 1.1415113553333334,
+      "p50_ms": 0.780041,
+      "p95_ms": 3.240667,
+      "p99_ms": 4.164417,
+      "maximum_ms": 7.444958,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "thread_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.138351438,
+      "p50_ms": 0.779625,
+      "p95_ms": 3.232292,
+      "p99_ms": 4.11,
+      "maximum_ms": 7.439625,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "process_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.1368346666666667,
+      "p50_ms": 0.778,
+      "p95_ms": 3.231,
+      "p99_ms": 4.108,
+      "maximum_ms": 7.435,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    }
+  },
+  "M-wide": {
+    "changed": 0,
+    "n": 1500,
+    "wall_ms": {
+      "n": 1500,
+      "mean_ms": 1.1300044226666668,
+      "p50_ms": 0.77,
+      "p95_ms": 3.248583,
+      "p99_ms": 4.159958,
+      "maximum_ms": 7.325917,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "thread_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.1248984726666666,
+      "p50_ms": 0.768834,
+      "p95_ms": 3.247541,
+      "p99_ms": 4.135459,
+      "maximum_ms": 6.438584,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "process_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.1234466666666667,
+      "p50_ms": 0.768,
+      "p95_ms": 3.246,
+      "p99_ms": 4.132,
+      "maximum_ms": 6.435,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    }
+  },
+  "T-wide": {
+    "changed": 0,
+    "n": 1500,
+    "wall_ms": {
+      "n": 1500,
+      "mean_ms": 1.2641986846666666,
+      "p50_ms": 1.242708,
+      "p95_ms": 1.732291,
+      "p99_ms": 1.958041,
+      "maximum_ms": 7.413916,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "thread_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.262699576,
+      "p50_ms": 1.241292,
+      "p95_ms": 1.726917,
+      "p99_ms": 1.95525,
+      "maximum_ms": 7.413292,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "process_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.259828,
+      "p50_ms": 1.239,
+      "p95_ms": 1.724,
+      "p99_ms": 1.953,
+      "maximum_ms": 7.409,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    }
+  },
+  "V9": {
+    "changed": 0,
+    "n": 1500,
+    "wall_ms": {
+      "n": 1500,
+      "mean_ms": 1.6920202986666666,
+      "p50_ms": 1.058333,
+      "p95_ms": 5.051833,
+      "p99_ms": 7.521125,
+      "maximum_ms": 38.337959,
+      "over_limit": 3,
+      "over_limit_rate": 0.002
+    },
+    "thread_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.6895763806666668,
+      "p50_ms": 1.057959,
+      "p95_ms": 4.997792,
+      "p99_ms": 7.520625,
+      "maximum_ms": 38.23725,
+      "over_limit": 3,
+      "over_limit_rate": 0.002
+    },
+    "process_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.688082,
+      "p50_ms": 1.056,
+      "p95_ms": 4.996,
+      "p99_ms": 7.519,
+      "maximum_ms": 38.231,
+      "over_limit": 3,
+      "over_limit_rate": 0.002
+    }
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "cases": {
+    "K8": {
+      "file_sha256": "27c37e471ba5fc8c1f9c27406d4babeaac77e2096a3f0410889635724c59ec9e",
+      "replay": {
+        "deals": 1000,
+        "games": 2000,
+        "model_or_policy_choices": 14495,
+        "forced": 13965,
+        "actions": 28460,
+        "verified": true
+      },
+      "coverage": {
+        "actions": 121660,
+        "mapped": 121650,
+        "unmapped": 10,
+        "masked": 1981568,
+        "skeletons": 56146,
+        "decisions": 6931,
+        "fallback": 0,
+        "kicker_projection": 0,
+        "override": 137,
+        "mapped_fraction": 0.9999178037152721,
+        "fallback_rate": 0.0,
+        "projection_rate": 0.0
+      }
+    },
+    "V7": {
+      "file_sha256": "553eabe056712f1741b2c9ad309b689bc0cb3f8e0f13587f63c106a3907da4d7",
+      "replay": {
+        "deals": 1000,
+        "games": 2000,
+        "model_or_policy_choices": 14947,
+        "forced": 14498,
+        "actions": 29445,
+        "verified": true
+      },
+      "coverage": {
+        "actions": 118378,
+        "mapped": 118374,
+        "unmapped": 4,
+        "masked": 1998667,
+        "skeletons": 56393,
+        "decisions": 6990,
+        "fallback": 0,
+        "kicker_projection": 0,
+        "override": 179,
+        "mapped_fraction": 0.9999662099376573,
+        "fallback_rate": 0.0,
+        "projection_rate": 0.0
+      }
+    }
+  },
+  "totals": {
+    "deals": 2000,
+    "games": 4000,
+    "actions": 57905,
+    "model_or_policy_choices": 29442,
+    "forced": 28463
+  },
+  "unmapped_actions": [
+    {
+      "opponent": "K8",
+      "seed": 111000147,
+      "seat": 0,
+      "ply": 9,
+      "hand": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        6,
+        6
+      ],
+      "kind": "plane",
+      "cards": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        6,
+        6
+      ],
+      "selected": false
+    },
+    {
+      "opponent": "K8",
+      "seed": 111000209,
+      "seat": 1,
+      "ply": 3,
+      "hand": [
+        5,
+        5,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        14
+      ],
+      "kind": "plane",
+      "cards": [
+        5,
+        5,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        14
+      ],
+      "selected": false
+    },
+    {
+      "opponent": "K8",
+      "seed": 111000244,
+      "seat": 0,
+      "ply": 3,
+      "hand": [
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        8,
+        12,
+        13
+      ],
+      "kind": "plane",
+      "cards": [
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        8,
+        12,
+        13
+      ],
+      "selected": false
+    },
+    {
+      "opponent": "K8",
+      "seed": 111000289,
+      "seat": 1,
+      "ply": 3,
+      "hand": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        7,
+        10
+      ],
+      "kind": "plane",
+      "cards": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        7,
+        10
+      ],
+      "selected": false
+    },
+    {
+      "opponent": "K8",
+      "seed": 111000388,
+      "seat": 1,
+      "ply": 9,
+      "hand": [
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        10,
+        12,
+        13
+      ],
+      "kind": "plane",
+      "cards": [
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        10,
+        12,
+        13
+      ],
+      "selected": false
+    },
+    {
+      "opponent": "K8",
+      "seed": 111000577,
+      "seat": 0,
+      "ply": 3,
+      "hand": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        6,
+        13,
+        14
+      ],
+      "kind": "plane",
+      "cards": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        6,
+        13,
+        14
+      ],
+      "selected": false
+    },
+    {
+      "opponent": "K8",
+      "seed": 111000601,
+      "seat": 0,
+      "ply": 6,
+      "hand": [
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        10,
+        11,
+        13
+      ],
+      "kind": "plane",
+      "cards": [
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        10,
+        11,
+        13
+      ],
+      "selected": false
+    },
+    {
+      "opponent": "K8",
+      "seed": 111000601,
+      "seat": 0,
+      "ply": 10,
+      "hand": [
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        11
+      ],
+      "kind": "plane",
+      "cards": [
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        11
+      ],
+      "selected": false
+    },
+    {
+      "opponent": "K8",
+      "seed": 111000660,
+      "seat": 1,
+      "ply": 11,
+      "hand": [
+        7,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10
+      ],
+      "kind": "plane",
+      "cards": [
+        7,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10
+      ],
+      "selected": false
+    },
+    {
+      "opponent": "K8",
+      "seed": 111000820,
+      "seat": 1,
+      "ply": 3,
+      "hand": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        7
+      ],
+      "kind": "plane",
+      "cards": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        7
+      ],
+      "selected": false
+    },
+    {
+      "opponent": "V7",
+      "seed": 112000216,
+      "seat": 0,
+      "ply": 9,
+      "hand": [
+        4,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        8,
+        11
+      ],
+      "kind": "plane",
+      "cards": [
+        4,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        8,
+        11
+      ],
+      "selected": false
+    },
+    {
+      "opponent": "V7",
+      "seed": 112000356,
+      "seat": 1,
+      "ply": 9,
+      "hand": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        6,
+        13
+      ],
+      "kind": "plane",
+      "cards": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        6,
+        13
+      ],
+      "selected": false
+    },
+    {
+      "opponent": "V7",
+      "seed": 112000799,
+      "seat": 1,
+      "ply": 4,
+      "hand": [
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        8,
+        9,
+        10,
+        10,
+        10
+      ],
+      "kind": "plane",
+      "cards": [
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        8,
+        9,
+        10,
+        10,
+        10
+      ],
+      "selected": false
+    },
+    {
+      "opponent": "V7",
+      "seed": 112000922,
+      "seat": 0,
+      "ply": 3,
+      "hand": [
+        3,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        12
+      ],
+      "kind": "plane",
+      "cards": [
+        3,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        12
+      ],
+      "selected": false
+    }
+  ]
+}

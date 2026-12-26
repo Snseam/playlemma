@@ -1,0 +1,43 @@
+{
+  "players": [
+    "v4",
+    "sol/v2/low"
+  ],
+  "pairs": 96,
+  "games": 192,
+  "wins": 100,
+  "net": 130,
+  "mean": 0.6770833333333334,
+  "ci95": [
+    -0.01,
+    1.411
+  ],
+  "win_pct": 52.08,
+  "wdl": [
+    24,
+    55,
+    17
+  ],
+  "without_best": 0.5052631578947369,
+  "without_shutouts": 0.3815789473684211,
+  "non_shut_pairs": 76,
+  "shutouts": [
+    20,
+    17
+  ],
+  "bombs": [
+    13,
+    14
+  ],
+  "modes": {
+    "forced": 1191,
+    "pass-search": 646,
+    "late3": 19,
+    "late2": 12,
+    "one": 6,
+    "Codex": 636
+  },
+  "calls": 53,
+  "codex_decisions": 636,
+  "retries": 0
+}

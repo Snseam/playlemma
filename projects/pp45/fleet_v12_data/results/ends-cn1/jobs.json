@@ -1,0 +1,59 @@
+{
+ "mode": "arena",
+ "start": 716010001,
+ "deals": 8192,
+ "shard": 64,
+ "fixtures": {
+  "endbase-v11": [
+   {
+    "model": "V12",
+    "mode": "pure",
+    "root": "fleet_v12_data/models/endbase.bin",
+    "sha256": "d860e57c706a898c5359701f71150bd89fd040abe1adeaff475703750ef75b73"
+   },
+   {
+    "model": "V11",
+    "mode": "pure"
+   }
+  ],
+  "endbase-k48": [
+   {
+    "model": "V12",
+    "mode": "pure",
+    "root": "fleet_v12_data/models/endbase.bin",
+    "sha256": "d860e57c706a898c5359701f71150bd89fd040abe1adeaff475703750ef75b73"
+   },
+   {
+    "model": "K48",
+    "mode": "pure"
+   }
+  ],
+  "endrl-v11": [
+   {
+    "model": "V12",
+    "mode": "pure",
+    "root": "fleet_v12_data/models/endrl.bin",
+    "sha256": "f74fde09e6b66a0964db5e0ce49bcebf6a127c67dc584e3ec8826b87727c21cb"
+   },
+   {
+    "model": "V11",
+    "mode": "pure"
+   }
+  ],
+  "endrl-k48": [
+   {
+    "model": "V12",
+    "mode": "pure",
+    "root": "fleet_v12_data/models/endrl.bin",
+    "sha256": "f74fde09e6b66a0964db5e0ce49bcebf6a127c67dc584e3ec8826b87727c21cb"
+   },
+   {
+    "model": "K48",
+    "mode": "pure"
+   }
+  ]
+ },
+ "node": 1,
+ "name": "ends-cn1",
+ "cpus": 18
+}

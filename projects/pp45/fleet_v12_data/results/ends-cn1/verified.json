@@ -1,0 +1,17 @@
+{
+  "job": "ends-cn1",
+  "archive": "315d77fe4dda22f958e34ebf230e51cd3c4cce933408d2abc31d47274cccb616",
+  "bytes": 672528,
+  "totals": {
+    "deals": 8192,
+    "rescored_games": 128,
+    "games": 65536
+  },
+  "compute_s": 6.69320127600804,
+  "ci_polls": 13,
+  "ci_peak": 0,
+  "pauses": 0,
+  "min_memory_mb": 56709,
+  "checks_sha256": "47adec2f3e4b530b5fdbbc61a52f1367532e27b9502073f93875421c49bc0b37",
+  "verified": true
+}

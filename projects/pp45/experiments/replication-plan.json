@@ -1,0 +1,25 @@
+{
+  "frozen": {
+    "engine": "364b660c5373469aa642756b72e13eaea057afd7182427708d08ef57777e19db",
+    "belief": "754b81adc7424a69f96227b0c2e9f5ea45ace61dd26aff0d7a91c766e3dd02c3",
+    "oracle": "eb688cb718eea591694fbb80d1d399a1a14aad52fc0371be6d4dc1d8e9627cea",
+    "forecast": "361cde4186818bfe592776a141d07367419a6ade90c46738b8813202b4c17c4a",
+    "features": "645f35779d4b7693c0c056bd574643138891fed4058a9a4acce4874c56c26045",
+    "player": "6b52e46eb20d848ee26cff25b44e96bd1cdc32e6fa1ed3c619a9a20028e0bb6d",
+    "arena": "397e8ede71261c7edbaf8f316b0f3a9741859d934a901bc2c592eb7ce0963da0"
+  },
+  "tests": {
+    "replication": {
+      "players": [
+        "luna/v2",
+        "astra/v0"
+      ],
+      "seed": 105001,
+      "deals": 40,
+      "batch": 16
+    }
+  },
+  "criteria": [
+    "After league, Luna v2 independently tested vs Astra v0. No policy or model changes. Report all deals, paired interval, leave best pair out and drop pairs with any shutout as sensitivity. Do not pool with Sol. Positive mean and interval lower bound above zero for a clear result; otherwise inconclusive."
+  ]
+}

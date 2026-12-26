@@ -1,0 +1,181 @@
+{
+  "deals": 192,
+  "games": 384,
+  "wins": 187,
+  "losses": 197,
+  "total_net": -92,
+  "win_rate": {
+    "n": 192,
+    "mean": 0.4869791666666667,
+    "ci95": [
+      0.4609375,
+      0.5130208333333334
+    ],
+    "se": 0.013534270617517469
+  },
+  "net": {
+    "n": 192,
+    "mean": -0.23958333333333334,
+    "ci95": [
+      -0.640625,
+      0.14322916666666666
+    ],
+    "se": 0.19966562134625432
+  },
+  "passed": false,
+  "sign": {
+    "win_sweeps": 11,
+    "split_pairs": 165,
+    "loss_sweeps": 16,
+    "p_two_sided": 0.44206833839416504,
+    "net_positive_pairs": 46,
+    "net_zero_pairs": 89,
+    "net_negative_pairs": 57,
+    "net_p_two_sided": 0.32447878028806587
+  },
+  "without_shutouts": {
+    "deals": 174,
+    "games": 348,
+    "wins": 170,
+    "losses": 178,
+    "total_net": -48,
+    "win_rate": {
+      "n": 174,
+      "mean": 0.4885057471264368,
+      "ci95": [
+        0.45977011494252873,
+        0.5172413793103449
+      ],
+      "se": 0.014668633514765944
+    },
+    "net": {
+      "n": 174,
+      "mean": -0.13793103448275862,
+      "ci95": [
+        -0.49712643678160917,
+        0.22701149425287356
+      ],
+      "se": 0.18704909729470673
+    },
+    "passed": false,
+    "removed_pairs": 18
+  },
+  "initiative": {
+    "first": {
+      "games": 192,
+      "wins": 109,
+      "win_rate": {
+        "n": 192,
+        "mean": 0.5677083333333334,
+        "ci95": [
+          0.5,
+          0.6354166666666666
+        ],
+        "se": 0.03584547855685219
+      },
+      "net": {
+        "n": 192,
+        "mean": 3.9895833333333335,
+        "ci95": [
+          2.4322916666666665,
+          5.588541666666667
+        ],
+        "se": 0.8044850547272604
+      }
+    },
+    "second": {
+      "games": 192,
+      "wins": 78,
+      "win_rate": {
+        "n": 192,
+        "mean": 0.40625,
+        "ci95": [
+          0.3385416666666667,
+          0.4739583333333333
+        ],
+        "se": 0.035537086114773055
+      },
+      "net": {
+        "n": 192,
+        "mean": -4.46875,
+        "ci95": [
+          -6.067708333333333,
+          -2.9010416666666665
+        ],
+        "se": 0.8200591860397654
+      }
+    }
+  },
+  "shutouts": {
+    "ours": 16,
+    "opponent": 17
+  },
+  "bombs": {
+    "ours": 26,
+    "opponent": 27
+  },
+  "winner_with_negative_net_games": 29,
+  "largest_pair": {
+    "seed": 210050177,
+    "net_contribution": 19.0,
+    "pair_mean_net": 9.5,
+    "mean_without": -0.2905759162303665,
+    "win_rate_without": 0.48429319371727747
+  },
+  "smallest_pair": {
+    "seed": 210050003,
+    "net_contribution": -36.0,
+    "pair_mean_net": -18.0,
+    "mean_without": -0.14659685863874344,
+    "win_rate_without": 0.4895287958115183
+  },
+  "largest_absolute_pair": {
+    "seed": 210050003,
+    "net_contribution": -36.0,
+    "pair_mean_net": -18.0,
+    "mean_without": -0.14659685863874344,
+    "win_rate_without": 0.4895287958115183
+  },
+  "bootstrap": {
+    "unit": "whole shuffled deal, both swapped-seat games",
+    "draws": 20000,
+    "seed": 551311,
+    "interval": "percentile 95%"
+  },
+  "pass_criteria": {
+    "win_rate_lower_strictly_above": 0.5,
+    "mean_net_lower_strictly_above": 0
+  },
+  "replay": {
+    "deals": 192,
+    "games": 384,
+    "model_or_policy_choices": 2810,
+    "forced": 2647,
+    "actions": 5457,
+    "verified": true
+  },
+  "performance": {
+    "seconds": 5.325991027999862,
+    "games_per_second": 72.09925776840981,
+    "runtime": {
+      "waves": 29,
+      "opponent_choices": 1409,
+      "player_choices": 1401,
+      "cpu_wait_seconds": 0.692299021998906,
+      "parity_choices": 0
+    },
+    "player": {
+      "root_seconds": 0.44446426100080316,
+      "sample_seconds": 1.6071785720009757,
+      "rollout_seconds": 2.30276008100077,
+      "batches": 27,
+      "searched_positions": 1235,
+      "hypothetical_rollouts": 114415,
+      "forced": 0,
+      "finish": 88,
+      "root_only": 78
+    },
+    "scope": "Includes process startup, Python referee, root inference, sampling, GPU marshalling and continuation, CPU opponent decisions. Final statistical bootstrap excluded."
+  },
+  "plan_sha256": "920d1da4112cc113543ebb5df9c11034ab2f538b9de8e47483899562d644be81"
+}

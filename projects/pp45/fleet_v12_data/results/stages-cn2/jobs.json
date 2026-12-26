@@ -1,0 +1,82 @@
+{
+ "mode": "arena",
+ "start": 716150001,
+ "deals": 4096,
+ "shard": 32,
+ "fixtures": {
+  "early": [
+   {
+    "model": "V12",
+    "mode": "time",
+    "root": "v12_data/imit/e7.bin",
+    "sha256": "d0b48569860a6edaf0aec18b3af3a30d9c0adf02a837457f2eae5970fb4e7a9f",
+    "rollfile": "v12_data/roller/e11.bin",
+    "rollsha": "ad66d4dab22a6c50db21e7c06a0892fa3fe5e14fa213a6ad598f8824418a3e29",
+    "worlds": 34,
+    "late_n": 110,
+    "threshold": 0,
+    "power": 0,
+    "prior": 6,
+    "bonus": 1,
+    "old_late": 6
+   },
+   {
+    "model": "V11",
+    "mode": "time"
+   }
+  ],
+  "onlylate": [
+   {
+    "model": "V12",
+    "mode": "time",
+    "root": "v12_data/imit/e7.bin",
+    "sha256": "d0b48569860a6edaf0aec18b3af3a30d9c0adf02a837457f2eae5970fb4e7a9f",
+    "rollfile": "v12_data/roller/e11.bin",
+    "rollsha": "ad66d4dab22a6c50db21e7c06a0892fa3fe5e14fa213a6ad598f8824418a3e29",
+    "worlds": 34,
+    "late_n": 110,
+    "threshold": 0,
+    "power": 0,
+    "prior": 6,
+    "bonus": 1,
+    "old_early": 6
+   },
+   {
+    "model": "V11",
+    "mode": "time"
+   }
+  ],
+  "bonus": [
+   {
+    "model": "V12",
+    "mode": "time",
+    "root": "v12_data/imit/e7.bin",
+    "sha256": "d0b48569860a6edaf0aec18b3af3a30d9c0adf02a837457f2eae5970fb4e7a9f",
+    "rollfile": "v12_data/roller/e11.bin",
+    "rollsha": "ad66d4dab22a6c50db21e7c06a0892fa3fe5e14fa213a6ad598f8824418a3e29",
+    "worlds": 34,
+    "late_n": 96,
+    "threshold": 15,
+    "power": 0,
+    "prior": 6,
+    "bonus": 3.5,
+    "opening_blend": 1,
+    "alt": {
+     "late": {
+      "bonus": 4
+     },
+     "open": {
+      "bonus": 2.5
+     }
+    }
+   },
+   {
+    "model": "V11",
+    "mode": "time"
+   }
+  ]
+ },
+ "node": 2,
+ "name": "stages-cn2",
+ "cpus": 8
+}

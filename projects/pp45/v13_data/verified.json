@@ -1,0 +1,779 @@
+{
+  "protocol": "2ed88376733cbf5ffc53be80d3246aa2195b4226fcb673f297dc511dc9e2d69c",
+  "cases": {
+    "deep-A": {
+      "deals": 2048,
+      "games": 4096,
+      "net": {
+        "mean": 0.012451171875,
+        "ci95": [
+          0.00244140625,
+          0.02392578125
+        ],
+        "ci_adjusted": [
+          -0.002197265625,
+          0.031005859375
+        ]
+      },
+      "win": {
+        "mean": 0.499267578125,
+        "ci95": [
+          0.49755859375,
+          0.500732421875
+        ],
+        "ci_adjusted": [
+          0.49658203125,
+          0.501708984375
+        ]
+      },
+      "primary": true,
+      "sign": 0.548828125,
+      "sweeps": [
+        4,
+        2037,
+        7
+      ],
+      "different": 130,
+      "nonzero": 38,
+      "half_NashConv_estimate": 0.012451171875,
+      "half_NashConv_lower": 0.00244140625,
+      "reverse_lower": 0.0,
+      "sha": "b93441968b8fe1d832fe70ee861d63da04cd82f228c21e0c3f0b31a2dbb0d16e",
+      "replay": {
+        "deals": 2048,
+        "games": 4096,
+        "model_or_policy_choices": 28886,
+        "forced": 26333,
+        "actions": 55219,
+        "verified": true
+      },
+      "rescored": 82,
+      "counts": {
+        "prefix_reused": 12300,
+        "one": 328,
+        "response": 1228,
+        "rollouts": 514509,
+        "exact": 146,
+        "support": 5907,
+        "cfr_same": 142
+      }
+    },
+    "deep-B": {
+      "deals": 2048,
+      "games": 4096,
+      "net": {
+        "mean": 0.0126953125,
+        "ci95": [
+          0.0048828125,
+          0.021728515625
+        ],
+        "ci_adjusted": [
+          0.00146484375,
+          0.027344055175781534
+        ]
+      },
+      "win": {
+        "mean": 0.501708984375,
+        "ci95": [
+          0.50048828125,
+          0.503173828125
+        ],
+        "ci_adjusted": [
+          0.499755859375,
+          0.504150390625
+        ]
+      },
+      "primary": true,
+      "sign": 0.0390625,
+      "sweeps": [
+        8,
+        2039,
+        1
+      ],
+      "different": 127,
+      "nonzero": 27,
+      "half_NashConv_estimate": 0.0126953125,
+      "half_NashConv_lower": 0.0048828125,
+      "reverse_lower": 0.0,
+      "sha": "fbe45b703c5d9413aaf3184f053b1b2380562a062cd05c8f86c03134a436c681",
+      "replay": {
+        "deals": 2048,
+        "games": 4096,
+        "model_or_policy_choices": 29260,
+        "forced": 26165,
+        "actions": 55425,
+        "verified": true
+      },
+      "rescored": 88,
+      "counts": {
+        "prefix_reused": 12568,
+        "response": 1211,
+        "rollouts": 503762,
+        "exact": 143,
+        "support": 5544,
+        "cfr_same": 136,
+        "one": 290
+      }
+    },
+    "pure-A": {
+      "deals": 512,
+      "games": 1024,
+      "net": {
+        "mean": 0.533203125,
+        "ci95": [
+          0.328125,
+          0.7421875
+        ],
+        "ci_adjusted": [
+          0.21875,
+          0.85546875
+        ]
+      },
+      "win": {
+        "mean": 0.5458984375,
+        "ci95": [
+          0.5302734375,
+          0.5625
+        ],
+        "ci_adjusted": [
+          0.521484375,
+          0.5712890625
+        ]
+      },
+      "primary": true,
+      "sign": 3.807704084089984e-08,
+      "sweeps": [
+        61,
+        437,
+        14
+      ],
+      "different": 402,
+      "nonzero": 252,
+      "half_NashConv_estimate": 0.533203125,
+      "half_NashConv_lower": 0.328125,
+      "reverse_lower": 0.0,
+      "sha": "b38fccb4a116aabfc9504478ba57e72d37fabeb024f1ef7f9901d0a2eb4cbff6",
+      "replay": {
+        "deals": 512,
+        "games": 1024,
+        "model_or_policy_choices": 7420,
+        "forced": 6885,
+        "actions": 14305,
+        "verified": true
+      },
+      "rescored": 79,
+      "counts": {
+        "trunk": 3184,
+        "response": 310,
+        "rollouts": 128136,
+        "one": 103,
+        "exact": 42,
+        "support": 1724,
+        "cfr_same": 41
+      }
+    },
+    "strict-A": {
+      "deals": 512,
+      "games": 1024,
+      "net": {
+        "mean": 0.23046875,
+        "ci95": [
+          0.0732421875,
+          0.390625
+        ],
+        "ci_adjusted": [
+          -0.0087890625,
+          0.478515625
+        ]
+      },
+      "win": {
+        "mean": 0.509765625,
+        "ci95": [
+          0.49609375,
+          0.5234375
+        ],
+        "ci_adjusted": [
+          0.4892578125,
+          0.5302734375
+        ]
+      },
+      "primary": true,
+      "sign": 0.19341265286193732,
+      "sweeps": [
+        29,
+        464,
+        19
+      ],
+      "different": 347,
+      "nonzero": 195,
+      "half_NashConv_estimate": 0.23046875,
+      "half_NashConv_lower": 0.0732421875,
+      "reverse_lower": 0.0,
+      "sha": "caca3e5b7ca9df836b09a5ba363759f3b32183a0517a96c5f5e230bf529431c4",
+      "replay": {
+        "deals": 512,
+        "games": 1024,
+        "model_or_policy_choices": 7338,
+        "forced": 6720,
+        "actions": 14058,
+        "verified": true
+      },
+      "rescored": 74,
+      "counts": {
+        "trunk": 3153,
+        "response": 303,
+        "rollouts": 136622,
+        "exact": 33,
+        "support": 1396,
+        "cfr_same": 32,
+        "one": 100
+      }
+    },
+    "time-A": {
+      "deals": 512,
+      "games": 1024,
+      "net": {
+        "mean": 0.353515625,
+        "ci95": [
+          0.1640625,
+          0.54296875
+        ],
+        "ci_adjusted": [
+          0.0595703125,
+          0.64453125
+        ]
+      },
+      "win": {
+        "mean": 0.521484375,
+        "ci95": [
+          0.5078125,
+          0.53515625
+        ],
+        "ci_adjusted": [
+          0.5009765625,
+          0.54296875
+        ]
+      },
+      "primary": true,
+      "sign": 0.003838265880326097,
+      "sweeps": [
+        38,
+        458,
+        16
+      ],
+      "different": 378,
+      "nonzero": 199,
+      "half_NashConv_estimate": 0.353515625,
+      "half_NashConv_lower": 0.1640625,
+      "reverse_lower": 0.0,
+      "sha": "4b6056fae00b049ef0720afc4750c85e38b8ec6b197fb6285059b0a884e3e366",
+      "replay": {
+        "deals": 512,
+        "games": 1024,
+        "model_or_policy_choices": 7424,
+        "forced": 6700,
+        "actions": 14124,
+        "verified": true
+      },
+      "rescored": 80,
+      "counts": {
+        "trunk": 3205,
+        "response": 320,
+        "rollouts": 138747,
+        "exact": 43,
+        "support": 1713,
+        "cfr_same": 43,
+        "one": 87
+      }
+    },
+    "v11-A": {
+      "deals": 512,
+      "games": 1024,
+      "net": {
+        "mean": 0.2783203125,
+        "ci95": [
+          0.087890625,
+          0.4677734375
+        ],
+        "ci_adjusted": [
+          -0.0166015625,
+          0.5712890625
+        ]
+      },
+      "win": {
+        "mean": 0.517578125,
+        "ci95": [
+          0.50390625,
+          0.53125
+        ],
+        "ci_adjusted": [
+          0.497069091796875,
+          0.5390625
+        ]
+      },
+      "primary": true,
+      "sign": 0.019834326728068286,
+      "sweeps": [
+        36,
+        458,
+        18
+      ],
+      "different": 400,
+      "nonzero": 205,
+      "half_NashConv_estimate": 0.2783203125,
+      "half_NashConv_lower": 0.087890625,
+      "reverse_lower": 0.0,
+      "sha": "dbd3432fb1570265621ee07d41f6d9d5489bfe17ba44e8115f8561977443a894",
+      "replay": {
+        "deals": 512,
+        "games": 1024,
+        "model_or_policy_choices": 7401,
+        "forced": 6675,
+        "actions": 14076,
+        "verified": true
+      },
+      "rescored": 71,
+      "counts": {
+        "trunk": 3213,
+        "response": 316,
+        "rollouts": 137928,
+        "exact": 33,
+        "support": 1306,
+        "cfr_same": 33,
+        "one": 89
+      }
+    },
+    "pure-B": {
+      "deals": 512,
+      "games": 1024,
+      "net": {
+        "mean": 0.455078125,
+        "ci95": [
+          0.26171875,
+          0.65625
+        ],
+        "ci_adjusted": [
+          0.158201904296875,
+          0.7685546875
+        ]
+      },
+      "win": {
+        "mean": 0.529296875,
+        "ci95": [
+          0.5146484375,
+          0.5439453125
+        ],
+        "ci_adjusted": [
+          0.5068359375,
+          0.552734375
+        ]
+      },
+      "primary": true,
+      "sign": 0.00017632711255144299,
+      "sweeps": [
+        46,
+        450,
+        16
+      ],
+      "different": 404,
+      "nonzero": 235,
+      "half_NashConv_estimate": 0.455078125,
+      "half_NashConv_lower": 0.26171875,
+      "reverse_lower": 0.0,
+      "sha": "dad1cda7632c9dbe8753b2356d2888d0b6d8ada6b464669fb4415db476799000",
+      "replay": {
+        "deals": 512,
+        "games": 1024,
+        "model_or_policy_choices": 7485,
+        "forced": 6817,
+        "actions": 14302,
+        "verified": true
+      },
+      "rescored": 82,
+      "counts": {
+        "response": 363,
+        "rollouts": 153714,
+        "trunk": 3213,
+        "exact": 36,
+        "support": 1373,
+        "cfr_same": 36,
+        "one": 92
+      }
+    },
+    "strict-B": {
+      "deals": 512,
+      "games": 1024,
+      "net": {
+        "mean": 0.234375,
+        "ci95": [
+          0.0390625,
+          0.431640625
+        ],
+        "ci_adjusted": [
+          -0.06640625,
+          0.5439465332031261
+        ]
+      },
+      "win": {
+        "mean": 0.51953125,
+        "ci95": [
+          0.5048828125,
+          0.5341796875
+        ],
+        "ci_adjusted": [
+          0.4970703125,
+          0.54296875
+        ]
+      },
+      "primary": true,
+      "sign": 0.01348929373119186,
+      "sweeps": [
+        40,
+        452,
+        20
+      ],
+      "different": 341,
+      "nonzero": 189,
+      "half_NashConv_estimate": 0.234375,
+      "half_NashConv_lower": 0.0390625,
+      "reverse_lower": 0.0,
+      "sha": "8f2dc182c63443131605c8f063aec0ba0090a1b02d8ad8c883a7e9b249c82246",
+      "replay": {
+        "deals": 512,
+        "games": 1024,
+        "model_or_policy_choices": 7472,
+        "forced": 6822,
+        "actions": 14294,
+        "verified": true
+      },
+      "rescored": 89,
+      "counts": {
+        "response": 335,
+        "rollouts": 132696,
+        "trunk": 3225,
+        "exact": 35,
+        "support": 1402,
+        "cfr_same": 35,
+        "one": 94
+      }
+    },
+    "time-B": {
+      "deals": 512,
+      "games": 1024,
+      "net": {
+        "mean": 0.3125,
+        "ci95": [
+          0.099609375,
+          0.5322265625
+        ],
+        "ci_adjusted": [
+          -0.013671875,
+          0.6523449707031261
+        ]
+      },
+      "win": {
+        "mean": 0.5166015625,
+        "ci95": [
+          0.501953125,
+          0.53125
+        ],
+        "ci_adjusted": [
+          0.494140625,
+          0.5400390625
+        ]
+      },
+      "primary": true,
+      "sign": 0.03961701489849968,
+      "sweeps": [
+        39,
+        451,
+        22
+      ],
+      "different": 379,
+      "nonzero": 200,
+      "half_NashConv_estimate": 0.3125,
+      "half_NashConv_lower": 0.099609375,
+      "reverse_lower": 0.0,
+      "sha": "eb525e192cd2fb65200bce85e8c7880181c90e1e5b3c2fb5a3d3db6d8438fe5d",
+      "replay": {
+        "deals": 512,
+        "games": 1024,
+        "model_or_policy_choices": 7502,
+        "forced": 6715,
+        "actions": 14217,
+        "verified": true
+      },
+      "rescored": 83,
+      "counts": {
+        "response": 322,
+        "rollouts": 132356,
+        "trunk": 3258,
+        "exact": 30,
+        "support": 1122,
+        "cfr_same": 30,
+        "one": 92
+      }
+    },
+    "v11-B": {
+      "deals": 512,
+      "games": 1024,
+      "net": {
+        "mean": 0.3056640625,
+        "ci95": [
+          0.0849609375,
+          0.533203125
+        ],
+        "ci_adjusted": [
+          -0.0361328125,
+          0.6542980957031261
+        ]
+      },
+      "win": {
+        "mean": 0.5166015625,
+        "ci95": [
+          0.5009765625,
+          0.5322265625
+        ],
+        "ci_adjusted": [
+          0.4931640625,
+          0.541015625
+        ]
+      },
+      "primary": true,
+      "sign": 0.049800114294728665,
+      "sweeps": [
+        42,
+        445,
+        25
+      ],
+      "different": 408,
+      "nonzero": 230,
+      "half_NashConv_estimate": 0.3056640625,
+      "half_NashConv_lower": 0.0849609375,
+      "reverse_lower": 0.0,
+      "sha": "f8ff6e9b88d5ce925bb09e76b66ca741ef326c3a086e694a88d68e195e57abbd",
+      "replay": {
+        "deals": 512,
+        "games": 1024,
+        "model_or_policy_choices": 7473,
+        "forced": 6726,
+        "actions": 14199,
+        "verified": true
+      },
+      "rescored": 77,
+      "counts": {
+        "response": 299,
+        "rollouts": 119979,
+        "trunk": 3255,
+        "exact": 25,
+        "support": 971,
+        "cfr_same": 25,
+        "one": 98
+      }
+    }
+  },
+  "combined": {
+    "deep": {
+      "deals": 4096,
+      "games": 8192,
+      "net": {
+        "mean": 0.0125732421875,
+        "ci95": [
+          0.006103515625,
+          0.019775390625
+        ],
+        "ci_adjusted": [
+          0.003173828125,
+          0.024169921875
+        ]
+      },
+      "win": {
+        "mean": 0.50048828125,
+        "ci95": [
+          0.4993896484375,
+          0.5015869140625
+        ],
+        "ci_adjusted": [
+          0.4989013671875,
+          0.502197265625
+        ]
+      },
+      "primary": true,
+      "sign": 0.5034446716308594,
+      "sweeps": [
+        12,
+        4076,
+        8
+      ],
+      "different": 257,
+      "nonzero": 65,
+      "half_NashConv_estimate": 0.0125732421875,
+      "half_NashConv_lower": 0.006103515625,
+      "reverse_lower": 0.0
+    },
+    "pure": {
+      "deals": 1024,
+      "games": 2048,
+      "net": {
+        "mean": 0.494140625,
+        "ci95": [
+          0.3525390625,
+          0.63916015625
+        ],
+        "ci_adjusted": [
+          0.28271484375,
+          0.7246105957031261
+        ]
+      },
+      "win": {
+        "mean": 0.53759765625,
+        "ci95": [
+          0.52685546875,
+          0.548828125
+        ],
+        "ci_adjusted": [
+          0.52099609375,
+          0.55517578125
+        ]
+      },
+      "primary": true,
+      "sign": 2.4345999413758453e-11,
+      "sweeps": [
+        107,
+        887,
+        30
+      ],
+      "different": 806,
+      "nonzero": 487,
+      "half_NashConv_estimate": 0.494140625,
+      "half_NashConv_lower": 0.3525390625,
+      "reverse_lower": 0.0
+    },
+    "strict": {
+      "deals": 1024,
+      "games": 2048,
+      "net": {
+        "mean": 0.232421875,
+        "ci95": [
+          0.10791015625,
+          0.359375
+        ],
+        "ci_adjusted": [
+          0.0415032958984375,
+          0.4326171875
+        ]
+      },
+      "win": {
+        "mean": 0.5146484375,
+        "ci95": [
+          0.5048828125,
+          0.5244140625
+        ],
+        "ci_adjusted": [
+          0.49951171875,
+          0.5302734375
+        ]
+      },
+      "primary": true,
+      "sign": 0.0050235183334827235,
+      "sweeps": [
+        69,
+        916,
+        39
+      ],
+      "different": 688,
+      "nonzero": 384,
+      "half_NashConv_estimate": 0.232421875,
+      "half_NashConv_lower": 0.10791015625,
+      "reverse_lower": 0.0
+    },
+    "time": {
+      "deals": 1024,
+      "games": 2048,
+      "net": {
+        "mean": 0.3330078125,
+        "ci95": [
+          0.19091796875,
+          0.47705078125
+        ],
+        "ci_adjusted": [
+          0.1123046875,
+          0.56005859375
+        ]
+      },
+      "win": {
+        "mean": 0.51904296875,
+        "ci95": [
+          0.5087890625,
+          0.529296875
+        ],
+        "ci_adjusted": [
+          0.50341796875,
+          0.53515625
+        ]
+      },
+      "primary": true,
+      "sign": 0.0003509981791372753,
+      "sweeps": [
+        77,
+        909,
+        38
+      ],
+      "different": 757,
+      "nonzero": 399,
+      "half_NashConv_estimate": 0.3330078125,
+      "half_NashConv_lower": 0.19091796875,
+      "reverse_lower": 0.0
+    },
+    "v11": {
+      "deals": 1024,
+      "games": 2048,
+      "net": {
+        "mean": 0.2919921875,
+        "ci95": [
+          0.14697265625,
+          0.439453125
+        ],
+        "ci_adjusted": [
+          0.068359375,
+          0.5200201416015631
+        ]
+      },
+      "win": {
+        "mean": 0.51708984375,
+        "ci95": [
+          0.5068359375,
+          0.52783203125
+        ],
+        "ci_adjusted": [
+          0.5009765625,
+          0.53369140625
+        ]
+      },
+      "primary": true,
+      "sign": 0.0018730949300322173,
+      "sweeps": [
+        78,
+        903,
+        43
+      ],
+      "different": 808,
+      "nonzero": 435,
+      "half_NashConv_estimate": 0.2919921875,
+      "half_NashConv_lower": 0.14697265625,
+      "reverse_lower": 0.0
+    }
+  },
+  "stable": {
+    "deep": true,
+    "pure": true,
+    "strict": true,
+    "time": true,
+    "v11": true
+  },
+  "verified": true,
+  "training": 12288,
+  "dev": 2048,
+  "formal": 4096,
+  "overlap": 0
+}

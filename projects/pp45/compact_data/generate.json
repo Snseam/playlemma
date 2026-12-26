@@ -1,0 +1,38 @@
+{
+  "start": 116000001,
+  "deals": 24000,
+  "split_deals": 21600,
+  "training": {
+    "student-8.bin": 6567,
+    "groups": 47368,
+    "early": 34855,
+    "lead": 31731,
+    "relead": 19842,
+    "changed": 20673,
+    "outside5": 3160,
+    "extra": 250,
+    "v6-4.bin": 11918,
+    "student-5.bin": 3115
+  },
+  "all": {
+    "student-8.bin": 7306,
+    "groups": 52634,
+    "early": 38746,
+    "lead": 35268,
+    "relead": 22054,
+    "changed": 22909,
+    "outside5": 3481,
+    "extra": 276,
+    "v6-4.bin": 13208,
+    "student-5.bin": 3486
+  },
+  "split_row": 350108,
+  "rows": 389041,
+  "worlds": 64,
+  "sha256": "364094b8ea8f57156b8037093a635b1180d953c961d11e35e9a57f8671b3a611",
+  "snapshots": {
+    "v6-4.bin": "1e99cf0c42863e2fb495b272dec08e604a0d57938bed6522a5e96ae726a9cb93",
+    "student-8.bin": "a33cd5cc629299e3ebd19305493ed598efd8ca8d40cd790bfafddcb6c554b052",
+    "student-5.bin": "bda5e391c2f23256b54b45c2cd0ad3793b30d044bbede09d946db5d55c8dcce0"
+  }
+}

@@ -1,0 +1,26 @@
+.DS_Store
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.token
+.omx/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+cache/
+*.dylib
+*.so
+*.o
+*.tmp
+*.zip
+*.log
+# Signed-off experiment evidence read by the offline verifiers.
+!projects/pp45/league13_data/gpu.log
+!projects/pp45/v13_data/label.log
+!projects/pp45/v13_data/distill.log
+# Future provider calls contain session metadata. The initial, redacted set is tracked.
+**/calls/*.json

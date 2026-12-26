@@ -1,0 +1,32 @@
+{
+  "sha256": "4b159489d2abeb19fe126951edbb4d4c2768897d11b30d8af88e72671c99721c",
+  "size": 5350380,
+  "files": {
+    "v12_data/fit2/e1.bin": "d60c2ae19d3735f1f474fc76057e5644fc9e7cdc9d8281d0fbd6f5ad73804bd1",
+    "v12_data/fit2/e10.bin": "5cb1d8c499f14704270a18f12386b689c6ed13d64b1e130629e9213ff8c1cb0e",
+    "v12_data/fit2/e11.bin": "3c201f6be911cf93c62a2c1074ec927f413518ac4be92ccf50ab438cf81810b5",
+    "v12_data/fit2/e12.bin": "660d99019b0098cf0bcf16bbd4aa091517696d663319ceedd7b7b57c9b26eed6",
+    "v12_data/fit2/e2.bin": "6d2f899ab28cefcef426c1d2340c67f89a4f38cc39446bab86e7a49b8e0401cc",
+    "v12_data/fit2/e3.bin": "459d01155714f159c68f86a97dad984750f9951fe6a1f7ef9ebceef30d6003ad",
+    "v12_data/fit2/e4.bin": "3179edaa7883f66694a72aa8f264e7ab65228c501e6e21fdeffbd44f28011d8f",
+    "v12_data/fit2/e5.bin": "d60d94c146121109c24118fdc20398aae8dcf6a437a20025347a04fabeeffb07",
+    "v12_data/fit2/e6.bin": "bb75a118a963c425ee40b54038f26f6bd0bdadd7a6a25f797e7240f0faa658b2",
+    "v12_data/fit2/e7.bin": "55ec0974b07bc9e21c6654f90a5c3ad552add126688a4d64ad495e7112e47bb4",
+    "v12_data/fit2/e8.bin": "37130fd146c07ce0ee7f16dc61d4681faa06ee0970f61277a57417c7bb77dedc",
+    "v12_data/fit2/e9.bin": "c8d061c4b99a6227a30dfdc80675d6fa780cd66ec20dfe8e90f8be87209a0661",
+    "v12_data/fit2/report.json": "02618cc21e8d67b21f25fdf24d7820b6c79081d8dfb2f1b8c47d30b686a41b90",
+    "v12_data/fit2.log": "ff9d828115bc614a721d14c34e6d472bae01189ee3b1dffc34ec3b0888b0bb8d",
+    "v12_data/fit1/e1.bin": "42f4de8b2c02ce7b9e19d37782f625b5dc187081f1d51bd2a4fb9b79a2cc148f",
+    "v12_data/fit1/e10.bin": "e159c9a2c25fb5b36b48d4a02968bb1b81771da1ed2da70f18b5d2143d2e0c1d",
+    "v12_data/fit1/e11.bin": "4de3fa08e1d8fde192863c340c47136879f8ed0586d12930298353286fdb0b7a",
+    "v12_data/fit1/e12.bin": "fb29c02f48e0719ec839eed3df01799fcdd9325a2c544e3c69a4746ffcf1cb1f",
+    "v12_data/fit1/e2.bin": "958f475189488bf8f1f185b69a4c25d0a2a631403707a4fed20286d47a2506fe",
+    "v12_data/fit1/e3.bin": "8aee3e303dc9f1eda54c9f1507ac26e39555b11f97319597cb88d103768043c9",
+    "v12_data/fit1/e4.bin": "89217d2779405a4b10b6bd59fa28c6b645c0461a3dc96e0846d4db90ad11934c",
+    "v12_data/fit1/e5.bin": "bb412ec91b8008961a269ace2f364cd2bcb5f21376ffbf61f32a148ba3ea3f8b",
+    "v12_data/fit1/e6.bin": "c46e5aa3eee020300d9ad76bb213e3265b1ace2aaa0be294efa7319ef745b4b9",
+    "v12_data/fit1/e7.bin": "3b5e0cd53e2c79d7fefbcd486f10d6d52be3eb211256379ee9d931b4d9f86ed4",
+    "v12_data/fit1/e8.bin": "003049c500af35c7e2c134530b67a6c36919d0d19866f95bc2b8e5afe8053acd",
+    "v12_data/fit1/e9.bin": "6e95dc69741334822b621cac293182d8da10e5329f671ea44cd377af2c829854"
+  }
+}

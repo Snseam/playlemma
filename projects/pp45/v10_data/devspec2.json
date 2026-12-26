@@ -1,0 +1,47 @@
+{
+  "M-deep": {
+    "model": "M-deep",
+    "mode": "time",
+    "path": "v10_data/round2/M-deep/weights.npz",
+    "sha256": "a42c27fd21949486c305283f0b55c7aaf1c33d0e2bd87839724a343ce985846d",
+    "worlds": 26,
+    "top": 3,
+    "margin": 0.14
+  },
+  "M-wide": {
+    "model": "M-wide",
+    "mode": "time",
+    "path": "v10_data/round2/M-wide/weights.npz",
+    "sha256": "a06b975bb7b6ceec4ec47c9801fefaffa7f873f84d04eb767174f1d55ac6c4c2",
+    "worlds": 26,
+    "top": 3,
+    "margin": 0.14
+  },
+  "L-deep": {
+    "model": "L-deep",
+    "mode": "time",
+    "path": "v10_data/round2/L-deep/weights.npz",
+    "sha256": "84ba04c4a28e7db9f49cccdf3c1178c237190bd079adf8986b77839a4df49101",
+    "worlds": 24,
+    "top": 3,
+    "margin": 0.14
+  },
+  "L-wide": {
+    "model": "L-wide",
+    "mode": "time",
+    "path": "v10_data/round2/L-wide/weights.npz",
+    "sha256": "c9227af635002cd33e879a1412e54babd2ea649863b8571bb5118ef70be6e303",
+    "worlds": 24,
+    "top": 3,
+    "margin": 0.14
+  },
+  "T-wide": {
+    "model": "T-wide",
+    "mode": "time",
+    "path": "v10_data/round2/T-wide/weights.npz",
+    "sha256": "d4b613cae774f62466730d9b7bb9fe54eac7d3a31245790289852a5fba8a888d",
+    "worlds": 6,
+    "top": 3,
+    "margin": 0.14
+  }
+}

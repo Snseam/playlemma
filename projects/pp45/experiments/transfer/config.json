@@ -1,0 +1,14 @@
+{
+  "players": [
+    "sol/v2/low",
+    "astra/v0/low"
+  ],
+  "seed": 63051,
+  "deals": 16,
+  "batch": 12,
+  "models": {
+    "sol": "gpt-6.2-sol",
+    "astra": "gpt-6.3-astra"
+  },
+  "cli": "codex-cli 0.171.0"
+}

@@ -1,0 +1,9231 @@
+{
+  "split": "calibration",
+  "timeout_ms": 20.0,
+  "overrun_definition": "Completed call exceeds threshold; no abort or fallback is applied",
+  "order_seed": 781003,
+  "policies": {
+    "K8": "compute.timing:k8",
+    "wide": "compact.pilot9:wide"
+  },
+  "policy_sources": {
+    "K8": {
+      "path": "compute/timing.py",
+      "sha256": "d431a71d7dc7eede5e3a285e3b41060f186d0729e84c0dba6947d82315933307"
+    },
+    "wide": {
+      "path": "compact/pilot9.py",
+      "sha256": "a865e48b7eedcf21560c9bb9acf136fb2574c252fc82cbdc957054811d31b105"
+    }
+  },
+  "measured_positions": 300,
+  "warmup_positions": 60,
+  "environment": {
+    "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "executable": "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "processor": "arm",
+    "logical_cpus": 10,
+    "thread_environment": {
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "binary_sha256": {
+      "challenge/cache/reader.so": "e3e71e36947b6ca6443a29b8523d58ce73ed1103b64eba808c682a998f017258",
+      "challenge/cache/posterior.so": "d6fa2f4eceb7df039e0c8401acb5466b1d06a4f84be5a93bb8664267a87dc94d",
+      "challenge/cache/student.so": "5050b7cf93e547754db697b5bf9579cc94e26b08a2374d46fd3967f821ea770b",
+      "challenge/cache/sim.so": "68ba8cab2bf1fdfb1d5c4e395afde33463311b39b73936359f29820b43a873b0",
+      "challenge_data/v6-4.bin": "1e99cf0c42863e2fb495b272dec08e604a0d57938bed6522a5e96ae726a9cb93",
+      "challenge/cache/model.js": "dd11df77382d07a45c7ff7c7c696ed3690dec8fb71f7596b750828523228823d"
+    },
+    "clocks": {
+      "thread_time": {
+        "implementation": "clock_gettime(CLOCK_THREAD_CPUTIME_ID)",
+        "monotonic": true,
+        "adjustable": false,
+        "resolution": 4.2000000000000006e-08
+      },
+      "process_time": {
+        "implementation": "clock_gettime(CLOCK_PROCESS_CPUTIME_ID)",
+        "monotonic": true,
+        "adjustable": false,
+        "resolution": 1.0000000000000002e-06
+      },
+      "perf_counter": {
+        "implementation": "mach_absolute_time()",
+        "monotonic": true,
+        "adjustable": false,
+        "resolution": 4.166666666666666e-08
+      }
+    }
+  },
+  "cache_policy": "disjoint warmup and one unique public view per measured deal; clear shared Python sampling, engine, conversion and ending enumeration caches before each call; retain native cross-decision caches with their normal eviction limits",
+  "referee_view_construction_timed": false,
+  "model_loading_timed": false,
+  "timing_source_sha256": "d431a71d7dc7eede5e3a285e3b41060f186d0729e84c0dba6947d82315933307",
+  "summary": {
+    "K8": {
+      "overall": {
+        "thread_cpu_ms": {
+          "n": 300,
+          "mean_ms": 2.9826601166666666,
+          "p50_ms": 1.54375,
+          "p95_ms": 10.718917,
+          "p99_ms": 13.5455,
+          "maximum_ms": 15.421209,
+          "over_limit": 0,
+          "over_limit_rate": 0.0
+        },
+        "process_cpu_ms": {
+          "n": 300,
+          "mean_ms": 2.98049,
+          "p50_ms": 1.541,
+          "p95_ms": 10.715,
+          "p99_ms": 13.543,
+          "maximum_ms": 15.417,
+          "over_limit": 0,
+          "over_limit_rate": 0.0
+        },
+        "wall_ms": {
+          "n": 300,
+          "mean_ms": 3.5190411299999997,
+          "p50_ms": 1.611083,
+          "p95_ms": 10.93875,
+          "p99_ms": 16.924958,
+          "maximum_ms": 122.326666,
+          "over_limit": 2,
+          "over_limit_rate": 0.006666666666666667
+        }
+      },
+      "strata": {
+        "early/lead": {
+          "thread_cpu_ms": {
+            "n": 50,
+            "mean_ms": 7.38990086,
+            "p50_ms": 6.172833,
+            "p95_ms": 13.5455,
+            "p99_ms": 15.421209,
+            "maximum_ms": 15.421209,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "process_cpu_ms": {
+            "n": 50,
+            "mean_ms": 7.386760000000001,
+            "p50_ms": 6.169,
+            "p95_ms": 13.543,
+            "p99_ms": 15.417,
+            "maximum_ms": 15.417,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "wall_ms": {
+            "n": 50,
+            "mean_ms": 7.987530840000001,
+            "p50_ms": 6.196833,
+            "p95_ms": 15.606125,
+            "p99_ms": 34.409916,
+            "maximum_ms": 34.409916,
+            "over_limit": 1,
+            "over_limit_rate": 0.02
+          }
+        },
+        "early/reply": {
+          "thread_cpu_ms": {
+            "n": 50,
+            "mean_ms": 4.70250994,
+            "p50_ms": 3.408583,
+            "p95_ms": 11.947959,
+            "p99_ms": 14.915791,
+            "maximum_ms": 14.915791,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "process_cpu_ms": {
+            "n": 50,
+            "mean_ms": 4.69982,
+            "p50_ms": 3.406,
+            "p95_ms": 11.946,
+            "p99_ms": 14.912,
+            "maximum_ms": 14.912,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "wall_ms": {
+            "n": 50,
+            "mean_ms": 4.95850252,
+            "p50_ms": 3.4065,
+            "p95_ms": 12.426292,
+            "p99_ms": 18.739833,
+            "maximum_ms": 18.739833,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          }
+        },
+        "middle/lead": {
+          "thread_cpu_ms": {
+            "n": 50,
+            "mean_ms": 2.9601124800000003,
+            "p50_ms": 1.545458,
+            "p95_ms": 9.197875,
+            "p99_ms": 10.880708,
+            "maximum_ms": 10.880708,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "process_cpu_ms": {
+            "n": 50,
+            "mean_ms": 2.95798,
+            "p50_ms": 1.545,
+            "p95_ms": 9.194,
+            "p99_ms": 10.878,
+            "maximum_ms": 10.878,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "wall_ms": {
+            "n": 50,
+            "mean_ms": 5.254763380000001,
+            "p50_ms": 1.543834,
+            "p95_ms": 10.459625,
+            "p99_ms": 122.326666,
+            "maximum_ms": 122.326666,
+            "over_limit": 1,
+            "over_limit_rate": 0.02
+          }
+        },
+        "middle/reply": {
+          "thread_cpu_ms": {
+            "n": 50,
+            "mean_ms": 1.47589252,
+            "p50_ms": 0.876541,
+            "p95_ms": 5.066333,
+            "p99_ms": 6.247042,
+            "maximum_ms": 6.247042,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "process_cpu_ms": {
+            "n": 50,
+            "mean_ms": 1.474,
+            "p50_ms": 0.875,
+            "p95_ms": 5.064,
+            "p99_ms": 6.246,
+            "maximum_ms": 6.246,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "wall_ms": {
+            "n": 50,
+            "mean_ms": 1.5088816600000001,
+            "p50_ms": 0.877917,
+            "p95_ms": 5.077375,
+            "p99_ms": 6.245083,
+            "maximum_ms": 6.245083,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          }
+        },
+        "late/lead": {
+          "thread_cpu_ms": {
+            "n": 50,
+            "mean_ms": 0.56237584,
+            "p50_ms": 0.351458,
+            "p95_ms": 2.022625,
+            "p99_ms": 3.473042,
+            "maximum_ms": 3.473042,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "process_cpu_ms": {
+            "n": 50,
+            "mean_ms": 0.56086,
+            "p50_ms": 0.35,
+            "p95_ms": 2.022,
+            "p99_ms": 3.468,
+            "maximum_ms": 3.468,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "wall_ms": {
+            "n": 50,
+            "mean_ms": 0.5820533800000001,
+            "p50_ms": 0.349625,
+            "p95_ms": 2.14875,
+            "p99_ms": 3.494292,
+            "maximum_ms": 3.494292,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          }
+        },
+        "late/reply": {
+          "thread_cpu_ms": {
+            "n": 50,
+            "mean_ms": 0.8051690600000001,
+            "p50_ms": 0.59675,
+            "p95_ms": 2.103833,
+            "p99_ms": 2.634833,
+            "maximum_ms": 2.634833,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "process_cpu_ms": {
+            "n": 50,
+            "mean_ms": 0.80352,
+            "p50_ms": 0.595,
+            "p95_ms": 2.1,
+            "p99_ms": 2.634,
+            "maximum_ms": 2.634,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "wall_ms": {
+            "n": 50,
+            "mean_ms": 0.8225149999999999,
+            "p50_ms": 0.607917,
+            "p95_ms": 2.098708,
+            "p99_ms": 2.633334,
+            "maximum_ms": 2.633334,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          }
+        }
+      }
+    },
+    "wide": {
+      "overall": {
+        "thread_cpu_ms": {
+          "n": 300,
+          "mean_ms": 3.4651653933333333,
+          "p50_ms": 1.651208,
+          "p95_ms": 11.510667,
+          "p99_ms": 14.63025,
+          "maximum_ms": 16.703458,
+          "over_limit": 0,
+          "over_limit_rate": 0.0
+        },
+        "process_cpu_ms": {
+          "n": 300,
+          "mean_ms": 3.4628400000000004,
+          "p50_ms": 1.651,
+          "p95_ms": 11.506,
+          "p99_ms": 14.627,
+          "maximum_ms": 16.699,
+          "over_limit": 0,
+          "over_limit_rate": 0.0
+        },
+        "wall_ms": {
+          "n": 300,
+          "mean_ms": 3.720843206666667,
+          "p50_ms": 1.6495,
+          "p95_ms": 12.078167,
+          "p99_ms": 16.731292,
+          "maximum_ms": 57.48925,
+          "over_limit": 1,
+          "over_limit_rate": 0.0033333333333333335
+        }
+      },
+      "strata": {
+        "early/lead": {
+          "thread_cpu_ms": {
+            "n": 50,
+            "mean_ms": 7.285751780000001,
+            "p50_ms": 6.348584,
+            "p95_ms": 15.066083,
+            "p99_ms": 16.703458,
+            "maximum_ms": 16.703458,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "process_cpu_ms": {
+            "n": 50,
+            "mean_ms": 7.2825999999999995,
+            "p50_ms": 6.345,
+            "p95_ms": 15.062,
+            "p99_ms": 16.699,
+            "maximum_ms": 16.699,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "wall_ms": {
+            "n": 50,
+            "mean_ms": 7.49709594,
+            "p50_ms": 6.364125,
+            "p95_ms": 16.4995,
+            "p99_ms": 18.891292,
+            "maximum_ms": 18.891292,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          }
+        },
+        "early/reply": {
+          "thread_cpu_ms": {
+            "n": 50,
+            "mean_ms": 3.9552574,
+            "p50_ms": 2.175833,
+            "p95_ms": 9.419166,
+            "p99_ms": 12.163708,
+            "maximum_ms": 12.163708,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "process_cpu_ms": {
+            "n": 50,
+            "mean_ms": 3.9528000000000003,
+            "p50_ms": 2.174,
+            "p95_ms": 9.416,
+            "p99_ms": 12.16,
+            "maximum_ms": 12.16,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "wall_ms": {
+            "n": 50,
+            "mean_ms": 3.9926158199999997,
+            "p50_ms": 2.17375,
+            "p95_ms": 9.47175,
+            "p99_ms": 12.280583,
+            "maximum_ms": 12.280583,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          }
+        },
+        "middle/lead": {
+          "thread_cpu_ms": {
+            "n": 50,
+            "mean_ms": 3.54300492,
+            "p50_ms": 1.904292,
+            "p95_ms": 12.017292,
+            "p99_ms": 14.63025,
+            "maximum_ms": 14.63025,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "process_cpu_ms": {
+            "n": 50,
+            "mean_ms": 3.54072,
+            "p50_ms": 1.902,
+            "p95_ms": 12.014,
+            "p99_ms": 14.627,
+            "maximum_ms": 14.627,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "wall_ms": {
+            "n": 50,
+            "mean_ms": 4.5317183199999995,
+            "p50_ms": 1.928709,
+            "p95_ms": 13.930541,
+            "p99_ms": 57.48925,
+            "maximum_ms": 57.48925,
+            "over_limit": 1,
+            "over_limit_rate": 0.02
+          }
+        },
+        "middle/reply": {
+          "thread_cpu_ms": {
+            "n": 50,
+            "mean_ms": 2.53457912,
+            "p50_ms": 1.22925,
+            "p95_ms": 9.387875,
+            "p99_ms": 12.75425,
+            "maximum_ms": 12.75425,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "process_cpu_ms": {
+            "n": 50,
+            "mean_ms": 2.5325,
+            "p50_ms": 1.227,
+            "p95_ms": 9.383,
+            "p99_ms": 12.75,
+            "maximum_ms": 12.75,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "wall_ms": {
+            "n": 50,
+            "mean_ms": 2.5512449800000003,
+            "p50_ms": 1.227625,
+            "p95_ms": 9.42525,
+            "p99_ms": 12.802333,
+            "maximum_ms": 12.802333,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          }
+        },
+        "late/lead": {
+          "thread_cpu_ms": {
+            "n": 50,
+            "mean_ms": 1.15555326,
+            "p50_ms": 0.695791,
+            "p95_ms": 4.470791,
+            "p99_ms": 8.0565,
+            "maximum_ms": 8.0565,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "process_cpu_ms": {
+            "n": 50,
+            "mean_ms": 1.1539,
+            "p50_ms": 0.694,
+            "p95_ms": 4.467,
+            "p99_ms": 8.053,
+            "maximum_ms": 8.053,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "wall_ms": {
+            "n": 50,
+            "mean_ms": 1.30853824,
+            "p50_ms": 0.730541,
+            "p95_ms": 5.605042,
+            "p99_ms": 9.820666,
+            "maximum_ms": 9.820666,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          }
+        },
+        "late/reply": {
+          "thread_cpu_ms": {
+            "n": 50,
+            "mean_ms": 2.31684588,
+            "p50_ms": 1.22875,
+            "p95_ms": 9.133583,
+            "p99_ms": 9.963417,
+            "maximum_ms": 9.963417,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "process_cpu_ms": {
+            "n": 50,
+            "mean_ms": 2.31452,
+            "p50_ms": 1.226,
+            "p95_ms": 9.13,
+            "p99_ms": 9.959,
+            "maximum_ms": 9.959,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          },
+          "wall_ms": {
+            "n": 50,
+            "mean_ms": 2.44384594,
+            "p50_ms": 1.244416,
+            "p95_ms": 9.545417,
+            "p99_ms": 10.009417,
+            "maximum_ms": 10.009417,
+            "over_limit": 0,
+            "over_limit_rate": 0.0
+          }
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "index": 9,
+      "seed": 113000010,
+      "ply": 18,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.595792,
+          "process_cpu_ms": 1.593,
+          "wall_ms": 1.592875
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.035042,
+          "process_cpu_ms": 1.033,
+          "wall_ms": 1.070375
+        }
+      }
+    },
+    {
+      "index": 201,
+      "seed": 113000202,
+      "ply": 17,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 5,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 0.973208,
+          "process_cpu_ms": 0.973,
+          "wall_ms": 0.971208
+        },
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 0.904125,
+          "process_cpu_ms": 0.904,
+          "wall_ms": 0.902375
+        }
+      }
+    },
+    {
+      "index": 36,
+      "seed": 113000037,
+      "ply": 18,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 4,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.963666,
+          "process_cpu_ms": 1.963,
+          "wall_ms": 1.961708
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 1.134958,
+          "process_cpu_ms": 1.133,
+          "wall_ms": 1.133208
+        }
+      }
+    },
+    {
+      "index": 161,
+      "seed": 113000162,
+      "ply": 4,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 8,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 6.761292,
+          "process_cpu_ms": 6.757,
+          "wall_ms": 6.79
+        },
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 6.653459,
+          "process_cpu_ms": 6.651,
+          "wall_ms": 6.764458
+        }
+      }
+    },
+    {
+      "index": 145,
+      "seed": 113000146,
+      "ply": 15,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 5,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 1.271791,
+          "process_cpu_ms": 1.267,
+          "wall_ms": 1.271666
+        },
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 1.15325,
+          "process_cpu_ms": 1.152,
+          "wall_ms": 1.1565
+        }
+      }
+    },
+    {
+      "index": 154,
+      "seed": 113000155,
+      "ply": 12,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 6,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 1.425083,
+          "process_cpu_ms": 1.424,
+          "wall_ms": 1.423042
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.671625,
+          "process_cpu_ms": 0.67,
+          "wall_ms": 0.670042
+        }
+      }
+    },
+    {
+      "index": 111,
+      "seed": 113000112,
+      "ply": 21,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 5,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 0.407666,
+          "process_cpu_ms": 0.406,
+          "wall_ms": 0.406167
+        },
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 0.538333,
+          "process_cpu_ms": 0.538,
+          "wall_ms": 0.536917
+        }
+      }
+    },
+    {
+      "index": 208,
+      "seed": 113000209,
+      "ply": 26,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 0.209166,
+          "process_cpu_ms": 0.208,
+          "wall_ms": 0.207584
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.358833,
+          "process_cpu_ms": 0.358,
+          "wall_ms": 0.357375
+        }
+      }
+    },
+    {
+      "index": 273,
+      "seed": 113000274,
+      "ply": 12,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 12,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.74675,
+          "process_cpu_ms": 2.745,
+          "wall_ms": 2.745
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 5.046708,
+          "process_cpu_ms": 5.045,
+          "wall_ms": 5.080833
+        }
+      }
+    },
+    {
+      "index": 88,
+      "seed": 113000089,
+      "ply": 18,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.513542,
+          "process_cpu_ms": 0.512,
+          "wall_ms": 0.511333
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.431958,
+          "process_cpu_ms": 0.43,
+          "wall_ms": 0.43025
+        }
+      }
+    },
+    {
+      "index": 81,
+      "seed": 113000082,
+      "ply": 24,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.694625,
+          "process_cpu_ms": 0.693,
+          "wall_ms": 0.693125
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.497834,
+          "process_cpu_ms": 0.496,
+          "wall_ms": 0.496416
+        }
+      }
+    },
+    {
+      "index": 282,
+      "seed": 113000283,
+      "ply": 12,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 10,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.634833,
+          "process_cpu_ms": 2.634,
+          "wall_ms": 2.633334
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 6.644625,
+          "process_cpu_ms": 6.643,
+          "wall_ms": 6.687417
+        }
+      }
+    },
+    {
+      "index": 247,
+      "seed": 113000248,
+      "ply": 13,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 12,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 10,
+          "thread_cpu_ms": 1.979917,
+          "process_cpu_ms": 1.978,
+          "wall_ms": 1.977708
+        },
+        "K8": {
+          "action": 8,
+          "thread_cpu_ms": 5.726875,
+          "process_cpu_ms": 5.723,
+          "wall_ms": 5.756834
+        }
+      }
+    },
+    {
+      "index": 112,
+      "seed": 113000113,
+      "ply": 18,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.4285,
+          "process_cpu_ms": 0.427,
+          "wall_ms": 0.43475
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.521792,
+          "process_cpu_ms": 0.521,
+          "wall_ms": 0.558083
+        }
+      }
+    },
+    {
+      "index": 276,
+      "seed": 113000277,
+      "ply": 0,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 107,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 4,
+          "thread_cpu_ms": 15.421209,
+          "process_cpu_ms": 15.417,
+          "wall_ms": 15.606125
+        },
+        "wide": {
+          "action": 4,
+          "thread_cpu_ms": 7.087125,
+          "process_cpu_ms": 7.084,
+          "wall_ms": 7.167583
+        }
+      }
+    },
+    {
+      "index": 286,
+      "seed": 113000287,
+      "ply": 6,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.84325,
+          "process_cpu_ms": 1.842,
+          "wall_ms": 1.841125
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.823375,
+          "process_cpu_ms": 1.822,
+          "wall_ms": 1.821583
+        }
+      }
+    },
+    {
+      "index": 10,
+      "seed": 113000011,
+      "ply": 11,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 3,
+      "legal_actions": 7,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 6,
+          "thread_cpu_ms": 1.099417,
+          "process_cpu_ms": 1.097,
+          "wall_ms": 1.119583
+        },
+        "wide": {
+          "action": 5,
+          "thread_cpu_ms": 0.59825,
+          "process_cpu_ms": 0.598,
+          "wall_ms": 0.596583
+        }
+      }
+    },
+    {
+      "index": 233,
+      "seed": 113000234,
+      "ply": 12,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.611875,
+          "process_cpu_ms": 0.61,
+          "wall_ms": 0.610167
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.293666,
+          "process_cpu_ms": 0.292,
+          "wall_ms": 0.292125
+        }
+      }
+    },
+    {
+      "index": 163,
+      "seed": 113000164,
+      "ply": 23,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.291834,
+          "process_cpu_ms": 0.29,
+          "wall_ms": 0.290125
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.809959,
+          "process_cpu_ms": 0.808,
+          "wall_ms": 0.808458
+        }
+      }
+    },
+    {
+      "index": 123,
+      "seed": 113000124,
+      "ply": 22,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 6,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.82675,
+          "process_cpu_ms": 0.825,
+          "wall_ms": 0.825167
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.500292,
+          "process_cpu_ms": 0.499,
+          "wall_ms": 0.498792
+        }
+      }
+    },
+    {
+      "index": 199,
+      "seed": 113000200,
+      "ply": 23,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.002458,
+          "process_cpu_ms": 0.003,
+          "wall_ms": 0.001459
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.003375,
+          "process_cpu_ms": 0.003,
+          "wall_ms": 0.002375
+        }
+      }
+    },
+    {
+      "index": 108,
+      "seed": 113000109,
+      "ply": 5,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 8,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 3.334584,
+          "process_cpu_ms": 3.333,
+          "wall_ms": 3.332583
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 3.226375,
+          "process_cpu_ms": 3.222,
+          "wall_ms": 3.328333
+        }
+      }
+    },
+    {
+      "index": 124,
+      "seed": 113000125,
+      "ply": 6,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 7,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.242083,
+          "process_cpu_ms": 1.24,
+          "wall_ms": 1.252292
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.023416,
+          "process_cpu_ms": 2.02,
+          "wall_ms": 2.029875
+        }
+      }
+    },
+    {
+      "index": 51,
+      "seed": 113000052,
+      "ply": 9,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 7,
+      "legal_actions": 7,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 2.475291,
+          "process_cpu_ms": 2.473,
+          "wall_ms": 2.473
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 3.273042,
+          "process_cpu_ms": 3.269,
+          "wall_ms": 3.273125
+        }
+      }
+    },
+    {
+      "index": 101,
+      "seed": 113000102,
+      "ply": 18,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.992083,
+          "process_cpu_ms": 0.991,
+          "wall_ms": 0.989709
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.802458,
+          "process_cpu_ms": 0.801,
+          "wall_ms": 0.8115
+        }
+      }
+    },
+    {
+      "index": 195,
+      "seed": 113000196,
+      "ply": 0,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 62,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 46,
+          "thread_cpu_ms": 10.591667,
+          "process_cpu_ms": 10.588,
+          "wall_ms": 10.6035
+        },
+        "wide": {
+          "action": 59,
+          "thread_cpu_ms": 10.758875,
+          "process_cpu_ms": 10.756,
+          "wall_ms": 10.884291
+        }
+      }
+    },
+    {
+      "index": 181,
+      "seed": 113000182,
+      "ply": 5,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 11,
+      "legal_actions": 29,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 9,
+          "thread_cpu_ms": 5.837708,
+          "process_cpu_ms": 5.834,
+          "wall_ms": 5.840584
+        },
+        "K8": {
+          "action": 7,
+          "thread_cpu_ms": 5.327042,
+          "process_cpu_ms": 5.325,
+          "wall_ms": 5.352833
+        }
+      }
+    },
+    {
+      "index": 252,
+      "seed": 113000253,
+      "ply": 0,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 60,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 48,
+          "thread_cpu_ms": 14.241083,
+          "process_cpu_ms": 14.237,
+          "wall_ms": 14.271583
+        },
+        "wide": {
+          "action": 48,
+          "thread_cpu_ms": 12.856917,
+          "process_cpu_ms": 12.852,
+          "wall_ms": 12.905667
+        }
+      }
+    },
+    {
+      "index": 69,
+      "seed": 113000070,
+      "ply": 9,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 28,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 15,
+          "thread_cpu_ms": 2.803917,
+          "process_cpu_ms": 2.8,
+          "wall_ms": 2.870917
+        },
+        "K8": {
+          "action": 5,
+          "thread_cpu_ms": 4.69525,
+          "process_cpu_ms": 4.69,
+          "wall_ms": 4.742833
+        }
+      }
+    },
+    {
+      "index": 264,
+      "seed": 113000265,
+      "ply": 18,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 1,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.189375,
+          "process_cpu_ms": 0.187,
+          "wall_ms": 0.237459
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.164209,
+          "process_cpu_ms": 0.162,
+          "wall_ms": 0.162666
+        }
+      }
+    },
+    {
+      "index": 217,
+      "seed": 113000218,
+      "ply": 10,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 3,
+      "legal_actions": 8,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 1.410041,
+          "process_cpu_ms": 1.407,
+          "wall_ms": 1.431667
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 1.092917,
+          "process_cpu_ms": 1.092,
+          "wall_ms": 1.116917
+        }
+      }
+    },
+    {
+      "index": 2,
+      "seed": 113000003,
+      "ply": 0,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 17,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 10,
+          "thread_cpu_ms": 12.475333,
+          "process_cpu_ms": 12.472,
+          "wall_ms": 12.572375
+        },
+        "wide": {
+          "action": 10,
+          "thread_cpu_ms": 7.23325,
+          "process_cpu_ms": 7.23,
+          "wall_ms": 7.272959
+        }
+      }
+    },
+    {
+      "index": 7,
+      "seed": 113000008,
+      "ply": 7,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 9,
+      "legal_actions": 10,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 5.815417,
+          "process_cpu_ms": 5.812,
+          "wall_ms": 5.868875
+        },
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 6.157041,
+          "process_cpu_ms": 6.153,
+          "wall_ms": 6.168792
+        }
+      }
+    },
+    {
+      "index": 283,
+      "seed": 113000284,
+      "ply": 16,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 7,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.56275,
+          "process_cpu_ms": 1.561,
+          "wall_ms": 1.560375
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.796875,
+          "process_cpu_ms": 0.795,
+          "wall_ms": 0.805292
+        }
+      }
+    },
+    {
+      "index": 164,
+      "seed": 113000165,
+      "ply": 7,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 9,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 4,
+          "thread_cpu_ms": 1.853583,
+          "process_cpu_ms": 1.853,
+          "wall_ms": 1.851542
+        },
+        "K8": {
+          "action": 4,
+          "thread_cpu_ms": 3.035375,
+          "process_cpu_ms": 3.034,
+          "wall_ms": 3.033666
+        }
+      }
+    },
+    {
+      "index": 168,
+      "seed": 113000169,
+      "ply": 16,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 7,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.587459,
+          "process_cpu_ms": 0.583,
+          "wall_ms": 0.586666
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.0025,
+          "process_cpu_ms": 1.001,
+          "wall_ms": 1.000083
+        }
+      }
+    },
+    {
+      "index": 172,
+      "seed": 113000173,
+      "ply": 0,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 33,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 9.6,
+          "process_cpu_ms": 9.597,
+          "wall_ms": 9.668459
+        },
+        "wide": {
+          "action": 31,
+          "thread_cpu_ms": 9.790375,
+          "process_cpu_ms": 9.787,
+          "wall_ms": 9.835375
+        }
+      }
+    },
+    {
+      "index": 28,
+      "seed": 113000029,
+      "ply": 15,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.327084,
+          "process_cpu_ms": 1.325,
+          "wall_ms": 1.333333
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.343083,
+          "process_cpu_ms": 0.342,
+          "wall_ms": 0.341167
+        }
+      }
+    },
+    {
+      "index": 205,
+      "seed": 113000206,
+      "ply": 20,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 1,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.128166,
+          "process_cpu_ms": 0.127,
+          "wall_ms": 0.126625
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.082458,
+          "process_cpu_ms": 0.081,
+          "wall_ms": 0.081083
+        }
+      }
+    },
+    {
+      "index": 281,
+      "seed": 113000282,
+      "ply": 12,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 7,
+      "legal_actions": 10,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 9,
+          "thread_cpu_ms": 3.598917,
+          "process_cpu_ms": 3.598,
+          "wall_ms": 3.59725
+        },
+        "wide": {
+          "action": 9,
+          "thread_cpu_ms": 3.107542,
+          "process_cpu_ms": 3.106,
+          "wall_ms": 3.1335
+        }
+      }
+    },
+    {
+      "index": 268,
+      "seed": 113000269,
+      "ply": 18,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 10,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.215917,
+          "process_cpu_ms": 1.211,
+          "wall_ms": 1.217416
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 2.016459,
+          "process_cpu_ms": 2.014,
+          "wall_ms": 2.015708
+        }
+      }
+    },
+    {
+      "index": 243,
+      "seed": 113000244,
+      "ply": 25,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 5,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.529958,
+          "process_cpu_ms": 0.528,
+          "wall_ms": 0.539333
+        },
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 0.761167,
+          "process_cpu_ms": 0.759,
+          "wall_ms": 0.758833
+        }
+      }
+    },
+    {
+      "index": 27,
+      "seed": 113000028,
+      "ply": 12,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 9,
+      "legal_actions": 8,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 3.662417,
+          "process_cpu_ms": 3.661,
+          "wall_ms": 3.706083
+        },
+        "K8": {
+          "action": 5,
+          "thread_cpu_ms": 3.098375,
+          "process_cpu_ms": 3.095,
+          "wall_ms": 3.098709
+        }
+      }
+    },
+    {
+      "index": 65,
+      "seed": 113000066,
+      "ply": 24,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 5,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 4,
+          "thread_cpu_ms": 1.049125,
+          "process_cpu_ms": 1.049,
+          "wall_ms": 1.047083
+        },
+        "wide": {
+          "action": 4,
+          "thread_cpu_ms": 0.460583,
+          "process_cpu_ms": 0.459,
+          "wall_ms": 0.459
+        }
+      }
+    },
+    {
+      "index": 140,
+      "seed": 113000141,
+      "ply": 21,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.740917,
+          "process_cpu_ms": 0.739,
+          "wall_ms": 0.739167
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.490791,
+          "process_cpu_ms": 1.489,
+          "wall_ms": 1.525541
+        }
+      }
+    },
+    {
+      "index": 248,
+      "seed": 113000249,
+      "ply": 16,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 1,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.004291,
+          "process_cpu_ms": 0.003,
+          "wall_ms": 0.003166
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.002833,
+          "process_cpu_ms": 0.003,
+          "wall_ms": 0.001792
+        }
+      }
+    },
+    {
+      "index": 266,
+      "seed": 113000267,
+      "ply": 4,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 14,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 7.399708,
+          "process_cpu_ms": 7.395,
+          "wall_ms": 7.398708
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 7.14875,
+          "process_cpu_ms": 7.144,
+          "wall_ms": 7.158959
+        }
+      }
+    },
+    {
+      "index": 29,
+      "seed": 113000030,
+      "ply": 12,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.664166,
+          "process_cpu_ms": 1.66,
+          "wall_ms": 1.679458
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.480875,
+          "process_cpu_ms": 1.479,
+          "wall_ms": 1.480958
+        }
+      }
+    },
+    {
+      "index": 57,
+      "seed": 113000058,
+      "ply": 8,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 3,
+      "legal_actions": 9,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 1.160583,
+          "process_cpu_ms": 1.158,
+          "wall_ms": 1.196166
+        },
+        "K8": {
+          "action": 7,
+          "thread_cpu_ms": 3.761209,
+          "process_cpu_ms": 3.757,
+          "wall_ms": 3.755542
+        }
+      }
+    },
+    {
+      "index": 260,
+      "seed": 113000261,
+      "ply": 13,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.646458,
+          "process_cpu_ms": 0.645,
+          "wall_ms": 0.643584
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.214459,
+          "process_cpu_ms": 1.213,
+          "wall_ms": 1.212125
+        }
+      }
+    },
+    {
+      "index": 152,
+      "seed": 113000153,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 10,
+      "legal_actions": 32,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 3.644,
+          "process_cpu_ms": 3.641,
+          "wall_ms": 3.644458
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 7.705875,
+          "process_cpu_ms": 7.702,
+          "wall_ms": 7.730166
+        }
+      }
+    },
+    {
+      "index": 157,
+      "seed": 113000158,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 14,
+      "legal_actions": 15,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 9.623083,
+          "process_cpu_ms": 9.619,
+          "wall_ms": 9.684959
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 11.04025,
+          "process_cpu_ms": 11.035,
+          "wall_ms": 11.068167
+        }
+      }
+    },
+    {
+      "index": 54,
+      "seed": 113000055,
+      "ply": 27,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 4,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.979083,
+          "process_cpu_ms": 0.976,
+          "wall_ms": 0.975417
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.871958,
+          "process_cpu_ms": 0.869,
+          "wall_ms": 0.868583
+        }
+      }
+    },
+    {
+      "index": 184,
+      "seed": 113000185,
+      "ply": 25,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 0.229917,
+          "process_cpu_ms": 0.228,
+          "wall_ms": 0.228083
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.508208,
+          "process_cpu_ms": 0.507,
+          "wall_ms": 0.506333
+        }
+      }
+    },
+    {
+      "index": 198,
+      "seed": 113000199,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 10,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 11.098083,
+          "process_cpu_ms": 11.095,
+          "wall_ms": 11.133292
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 12.310167,
+          "process_cpu_ms": 12.305,
+          "wall_ms": 12.37075
+        }
+      }
+    },
+    {
+      "index": 275,
+      "seed": 113000276,
+      "ply": 15,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 8,
+      "legal_actions": 6,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 5,
+          "thread_cpu_ms": 3.310125,
+          "process_cpu_ms": 3.305,
+          "wall_ms": 3.328417
+        },
+        "K8": {
+          "action": 5,
+          "thread_cpu_ms": 3.27175,
+          "process_cpu_ms": 3.268,
+          "wall_ms": 3.265875
+        }
+      }
+    },
+    {
+      "index": 271,
+      "seed": 113000272,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 10,
+      "legal_actions": 16,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 7,
+          "thread_cpu_ms": 3.699792,
+          "process_cpu_ms": 3.695,
+          "wall_ms": 3.69275
+        },
+        "wide": {
+          "action": 6,
+          "thread_cpu_ms": 4.587459,
+          "process_cpu_ms": 4.583,
+          "wall_ms": 4.588584
+        }
+      }
+    },
+    {
+      "index": 291,
+      "seed": 113000292,
+      "ply": 15,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.874167,
+          "process_cpu_ms": 0.872,
+          "wall_ms": 0.876125
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.41475,
+          "process_cpu_ms": 0.41,
+          "wall_ms": 0.437417
+        }
+      }
+    },
+    {
+      "index": 21,
+      "seed": 113000022,
+      "ply": 20,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 9,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 1.623709,
+          "process_cpu_ms": 1.622,
+          "wall_ms": 1.620292
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 2.746291,
+          "process_cpu_ms": 2.743,
+          "wall_ms": 2.742333
+        }
+      }
+    },
+    {
+      "index": 293,
+      "seed": 113000294,
+      "ply": 7,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 9,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 3.228292,
+          "process_cpu_ms": 3.225,
+          "wall_ms": 3.241458
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 3.263667,
+          "process_cpu_ms": 3.26,
+          "wall_ms": 3.259166
+        }
+      }
+    },
+    {
+      "index": 38,
+      "seed": 113000039,
+      "ply": 17,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 12,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 11,
+          "thread_cpu_ms": 1.688833,
+          "process_cpu_ms": 1.688,
+          "wall_ms": 1.686334
+        },
+        "wide": {
+          "action": 10,
+          "thread_cpu_ms": 0.626958,
+          "process_cpu_ms": 0.625,
+          "wall_ms": 0.625208
+        }
+      }
+    },
+    {
+      "index": 160,
+      "seed": 113000161,
+      "ply": 29,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.003791,
+          "process_cpu_ms": 0.004,
+          "wall_ms": 0.002333
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.003125,
+          "process_cpu_ms": 0.002,
+          "wall_ms": 0.002167
+        }
+      }
+    },
+    {
+      "index": 188,
+      "seed": 113000189,
+      "ply": 8,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 1.54375,
+          "process_cpu_ms": 1.541,
+          "wall_ms": 1.540709
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 9.387875,
+          "process_cpu_ms": 9.383,
+          "wall_ms": 9.42525
+        }
+      }
+    },
+    {
+      "index": 133,
+      "seed": 113000134,
+      "ply": 8,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.687583,
+          "process_cpu_ms": 0.687,
+          "wall_ms": 0.685625
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 1.483792,
+          "process_cpu_ms": 1.481,
+          "wall_ms": 1.485792
+        }
+      }
+    },
+    {
+      "index": 230,
+      "seed": 113000231,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.253583,
+          "process_cpu_ms": 1.252,
+          "wall_ms": 1.250584
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.285458,
+          "process_cpu_ms": 2.283,
+          "wall_ms": 2.295583
+        }
+      }
+    },
+    {
+      "index": 93,
+      "seed": 113000094,
+      "ply": 36,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.210708,
+          "process_cpu_ms": 0.21,
+          "wall_ms": 0.20875
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.368834,
+          "process_cpu_ms": 0.367,
+          "wall_ms": 0.367125
+        }
+      }
+    },
+    {
+      "index": 135,
+      "seed": 113000136,
+      "ply": 16,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 6,
+      "legal_actions": 5,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 1.181458,
+          "process_cpu_ms": 1.18,
+          "wall_ms": 1.19225
+        },
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 1.013542,
+          "process_cpu_ms": 1.009,
+          "wall_ms": 1.075417
+        }
+      }
+    },
+    {
+      "index": 151,
+      "seed": 113000152,
+      "ply": 29,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 3,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.414083,
+          "process_cpu_ms": 0.413,
+          "wall_ms": 0.411666
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.563958,
+          "process_cpu_ms": 0.562,
+          "wall_ms": 0.562041
+        }
+      }
+    },
+    {
+      "index": 102,
+      "seed": 113000103,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 10,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 15.066083,
+          "process_cpu_ms": 15.062,
+          "wall_ms": 15.099375
+        },
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 9.7085,
+          "process_cpu_ms": 9.704,
+          "wall_ms": 9.738875
+        }
+      }
+    },
+    {
+      "index": 132,
+      "seed": 113000133,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 10,
+      "legal_actions": 24,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 23,
+          "thread_cpu_ms": 2.305916,
+          "process_cpu_ms": 2.304,
+          "wall_ms": 2.302583
+        },
+        "wide": {
+          "action": 6,
+          "thread_cpu_ms": 2.121458,
+          "process_cpu_ms": 2.12,
+          "wall_ms": 2.119292
+        }
+      }
+    },
+    {
+      "index": 171,
+      "seed": 113000172,
+      "ply": 19,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 3,
+      "legal_actions": 7,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 0.32975,
+          "process_cpu_ms": 0.329,
+          "wall_ms": 0.327833
+        },
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 0.529667,
+          "process_cpu_ms": 0.528,
+          "wall_ms": 0.528
+        }
+      }
+    },
+    {
+      "index": 298,
+      "seed": 113000299,
+      "ply": 0,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 24,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 21,
+          "thread_cpu_ms": 9.922083,
+          "process_cpu_ms": 9.918,
+          "wall_ms": 9.929417
+        },
+        "K8": {
+          "action": 17,
+          "thread_cpu_ms": 8.674666,
+          "process_cpu_ms": 8.669,
+          "wall_ms": 8.736625
+        }
+      }
+    },
+    {
+      "index": 137,
+      "seed": 113000138,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 10,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 12.342792,
+          "process_cpu_ms": 12.337,
+          "wall_ms": 16.924958
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 14.309917,
+          "process_cpu_ms": 14.305,
+          "wall_ms": 14.602167
+        }
+      }
+    },
+    {
+      "index": 290,
+      "seed": 113000291,
+      "ply": 18,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.027125,
+          "process_cpu_ms": 1.02,
+          "wall_ms": 1.021917
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.5655,
+          "process_cpu_ms": 0.564,
+          "wall_ms": 0.563375
+        }
+      }
+    },
+    {
+      "index": 180,
+      "seed": 113000181,
+      "ply": 27,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.396458,
+          "process_cpu_ms": 0.396,
+          "wall_ms": 0.394791
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.382417,
+          "process_cpu_ms": 0.381,
+          "wall_ms": 0.472042
+        }
+      }
+    },
+    {
+      "index": 269,
+      "seed": 113000270,
+      "ply": 14,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 7,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.351416,
+          "process_cpu_ms": 0.35,
+          "wall_ms": 0.349167
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.758125,
+          "process_cpu_ms": 0.756,
+          "wall_ms": 1.417333
+        }
+      }
+    },
+    {
+      "index": 287,
+      "seed": 113000288,
+      "ply": 6,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 13,
+      "legal_actions": 9,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 7,
+          "thread_cpu_ms": 8.461166,
+          "process_cpu_ms": 8.454,
+          "wall_ms": 122.326666
+        },
+        "wide": {
+          "action": 7,
+          "thread_cpu_ms": 11.510667,
+          "process_cpu_ms": 11.506,
+          "wall_ms": 57.48925
+        }
+      }
+    },
+    {
+      "index": 197,
+      "seed": 113000198,
+      "ply": 15,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 11,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 2.97625,
+          "process_cpu_ms": 2.971,
+          "wall_ms": 9.820666
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.306125,
+          "process_cpu_ms": 1.302,
+          "wall_ms": 2.14875
+        }
+      }
+    },
+    {
+      "index": 70,
+      "seed": 113000071,
+      "ply": 27,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.542208,
+          "process_cpu_ms": 0.54,
+          "wall_ms": 0.6
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.4315,
+          "process_cpu_ms": 0.43,
+          "wall_ms": 1.033458
+        }
+      }
+    },
+    {
+      "index": 19,
+      "seed": 113000020,
+      "ply": 15,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.616041,
+          "process_cpu_ms": 0.613,
+          "wall_ms": 0.693584
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.043334,
+          "process_cpu_ms": 1.041,
+          "wall_ms": 1.038625
+        }
+      }
+    },
+    {
+      "index": 84,
+      "seed": 113000085,
+      "ply": 0,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 117,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 78,
+          "thread_cpu_ms": 12.778792,
+          "process_cpu_ms": 12.776,
+          "wall_ms": 18.891292
+        },
+        "K8": {
+          "action": 103,
+          "thread_cpu_ms": 12.628833,
+          "process_cpu_ms": 12.624,
+          "wall_ms": 34.409916
+        }
+      }
+    },
+    {
+      "index": 97,
+      "seed": 113000098,
+      "ply": 18,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 7,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.249875,
+          "process_cpu_ms": 1.243,
+          "wall_ms": 1.611083
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.167333,
+          "process_cpu_ms": 1.164,
+          "wall_ms": 1.163542
+        }
+      }
+    },
+    {
+      "index": 297,
+      "seed": 113000298,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 9,
+      "legal_actions": 7,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 5,
+          "thread_cpu_ms": 7.164667,
+          "process_cpu_ms": 7.16,
+          "wall_ms": 18.739833
+        },
+        "wide": {
+          "action": 5,
+          "thread_cpu_ms": 6.638208,
+          "process_cpu_ms": 6.635,
+          "wall_ms": 6.693583
+        }
+      }
+    },
+    {
+      "index": 138,
+      "seed": 113000139,
+      "ply": 18,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.261208,
+          "process_cpu_ms": 1.26,
+          "wall_ms": 1.259125
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 0.868333,
+          "process_cpu_ms": 0.868,
+          "wall_ms": 0.866667
+        }
+      }
+    },
+    {
+      "index": 11,
+      "seed": 113000012,
+      "ply": 5,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 8,
+      "legal_actions": 25,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 3.753375,
+          "process_cpu_ms": 3.751,
+          "wall_ms": 3.750292
+        },
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 1.922542,
+          "process_cpu_ms": 1.92,
+          "wall_ms": 1.939584
+        }
+      }
+    },
+    {
+      "index": 207,
+      "seed": 113000208,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 11,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 4,
+          "thread_cpu_ms": 9.367959,
+          "process_cpu_ms": 9.365,
+          "wall_ms": 9.3865
+        },
+        "K8": {
+          "action": 4,
+          "thread_cpu_ms": 8.34575,
+          "process_cpu_ms": 8.342,
+          "wall_ms": 8.4025
+        }
+      }
+    },
+    {
+      "index": 192,
+      "seed": 113000193,
+      "ply": 14,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 6,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.747709,
+          "process_cpu_ms": 0.746,
+          "wall_ms": 0.7455
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.27575,
+          "process_cpu_ms": 0.275,
+          "wall_ms": 0.273792
+        }
+      }
+    },
+    {
+      "index": 22,
+      "seed": 113000023,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 13,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 10,
+          "thread_cpu_ms": 6.172833,
+          "process_cpu_ms": 6.169,
+          "wall_ms": 6.196833
+        },
+        "wide": {
+          "action": 10,
+          "thread_cpu_ms": 9.517334,
+          "process_cpu_ms": 9.513,
+          "wall_ms": 9.525375
+        }
+      }
+    },
+    {
+      "index": 174,
+      "seed": 113000175,
+      "ply": 12,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 7,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 6.629917,
+          "process_cpu_ms": 6.627,
+          "wall_ms": 6.658208
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.103833,
+          "process_cpu_ms": 2.1,
+          "wall_ms": 2.098708
+        }
+      }
+    },
+    {
+      "index": 115,
+      "seed": 113000116,
+      "ply": 17,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 1,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.272125,
+          "process_cpu_ms": 0.271,
+          "wall_ms": 0.270125
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.22625,
+          "process_cpu_ms": 0.225,
+          "wall_ms": 0.224625
+        }
+      }
+    },
+    {
+      "index": 221,
+      "seed": 113000222,
+      "ply": 13,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 17,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 15,
+          "thread_cpu_ms": 1.768375,
+          "process_cpu_ms": 1.766,
+          "wall_ms": 1.764917
+        },
+        "K8": {
+          "action": 14,
+          "thread_cpu_ms": 4.424667,
+          "process_cpu_ms": 4.42,
+          "wall_ms": 4.463959
+        }
+      }
+    },
+    {
+      "index": 117,
+      "seed": 113000118,
+      "ply": 1,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 14,
+      "legal_actions": 9,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 4,
+          "thread_cpu_ms": 14.915791,
+          "process_cpu_ms": 14.912,
+          "wall_ms": 14.949917
+        },
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 8.145917,
+          "process_cpu_ms": 8.144,
+          "wall_ms": 8.206958
+        }
+      }
+    },
+    {
+      "index": 210,
+      "seed": 113000211,
+      "ply": 0,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 48,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 7,
+          "thread_cpu_ms": 9.942042,
+          "process_cpu_ms": 9.939,
+          "wall_ms": 9.96825
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 11.044666,
+          "process_cpu_ms": 11.041,
+          "wall_ms": 11.065417
+        }
+      }
+    },
+    {
+      "index": 122,
+      "seed": 113000123,
+      "ply": 9,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 28,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 27,
+          "thread_cpu_ms": 3.424375,
+          "process_cpu_ms": 3.423,
+          "wall_ms": 3.421708
+        },
+        "wide": {
+          "action": 12,
+          "thread_cpu_ms": 0.882542,
+          "process_cpu_ms": 0.881,
+          "wall_ms": 0.880584
+        }
+      }
+    },
+    {
+      "index": 58,
+      "seed": 113000059,
+      "ply": 21,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.651333,
+          "process_cpu_ms": 0.646,
+          "wall_ms": 0.64925
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.551542,
+          "process_cpu_ms": 0.549,
+          "wall_ms": 0.549333
+        }
+      }
+    },
+    {
+      "index": 165,
+      "seed": 113000166,
+      "ply": 15,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.029042,
+          "process_cpu_ms": 1.028,
+          "wall_ms": 1.026834
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.609708,
+          "process_cpu_ms": 0.608,
+          "wall_ms": 0.608042
+        }
+      }
+    },
+    {
+      "index": 258,
+      "seed": 113000259,
+      "ply": 13,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 5,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 1.099625,
+          "process_cpu_ms": 1.097,
+          "wall_ms": 1.111167
+        },
+        "wide": {
+          "action": 4,
+          "thread_cpu_ms": 0.664292,
+          "process_cpu_ms": 0.662,
+          "wall_ms": 0.662125
+        }
+      }
+    },
+    {
+      "index": 231,
+      "seed": 113000232,
+      "ply": 19,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.226042,
+          "process_cpu_ms": 1.225,
+          "wall_ms": 1.224125
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.460708,
+          "process_cpu_ms": 0.46,
+          "wall_ms": 0.458792
+        }
+      }
+    },
+    {
+      "index": 179,
+      "seed": 113000180,
+      "ply": 12,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 9,
+      "legal_actions": 4,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 2.184625,
+          "process_cpu_ms": 2.183,
+          "wall_ms": 2.183
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.545458,
+          "process_cpu_ms": 1.545,
+          "wall_ms": 1.543834
+        }
+      }
+    },
+    {
+      "index": 156,
+      "seed": 113000157,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 10,
+      "legal_actions": 12,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 4.177667,
+          "process_cpu_ms": 4.175,
+          "wall_ms": 4.18875
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 4.37375,
+          "process_cpu_ms": 4.373,
+          "wall_ms": 4.371417
+        }
+      }
+    },
+    {
+      "index": 121,
+      "seed": 113000122,
+      "ply": 11,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 12,
+      "legal_actions": 6,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 7.331458,
+          "process_cpu_ms": 7.329,
+          "wall_ms": 7.351
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 7.994208,
+          "process_cpu_ms": 7.99,
+          "wall_ms": 8.008375
+        }
+      }
+    },
+    {
+      "index": 67,
+      "seed": 113000068,
+      "ply": 1,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 14,
+      "legal_actions": 9,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 6,
+          "thread_cpu_ms": 9.740167,
+          "process_cpu_ms": 9.735,
+          "wall_ms": 9.752917
+        },
+        "K8": {
+          "action": 4,
+          "thread_cpu_ms": 12.409458,
+          "process_cpu_ms": 12.407,
+          "wall_ms": 12.426292
+        }
+      }
+    },
+    {
+      "index": 109,
+      "seed": 113000110,
+      "ply": 25,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.412167,
+          "process_cpu_ms": 0.412,
+          "wall_ms": 0.410417
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.176125,
+          "process_cpu_ms": 0.175,
+          "wall_ms": 0.174709
+        }
+      }
+    },
+    {
+      "index": 194,
+      "seed": 113000195,
+      "ply": 12,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 12,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 2.97025,
+          "process_cpu_ms": 2.97,
+          "wall_ms": 2.968542
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 5.505792,
+          "process_cpu_ms": 5.505,
+          "wall_ms": 5.503792
+        }
+      }
+    },
+    {
+      "index": 226,
+      "seed": 113000227,
+      "ply": 14,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 7,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.478125,
+          "process_cpu_ms": 1.475,
+          "wall_ms": 1.495584
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.427084,
+          "process_cpu_ms": 0.426,
+          "wall_ms": 0.425167
+        }
+      }
+    },
+    {
+      "index": 68,
+      "seed": 113000069,
+      "ply": 9,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 8,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.879792,
+          "process_cpu_ms": 0.878,
+          "wall_ms": 0.877917
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.270083,
+          "process_cpu_ms": 1.268,
+          "wall_ms": 1.268209
+        }
+      }
+    },
+    {
+      "index": 3,
+      "seed": 113000004,
+      "ply": 22,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.194542,
+          "process_cpu_ms": 0.193,
+          "wall_ms": 0.19275
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.388792,
+          "process_cpu_ms": 0.388,
+          "wall_ms": 0.387375
+        }
+      }
+    },
+    {
+      "index": 63,
+      "seed": 113000064,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 9,
+      "legal_actions": 6,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 5,
+          "thread_cpu_ms": 9.054083,
+          "process_cpu_ms": 9.046,
+          "wall_ms": 9.071
+        },
+        "K8": {
+          "action": 5,
+          "thread_cpu_ms": 10.378083,
+          "process_cpu_ms": 10.375,
+          "wall_ms": 10.399792
+        }
+      }
+    },
+    {
+      "index": 187,
+      "seed": 113000188,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 10,
+      "legal_actions": 10,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 7.555417,
+          "process_cpu_ms": 7.551,
+          "wall_ms": 7.599542
+        },
+        "K8": {
+          "action": 4,
+          "thread_cpu_ms": 5.661167,
+          "process_cpu_ms": 5.659,
+          "wall_ms": 5.659042
+        }
+      }
+    },
+    {
+      "index": 150,
+      "seed": 113000151,
+      "ply": 16,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.974083,
+          "process_cpu_ms": 1.974,
+          "wall_ms": 1.972291
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 8.02875,
+          "process_cpu_ms": 8.026,
+          "wall_ms": 8.046125
+        }
+      }
+    },
+    {
+      "index": 49,
+      "seed": 113000050,
+      "ply": 18,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 4,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.617584,
+          "process_cpu_ms": 0.616,
+          "wall_ms": 0.61575
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 0.480709,
+          "process_cpu_ms": 0.48,
+          "wall_ms": 0.479042
+        }
+      }
+    },
+    {
+      "index": 134,
+      "seed": 113000135,
+      "ply": 26,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.457042,
+          "process_cpu_ms": 0.455,
+          "wall_ms": 0.455417
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.982333,
+          "process_cpu_ms": 0.979,
+          "wall_ms": 1.006167
+        }
+      }
+    },
+    {
+      "index": 294,
+      "seed": 113000295,
+      "ply": 16,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 10,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 4.470791,
+          "process_cpu_ms": 4.467,
+          "wall_ms": 4.482416
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.215209,
+          "process_cpu_ms": 2.213,
+          "wall_ms": 2.212834
+        }
+      }
+    },
+    {
+      "index": 215,
+      "seed": 113000216,
+      "ply": 18,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.390917,
+          "process_cpu_ms": 0.391,
+          "wall_ms": 0.389042
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.908583,
+          "process_cpu_ms": 0.907,
+          "wall_ms": 0.917584
+        }
+      }
+    },
+    {
+      "index": 253,
+      "seed": 113000254,
+      "ply": 12,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 11,
+      "legal_actions": 7,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 4.552416,
+          "process_cpu_ms": 4.55,
+          "wall_ms": 4.580375
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 5.625375,
+          "process_cpu_ms": 5.622,
+          "wall_ms": 5.635
+        }
+      }
+    },
+    {
+      "index": 43,
+      "seed": 113000044,
+      "ply": 10,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.926958,
+          "process_cpu_ms": 0.926,
+          "wall_ms": 0.925041
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.038958,
+          "process_cpu_ms": 1.034,
+          "wall_ms": 1.061167
+        }
+      }
+    },
+    {
+      "index": 206,
+      "seed": 113000207,
+      "ply": 5,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.849125,
+          "process_cpu_ms": 0.848,
+          "wall_ms": 0.846916
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.4785,
+          "process_cpu_ms": 0.478,
+          "wall_ms": 0.476875
+        }
+      }
+    },
+    {
+      "index": 159,
+      "seed": 113000160,
+      "ply": 4,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 14,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 5.066333,
+          "process_cpu_ms": 5.064,
+          "wall_ms": 5.077375
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 7.827667,
+          "process_cpu_ms": 7.824,
+          "wall_ms": 7.888
+        }
+      }
+    },
+    {
+      "index": 173,
+      "seed": 113000174,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 9,
+      "legal_actions": 39,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 33,
+          "thread_cpu_ms": 3.410625,
+          "process_cpu_ms": 3.406,
+          "wall_ms": 3.4075
+        },
+        "wide": {
+          "action": 7,
+          "thread_cpu_ms": 2.175833,
+          "process_cpu_ms": 2.174,
+          "wall_ms": 2.17375
+        }
+      }
+    },
+    {
+      "index": 261,
+      "seed": 113000262,
+      "ply": 7,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 74,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 70,
+          "thread_cpu_ms": 1.353458,
+          "process_cpu_ms": 1.351,
+          "wall_ms": 1.377709
+        },
+        "K8": {
+          "action": 67,
+          "thread_cpu_ms": 3.537375,
+          "process_cpu_ms": 3.533,
+          "wall_ms": 3.549792
+        }
+      }
+    },
+    {
+      "index": 224,
+      "seed": 113000225,
+      "ply": 14,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.117709,
+          "process_cpu_ms": 1.116,
+          "wall_ms": 1.115666
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 3.128833,
+          "process_cpu_ms": 3.128,
+          "wall_ms": 3.126916
+        }
+      }
+    },
+    {
+      "index": 149,
+      "seed": 113000150,
+      "ply": 6,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 12,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 12.75425,
+          "process_cpu_ms": 12.75,
+          "wall_ms": 12.802333
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 5.506834,
+          "process_cpu_ms": 5.504,
+          "wall_ms": 5.5395
+        }
+      }
+    },
+    {
+      "index": 80,
+      "seed": 113000081,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 9,
+      "legal_actions": 7,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 6,
+          "thread_cpu_ms": 9.419166,
+          "process_cpu_ms": 9.416,
+          "wall_ms": 9.47175
+        },
+        "K8": {
+          "action": 6,
+          "thread_cpu_ms": 11.947959,
+          "process_cpu_ms": 11.946,
+          "wall_ms": 11.973375
+        }
+      }
+    },
+    {
+      "index": 223,
+      "seed": 113000224,
+      "ply": 24,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.312209,
+          "process_cpu_ms": 0.311,
+          "wall_ms": 0.310125
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.609125,
+          "process_cpu_ms": 0.607,
+          "wall_ms": 0.607083
+        }
+      }
+    },
+    {
+      "index": 127,
+      "seed": 113000128,
+      "ply": 17,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 7,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.794,
+          "process_cpu_ms": 0.793,
+          "wall_ms": 0.792292
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.044708,
+          "process_cpu_ms": 1.044,
+          "wall_ms": 1.043084
+        }
+      }
+    },
+    {
+      "index": 89,
+      "seed": 113000090,
+      "ply": 10,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 7,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.665291,
+          "process_cpu_ms": 1.662,
+          "wall_ms": 1.661125
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.794042,
+          "process_cpu_ms": 0.793,
+          "wall_ms": 0.792417
+        }
+      }
+    },
+    {
+      "index": 56,
+      "seed": 113000057,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 8,
+      "legal_actions": 4,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 4.832791,
+          "process_cpu_ms": 4.83,
+          "wall_ms": 4.838
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 5.294708,
+          "process_cpu_ms": 5.293,
+          "wall_ms": 5.292541
+        }
+      }
+    },
+    {
+      "index": 278,
+      "seed": 113000279,
+      "ply": 20,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.2695,
+          "process_cpu_ms": 0.268,
+          "wall_ms": 0.267667
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.453833,
+          "process_cpu_ms": 0.45,
+          "wall_ms": 0.454209
+        }
+      }
+    },
+    {
+      "index": 212,
+      "seed": 113000213,
+      "ply": 6,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 6,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 5.866333,
+          "process_cpu_ms": 5.863,
+          "wall_ms": 5.8775
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 6.79025,
+          "process_cpu_ms": 6.789,
+          "wall_ms": 6.819417
+        }
+      }
+    },
+    {
+      "index": 60,
+      "seed": 113000061,
+      "ply": 8,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 14,
+      "legal_actions": 8,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 5,
+          "thread_cpu_ms": 8.993542,
+          "process_cpu_ms": 8.992,
+          "wall_ms": 9.012083
+        },
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 11.149458,
+          "process_cpu_ms": 11.146,
+          "wall_ms": 11.148416
+        }
+      }
+    },
+    {
+      "index": 279,
+      "seed": 113000280,
+      "ply": 19,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 3,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 0.355834,
+          "process_cpu_ms": 0.354,
+          "wall_ms": 0.353584
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.453541,
+          "process_cpu_ms": 0.454,
+          "wall_ms": 0.451875
+        }
+      }
+    },
+    {
+      "index": 220,
+      "seed": 113000221,
+      "ply": 8,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 10,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 3.34925,
+          "process_cpu_ms": 3.349,
+          "wall_ms": 3.346958
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 3.065375,
+          "process_cpu_ms": 3.064,
+          "wall_ms": 3.065917
+        }
+      }
+    },
+    {
+      "index": 183,
+      "seed": 113000184,
+      "ply": 7,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 10,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 6,
+          "thread_cpu_ms": 5.016833,
+          "process_cpu_ms": 5.015,
+          "wall_ms": 5.02875
+        },
+        "wide": {
+          "action": 9,
+          "thread_cpu_ms": 2.505667,
+          "process_cpu_ms": 2.504,
+          "wall_ms": 2.503166
+        }
+      }
+    },
+    {
+      "index": 170,
+      "seed": 113000171,
+      "ply": 13,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.179042,
+          "process_cpu_ms": 1.178,
+          "wall_ms": 1.177083
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.501708,
+          "process_cpu_ms": 0.5,
+          "wall_ms": 0.499833
+        }
+      }
+    },
+    {
+      "index": 129,
+      "seed": 113000130,
+      "ply": 19,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 6,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.381667,
+          "process_cpu_ms": 0.38,
+          "wall_ms": 0.379834
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.922583,
+          "process_cpu_ms": 0.92,
+          "wall_ms": 0.920875
+        }
+      }
+    },
+    {
+      "index": 34,
+      "seed": 113000035,
+      "ply": 19,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.715,
+          "process_cpu_ms": 0.714,
+          "wall_ms": 0.713208
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.391416,
+          "process_cpu_ms": 0.39,
+          "wall_ms": 0.389917
+        }
+      }
+    },
+    {
+      "index": 52,
+      "seed": 113000053,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 10,
+      "legal_actions": 33,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 31,
+          "thread_cpu_ms": 6.075667,
+          "process_cpu_ms": 6.074,
+          "wall_ms": 6.073416
+        },
+        "wide": {
+          "action": 32,
+          "thread_cpu_ms": 5.163875,
+          "process_cpu_ms": 5.16,
+          "wall_ms": 5.159417
+        }
+      }
+    },
+    {
+      "index": 14,
+      "seed": 113000015,
+      "ply": 13,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 8,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 1.879708,
+          "process_cpu_ms": 1.879,
+          "wall_ms": 1.87775
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 0.905292,
+          "process_cpu_ms": 0.904,
+          "wall_ms": 0.903625
+        }
+      }
+    },
+    {
+      "index": 20,
+      "seed": 113000021,
+      "ply": 10,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 12,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 5.403083,
+          "process_cpu_ms": 5.402,
+          "wall_ms": 5.401417
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 3.065583,
+          "process_cpu_ms": 3.065,
+          "wall_ms": 3.063708
+        }
+      }
+    },
+    {
+      "index": 216,
+      "seed": 113000217,
+      "ply": 22,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.218917,
+          "process_cpu_ms": 0.218,
+          "wall_ms": 0.217208
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.480958,
+          "process_cpu_ms": 0.48,
+          "wall_ms": 0.479292
+        }
+      }
+    },
+    {
+      "index": 202,
+      "seed": 113000203,
+      "ply": 11,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 10,
+      "legal_actions": 6,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 5.961583,
+          "process_cpu_ms": 5.959,
+          "wall_ms": 5.973166
+        },
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 7.292166,
+          "process_cpu_ms": 7.29,
+          "wall_ms": 7.305625
+        }
+      }
+    },
+    {
+      "index": 265,
+      "seed": 113000266,
+      "ply": 19,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.021417,
+          "process_cpu_ms": 1.018,
+          "wall_ms": 1.032459
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.569333,
+          "process_cpu_ms": 0.568,
+          "wall_ms": 0.567
+        }
+      }
+    },
+    {
+      "index": 12,
+      "seed": 113000013,
+      "ply": 6,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 13,
+      "legal_actions": 4,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 11.391417,
+          "process_cpu_ms": 11.389,
+          "wall_ms": 11.388417
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 6.247042,
+          "process_cpu_ms": 6.246,
+          "wall_ms": 6.245083
+        }
+      }
+    },
+    {
+      "index": 1,
+      "seed": 113000002,
+      "ply": 12,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 11,
+      "legal_actions": 6,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 5.779375,
+          "process_cpu_ms": 5.779,
+          "wall_ms": 5.7775
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 8.697166,
+          "process_cpu_ms": 8.694,
+          "wall_ms": 8.694459
+        }
+      }
+    },
+    {
+      "index": 16,
+      "seed": 113000017,
+      "ply": 2,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 8,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 10.458417,
+          "process_cpu_ms": 10.456,
+          "wall_ms": 10.459625
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 13.933666,
+          "process_cpu_ms": 13.928,
+          "wall_ms": 13.930541
+        }
+      }
+    },
+    {
+      "index": 39,
+      "seed": 113000040,
+      "ply": 17,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 7,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.353416,
+          "process_cpu_ms": 1.352,
+          "wall_ms": 1.351375
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.487291,
+          "process_cpu_ms": 0.486,
+          "wall_ms": 0.485541
+        }
+      }
+    },
+    {
+      "index": 61,
+      "seed": 113000062,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 21,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 10.151,
+          "process_cpu_ms": 10.148,
+          "wall_ms": 10.147375
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 7.972041,
+          "process_cpu_ms": 7.971,
+          "wall_ms": 7.990666
+        }
+      }
+    },
+    {
+      "index": 136,
+      "seed": 113000137,
+      "ply": 27,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 3,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.351458,
+          "process_cpu_ms": 0.35,
+          "wall_ms": 0.349625
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.5695,
+          "process_cpu_ms": 0.569,
+          "wall_ms": 0.568
+        }
+      }
+    },
+    {
+      "index": 35,
+      "seed": 113000036,
+      "ply": 16,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.563416,
+          "process_cpu_ms": 0.562,
+          "wall_ms": 0.561875
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.32925,
+          "process_cpu_ms": 1.326,
+          "wall_ms": 1.341042
+        }
+      }
+    },
+    {
+      "index": 225,
+      "seed": 113000226,
+      "ply": 19,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.708666,
+          "process_cpu_ms": 0.707,
+          "wall_ms": 0.706917
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 1.4875,
+          "process_cpu_ms": 1.487,
+          "wall_ms": 1.485875
+        }
+      }
+    },
+    {
+      "index": 55,
+      "seed": 113000056,
+      "ply": 10,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 13,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 5.587833,
+          "process_cpu_ms": 5.586,
+          "wall_ms": 5.605042
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 2.022625,
+          "process_cpu_ms": 2.022,
+          "wall_ms": 2.020667
+        }
+      }
+    },
+    {
+      "index": 299,
+      "seed": 113000304,
+      "ply": 12,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.609875,
+          "process_cpu_ms": 0.608,
+          "wall_ms": 0.607917
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.292917,
+          "process_cpu_ms": 1.291,
+          "wall_ms": 1.29125
+        }
+      }
+    },
+    {
+      "index": 94,
+      "seed": 113000095,
+      "ply": 14,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.615,
+          "process_cpu_ms": 0.614,
+          "wall_ms": 0.633041
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.329209,
+          "process_cpu_ms": 0.328,
+          "wall_ms": 0.327584
+        }
+      }
+    },
+    {
+      "index": 125,
+      "seed": 113000126,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 10,
+      "legal_actions": 11,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 4,
+          "thread_cpu_ms": 5.2695,
+          "process_cpu_ms": 5.269,
+          "wall_ms": 5.26775
+        },
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 6.348584,
+          "process_cpu_ms": 6.345,
+          "wall_ms": 6.364125
+        }
+      }
+    },
+    {
+      "index": 250,
+      "seed": 113000251,
+      "ply": 12,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.134125,
+          "process_cpu_ms": 1.133,
+          "wall_ms": 1.131958
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.843,
+          "process_cpu_ms": 0.842,
+          "wall_ms": 0.841166
+        }
+      }
+    },
+    {
+      "index": 33,
+      "seed": 113000034,
+      "ply": 16,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 3,
+      "legal_actions": 4,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.631,
+          "process_cpu_ms": 0.629,
+          "wall_ms": 0.629209
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.962958,
+          "process_cpu_ms": 0.962,
+          "wall_ms": 0.9615
+        }
+      }
+    },
+    {
+      "index": 238,
+      "seed": 113000239,
+      "ply": 25,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 1,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.166167,
+          "process_cpu_ms": 0.165,
+          "wall_ms": 0.164416
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.097125,
+          "process_cpu_ms": 0.096,
+          "wall_ms": 0.095792
+        }
+      }
+    },
+    {
+      "index": 31,
+      "seed": 113000032,
+      "ply": 16,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 1,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.10875,
+          "process_cpu_ms": 0.108,
+          "wall_ms": 0.107333
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.12225,
+          "process_cpu_ms": 0.121,
+          "wall_ms": 0.120916
+        }
+      }
+    },
+    {
+      "index": 0,
+      "seed": 113000001,
+      "ply": 16,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 9,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.913583,
+          "process_cpu_ms": 1.913,
+          "wall_ms": 1.912041
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 3.022208,
+          "process_cpu_ms": 3.021,
+          "wall_ms": 3.146166
+        }
+      }
+    },
+    {
+      "index": 285,
+      "seed": 113000286,
+      "ply": 15,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 9.963417,
+          "process_cpu_ms": 9.959,
+          "wall_ms": 10.009417
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 1.980333,
+          "process_cpu_ms": 1.979,
+          "wall_ms": 1.977792
+        }
+      }
+    },
+    {
+      "index": 236,
+      "seed": 113000237,
+      "ply": 11,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 8,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.246334,
+          "process_cpu_ms": 1.245,
+          "wall_ms": 1.244416
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.530333,
+          "process_cpu_ms": 0.528,
+          "wall_ms": 0.5285
+        }
+      }
+    },
+    {
+      "index": 153,
+      "seed": 113000154,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 8,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 5.094042,
+          "process_cpu_ms": 5.093,
+          "wall_ms": 5.1155
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 2.031792,
+          "process_cpu_ms": 2.031,
+          "wall_ms": 2.029875
+        }
+      }
+    },
+    {
+      "index": 126,
+      "seed": 113000127,
+      "ply": 9,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 8,
+      "legal_actions": 8,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.257333,
+          "process_cpu_ms": 2.256,
+          "wall_ms": 2.26075
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.904292,
+          "process_cpu_ms": 1.902,
+          "wall_ms": 2.030667
+        }
+      }
+    },
+    {
+      "index": 77,
+      "seed": 113000078,
+      "ply": 17,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.771542,
+          "process_cpu_ms": 0.769,
+          "wall_ms": 0.769416
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.707958,
+          "process_cpu_ms": 0.707,
+          "wall_ms": 0.706166
+        }
+      }
+    },
+    {
+      "index": 79,
+      "seed": 113000080,
+      "ply": 16,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 9,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.683666,
+          "process_cpu_ms": 1.682,
+          "wall_ms": 1.681833
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 4.383167,
+          "process_cpu_ms": 4.379,
+          "wall_ms": 9.596708
+        }
+      }
+    },
+    {
+      "index": 50,
+      "seed": 113000051,
+      "ply": 5,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 9,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.828,
+          "process_cpu_ms": 1.825,
+          "wall_ms": 1.823875
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 2.396083,
+          "process_cpu_ms": 2.396,
+          "wall_ms": 2.393959
+        }
+      }
+    },
+    {
+      "index": 118,
+      "seed": 113000119,
+      "ply": 11,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 4,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.979708,
+          "process_cpu_ms": 1.979,
+          "wall_ms": 1.977792
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 2.02825,
+          "process_cpu_ms": 2.024,
+          "wall_ms": 2.03075
+        }
+      }
+    },
+    {
+      "index": 98,
+      "seed": 113000099,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 10,
+      "legal_actions": 10,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 5.628084,
+          "process_cpu_ms": 5.626,
+          "wall_ms": 5.653791
+        },
+        "K8": {
+          "action": 5,
+          "thread_cpu_ms": 4.250917,
+          "process_cpu_ms": 4.248,
+          "wall_ms": 4.250917
+        }
+      }
+    },
+    {
+      "index": 259,
+      "seed": 113000260,
+      "ply": 4,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 14,
+      "legal_actions": 4,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 8.221583,
+          "process_cpu_ms": 8.219,
+          "wall_ms": 8.23325
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 6.371042,
+          "process_cpu_ms": 6.368,
+          "wall_ms": 6.37025
+        }
+      }
+    },
+    {
+      "index": 186,
+      "seed": 113000187,
+      "ply": 13,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 7,
+      "legal_actions": 7,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 3.129084,
+          "process_cpu_ms": 3.127,
+          "wall_ms": 3.138708
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 3.277417,
+          "process_cpu_ms": 3.274,
+          "wall_ms": 3.280958
+        }
+      }
+    },
+    {
+      "index": 292,
+      "seed": 113000293,
+      "ply": 20,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.737875,
+          "process_cpu_ms": 0.736,
+          "wall_ms": 0.735667
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.875083,
+          "process_cpu_ms": 0.873,
+          "wall_ms": 0.91025
+        }
+      }
+    },
+    {
+      "index": 37,
+      "seed": 113000038,
+      "ply": 7,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 7,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.277459,
+          "process_cpu_ms": 1.277,
+          "wall_ms": 1.275458
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 2.738958,
+          "process_cpu_ms": 2.739,
+          "wall_ms": 2.737166
+        }
+      }
+    },
+    {
+      "index": 239,
+      "seed": 113000240,
+      "ply": 16,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 4,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 1.2295,
+          "process_cpu_ms": 1.229,
+          "wall_ms": 1.227625
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 0.840708,
+          "process_cpu_ms": 0.839,
+          "wall_ms": 0.839208
+        }
+      }
+    },
+    {
+      "index": 193,
+      "seed": 113000194,
+      "ply": 6,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 7,
+      "legal_actions": 7,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 2.917,
+          "process_cpu_ms": 2.915,
+          "wall_ms": 2.948125
+        },
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 1.932125,
+          "process_cpu_ms": 1.93,
+          "wall_ms": 1.928709
+        }
+      }
+    },
+    {
+      "index": 18,
+      "seed": 113000019,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 10,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 13.5455,
+          "process_cpu_ms": 13.543,
+          "wall_ms": 13.559917
+        },
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 16.42375,
+          "process_cpu_ms": 16.42,
+          "wall_ms": 16.4995
+        }
+      }
+    },
+    {
+      "index": 106,
+      "seed": 113000107,
+      "ply": 15,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.431,
+          "process_cpu_ms": 1.431,
+          "wall_ms": 1.428791
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.47725,
+          "process_cpu_ms": 2.475,
+          "wall_ms": 2.475333
+        }
+      }
+    },
+    {
+      "index": 44,
+      "seed": 113000045,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 10,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 9.382375,
+          "process_cpu_ms": 9.38,
+          "wall_ms": 9.413291
+        },
+        "wide": {
+          "action": 4,
+          "thread_cpu_ms": 9.153042,
+          "process_cpu_ms": 9.15,
+          "wall_ms": 9.212625
+        }
+      }
+    },
+    {
+      "index": 103,
+      "seed": 113000104,
+      "ply": 19,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.124958,
+          "process_cpu_ms": 1.123,
+          "wall_ms": 1.158
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.866291,
+          "process_cpu_ms": 0.865,
+          "wall_ms": 1.072791
+        }
+      }
+    },
+    {
+      "index": 104,
+      "seed": 113000105,
+      "ply": 25,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 4,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.447917,
+          "process_cpu_ms": 0.446,
+          "wall_ms": 0.445542
+        },
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 0.596625,
+          "process_cpu_ms": 0.595,
+          "wall_ms": 0.653083
+        }
+      }
+    },
+    {
+      "index": 59,
+      "seed": 113000060,
+      "ply": 17,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.581792,
+          "process_cpu_ms": 0.582,
+          "wall_ms": 0.579667
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.255042,
+          "process_cpu_ms": 0.254,
+          "wall_ms": 0.253333
+        }
+      }
+    },
+    {
+      "index": 169,
+      "seed": 113000170,
+      "ply": 12,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 7,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 3.087292,
+          "process_cpu_ms": 3.083,
+          "wall_ms": 3.105208
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 1.096583,
+          "process_cpu_ms": 1.094,
+          "wall_ms": 1.101083
+        }
+      }
+    },
+    {
+      "index": 255,
+      "seed": 113000256,
+      "ply": 28,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.3595,
+          "process_cpu_ms": 0.359,
+          "wall_ms": 0.357625
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.569709,
+          "process_cpu_ms": 0.569,
+          "wall_ms": 0.568125
+        }
+      }
+    },
+    {
+      "index": 8,
+      "seed": 113000009,
+      "ply": 6,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 13,
+      "legal_actions": 6,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 10.975125,
+          "process_cpu_ms": 10.971,
+          "wall_ms": 11.140083
+        },
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 9.197875,
+          "process_cpu_ms": 9.194,
+          "wall_ms": 9.553459
+        }
+      }
+    },
+    {
+      "index": 241,
+      "seed": 113000242,
+      "ply": 27,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.305542,
+          "process_cpu_ms": 0.304,
+          "wall_ms": 0.346791
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.540375,
+          "process_cpu_ms": 0.539,
+          "wall_ms": 0.550625
+        }
+      }
+    },
+    {
+      "index": 66,
+      "seed": 113000067,
+      "ply": 9,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 7,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.784666,
+          "process_cpu_ms": 1.783,
+          "wall_ms": 1.8115
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.697375,
+          "process_cpu_ms": 0.695,
+          "wall_ms": 0.694708
+        }
+      }
+    },
+    {
+      "index": 242,
+      "seed": 113000243,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 10,
+      "legal_actions": 11,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 10,
+          "thread_cpu_ms": 4.878959,
+          "process_cpu_ms": 4.876,
+          "wall_ms": 4.900417
+        },
+        "wide": {
+          "action": 10,
+          "thread_cpu_ms": 6.273709,
+          "process_cpu_ms": 6.271,
+          "wall_ms": 6.361792
+        }
+      }
+    },
+    {
+      "index": 267,
+      "seed": 113000268,
+      "ply": 5,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 13,
+      "legal_actions": 8,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 7.163,
+          "process_cpu_ms": 7.158,
+          "wall_ms": 7.264791
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 9.041834,
+          "process_cpu_ms": 9.038,
+          "wall_ms": 9.085916
+        }
+      }
+    },
+    {
+      "index": 178,
+      "seed": 113000179,
+      "ply": 22,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.076,
+          "process_cpu_ms": 1.075,
+          "wall_ms": 1.073708
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.838958,
+          "process_cpu_ms": 0.837,
+          "wall_ms": 0.837166
+        }
+      }
+    },
+    {
+      "index": 228,
+      "seed": 113000229,
+      "ply": 15,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 4,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.501083,
+          "process_cpu_ms": 0.5,
+          "wall_ms": 0.499375
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.580166,
+          "process_cpu_ms": 0.579,
+          "wall_ms": 0.578417
+        }
+      }
+    },
+    {
+      "index": 53,
+      "seed": 113000054,
+      "ply": 28,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.7925,
+          "process_cpu_ms": 0.789,
+          "wall_ms": 0.810208
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.597167,
+          "process_cpu_ms": 1.594,
+          "wall_ms": 1.617292
+        }
+      }
+    },
+    {
+      "index": 277,
+      "seed": 113000278,
+      "ply": 9,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 6,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.650958,
+          "process_cpu_ms": 1.65,
+          "wall_ms": 1.648833
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 1.520583,
+          "process_cpu_ms": 1.52,
+          "wall_ms": 1.518667
+        }
+      }
+    },
+    {
+      "index": 246,
+      "seed": 113000247,
+      "ply": 7,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 4.596875,
+          "process_cpu_ms": 4.594,
+          "wall_ms": 4.625125
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.063083,
+          "process_cpu_ms": 1.061,
+          "wall_ms": 1.061167
+        }
+      }
+    },
+    {
+      "index": 191,
+      "seed": 113000192,
+      "ply": 9,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 6,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 3.408583,
+          "process_cpu_ms": 3.408,
+          "wall_ms": 3.4065
+        },
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 1.236583,
+          "process_cpu_ms": 1.235,
+          "wall_ms": 1.238584
+        }
+      }
+    },
+    {
+      "index": 107,
+      "seed": 113000108,
+      "ply": 0,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 63,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 55,
+          "thread_cpu_ms": 8.770084,
+          "process_cpu_ms": 8.767,
+          "wall_ms": 8.813042
+        },
+        "K8": {
+          "action": 55,
+          "thread_cpu_ms": 10.249875,
+          "process_cpu_ms": 10.246,
+          "wall_ms": 10.312167
+        }
+      }
+    },
+    {
+      "index": 141,
+      "seed": 113000142,
+      "ply": 0,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 154,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 10.84325,
+          "process_cpu_ms": 10.84,
+          "wall_ms": 10.863292
+        },
+        "wide": {
+          "action": 4,
+          "thread_cpu_ms": 5.344083,
+          "process_cpu_ms": 5.342,
+          "wall_ms": 5.347417
+        }
+      }
+    },
+    {
+      "index": 244,
+      "seed": 113000245,
+      "ply": 1,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 10,
+      "legal_actions": 72,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 6,
+          "thread_cpu_ms": 1.775875,
+          "process_cpu_ms": 1.775,
+          "wall_ms": 1.774125
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 4.759292,
+          "process_cpu_ms": 4.757,
+          "wall_ms": 4.757584
+        }
+      }
+    },
+    {
+      "index": 47,
+      "seed": 113000048,
+      "ply": 11,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.775,
+          "process_cpu_ms": 0.772,
+          "wall_ms": 0.7745
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.575,
+          "process_cpu_ms": 0.573,
+          "wall_ms": 0.572958
+        }
+      }
+    },
+    {
+      "index": 86,
+      "seed": 113000087,
+      "ply": 13,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 8,
+      "legal_actions": 7,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 3.424833,
+          "process_cpu_ms": 3.423,
+          "wall_ms": 3.425292
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 2.7625,
+          "process_cpu_ms": 2.76,
+          "wall_ms": 2.776959
+        }
+      }
+    },
+    {
+      "index": 120,
+      "seed": 113000121,
+      "ply": 21,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 3.254042,
+          "process_cpu_ms": 3.25,
+          "wall_ms": 3.257125
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.445125,
+          "process_cpu_ms": 1.444,
+          "wall_ms": 1.449417
+        }
+      }
+    },
+    {
+      "index": 100,
+      "seed": 113000101,
+      "ply": 12,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 1.0985,
+          "process_cpu_ms": 1.098,
+          "wall_ms": 1.096459
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 2.952542,
+          "process_cpu_ms": 2.951,
+          "wall_ms": 2.950417
+        }
+      }
+    },
+    {
+      "index": 23,
+      "seed": 113000024,
+      "ply": 13,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.081542,
+          "process_cpu_ms": 1.08,
+          "wall_ms": 1.079334
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.597708,
+          "process_cpu_ms": 0.596,
+          "wall_ms": 0.66975
+        }
+      }
+    },
+    {
+      "index": 96,
+      "seed": 113000097,
+      "ply": 10,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 8,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.126792,
+          "process_cpu_ms": 2.125,
+          "wall_ms": 2.178875
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.369166,
+          "process_cpu_ms": 1.366,
+          "wall_ms": 1.549042
+        }
+      }
+    },
+    {
+      "index": 200,
+      "seed": 113000201,
+      "ply": 9,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 7,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 3.365208,
+          "process_cpu_ms": 3.361,
+          "wall_ms": 3.737208
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 2.032,
+          "process_cpu_ms": 2.028,
+          "wall_ms": 2.056375
+        }
+      }
+    },
+    {
+      "index": 232,
+      "seed": 113000233,
+      "ply": 20,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 3,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 0.421791,
+          "process_cpu_ms": 0.421,
+          "wall_ms": 0.419584
+        },
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 0.695791,
+          "process_cpu_ms": 0.694,
+          "wall_ms": 0.770083
+        }
+      }
+    },
+    {
+      "index": 288,
+      "seed": 113000289,
+      "ply": 11,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 8,
+      "legal_actions": 8,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 3.078292,
+          "process_cpu_ms": 3.075,
+          "wall_ms": 3.114042
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 3.573958,
+          "process_cpu_ms": 3.571,
+          "wall_ms": 3.691083
+        }
+      }
+    },
+    {
+      "index": 131,
+      "seed": 113000132,
+      "ply": 20,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 9.499,
+          "process_cpu_ms": 9.495,
+          "wall_ms": 9.545417
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.693875,
+          "process_cpu_ms": 1.693,
+          "wall_ms": 1.691416
+        }
+      }
+    },
+    {
+      "index": 185,
+      "seed": 113000186,
+      "ply": 19,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.303291,
+          "process_cpu_ms": 1.302,
+          "wall_ms": 1.301292
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.662458,
+          "process_cpu_ms": 0.661,
+          "wall_ms": 0.660917
+        }
+      }
+    },
+    {
+      "index": 71,
+      "seed": 113000072,
+      "ply": 22,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.641125,
+          "process_cpu_ms": 0.639,
+          "wall_ms": 0.639375
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.795583,
+          "process_cpu_ms": 1.795,
+          "wall_ms": 1.794125
+        }
+      }
+    },
+    {
+      "index": 256,
+      "seed": 113000257,
+      "ply": 27,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.375917,
+          "process_cpu_ms": 0.375,
+          "wall_ms": 0.374167
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 0.218208,
+          "process_cpu_ms": 0.217,
+          "wall_ms": 0.216583
+        }
+      }
+    },
+    {
+      "index": 166,
+      "seed": 113000167,
+      "ply": 8,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 9,
+      "legal_actions": 10,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 9,
+          "thread_cpu_ms": 3.73875,
+          "process_cpu_ms": 3.738,
+          "wall_ms": 3.755833
+        },
+        "wide": {
+          "action": 9,
+          "thread_cpu_ms": 4.369708,
+          "process_cpu_ms": 4.368,
+          "wall_ms": 4.367917
+        }
+      }
+    },
+    {
+      "index": 296,
+      "seed": 113000297,
+      "ply": 17,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.951375,
+          "process_cpu_ms": 0.95,
+          "wall_ms": 0.9495
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.523542,
+          "process_cpu_ms": 1.522,
+          "wall_ms": 1.522
+        }
+      }
+    },
+    {
+      "index": 175,
+      "seed": 113000176,
+      "ply": 6,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.155125,
+          "process_cpu_ms": 1.154,
+          "wall_ms": 1.153375
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.836625,
+          "process_cpu_ms": 0.833,
+          "wall_ms": 0.839834
+        }
+      }
+    },
+    {
+      "index": 45,
+      "seed": 113000046,
+      "ply": 18,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 9,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.901291,
+          "process_cpu_ms": 0.901,
+          "wall_ms": 0.899125
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.378458,
+          "process_cpu_ms": 0.377,
+          "wall_ms": 0.376458
+        }
+      }
+    },
+    {
+      "index": 30,
+      "seed": 113000031,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 14,
+      "legal_actions": 4,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 10.277916,
+          "process_cpu_ms": 10.276,
+          "wall_ms": 10.286583
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 9.012834,
+          "process_cpu_ms": 9.009,
+          "wall_ms": 9.034958
+        }
+      }
+    },
+    {
+      "index": 85,
+      "seed": 113000086,
+      "ply": 18,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.8045,
+          "process_cpu_ms": 0.803,
+          "wall_ms": 0.840125
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.496542,
+          "process_cpu_ms": 0.494,
+          "wall_ms": 0.506084
+        }
+      }
+    },
+    {
+      "index": 262,
+      "seed": 113000263,
+      "ply": 22,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.288833,
+          "process_cpu_ms": 0.288,
+          "wall_ms": 0.286791
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.518583,
+          "process_cpu_ms": 0.517,
+          "wall_ms": 0.516958
+        }
+      }
+    },
+    {
+      "index": 182,
+      "seed": 113000183,
+      "ply": 24,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.283417,
+          "process_cpu_ms": 0.282,
+          "wall_ms": 0.281833
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.690042,
+          "process_cpu_ms": 0.688,
+          "wall_ms": 0.688542
+        }
+      }
+    },
+    {
+      "index": 284,
+      "seed": 113000285,
+      "ply": 10,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 2.122125,
+          "process_cpu_ms": 2.12,
+          "wall_ms": 2.12
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 2.0755,
+          "process_cpu_ms": 2.073,
+          "wall_ms": 2.081375
+        }
+      }
+    },
+    {
+      "index": 289,
+      "seed": 113000290,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 22,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 11,
+          "thread_cpu_ms": 13.717,
+          "process_cpu_ms": 13.714,
+          "wall_ms": 13.737042
+        },
+        "K8": {
+          "action": 11,
+          "thread_cpu_ms": 10.718917,
+          "process_cpu_ms": 10.715,
+          "wall_ms": 10.776916
+        }
+      }
+    },
+    {
+      "index": 41,
+      "seed": 113000042,
+      "ply": 15,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.624625,
+          "process_cpu_ms": 0.624,
+          "wall_ms": 0.622583
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.20325,
+          "process_cpu_ms": 1.202,
+          "wall_ms": 1.201667
+        }
+      }
+    },
+    {
+      "index": 62,
+      "seed": 113000063,
+      "ply": 14,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.527417,
+          "process_cpu_ms": 0.527,
+          "wall_ms": 0.5255
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.987292,
+          "process_cpu_ms": 0.983,
+          "wall_ms": 0.987917
+        }
+      }
+    },
+    {
+      "index": 209,
+      "seed": 113000210,
+      "ply": 19,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.489875,
+          "process_cpu_ms": 0.488,
+          "wall_ms": 0.48775
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 0.282375,
+          "process_cpu_ms": 0.282,
+          "wall_ms": 0.280708
+        }
+      }
+    },
+    {
+      "index": 26,
+      "seed": 113000027,
+      "ply": 11,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 11,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 3.01825,
+          "process_cpu_ms": 3.017,
+          "wall_ms": 3.016334
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.622208,
+          "process_cpu_ms": 1.621,
+          "wall_ms": 1.620333
+        }
+      }
+    },
+    {
+      "index": 254,
+      "seed": 113000255,
+      "ply": 6,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 3.100916,
+          "process_cpu_ms": 3.098,
+          "wall_ms": 3.161292
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.550916,
+          "process_cpu_ms": 1.548,
+          "wall_ms": 1.559333
+        }
+      }
+    },
+    {
+      "index": 177,
+      "seed": 113000178,
+      "ply": 19,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 3,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.482375,
+          "process_cpu_ms": 0.48,
+          "wall_ms": 0.480292
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.20925,
+          "process_cpu_ms": 0.208,
+          "wall_ms": 0.213541
+        }
+      }
+    },
+    {
+      "index": 227,
+      "seed": 113000228,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 11,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 10,
+          "thread_cpu_ms": 9.747416,
+          "process_cpu_ms": 9.742,
+          "wall_ms": 10.027041
+        },
+        "wide": {
+          "action": 10,
+          "thread_cpu_ms": 16.703458,
+          "process_cpu_ms": 16.699,
+          "wall_ms": 16.731292
+        }
+      }
+    },
+    {
+      "index": 272,
+      "seed": 113000273,
+      "ply": 16,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 7,
+      "legal_actions": 5,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 2.888875,
+          "process_cpu_ms": 2.887,
+          "wall_ms": 2.906416
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 3.891,
+          "process_cpu_ms": 3.891,
+          "wall_ms": 3.889333
+        }
+      }
+    },
+    {
+      "index": 99,
+      "seed": 113000100,
+      "ply": 21,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 1,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.17425,
+          "process_cpu_ms": 0.173,
+          "wall_ms": 0.1725
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.137084,
+          "process_cpu_ms": 0.135,
+          "wall_ms": 0.135333
+        }
+      }
+    },
+    {
+      "index": 280,
+      "seed": 113000281,
+      "ply": 6,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 14,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 6.403708,
+          "process_cpu_ms": 6.401,
+          "wall_ms": 6.414958
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 3.761042,
+          "process_cpu_ms": 3.759,
+          "wall_ms": 3.75825
+        }
+      }
+    },
+    {
+      "index": 147,
+      "seed": 113000148,
+      "ply": 23,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 3,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.235541,
+          "process_cpu_ms": 0.235,
+          "wall_ms": 0.233583
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.466791,
+          "process_cpu_ms": 0.465,
+          "wall_ms": 0.465
+        }
+      }
+    },
+    {
+      "index": 263,
+      "seed": 113000264,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 10,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 13.768584,
+          "process_cpu_ms": 13.765,
+          "wall_ms": 13.77175
+        },
+        "K8": {
+          "action": 5,
+          "thread_cpu_ms": 11.893417,
+          "process_cpu_ms": 11.891,
+          "wall_ms": 11.933334
+        }
+      }
+    },
+    {
+      "index": 91,
+      "seed": 113000092,
+      "ply": 22,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 1,
+      "legal_actions": 6,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 0.303084,
+          "process_cpu_ms": 0.302,
+          "wall_ms": 0.301
+        },
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 0.196,
+          "process_cpu_ms": 0.194,
+          "wall_ms": 0.19425
+        }
+      }
+    },
+    {
+      "index": 146,
+      "seed": 113000147,
+      "ply": 16,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.831917,
+          "process_cpu_ms": 0.83,
+          "wall_ms": 0.840875
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.485166,
+          "process_cpu_ms": 0.484,
+          "wall_ms": 0.483167
+        }
+      }
+    },
+    {
+      "index": 17,
+      "seed": 113000018,
+      "ply": 5,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 4,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 2.089583,
+          "process_cpu_ms": 2.088,
+          "wall_ms": 2.087792
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 2.566708,
+          "process_cpu_ms": 2.562,
+          "wall_ms": 2.566
+        }
+      }
+    },
+    {
+      "index": 15,
+      "seed": 113000016,
+      "ply": 15,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.535416,
+          "process_cpu_ms": 0.534,
+          "wall_ms": 0.533208
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.333875,
+          "process_cpu_ms": 0.333,
+          "wall_ms": 0.332084
+        }
+      }
+    },
+    {
+      "index": 119,
+      "seed": 113000120,
+      "ply": 12,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 1.14025,
+          "process_cpu_ms": 1.139,
+          "wall_ms": 1.150792
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 2.109958,
+          "process_cpu_ms": 2.11,
+          "wall_ms": 2.108334
+        }
+      }
+    },
+    {
+      "index": 105,
+      "seed": 113000106,
+      "ply": 8,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 8,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 4.256583,
+          "process_cpu_ms": 4.255,
+          "wall_ms": 4.253959
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 1.96825,
+          "process_cpu_ms": 1.964,
+          "wall_ms": 1.96775
+        }
+      }
+    },
+    {
+      "index": 40,
+      "seed": 113000041,
+      "ply": 18,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 4,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 1.247125,
+          "process_cpu_ms": 1.245,
+          "wall_ms": 1.255083
+        },
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 0.806667,
+          "process_cpu_ms": 0.805,
+          "wall_ms": 0.805042
+        }
+      }
+    },
+    {
+      "index": 75,
+      "seed": 113000076,
+      "ply": 12,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 6,
+      "legal_actions": 6,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 1.64775,
+          "process_cpu_ms": 1.647,
+          "wall_ms": 1.646084
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 2.066791,
+          "process_cpu_ms": 2.066,
+          "wall_ms": 2.065417
+        }
+      }
+    },
+    {
+      "index": 222,
+      "seed": 113000223,
+      "ply": 14,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 3,
+      "legal_actions": 12,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 6,
+          "thread_cpu_ms": 0.4405,
+          "process_cpu_ms": 0.439,
+          "wall_ms": 0.438875
+        },
+        "K8": {
+          "action": 6,
+          "thread_cpu_ms": 0.622125,
+          "process_cpu_ms": 0.621,
+          "wall_ms": 0.620708
+        }
+      }
+    },
+    {
+      "index": 25,
+      "seed": 113000026,
+      "ply": 14,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 2.098,
+          "process_cpu_ms": 2.094,
+          "wall_ms": 2.098167
+        },
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 0.899584,
+          "process_cpu_ms": 0.898,
+          "wall_ms": 0.897583
+        }
+      }
+    },
+    {
+      "index": 78,
+      "seed": 113000079,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 10,
+      "legal_actions": 21,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 16,
+          "thread_cpu_ms": 3.685292,
+          "process_cpu_ms": 3.684,
+          "wall_ms": 3.700834
+        },
+        "K8": {
+          "action": 3,
+          "thread_cpu_ms": 3.62575,
+          "process_cpu_ms": 3.624,
+          "wall_ms": 3.641084
+        }
+      }
+    },
+    {
+      "index": 130,
+      "seed": 113000131,
+      "ply": 6,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 14,
+      "legal_actions": 7,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 12.017292,
+          "process_cpu_ms": 12.014,
+          "wall_ms": 12.078167
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 10.880708,
+          "process_cpu_ms": 10.878,
+          "wall_ms": 10.93875
+        }
+      }
+    },
+    {
+      "index": 4,
+      "seed": 113000005,
+      "ply": 4,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 9,
+      "legal_actions": 4,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 3.224083,
+          "process_cpu_ms": 3.222,
+          "wall_ms": 3.221083
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 4.65675,
+          "process_cpu_ms": 4.655,
+          "wall_ms": 4.654667
+        }
+      }
+    },
+    {
+      "index": 113,
+      "seed": 113000114,
+      "ply": 6,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 13,
+      "legal_actions": 7,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 4,
+          "thread_cpu_ms": 9.128875,
+          "process_cpu_ms": 9.125,
+          "wall_ms": 9.526041
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 12.163708,
+          "process_cpu_ms": 12.16,
+          "wall_ms": 12.280583
+        }
+      }
+    },
+    {
+      "index": 90,
+      "seed": 113000091,
+      "ply": 4,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 9,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 3.458625,
+          "process_cpu_ms": 3.455,
+          "wall_ms": 3.467667
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.223708,
+          "process_cpu_ms": 2.22,
+          "wall_ms": 2.223375
+        }
+      }
+    },
+    {
+      "index": 189,
+      "seed": 113000190,
+      "ply": 13,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.720625,
+          "process_cpu_ms": 1.719,
+          "wall_ms": 1.718417
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.553708,
+          "process_cpu_ms": 1.55,
+          "wall_ms": 1.562166
+        }
+      }
+    },
+    {
+      "index": 204,
+      "seed": 113000205,
+      "ply": 4,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 14,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 9.3285,
+          "process_cpu_ms": 9.327,
+          "wall_ms": 9.353875
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 5.508,
+          "process_cpu_ms": 5.505,
+          "wall_ms": 5.596417
+        }
+      }
+    },
+    {
+      "index": 42,
+      "seed": 113000043,
+      "ply": 27,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.417,
+          "process_cpu_ms": 0.417,
+          "wall_ms": 0.414875
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.38525,
+          "process_cpu_ms": 0.38,
+          "wall_ms": 0.406333
+        }
+      }
+    },
+    {
+      "index": 274,
+      "seed": 113000275,
+      "ply": 17,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.56575,
+          "process_cpu_ms": 0.563,
+          "wall_ms": 0.575167
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.074792,
+          "process_cpu_ms": 1.073,
+          "wall_ms": 1.07275
+        }
+      }
+    },
+    {
+      "index": 5,
+      "seed": 113000006,
+      "ply": 5,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 7,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 5,
+          "thread_cpu_ms": 8.1685,
+          "process_cpu_ms": 8.167,
+          "wall_ms": 8.190917
+        },
+        "wide": {
+          "action": 5,
+          "thread_cpu_ms": 4.639833,
+          "process_cpu_ms": 4.638,
+          "wall_ms": 4.637875
+        }
+      }
+    },
+    {
+      "index": 237,
+      "seed": 113000238,
+      "ply": 1,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 13,
+      "legal_actions": 4,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 9.241,
+          "process_cpu_ms": 9.237,
+          "wall_ms": 9.252416
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 9.006708,
+          "process_cpu_ms": 9.005,
+          "wall_ms": 9.026542
+        }
+      }
+    },
+    {
+      "index": 196,
+      "seed": 113000197,
+      "ply": 10,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 9,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 1.064917,
+          "process_cpu_ms": 1.063,
+          "wall_ms": 1.062916
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 9.133583,
+          "process_cpu_ms": 9.13,
+          "wall_ms": 9.16275
+        }
+      }
+    },
+    {
+      "index": 74,
+      "seed": 113000075,
+      "ply": 6,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 8,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 5.206084,
+          "process_cpu_ms": 5.203,
+          "wall_ms": 5.227042
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 3.772625,
+          "process_cpu_ms": 3.767,
+          "wall_ms": 3.767084
+        }
+      }
+    },
+    {
+      "index": 167,
+      "seed": 113000168,
+      "ply": 6,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 8,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.4,
+          "process_cpu_ms": 1.399,
+          "wall_ms": 1.397917
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 2.118666,
+          "process_cpu_ms": 2.117,
+          "wall_ms": 2.116916
+        }
+      }
+    },
+    {
+      "index": 214,
+      "seed": 113000215,
+      "ply": 12,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.22925,
+          "process_cpu_ms": 1.227,
+          "wall_ms": 1.227709
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.876541,
+          "process_cpu_ms": 0.875,
+          "wall_ms": 0.874833
+        }
+      }
+    },
+    {
+      "index": 240,
+      "seed": 113000241,
+      "ply": 6,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 6,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.756458,
+          "process_cpu_ms": 0.755,
+          "wall_ms": 0.775834
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 2.809625,
+          "process_cpu_ms": 2.807,
+          "wall_ms": 2.83875
+        }
+      }
+    },
+    {
+      "index": 176,
+      "seed": 113000177,
+      "ply": 22,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 6,
+      "legal_actions": 4,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 4.472625,
+          "process_cpu_ms": 4.47,
+          "wall_ms": 4.470209
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.775834,
+          "process_cpu_ms": 1.775,
+          "wall_ms": 1.773667
+        }
+      }
+    },
+    {
+      "index": 92,
+      "seed": 113000093,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 10,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 4,
+          "thread_cpu_ms": 6.01875,
+          "process_cpu_ms": 6.015,
+          "wall_ms": 6.042958
+        },
+        "K8": {
+          "action": 4,
+          "thread_cpu_ms": 5.589625,
+          "process_cpu_ms": 5.588,
+          "wall_ms": 5.587541
+        }
+      }
+    },
+    {
+      "index": 46,
+      "seed": 113000047,
+      "ply": 6,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 6,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 5,
+          "thread_cpu_ms": 1.156459,
+          "process_cpu_ms": 1.154,
+          "wall_ms": 1.167959
+        },
+        "wide": {
+          "action": 5,
+          "thread_cpu_ms": 1.423417,
+          "process_cpu_ms": 1.421,
+          "wall_ms": 1.423833
+        }
+      }
+    },
+    {
+      "index": 82,
+      "seed": 113000083,
+      "ply": 5,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 9,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 1.9765,
+          "process_cpu_ms": 1.974,
+          "wall_ms": 1.9845
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.021541,
+          "process_cpu_ms": 1.02,
+          "wall_ms": 1.019916
+        }
+      }
+    },
+    {
+      "index": 64,
+      "seed": 113000065,
+      "ply": 13,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 7,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.732375,
+          "process_cpu_ms": 0.731,
+          "wall_ms": 0.730541
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.252708,
+          "process_cpu_ms": 0.252,
+          "wall_ms": 0.251083
+        }
+      }
+    },
+    {
+      "index": 295,
+      "seed": 113000296,
+      "ply": 13,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 8,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 7,
+          "thread_cpu_ms": 1.803916,
+          "process_cpu_ms": 1.802,
+          "wall_ms": 1.802333
+        },
+        "wide": {
+          "action": 6,
+          "thread_cpu_ms": 0.637875,
+          "process_cpu_ms": 0.637,
+          "wall_ms": 0.63625
+        }
+      }
+    },
+    {
+      "index": 229,
+      "seed": 113000230,
+      "ply": 10,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 7,
+      "legal_actions": 8,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 2.952791,
+          "process_cpu_ms": 2.948,
+          "wall_ms": 2.958709
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 2.945042,
+          "process_cpu_ms": 2.943,
+          "wall_ms": 2.942542
+        }
+      }
+    },
+    {
+      "index": 139,
+      "seed": 113000140,
+      "ply": 10,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 13,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 7.501541,
+          "process_cpu_ms": 7.498,
+          "wall_ms": 7.502542
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.377916,
+          "process_cpu_ms": 2.376,
+          "wall_ms": 2.375667
+        }
+      }
+    },
+    {
+      "index": 87,
+      "seed": 113000088,
+      "ply": 17,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 0.398042,
+          "process_cpu_ms": 0.397,
+          "wall_ms": 0.396
+        },
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 0.777792,
+          "process_cpu_ms": 0.776,
+          "wall_ms": 0.776083
+        }
+      }
+    },
+    {
+      "index": 218,
+      "seed": 113000219,
+      "ply": 19,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.978833,
+          "process_cpu_ms": 0.978,
+          "wall_ms": 0.976958
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.36375,
+          "process_cpu_ms": 0.363,
+          "wall_ms": 0.362083
+        }
+      }
+    },
+    {
+      "index": 24,
+      "seed": 113000025,
+      "ply": 17,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.268041,
+          "process_cpu_ms": 0.267,
+          "wall_ms": 0.266292
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.644792,
+          "process_cpu_ms": 0.645,
+          "wall_ms": 0.643375
+        }
+      }
+    },
+    {
+      "index": 211,
+      "seed": 113000212,
+      "ply": 13,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 1.651208,
+          "process_cpu_ms": 1.651,
+          "wall_ms": 1.6495
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 2.589916,
+          "process_cpu_ms": 2.589,
+          "wall_ms": 2.588375
+        }
+      }
+    },
+    {
+      "index": 83,
+      "seed": 113000084,
+      "ply": 8,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 13,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.680209,
+          "process_cpu_ms": 2.678,
+          "wall_ms": 2.6785
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 4.475,
+          "process_cpu_ms": 4.473,
+          "wall_ms": 4.473042
+        }
+      }
+    },
+    {
+      "index": 245,
+      "seed": 113000246,
+      "ply": 17,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.595125,
+          "process_cpu_ms": 0.594,
+          "wall_ms": 0.593375
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.230292,
+          "process_cpu_ms": 0.229,
+          "wall_ms": 0.228667
+        }
+      }
+    },
+    {
+      "index": 72,
+      "seed": 113000073,
+      "ply": 23,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 1,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.13525,
+          "process_cpu_ms": 0.135,
+          "wall_ms": 0.13375
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.137625,
+          "process_cpu_ms": 0.137,
+          "wall_ms": 0.136375
+        }
+      }
+    },
+    {
+      "index": 257,
+      "seed": 113000258,
+      "ply": 20,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.410417,
+          "process_cpu_ms": 0.409,
+          "wall_ms": 0.409042
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.210166,
+          "process_cpu_ms": 0.209,
+          "wall_ms": 0.20875
+        }
+      }
+    },
+    {
+      "index": 76,
+      "seed": 113000077,
+      "ply": 11,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 8,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 4,
+          "thread_cpu_ms": 0.837208,
+          "process_cpu_ms": 0.837,
+          "wall_ms": 0.835709
+        },
+        "wide": {
+          "action": 4,
+          "thread_cpu_ms": 0.902583,
+          "process_cpu_ms": 0.901,
+          "wall_ms": 0.901167
+        }
+      }
+    },
+    {
+      "index": 203,
+      "seed": 113000204,
+      "ply": 4,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 4,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 7.555833,
+          "process_cpu_ms": 7.553,
+          "wall_ms": 7.595292
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 14.63025,
+          "process_cpu_ms": 14.627,
+          "wall_ms": 17.294
+        }
+      }
+    },
+    {
+      "index": 116,
+      "seed": 113000117,
+      "ply": 8,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 8,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 8.0565,
+          "process_cpu_ms": 8.053,
+          "wall_ms": 8.176292
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 3.473042,
+          "process_cpu_ms": 3.468,
+          "wall_ms": 3.494292
+        }
+      }
+    },
+    {
+      "index": 190,
+      "seed": 113000191,
+      "ply": 12,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 10,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 3.20075,
+          "process_cpu_ms": 3.196,
+          "wall_ms": 3.206375
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.723333,
+          "process_cpu_ms": 1.721,
+          "wall_ms": 1.7465
+        }
+      }
+    },
+    {
+      "index": 158,
+      "seed": 113000159,
+      "ply": 19,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.359792,
+          "process_cpu_ms": 0.359,
+          "wall_ms": 0.357666
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 0.8955,
+          "process_cpu_ms": 0.892,
+          "wall_ms": 0.949125
+        }
+      }
+    },
+    {
+      "index": 251,
+      "seed": 113000252,
+      "ply": 8,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 11,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.058667,
+          "process_cpu_ms": 2.057,
+          "wall_ms": 2.0565
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 5.106875,
+          "process_cpu_ms": 5.104,
+          "wall_ms": 5.140708
+        }
+      }
+    },
+    {
+      "index": 219,
+      "seed": 113000220,
+      "ply": 9,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 7,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 2.512042,
+          "process_cpu_ms": 2.509,
+          "wall_ms": 2.532583
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 2.365125,
+          "process_cpu_ms": 2.362,
+          "wall_ms": 3.186167
+        }
+      }
+    },
+    {
+      "index": 95,
+      "seed": 113000096,
+      "ply": 18,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.942958,
+          "process_cpu_ms": 0.941,
+          "wall_ms": 0.961125
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 2.203667,
+          "process_cpu_ms": 2.2,
+          "wall_ms": 2.33625
+        }
+      }
+    },
+    {
+      "index": 128,
+      "seed": 113000129,
+      "ply": 16,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 7,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 2.830791,
+          "process_cpu_ms": 2.826,
+          "wall_ms": 3.285042
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 1.021375,
+          "process_cpu_ms": 1.02,
+          "wall_ms": 1.018708
+        }
+      }
+    },
+    {
+      "index": 144,
+      "seed": 113000145,
+      "ply": 1,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 5,
+      "legal_actions": 91,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 1.336125,
+          "process_cpu_ms": 1.334,
+          "wall_ms": 1.333125
+        },
+        "K8": {
+          "action": 14,
+          "thread_cpu_ms": 1.826334,
+          "process_cpu_ms": 1.825,
+          "wall_ms": 1.823167
+        }
+      }
+    },
+    {
+      "index": 114,
+      "seed": 113000115,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 10,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 9.323459,
+          "process_cpu_ms": 9.32,
+          "wall_ms": 9.900875
+        },
+        "wide": {
+          "action": 3,
+          "thread_cpu_ms": 12.3305,
+          "process_cpu_ms": 12.326,
+          "wall_ms": 12.901708
+        }
+      }
+    },
+    {
+      "index": 48,
+      "seed": 113000049,
+      "ply": 13,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 7,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.767542,
+          "process_cpu_ms": 0.765,
+          "wall_ms": 0.797833
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.22875,
+          "process_cpu_ms": 1.226,
+          "wall_ms": 1.259417
+        }
+      }
+    },
+    {
+      "index": 142,
+      "seed": 113000143,
+      "ply": 4,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 13,
+      "legal_actions": 3,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 7.719208,
+          "process_cpu_ms": 7.715,
+          "wall_ms": 8.934542
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 8.691209,
+          "process_cpu_ms": 8.687,
+          "wall_ms": 8.841583
+        }
+      }
+    },
+    {
+      "index": 110,
+      "seed": 113000111,
+      "ply": 14,
+      "stratum": [
+        "middle",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.617375,
+          "process_cpu_ms": 0.614,
+          "wall_ms": 0.796583
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.473084,
+          "process_cpu_ms": 0.471,
+          "wall_ms": 0.47075
+        }
+      }
+    },
+    {
+      "index": 155,
+      "seed": 113000156,
+      "ply": 7,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 7,
+      "legal_actions": 5,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 3.199917,
+          "process_cpu_ms": 3.197,
+          "wall_ms": 3.216167
+        },
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 2.46525,
+          "process_cpu_ms": 2.461,
+          "wall_ms": 2.466291
+        }
+      }
+    },
+    {
+      "index": 270,
+      "seed": 113000271,
+      "ply": 3,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 10,
+      "legal_actions": 11,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 10,
+          "thread_cpu_ms": 5.068,
+          "process_cpu_ms": 5.064,
+          "wall_ms": 5.112542
+        },
+        "K8": {
+          "action": 10,
+          "thread_cpu_ms": 4.792459,
+          "process_cpu_ms": 4.788,
+          "wall_ms": 4.785917
+        }
+      }
+    },
+    {
+      "index": 249,
+      "seed": 113000250,
+      "ply": 21,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 5,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.413666,
+          "process_cpu_ms": 0.412,
+          "wall_ms": 0.411083
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.96225,
+          "process_cpu_ms": 0.961,
+          "wall_ms": 0.959292
+        }
+      }
+    },
+    {
+      "index": 235,
+      "seed": 113000236,
+      "ply": 7,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 8,
+      "legal_actions": 19,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 7,
+          "thread_cpu_ms": 1.63325,
+          "process_cpu_ms": 1.631,
+          "wall_ms": 1.629584
+        },
+        "wide": {
+          "action": 15,
+          "thread_cpu_ms": 2.445084,
+          "process_cpu_ms": 2.441,
+          "wall_ms": 2.440458
+        }
+      }
+    },
+    {
+      "index": 13,
+      "seed": 113000014,
+      "ply": 13,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 29,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 19,
+          "thread_cpu_ms": 0.686417,
+          "process_cpu_ms": 0.685,
+          "wall_ms": 0.683667
+        },
+        "K8": {
+          "action": 27,
+          "thread_cpu_ms": 1.590042,
+          "process_cpu_ms": 1.586,
+          "wall_ms": 1.623417
+        }
+      }
+    },
+    {
+      "index": 148,
+      "seed": 113000149,
+      "ply": 21,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 2,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 0.253292,
+          "process_cpu_ms": 0.251,
+          "wall_ms": 0.251333
+        },
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.477667,
+          "process_cpu_ms": 0.476,
+          "wall_ms": 0.475375
+        }
+      }
+    },
+    {
+      "index": 234,
+      "seed": 113000235,
+      "ply": 11,
+      "stratum": [
+        "middle",
+        "lead"
+      ],
+      "opponents": 2,
+      "legal_actions": 14,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 8,
+          "thread_cpu_ms": 0.479084,
+          "process_cpu_ms": 0.477,
+          "wall_ms": 0.477083
+        },
+        "K8": {
+          "action": 13,
+          "thread_cpu_ms": 0.790125,
+          "process_cpu_ms": 0.786,
+          "wall_ms": 0.794917
+        }
+      }
+    },
+    {
+      "index": 162,
+      "seed": 113000163,
+      "ply": 7,
+      "stratum": [
+        "early",
+        "reply"
+      ],
+      "opponents": 8,
+      "legal_actions": 3,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 2,
+          "thread_cpu_ms": 5.376042,
+          "process_cpu_ms": 5.372,
+          "wall_ms": 5.526542
+        },
+        "wide": {
+          "action": 2,
+          "thread_cpu_ms": 2.159583,
+          "process_cpu_ms": 2.155,
+          "wall_ms": 2.160375
+        }
+      }
+    },
+    {
+      "index": 213,
+      "seed": 113000214,
+      "ply": 0,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 57,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 9.674167,
+          "process_cpu_ms": 9.67,
+          "wall_ms": 11.982166
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 11.340291,
+          "process_cpu_ms": 11.336,
+          "wall_ms": 12.71075
+        }
+      }
+    },
+    {
+      "index": 73,
+      "seed": 113000074,
+      "ply": 2,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 15,
+      "legal_actions": 11,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 8.965792,
+          "process_cpu_ms": 8.962,
+          "wall_ms": 9.102125
+        },
+        "K8": {
+          "action": 0,
+          "thread_cpu_ms": 8.408583,
+          "process_cpu_ms": 8.406,
+          "wall_ms": 8.476542
+        }
+      }
+    },
+    {
+      "index": 32,
+      "seed": 113000033,
+      "ply": 11,
+      "stratum": [
+        "early",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 26,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 18,
+          "thread_cpu_ms": 1.948209,
+          "process_cpu_ms": 1.947,
+          "wall_ms": 1.959041
+        },
+        "wide": {
+          "action": 23,
+          "thread_cpu_ms": 0.764958,
+          "process_cpu_ms": 0.764,
+          "wall_ms": 0.763167
+        }
+      }
+    },
+    {
+      "index": 143,
+      "seed": 113000144,
+      "ply": 24,
+      "stratum": [
+        "late",
+        "lead"
+      ],
+      "opponents": 4,
+      "legal_actions": 2,
+      "order": [
+        "wide",
+        "K8"
+      ],
+      "results": {
+        "wide": {
+          "action": 1,
+          "thread_cpu_ms": 0.4925,
+          "process_cpu_ms": 0.492,
+          "wall_ms": 0.4905
+        },
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.222375,
+          "process_cpu_ms": 0.221,
+          "wall_ms": 0.220792
+        }
+      }
+    },
+    {
+      "index": 6,
+      "seed": 113000007,
+      "ply": 24,
+      "stratum": [
+        "late",
+        "reply"
+      ],
+      "opponents": 3,
+      "legal_actions": 2,
+      "order": [
+        "K8",
+        "wide"
+      ],
+      "results": {
+        "K8": {
+          "action": 1,
+          "thread_cpu_ms": 0.59675,
+          "process_cpu_ms": 0.595,
+          "wall_ms": 0.595042
+        },
+        "wide": {
+          "action": 0,
+          "thread_cpu_ms": 1.856333,
+          "process_cpu_ms": 1.855,
+          "wall_ms": 1.853917
+        }
+      }
+    }
+  ],
+  "plan_sha256": "a1de6f26776a0f63499fbe15ef2bfdbeabc61bb160186ba19a6e193c63de0991"
+}

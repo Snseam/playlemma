@@ -1,0 +1,17 @@
+{
+  "job": "tm11-cn2",
+  "archive": "af115a04fc05f7e0801e445348465725d6baf8263d4273540ab6a584b912ee49",
+  "bytes": 448391,
+  "totals": {
+    "deals": 12288,
+    "rescored_games": 64,
+    "games": 24576
+  },
+  "compute_s": 169.9889593209955,
+  "ci_polls": 177,
+  "ci_peak": 0,
+  "pauses": 0,
+  "min_memory_mb": 11770,
+  "checks_sha256": "5783fe737a9c7d56fe8f470d34462650d2795bad3761ebb5b0bbbded0b86974c",
+  "verified": true
+}

@@ -1,0 +1,36 @@
+{
+  "L-deep": {
+    "changed": 0,
+    "n": 1500,
+    "wall_ms": {
+      "n": 1500,
+      "mean_ms": 1.077230492,
+      "p50_ms": 0.766791,
+      "p95_ms": 2.959875,
+      "p99_ms": 3.884041,
+      "maximum_ms": 18.8705,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "thread_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.0763542966666668,
+      "p50_ms": 0.766458,
+      "p95_ms": 2.9595,
+      "p99_ms": 3.878542,
+      "maximum_ms": 18.87,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    },
+    "process_cpu_ms": {
+      "n": 1500,
+      "mean_ms": 1.0746073333333335,
+      "p50_ms": 0.765,
+      "p95_ms": 2.959,
+      "p99_ms": 3.876,
+      "maximum_ms": 18.865,
+      "over_limit": 0,
+      "over_limit_rate": 0.0
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "elapsed": 38.86677731899999,
+  "games_per_second": 105.38563478988709,
+  "audit": {
+    "deals": 2048,
+    "games": 4096,
+    "model_or_policy_choices": 28890,
+    "forced": 26342,
+    "actions": 55232,
+    "verified": true
+  },
+  "totals": {
+    "views": 28890,
+    "rollouts": 3462709,
+    "hypotheses": 1064653,
+    "exact": 297,
+    "filter_groups": 3102
+  },
+  "sha256": "f00a3eeff940c43dd98401f9c343c8149a5e75b2bd45dedbbff6f7d06fc0d7a2"
+}

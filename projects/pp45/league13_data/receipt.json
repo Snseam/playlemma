@@ -1,0 +1,18 @@
+{
+  "files": {
+    "gpu.json": "79383c4c97314981eb51812a4ff86f6200dceb0886aeb741ddab163e4063141e",
+    "gpu.log": "0c853e752998f1b935bdea45cd49b958eeb290650fa5eb9a03cd3ac2d43e7304",
+    "gpu.csv": "d72c5ade8a903fc2224b6e3e8a8a3e01867873a2b64b61433609ed4062828ac7",
+    "safe.npz": "bb4339230241a5e8259a9b53564eb899a9370da083652ef81f6caa20b25ef5e6",
+    "pool.npz": "7299d50332e79b955896139368089b1e53044b2ef4c811043da21ddee274c50f",
+    "guard.npz": "545cb2ac8fa7e0c0378765c8ce0575e51b5b36b3cbaffddade223247fe48ca9a"
+  },
+  "stats": {
+    "n": 77,
+    "mean": 32.96103896103896,
+    "zero": 0.23376623376623376,
+    "power": 44.52025974025974,
+    "peak": 1117.0,
+    "seconds": 23.28507757800071
+  }
+}

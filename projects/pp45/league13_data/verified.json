@@ -1,0 +1,17 @@
+{
+  "protocol": "845853b2eac49539e8b30f9696b0917928c22f5519cb3c3a0441c02cb42239d2",
+  "hashes": {
+    "A.jsonl": "a158ade097a076bd23fbddf2e4fea0724cf6ae63499e26c000f2d77453017bff",
+    "B.jsonl": "62a4ac1378c234b5d69bc8234a1914fe1d43c457014e73ce7cac28933fe4ce1f"
+  },
+  "rescored": 372,
+  "changed_deals": {
+    "Adeep": 69,
+    "Aspecialist": 26,
+    "Bdeep": 64,
+    "Bspecialist": 14
+  },
+  "pack_features": 4892,
+  "distinct_deals": 2256,
+  "games": 8192
+}

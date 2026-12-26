@@ -1,0 +1,180 @@
+{
+  "input": [
+    "labels1",
+    "7d4b33828ec1b2c91bb4c442c73bf289c608dfeb5f6878050855db74eb7206b8"
+  ],
+  "base": "71905be35557735a9215d5eedbdbf532b17d2d7ba3337cbc02c73a84478baa1c",
+  "code": "c1c9b0ebe4d36e9d3d47e0e151ae6c0f6e18582f4c18e630725e4269c2f737c1",
+  "train": 15355,
+  "valid": 1878,
+  "data": [
+    {
+      "start": 715000001,
+      "deals": 4096,
+      "split_deals": 3680,
+      "training": {
+        "deals": 3680,
+        "groups": 9287,
+        "rows": 68882,
+        "trajectories": 13225344,
+        "early": 6888,
+        "lead": 6356,
+        "relead": 3560,
+        "reply": 2931,
+        "opening": 2796,
+        "late": 346,
+        "changed": 3819,
+        "outside5": 454,
+        "extra": 21,
+        "disagree": 3343
+      },
+      "all": {
+        "deals": 4096,
+        "groups": 10330,
+        "rows": 76545,
+        "trajectories": 14696640,
+        "early": 7661,
+        "lead": 7069,
+        "relead": 3961,
+        "reply": 3261,
+        "opening": 3108,
+        "late": 383,
+        "changed": 4228,
+        "outside5": 523,
+        "extra": 26,
+        "disagree": 3722
+      },
+      "split_row": 68882,
+      "rows": 76545,
+      "width": 391,
+      "worlds": 192,
+      "sha256": "bfa3d751bf9aee181c1a0b35373e9e3e76533be6624e1fde0aa1ec0fa4946bfd",
+      "groups_sha256": "35bacdca3a6b9663ef5936f02360e143ddd3f471b893514d5a72c8637d57b7d5",
+      "plan_sha256": "e34d3c3fc70678c0f66f052073dace8d744c2d2828ef2668145e77205b9e5da0",
+      "backend": "linux-cpu",
+      "rollout_weights_sha256": "7ed04df6ae849e28214c922231b9108a7cd7989935344b4b1911ce5f9dc541a5",
+      "trajectory_policy": "V11",
+      "candidate_top": 6,
+      "candidate_extra": 7,
+      "validation_start": 715003681,
+      "validation_deals": 416
+    }
+  ],
+  "curve": [
+    {
+      "epoch": 1,
+      "regret": 0.43714043498039246,
+      "missed": 7,
+      "terminal": 835,
+      "seconds": 9.74429599099949,
+      "sha256": "42f4de8b2c02ce7b9e19d37782f625b5dc187081f1d51bd2a4fb9b79a2cc148f",
+      "loss": 0.797848641872406
+    },
+    {
+      "epoch": 2,
+      "regret": 0.426144540309906,
+      "missed": 2,
+      "terminal": 835,
+      "seconds": 9.832455087999733,
+      "sha256": "958f475189488bf8f1f185b69a4c25d0a2a631403707a4fed20286d47a2506fe",
+      "loss": 0.7864986658096313
+    },
+    {
+      "epoch": 3,
+      "regret": 0.41362056136131287,
+      "missed": 2,
+      "terminal": 835,
+      "seconds": 9.911557967999215,
+      "sha256": "8aee3e303dc9f1eda54c9f1507ac26e39555b11f97319597cb88d103768043c9",
+      "loss": 0.7822408676147461
+    },
+    {
+      "epoch": 4,
+      "regret": 0.42212969064712524,
+      "missed": 1,
+      "terminal": 835,
+      "seconds": 9.993434440999408,
+      "sha256": "89217d2779405a4b10b6bd59fa28c6b645c0461a3dc96e0846d4db90ad11934c",
+      "loss": 0.7793832421302795
+    },
+    {
+      "epoch": 5,
+      "regret": 0.4231383800506592,
+      "missed": 0,
+      "terminal": 835,
+      "seconds": 10.07410296999933,
+      "sha256": "bb412ec91b8008961a269ace2f364cd2bcb5f21376ffbf61f32a148ba3ea3f8b",
+      "loss": 0.7771621942520142
+    },
+    {
+      "epoch": 6,
+      "regret": 0.4331904947757721,
+      "missed": 0,
+      "terminal": 835,
+      "seconds": 10.150858295000035,
+      "sha256": "c46e5aa3eee020300d9ad76bb213e3265b1ace2aaa0be294efa7319ef745b4b9",
+      "loss": 0.7752367854118347
+    },
+    {
+      "epoch": 7,
+      "regret": 0.4040578007698059,
+      "missed": 0,
+      "terminal": 835,
+      "seconds": 10.228090908000013,
+      "sha256": "3b5e0cd53e2c79d7fefbcd486f10d6d52be3eb211256379ee9d931b4d9f86ed4",
+      "loss": 0.7737082839012146
+    },
+    {
+      "epoch": 8,
+      "regret": 0.43156760931015015,
+      "missed": 0,
+      "terminal": 835,
+      "seconds": 10.304216222999457,
+      "sha256": "003049c500af35c7e2c134530b67a6c36919d0d19866f95bc2b8e5afe8053acd",
+      "loss": 0.7723652124404907
+    },
+    {
+      "epoch": 9,
+      "regret": 0.4176154136657715,
+      "missed": 0,
+      "terminal": 835,
+      "seconds": 10.381253268999899,
+      "sha256": "6e95dc69741334822b621cac293182d8da10e5329f671ea44cd377af2c829854",
+      "loss": 0.7710809111595154
+    },
+    {
+      "epoch": 10,
+      "regret": 0.41137343645095825,
+      "missed": 0,
+      "terminal": 835,
+      "seconds": 10.459112891999212,
+      "sha256": "e159c9a2c25fb5b36b48d4a02968bb1b81771da1ed2da70f18b5d2143d2e0c1d",
+      "loss": 0.7698186039924622
+    },
+    {
+      "epoch": 11,
+      "regret": 0.41137343645095825,
+      "missed": 0,
+      "terminal": 835,
+      "seconds": 10.53764819999924,
+      "sha256": "4de3fa08e1d8fde192863c340c47136879f8ed0586d12930298353286fdb0b7a",
+      "loss": 0.7688642144203186
+    },
+    {
+      "epoch": 12,
+      "regret": 0.4183245599269867,
+      "missed": 0,
+      "terminal": 835,
+      "seconds": 10.613575235999633,
+      "sha256": "fb29c02f48e0719ec839eed3df01799fcdd9325a2c544e3c69a4746ffcf1cb1f",
+      "loss": 0.767782986164093
+    }
+  ],
+  "initial": {
+    "epoch": 0,
+    "regret": 0.4197627007961273,
+    "missed": 42,
+    "terminal": 835,
+    "seconds": 9.507659049999347
+  }
+}

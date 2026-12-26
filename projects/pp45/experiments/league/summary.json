@@ -1,0 +1,88 @@
+{
+  "summary": {
+    "luna/v2/low": {
+      "games": 48,
+      "deals": 24,
+      "wins": 26,
+      "win_pct": 54.17,
+      "first": 24,
+      "net": 43,
+      "mean": 0.8958,
+      "ci95": [
+        0.167,
+        1.854
+      ],
+      "pair_wdl": [
+        7,
+        14,
+        3
+      ],
+      "min_leave_one_out": 0.5217,
+      "bombs": 3,
+      "opp_bombs": 4,
+      "full_shut": 4,
+      "shut_by": 3,
+      "model_decisions": 189,
+      "forced": 158
+    },
+    "sol/v2/low": {
+      "games": 48,
+      "deals": 24,
+      "wins": 22,
+      "win_pct": 45.83,
+      "first": 24,
+      "net": -45,
+      "mean": -0.9375,
+      "ci95": [
+        -1.917,
+        -0.188
+      ],
+      "pair_wdl": [
+        3,
+        14,
+        7
+      ],
+      "min_leave_one_out": -1.0217,
+      "bombs": 4,
+      "opp_bombs": 3,
+      "full_shut": 3,
+      "shut_by": 4,
+      "model_decisions": 158,
+      "forced": 165
+    },
+    "astra/v2/low": {
+      "games": 48,
+      "deals": 24,
+      "wins": 24,
+      "win_pct": 50.0,
+      "first": 24,
+      "net": 2,
+      "mean": 0.0417,
+      "ci95": [
+        -0.25,
+        0.396
+      ],
+      "pair_wdl": [
+        3,
+        18,
+        3
+      ],
+      "min_leave_one_out": -0.087,
+      "bombs": 6,
+      "opp_bombs": 6,
+      "full_shut": 4,
+      "shut_by": 4,
+      "model_decisions": 168,
+      "forced": 140
+    }
+  },
+  "recorded_usage": {
+    "input_tokens": 1766251,
+    "cached_input_tokens": 868096,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3547,
+    "reasoning_output_tokens": 1364,
+    "calls": 76,
+    "retries": 0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "job": "sizeda-cn1",
+  "archive": "2685b16c68b513e5953102a885270159814dca9cebc22b1c1f200e5dea684ce3",
+  "bytes": 183813,
+  "totals": {
+    "deals": 4096,
+    "rescored_games": 64,
+    "games": 8192
+  },
+  "compute_s": 214.86447927099653,
+  "ci_polls": 217,
+  "ci_peak": 0,
+  "pauses": 0,
+  "min_memory_mb": 55915,
+  "checks_sha256": "f8f8f7caa53ffd3effce9ec7dae4b9e34d370706bb1634ea821c561924b5c10a",
+  "verified": true
+}

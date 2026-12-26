@@ -1,0 +1,24 @@
+{
+  "job": "train1-cn1",
+  "archive": "8f41402aa486057b1bb7f3793015be35db7fd4a82e04c758c5b228a9da7a91d2",
+  "bytes": 6858837,
+  "totals": {
+    "deals": 4096,
+    "rescored_games": 32,
+    "rows": 76545,
+    "groups": 10330,
+    "trajectories": 14696640,
+    "disagree": 3722,
+    "opening": 3108,
+    "relead": 3961,
+    "recomputed_groups": 86,
+    "reply": 3261
+  },
+  "compute_s": 92.77020285296021,
+  "ci_polls": 97,
+  "ci_peak": 0,
+  "pauses": 0,
+  "min_memory_mb": 56070,
+  "checks_sha256": "85b91ce1b80f5539f2d0f7fdee5f258c3e19f8ab858ebd7af1966c4001caa00b",
+  "verified": true
+}

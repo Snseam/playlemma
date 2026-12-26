@@ -1,0 +1,245 @@
+{
+  "passed": true,
+  "protocol_sha256": "8e8f759e2a53ed230a384cd82911b1f3405f87bd56d926b6721fc64c644874b1",
+  "games": 112000,
+  "actions": 1518360,
+  "matches": {
+    "V9-A": {
+      "deals": 14000,
+      "games": 28000,
+      "wins": 14146,
+      "losses": 13854,
+      "total_net": 1104,
+      "win_rate": {
+        "n": 14000,
+        "mean": 0.5052142857142857,
+        "ci95": [
+          0.5038928571428571,
+          0.5065714285714286
+        ],
+        "se": 0.0006818562080344945
+      },
+      "net": {
+        "n": 14000,
+        "mean": 0.03942857142857143,
+        "ci95": [
+          0.029107142857142856,
+          0.04985714285714286
+        ],
+        "se": 0.005312495159680355
+      },
+      "passed": true,
+      "replay": {
+        "deals": 14000,
+        "games": 28000,
+        "model_or_policy_choices": 198622,
+        "forced": 180162,
+        "actions": 378784,
+        "verified": true
+      },
+      "games_sha256": "5be2fbee73d028413e251d7dac6f0117009992afbe454746f6b72c88b7ad1b34"
+    },
+    "V9-B": {
+      "deals": 14000,
+      "games": 28000,
+      "wins": 14160,
+      "losses": 13840,
+      "total_net": 908,
+      "win_rate": {
+        "n": 14000,
+        "mean": 0.5057142857142857,
+        "ci95": [
+          0.5043928571428572,
+          0.5071071428571429
+        ],
+        "se": 0.0007000354139620089
+      },
+      "net": {
+        "n": 14000,
+        "mean": 0.03242857142857143,
+        "ci95": [
+          0.02192857142857143,
+          0.04285714285714286
+        ],
+        "se": 0.005357704398436625
+      },
+      "passed": true,
+      "replay": {
+        "deals": 14000,
+        "games": 28000,
+        "model_or_policy_choices": 197714,
+        "forced": 180020,
+        "actions": 377734,
+        "verified": true
+      },
+      "games_sha256": "c498f59a5ddbc9922f2a95e0d04197634c24c2cafb1bfc4b8d9be27632c66b78"
+    },
+    "K8-A": {
+      "deals": 14000,
+      "games": 28000,
+      "wins": 14342,
+      "losses": 13658,
+      "total_net": 3161,
+      "win_rate": {
+        "n": 14000,
+        "mean": 0.5122142857142857,
+        "ci95": [
+          0.5090714285714286,
+          0.5153928571428571
+        ],
+        "se": 0.0016106274522585797
+      },
+      "net": {
+        "n": 14000,
+        "mean": 0.11289285714285714,
+        "ci95": [
+          0.06553571428571428,
+          0.15907142857142856
+        ],
+        "se": 0.023526588502227653
+      },
+      "passed": true,
+      "replay": {
+        "deals": 14000,
+        "games": 28000,
+        "model_or_policy_choices": 199356,
+        "forced": 182242,
+        "actions": 381598,
+        "verified": true
+      },
+      "games_sha256": "52dc553af1def87bce4d2b36423f8c3224e60a8301a82d52b62a9b16c9e363e1"
+    },
+    "K8-B": {
+      "deals": 14000,
+      "games": 28000,
+      "wins": 14482,
+      "losses": 13518,
+      "total_net": 3782,
+      "win_rate": {
+        "n": 14000,
+        "mean": 0.5172142857142857,
+        "ci95": [
+          0.5140714285714286,
+          0.5203571428571429
+        ],
+        "se": 0.0016136974487803543
+      },
+      "net": {
+        "n": 14000,
+        "mean": 0.13507142857142856,
+        "ci95": [
+          0.09035714285714286,
+          0.18021428571428572
+        ],
+        "se": 0.022926895680219727
+      },
+      "passed": true,
+      "replay": {
+        "deals": 14000,
+        "games": 28000,
+        "model_or_policy_choices": 198104,
+        "forced": 182140,
+        "actions": 380244,
+        "verified": true
+      },
+      "games_sha256": "af0fbce85857f0c49e22409c4f91b22fbd69cd69267e1cbb90666642a4e7c3fb"
+    }
+  },
+  "pooled": {
+    "V9": {
+      "deals": 28000,
+      "games": 56000,
+      "wins": 28306,
+      "losses": 27694,
+      "total_net": 2012,
+      "win_rate": {
+        "n": 28000,
+        "mean": 0.5054642857142857,
+        "ci95": [
+          0.5045178571428571,
+          0.5064285714285715
+        ],
+        "se": 0.0004886083018559304
+      },
+      "net": {
+        "n": 28000,
+        "mean": 0.03592857142857143,
+        "ci95": [
+          0.02857142857142857,
+          0.04333928571428571
+        ],
+        "se": 0.003772509711847222
+      },
+      "passed": true
+    },
+    "K8": {
+      "deals": 28000,
+      "games": 56000,
+      "wins": 28824,
+      "losses": 27176,
+      "total_net": 6943,
+      "win_rate": {
+        "n": 28000,
+        "mean": 0.5147142857142857,
+        "ci95": [
+          0.5125,
+          0.517
+        ],
+        "se": 0.0011400490648108622
+      },
+      "net": {
+        "n": 28000,
+        "mean": 0.12398214285714286,
+        "ci95": [
+          0.09189285714285714,
+          0.15580357142857143
+        ],
+        "se": 0.016424995722852134
+      },
+      "passed": true
+    }
+  },
+  "cuda_parity": {
+    "deals": 2048,
+    "games": 4096,
+    "model_or_policy_choices": 28890,
+    "forced": 26342,
+    "actions": 55232,
+    "verified": true
+  },
+  "live_reselection": {
+    "V9-A": {
+      "deals": 16,
+      "games": 32,
+      "model_or_policy_choices": 232,
+      "forced": 206,
+      "actions": 438,
+      "verified": true
+    },
+    "V9-B": {
+      "deals": 16,
+      "games": 32,
+      "model_or_policy_choices": 225,
+      "forced": 229,
+      "actions": 454,
+      "verified": true
+    },
+    "K8-A": {
+      "deals": 16,
+      "games": 32,
+      "model_or_policy_choices": 235,
+      "forced": 216,
+      "actions": 451,
+      "verified": true
+    },
+    "K8-B": {
+      "deals": 16,
+      "games": 32,
+      "model_or_policy_choices": 216,
+      "forced": 225,
+      "actions": 441,
+      "verified": true
+    }
+  },
+  "live_timing_checked": true
+}

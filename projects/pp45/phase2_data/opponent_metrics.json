@@ -1,0 +1,740 @@
+{
+  "metrics": {
+    "train": {
+      "n": 1508,
+      "nll": 1.6217421477306277,
+      "uniform_nll": 2.065455068119772,
+      "top1": 0.519893899204244,
+      "uniform_random_top1": 0.20564246541526093,
+      "by_version": {
+        "v0": {
+          "n": 573,
+          "nll": 1.4978160094718265,
+          "top1": 0.5549738219895288
+        },
+        "v1": {
+          "n": 138,
+          "nll": 1.5341086005427564,
+          "top1": 0.5652173913043478
+        },
+        "v2": {
+          "n": 797,
+          "nll": 1.7260120432566237,
+          "top1": 0.4868255959849435
+        }
+      }
+    },
+    "validation": {
+      "n": 504,
+      "nll": 1.578252944718803,
+      "uniform_nll": 2.09136188295193,
+      "top1": 0.5555555555555556,
+      "uniform_random_top1": 0.20343855884455328,
+      "by_version": {
+        "v0": {
+          "n": 161,
+          "nll": 1.5175858619228837,
+          "top1": 0.5652173913043478
+        },
+        "v1": {
+          "n": 24,
+          "nll": 1.5110935521569047,
+          "top1": 0.5416666666666666
+        },
+        "v2": {
+          "n": 319,
+          "nll": 1.6139244987991423,
+          "top1": 0.5517241379310345
+        }
+      }
+    },
+    "test": {
+      "n": 397,
+      "nll": 1.620946113447463,
+      "uniform_nll": 2.0749223082305077,
+      "top1": 0.491183879093199,
+      "uniform_random_top1": 0.20567130748825802,
+      "by_version": {
+        "v0": {
+          "n": 142,
+          "nll": 1.431669145854679,
+          "top1": 0.5774647887323944
+        },
+        "v1": {
+          "n": 34,
+          "nll": 1.838086626578433,
+          "top1": 0.35294117647058826
+        },
+        "v2": {
+          "n": 221,
+          "nll": 1.7091567557629506,
+          "top1": 0.45701357466063347
+        }
+      }
+    }
+  },
+  "learning_curve": [
+    {
+      "epoch": 1,
+      "validation_nll": 1.7052183805995575,
+      "train_nll": 1.735451644261464
+    },
+    {
+      "epoch": 11,
+      "validation_nll": 1.5853585260733956,
+      "train_nll": 1.6291441488741096
+    },
+    {
+      "epoch": 21,
+      "validation_nll": 1.5817937246768037,
+      "train_nll": 1.6236856971997353
+    },
+    {
+      "epoch": 31,
+      "validation_nll": 1.5814742381854332,
+      "train_nll": 1.6239742537792985
+    },
+    {
+      "epoch": 41,
+      "validation_nll": 1.5786482625266904,
+      "train_nll": 1.6217323993030262
+    },
+    {
+      "epoch": 51,
+      "validation_nll": 1.5824414345511233,
+      "train_nll": 1.6229097343517203
+    },
+    {
+      "epoch": 61,
+      "validation_nll": 1.5816278471259595,
+      "train_nll": 1.6237911574834212
+    },
+    {
+      "epoch": 71,
+      "validation_nll": 1.5829156639221522,
+      "train_nll": 1.6231231358497031
+    },
+    {
+      "epoch": 81,
+      "validation_nll": 1.5807036490524167,
+      "train_nll": 1.6229619773193031
+    },
+    {
+      "epoch": 91,
+      "validation_nll": 1.5791992692012138,
+      "train_nll": 1.6217964121150366
+    },
+    {
+      "epoch": 101,
+      "validation_nll": 1.578252944718803,
+      "train_nll": 1.6217421477306277
+    },
+    {
+      "epoch": 111,
+      "validation_nll": 1.5876409255225084,
+      "train_nll": 1.627543010319153
+    },
+    {
+      "epoch": 121,
+      "validation_nll": 1.584475941393807,
+      "train_nll": 1.626362042580097
+    },
+    {
+      "epoch": 131,
+      "validation_nll": 1.5826768992117077,
+      "train_nll": 1.6236776125692234
+    },
+    {
+      "epoch": 141,
+      "validation_nll": 1.5819498660652187,
+      "train_nll": 1.6233290040135413
+    },
+    {
+      "epoch": 151,
+      "validation_nll": 1.5794541253767722,
+      "train_nll": 1.6222449217784363
+    },
+    {
+      "epoch": 161,
+      "validation_nll": 1.5815743084865592,
+      "train_nll": 1.6238251232707668
+    },
+    {
+      "epoch": 171,
+      "validation_nll": 1.5847709309969333,
+      "train_nll": 1.6245664315181585
+    },
+    {
+      "epoch": 180,
+      "validation_nll": 1.5806897329150058,
+      "train_nll": 1.6230546204256378
+    }
+  ],
+  "belief": {
+    "n": 26,
+    "prior": {
+      "response_brier": 0.18111478365384615,
+      "high_count_mae": 0.2744391025641026
+    },
+    "posterior": {
+      "response_brier": 0.1721384176628994,
+      "high_count_mae": 0.2656627793301423
+    },
+    "brier_change_95": [
+      -0.02012896854069763,
+      -0.00016421256774854488
+    ],
+    "positions": [
+      {
+        "seed": 14027,
+        "opponent_n": 3,
+        "history": 9,
+        "player": "astra/v0/low",
+        "samples": 96,
+        "response_label": true,
+        "prior_response": 1.0,
+        "posterior_response": 1.0,
+        "high_label": 1,
+        "prior_high": 0.65625,
+        "posterior_high": 0.7515329173779042,
+        "effective_samples": 83.77393435805834
+      },
+      {
+        "seed": 21003,
+        "opponent_n": 13,
+        "history": 8,
+        "player": "sol/v0/low",
+        "samples": 96,
+        "response_label": true,
+        "prior_response": 1.0,
+        "posterior_response": 1.0,
+        "high_label": 1,
+        "prior_high": 0.9791666666666666,
+        "posterior_high": 0.974412921210875,
+        "effective_samples": 95.50643412916989
+      },
+      {
+        "seed": 21006,
+        "opponent_n": 10,
+        "history": 12,
+        "player": "sol/v1/low",
+        "samples": 96,
+        "response_label": true,
+        "prior_response": 0.8125,
+        "posterior_response": 0.7956296876540094,
+        "high_label": 0,
+        "prior_high": 0.0,
+        "posterior_high": 0.0,
+        "effective_samples": 95.58807518359693
+      },
+      {
+        "seed": 21010,
+        "opponent_n": 2,
+        "history": 10,
+        "player": "sol/v1/low",
+        "samples": 96,
+        "response_label": true,
+        "prior_response": 0.16666666666666666,
+        "posterior_response": 0.2025759272998822,
+        "high_label": 1,
+        "prior_high": 0.17708333333333334,
+        "posterior_high": 0.21898595283805725,
+        "effective_samples": 87.98887195428817
+      },
+      {
+        "seed": 32006,
+        "opponent_n": 3,
+        "history": 12,
+        "player": "sol/v2/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.0,
+        "posterior_response": 0.0,
+        "high_label": 0,
+        "prior_high": 0.0,
+        "posterior_high": 0.0,
+        "effective_samples": 91.20368121117181
+      },
+      {
+        "seed": 32017,
+        "opponent_n": 5,
+        "history": 6,
+        "player": "sol/v1/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.0,
+        "posterior_response": 0.0,
+        "high_label": 2,
+        "prior_high": 1.0208333333333333,
+        "posterior_high": 1.0732709242181007,
+        "effective_samples": 91.0314444213532
+      },
+      {
+        "seed": 51041,
+        "opponent_n": 3,
+        "history": 15,
+        "player": "sol/v2/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.0,
+        "posterior_response": 0.0,
+        "high_label": 1,
+        "prior_high": 0.3958333333333333,
+        "posterior_high": 0.4617358259268434,
+        "effective_samples": 93.37100417457701
+      },
+      {
+        "seed": 51042,
+        "opponent_n": 11,
+        "history": 16,
+        "player": "sol/v0/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.7083333333333334,
+        "posterior_response": 0.660201606890667,
+        "high_label": 0,
+        "prior_high": 0.4791666666666667,
+        "posterior_high": 0.4120742894555482,
+        "effective_samples": 91.42005362160639
+      },
+      {
+        "seed": 51043,
+        "opponent_n": 10,
+        "history": 12,
+        "player": "sol/v0/low",
+        "samples": 96,
+        "response_label": true,
+        "prior_response": 1.0,
+        "posterior_response": 1.0,
+        "high_label": 2,
+        "prior_high": 0.8958333333333334,
+        "posterior_high": 0.964010670327016,
+        "effective_samples": 85.23947072963618
+      },
+      {
+        "seed": 51044,
+        "opponent_n": 3,
+        "history": 12,
+        "player": "sol/v0/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.125,
+        "posterior_response": 0.1552274752883015,
+        "high_label": 0,
+        "prior_high": 0.125,
+        "posterior_high": 0.1552274752883015,
+        "effective_samples": 79.78071916787405
+      },
+      {
+        "seed": 51056,
+        "opponent_n": 3,
+        "history": 9,
+        "player": "sol/v2/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.23958333333333334,
+        "posterior_response": 0.26369622355203537,
+        "high_label": 1,
+        "prior_high": 0.4583333333333333,
+        "posterior_high": 0.4819011692881625,
+        "effective_samples": 91.91752479497259
+      },
+      {
+        "seed": 63058,
+        "opponent_n": 9,
+        "history": 12,
+        "player": "astra/v0/low",
+        "samples": 96,
+        "response_label": true,
+        "prior_response": 1.0,
+        "posterior_response": 0.9999999999999999,
+        "high_label": 1,
+        "prior_high": 0.5729166666666666,
+        "posterior_high": 0.5666165128905936,
+        "effective_samples": 94.00860692498473
+      },
+      {
+        "seed": 63059,
+        "opponent_n": 2,
+        "history": 17,
+        "player": "sol/v2/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.0,
+        "posterior_response": 0.0,
+        "high_label": 0,
+        "prior_high": 0.0,
+        "posterior_high": 0.0,
+        "effective_samples": 94.1470276522914
+      },
+      {
+        "seed": 63065,
+        "opponent_n": 5,
+        "history": 13,
+        "player": "sol/v2/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.0,
+        "posterior_response": 0.0,
+        "high_label": 0,
+        "prior_high": 0.0,
+        "posterior_high": 0.0,
+        "effective_samples": 91.2297893553499
+      },
+      {
+        "seed": 92011,
+        "opponent_n": 3,
+        "history": 8,
+        "player": "luna/v2/low",
+        "samples": 96,
+        "response_label": true,
+        "prior_response": 0.09375,
+        "posterior_response": 0.0927945547004006,
+        "high_label": 0,
+        "prior_high": 0.3020833333333333,
+        "posterior_high": 0.35574770478114687,
+        "effective_samples": 91.74751370974826
+      },
+      {
+        "seed": 92014,
+        "opponent_n": 11,
+        "history": 8,
+        "player": "astra/v2/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.13541666666666666,
+        "posterior_response": 0.11287850678025453,
+        "high_label": 1,
+        "prior_high": 1.3645833333333333,
+        "posterior_high": 1.4175240942711882,
+        "effective_samples": 90.84773422802479
+      },
+      {
+        "seed": 92018,
+        "opponent_n": 5,
+        "history": 9,
+        "player": "luna/v2/low",
+        "samples": 96,
+        "response_label": true,
+        "prior_response": 0.3645833333333333,
+        "posterior_response": 0.36286539281495733,
+        "high_label": 1,
+        "prior_high": 0.8333333333333334,
+        "posterior_high": 0.8719123651933022,
+        "effective_samples": 89.57561205225821
+      },
+      {
+        "seed": 92019,
+        "opponent_n": 2,
+        "history": 8,
+        "player": "astra/v2/low",
+        "samples": 96,
+        "response_label": true,
+        "prior_response": 0.8125,
+        "posterior_response": 0.8073064791703182,
+        "high_label": 0,
+        "prior_high": 0.0,
+        "posterior_high": 0.0,
+        "effective_samples": 93.54035439552938
+      },
+      {
+        "seed": 92023,
+        "opponent_n": 7,
+        "history": 11,
+        "player": "astra/v2/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.0,
+        "posterior_response": 0.0,
+        "high_label": 0,
+        "prior_high": 0.3125,
+        "posterior_high": 0.38562657545343043,
+        "effective_samples": 76.52716514331573
+      },
+      {
+        "seed": 92027,
+        "opponent_n": 2,
+        "history": 15,
+        "player": "sol/v2/low",
+        "samples": 96,
+        "response_label": true,
+        "prior_response": 1.0,
+        "posterior_response": 0.9999999999999999,
+        "high_label": 0,
+        "prior_high": 0.0,
+        "posterior_high": 0.0,
+        "effective_samples": 93.57553879025255
+      },
+      {
+        "seed": 105006,
+        "opponent_n": 5,
+        "history": 10,
+        "player": "luna/v2/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.0,
+        "posterior_response": 0.0,
+        "high_label": 0,
+        "prior_high": 0.34375,
+        "posterior_high": 0.30781763241606924,
+        "effective_samples": 88.18859549539299
+      },
+      {
+        "seed": 105008,
+        "opponent_n": 3,
+        "history": 17,
+        "player": "astra/v0/low",
+        "samples": 96,
+        "response_label": true,
+        "prior_response": 0.08333333333333333,
+        "posterior_response": 0.09309729283509732,
+        "high_label": 0,
+        "prior_high": 0.19791666666666666,
+        "posterior_high": 0.23759375018887055,
+        "effective_samples": 87.40518153145892
+      },
+      {
+        "seed": 105029,
+        "opponent_n": 6,
+        "history": 13,
+        "player": "astra/v0/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.5729166666666666,
+        "posterior_response": 0.47267258318572647,
+        "high_label": 0,
+        "prior_high": 0.0,
+        "posterior_high": 0.0,
+        "effective_samples": 81.92933799309073
+      },
+      {
+        "seed": 105034,
+        "opponent_n": 2,
+        "history": 13,
+        "player": "luna/v2/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.0,
+        "posterior_response": 0.0,
+        "high_label": 0,
+        "prior_high": 0.0,
+        "posterior_high": 0.0,
+        "effective_samples": 95.55896763562701
+      },
+      {
+        "seed": 105035,
+        "opponent_n": 2,
+        "history": 22,
+        "player": "astra/v0/low",
+        "samples": 96,
+        "response_label": false,
+        "prior_response": 0.19791666666666666,
+        "posterior_response": 0.16414541109651284,
+        "high_label": 0,
+        "prior_high": 0.0,
+        "posterior_high": 0.0,
+        "effective_samples": 91.48939703121522
+      },
+      {
+        "seed": 105040,
+        "opponent_n": 2,
+        "history": 15,
+        "player": "luna/v2/low",
+        "samples": 96,
+        "response_label": true,
+        "prior_response": 0.041666666666666664,
+        "posterior_response": 0.04251429841222346,
+        "high_label": 0,
+        "prior_high": 0.0,
+        "posterior_high": 0.0,
+        "effective_samples": 94.56935626175931
+      }
+    ]
+  },
+  "split_seeds": {
+    "train": [
+      14021,
+      14022,
+      14023,
+      14024,
+      14026,
+      14028,
+      14029,
+      14030,
+      21001,
+      21002,
+      21004,
+      21005,
+      21007,
+      21008,
+      21009,
+      21011,
+      21012,
+      32001,
+      32003,
+      32004,
+      32005,
+      32008,
+      32009,
+      32010,
+      32011,
+      32012,
+      32013,
+      32014,
+      32015,
+      32016,
+      51046,
+      51047,
+      51048,
+      51050,
+      51051,
+      51053,
+      51055,
+      51057,
+      51058,
+      51062,
+      51063,
+      51065,
+      51066,
+      51069,
+      51070,
+      51071,
+      63051,
+      63052,
+      63054,
+      63055,
+      63056,
+      63057,
+      63060,
+      63062,
+      92001,
+      92002,
+      92003,
+      92004,
+      92005,
+      92007,
+      92008,
+      92009,
+      92012,
+      92013,
+      92016,
+      92020,
+      92021,
+      92022,
+      92024,
+      92030,
+      92032,
+      92033,
+      92035,
+      105001,
+      105002,
+      105004,
+      105007,
+      105010,
+      105011,
+      105012,
+      105013,
+      105014,
+      105015,
+      105016,
+      105017,
+      105018,
+      105019,
+      105020,
+      105021,
+      105022,
+      105023,
+      105024,
+      105025,
+      105027,
+      105028,
+      105030,
+      105032,
+      105033,
+      105036,
+      105037,
+      105038,
+      105039
+    ],
+    "validation": [
+      14025,
+      14031,
+      14032,
+      32002,
+      32007,
+      32018,
+      51045,
+      51049,
+      51052,
+      51054,
+      51059,
+      51060,
+      51061,
+      51064,
+      51068,
+      51072,
+      63053,
+      63061,
+      63063,
+      63066,
+      92006,
+      92010,
+      92015,
+      92017,
+      92025,
+      92026,
+      92028,
+      92029,
+      92031,
+      92034,
+      92036,
+      105003,
+      105005,
+      105009,
+      105026,
+      105031
+    ],
+    "test": [
+      14027,
+      21003,
+      21006,
+      21010,
+      32006,
+      32017,
+      51041,
+      51042,
+      51043,
+      51044,
+      51056,
+      51067,
+      63058,
+      63059,
+      63064,
+      63065,
+      92011,
+      92014,
+      92018,
+      92019,
+      92023,
+      92027,
+      105006,
+      105008,
+      105029,
+      105034,
+      105035,
+      105040
+    ]
+  },
+  "source_game_sha256": {
+    "tiers": "8d4baa8919ff85a67c45ed98153bf378be24e607c79dbb030d01396461ad8cc0",
+    "improvement": "af1b3d4825d09b902be29b7005fd41bf023b3dec9f9a42a483de3c277e9f45ac",
+    "rollout": "d7c2fae0434d81c2f37b23de24739978130cb655f901d76a381ad7b1438668ee",
+    "holdout": "31c496f64f7c714b64ab182f68adc45f69484617880eec51018f1d3d915b982a",
+    "transfer": "07b85db6580e8a2173f44ae50bba2c4f8ce13b9880fcb6270a00ece899726415",
+    "league": "c1a5ac00d08b14f93c0266684112147275e3f2cabd15762568015b82bdf97352",
+    "replication": "f9e23606767b43af66901e6025d7d92977035fc9670a0c87016e86f3f2da4255"
+  },
+  "seconds": 20.639,
+  "model_sha256": "7e1488179493e81fc7312c892fa3b5234b3b14d4e88e3e069e98db23d79cc39d",
+  "decisions_sha256": "68d68c6a61b4fe11ab4fe2a344711e5d029bb5ed09f2cc63bea22da2c4e8625d"
+}

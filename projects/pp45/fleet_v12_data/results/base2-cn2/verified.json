@@ -1,0 +1,17 @@
+{
+  "job": "base2-cn2",
+  "archive": "67994b642d7f537a422f25682b028ac103c67164dc26234b06111575c84b632a",
+  "bytes": 93720,
+  "totals": {
+    "deals": 2048,
+    "rescored_games": 64,
+    "games": 4096
+  },
+  "compute_s": 106.54102802200941,
+  "ci_polls": 113,
+  "ci_peak": 0,
+  "pauses": 0,
+  "min_memory_mb": 12157,
+  "checks_sha256": "18e8b55ffe22291e5f8c1832b67ce31f90ed7385cc9a177b994c067b1b9fcf10",
+  "verified": true
+}

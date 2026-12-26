@@ -1,0 +1,116 @@
+{
+  "start": 701030001,
+  "actor": "v12_data/league/r0/e5.bin",
+  "league": [
+    "v12_data/league/r0/e5.bin",
+    "v12_data/league/r0/e5.bin",
+    "v12_data/league/r0/e5.bin",
+    "v12_data/league/r0/e5.bin",
+    "v12_data/league/r0/e5.bin",
+    "challenge_data/v6-4.bin",
+    "challenge_data/student-8.bin",
+    "compact_data/v8-6.bin",
+    "v12_data/league/r0/e1.bin",
+    "v12_data/league/r1/e1.bin",
+    "v12_data/league/r2/e1.bin"
+  ],
+  "opponents": {
+    "challenge_data/student-8.bin": 390,
+    "v12_data/league/r0/e5.bin": 1839,
+    "compact_data/v8-6.bin": 363,
+    "v12_data/league/r1/e1.bin": 357,
+    "v12_data/league/r0/e1.bin": 377,
+    "challenge_data/v6-4.bin": 388,
+    "v12_data/league/r2/e1.bin": 382
+  },
+  "games": 4096,
+  "train": 18428,
+  "valid": 2682,
+  "rollouts": 5649602,
+  "seconds": 176.27787907799984,
+  "initial": 0.6107622981071472,
+  "best": 0.6107622981071472,
+  "choice": "v12_data/league/r0/e5.bin",
+  "curve": [
+    {
+      "epoch": 1,
+      "regret": 0.6231494545936584,
+      "metrics": [
+        1.3456817865371704,
+        0.06766660511493683,
+        0.001992856152355671,
+        0.007507051806896925,
+        1.422851800918579
+      ],
+      "sha256": "7869160f14f6464da15c31523fd728f7fd4320f72f0a53b22ffeb2298529ed58"
+    },
+    {
+      "epoch": 2,
+      "regret": 0.6192188858985901,
+      "metrics": [
+        1.3379122018814087,
+        0.06698725372552872,
+        0.00283382972702384,
+        0.007512671407312155,
+        1.4156622886657715
+      ],
+      "sha256": "97385c633aae0bab4f2add9e529d80334c101d72c2458f7d9b048c2526bb2afa"
+    },
+    {
+      "epoch": 3,
+      "regret": 0.6262426972389221,
+      "metrics": [
+        1.3338720798492432,
+        0.06690216064453125,
+        0.0031687580049037933,
+        0.007495461963117123,
+        1.411716103553772
+      ],
+      "sha256": "b40734d0050313b0dc9841f89fcadb17b6e40f04b8ce13bae570f181049f16d4"
+    },
+    {
+      "epoch": 4,
+      "regret": 0.6208586096763611,
+      "metrics": [
+        1.3302662372589111,
+        0.06620965152978897,
+        0.003692885162308812,
+        0.007456182036548853,
+        1.4080442190170288
+      ],
+      "sha256": "ca451a29489258330b35851f0f002be0c09c5e4e7378be3a7845e814adacd295"
+    },
+    {
+      "epoch": 5,
+      "regret": 0.6124163269996643,
+      "metrics": [
+        1.3272781372070312,
+        0.06608561426401138,
+        0.004321327432990074,
+        0.007450165692716837,
+        1.4054447412490845
+      ],
+      "sha256": "d35bd2561c188905de2a4296c9c4efaf531b7a6b132c7d80bd404ca6e049d203"
+    },
+    {
+      "epoch": 6,
+      "regret": 0.6163058876991272,
+      "metrics": [
+        1.3244129419326782,
+        0.06596939265727997,
+        0.004639486316591501,
+        0.007432722486555576,
+        1.4026397466659546
+      ],
+      "sha256": "e2d46d22ca05a896e1a7524e4c262443ca37357af756bfdc3e62f50e6a7b3f00"
+    }
+  ],
+  "metrics": [
+    "distill",
+    "clipped_pg",
+    "kl",
+    "centered",
+    "total"
+  ],
+  "peak_bytes": 366346240
+}

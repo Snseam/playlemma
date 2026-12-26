@@ -1,0 +1,113 @@
+{
+  "games": 67480,
+  "train": 239018,
+  "valid": 26621,
+  "base": "7ed04df6ae849e28214c922231b9108a7cd7989935344b4b1911ce5f9dc541a5",
+  "input": "b8f63c4dc1f14c42674c89324ec89c1ac5ab73a9257af9e9273f873d9cff6ce7",
+  "source": "a79a9dda3e9077819d09229e62353ed6239fef2e17abb12fbae00a8b3ecad863",
+  "curve": [
+    {
+      "epoch": 0,
+      "cross_entropy": 0.9452334642410278,
+      "recall": 0.646181583404541,
+      "elapsed": 32.02527316499982,
+      "peak": 6615931392
+    },
+    {
+      "epoch": 1,
+      "cross_entropy": 0.8631606698036194,
+      "recall": 0.6676684021949768,
+      "elapsed": 32.87457707999965,
+      "peak": 6615931392,
+      "sha256": "86caf511f7e64a0468216e0a0b80da04d1b6145234bd68dd3491f48659d4183c"
+    },
+    {
+      "epoch": 2,
+      "cross_entropy": 0.852884829044342,
+      "recall": 0.6715750694274902,
+      "elapsed": 33.62413654099964,
+      "peak": 6615931392,
+      "sha256": "f0ff708a5e9868bfba786e4ec450a2c0c92d5de5b21fb949204a90e42d4f1569"
+    },
+    {
+      "epoch": 3,
+      "cross_entropy": 0.8438172936439514,
+      "recall": 0.6742796897888184,
+      "elapsed": 34.37422060499921,
+      "peak": 6615931392,
+      "sha256": "481307dec5e9b7b696e25e3526ad164aa8c23337ff9e7c5e877ac4a7e3801d52"
+    },
+    {
+      "epoch": 4,
+      "cross_entropy": 0.841239333152771,
+      "recall": 0.6769843101501465,
+      "elapsed": 35.12015544799942,
+      "peak": 6615931392,
+      "sha256": "a4652d819733f6a0a31f5ee6621ba5bbdbfdf0fc819bbf8705262c30e52a7606"
+    },
+    {
+      "epoch": 5,
+      "cross_entropy": 0.8361865282058716,
+      "recall": 0.6784868836402893,
+      "elapsed": 35.882524308999564,
+      "peak": 6615931392,
+      "sha256": "677fbfed49ac1eb3c51665a02707feb9c71a31f92b2f08a8bd73aaa52efa43ff"
+    },
+    {
+      "epoch": 6,
+      "cross_entropy": 0.8342387080192566,
+      "recall": 0.6792757511138916,
+      "elapsed": 36.661280414999965,
+      "peak": 6615931392,
+      "sha256": "543000da9fcbeded8d11ad4782d71dd91f7376edc9f27220f002eb06deccba4c"
+    },
+    {
+      "epoch": 7,
+      "cross_entropy": 0.8310705423355103,
+      "recall": 0.6800646185874939,
+      "elapsed": 37.430951177999304,
+      "peak": 6615931392,
+      "sha256": "d2f531baaffdbc199339c7c98a5294b6022a380aa7f6afa3b89a4931591d3996"
+    },
+    {
+      "epoch": 8,
+      "cross_entropy": 0.8294054865837097,
+      "recall": 0.6812666654586792,
+      "elapsed": 38.23871274999965,
+      "peak": 6615931392,
+      "sha256": "5df8905932a30d197c1e4adeab25d3e0e96b5b9c9eef46727064cb3f78b6126b"
+    },
+    {
+      "epoch": 9,
+      "cross_entropy": 0.8290907144546509,
+      "recall": 0.6825438737869263,
+      "elapsed": 39.01747839199925,
+      "peak": 6615931392,
+      "sha256": "7c65effde669af82ad796750a61eedb48c47d3fb4bd72a8bfc8237a4967ba96f"
+    },
+    {
+      "epoch": 10,
+      "cross_entropy": 0.8260477185249329,
+      "recall": 0.6840464472770691,
+      "elapsed": 39.798067144000015,
+      "peak": 6615931392,
+      "sha256": "9cb94dbc8cf60fb21b9f45bd9da0fbc223e5a3d0809d7fcfd069bdb50d819096"
+    },
+    {
+      "epoch": 11,
+      "cross_entropy": 0.8241514563560486,
+      "recall": 0.6847601532936096,
+      "elapsed": 40.54121275199941,
+      "peak": 6615931392,
+      "sha256": "ad66d4dab22a6c50db21e7c06a0892fa3fe5e14fa213a6ad598f8824418a3e29"
+    },
+    {
+      "epoch": 12,
+      "cross_entropy": 0.822041928768158,
+      "recall": 0.6829195022583008,
+      "elapsed": 41.33899700499933,
+      "peak": 6615931392,
+      "sha256": "fa17928f4a070532d47bc00ce8744c29111cff37438f1b04d426764b37e0673d"
+    }
+  ]
+}

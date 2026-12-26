@@ -1,0 +1,17 @@
+{
+  "job": "s12-cn2",
+  "archive": "7b8a7d1e6aa5074de7f7c4fa5b80076d3eb2794829f8cf860bded2262915dd54",
+  "bytes": 159967,
+  "totals": {
+    "deals": 4096,
+    "rescored_games": 32,
+    "games": 8192
+  },
+  "compute_s": 61.94718843395822,
+  "ci_polls": 71,
+  "ci_peak": 0,
+  "pauses": 0,
+  "min_memory_mb": 11609,
+  "checks_sha256": "100c3b6e2e02805f1f453b83b847dc7f3fe63c98a02987540e793f52ef42d762",
+  "verified": true
+}

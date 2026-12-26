@@ -1,0 +1,38 @@
+{
+  "seed": 95010001,
+  "n": 1500,
+  "weights": "v6-4.bin",
+  "opponent": "K48",
+  "search": {
+    "worlds": 128,
+    "top": 8,
+    "bonus": 3.0,
+    "prior": 3.0,
+    "temp": 0.052,
+    "length": 3,
+    "power": 0.6,
+    "late": true
+  },
+  "sha256": {
+    "challenge_data/v6-4.bin": "1e99cf0c42863e2fb495b272dec08e604a0d57938bed6522a5e96ae726a9cb93",
+    "challenge/student.py": "af3a74d98a9222343cc003a91b5082ad87f4eae8ac84163fa03c142e80f8e59d",
+    "challenge/student.cpp": "eb4ab6bfc684f8e7d171fa291448a037686965d13a530c76ae9f0381a6af7cfa",
+    "challenge/match.py": "fd1e4662bd1432057fc2d805cdd9c90caed50fa1ab1a78975edacf11d87d56d1",
+    "challenge/model.py": "64054c0f03193090836faa5cdbc415e83b88a49a57abbe16d895fa5752fbcd47",
+    "challenge/sim.cpp": "33fcc9cdeebf28dd72d1feb271922125cd0a446dd2891b21893455ee952bbf2f",
+    "challenge/encode.hpp": "cacafddf6743f36449125c9a0198410744425ac68aea33e526695eca2e638db0",
+    "challenge/rules.hpp": "bdafa82ff92ad34807bdd25c95100d4ec595bf36185fd4a65740a63b0252214e",
+    "challenge/arena.py": "8f8a8212b6bdda8419d9918e978fecbfd30f545ffc6c7e7e2f9923e436e2d01f",
+    "challenge/stats.py": "fc4c350dd786a480de269c222a48c956d3e2514959928e54c2581c9223018e41",
+    "pp45/engine.py": "364b660c5373469aa642756b72e13eaea057afd7182427708d08ef57777e19db",
+    "pp45/belief.py": "754b81adc7424a69f96227b0c2e9f5ea45ace61dd26aff0d7a91c766e3dd02c3",
+    "pp45/oracle.py": "eb688cb718eea591694fbb80d1d399a1a14aad52fc0371be6d4dc1d8e9627cea",
+    "pp45/player.py": "6b52e46eb20d848ee26cff25b44e96bd1cdc32e6fa1ed3c619a9a20028e0bb6d",
+    "challenge/agent.py": "973d3a21df3df08cce14c95c8d1c4135aaa73e7f195faa2e42decc3e0359d9ab",
+    "challenge/posterior.cpp": "ad23c23025115e6d28ce29569b38929371566a0e8a55c0bd647bec4a0cec6542",
+    "challenge/study.py": "6f7776ecf0213551660eb53c4c40fe5eab54f9e59af0383ea4973cdd9d2a890c",
+    "phase2/late.py": "9f9c65c27da2907f711425a53f3d7e7610eebbd34b5f2acad6aa1530d9b2e36e",
+    "pp45/forecast.py": "361cde4186818bfe592776a141d07367419a6ade90c46738b8813202b4c17c4a"
+  },
+  "teacher_sha256": "dd11df77382d07a45c7ff7c7c696ed3690dec8fb71f7596b750828523228823d"
+}

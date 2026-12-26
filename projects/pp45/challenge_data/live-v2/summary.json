@@ -1,0 +1,40 @@
+{
+  "players": [
+    "v7",
+    "sol/v2/low"
+  ],
+  "pairs": 128,
+  "games": 256,
+  "wins": 153,
+  "net": 371,
+  "mean": 1.44921875,
+  "ci95": [
+    0.785,
+    2.133
+  ],
+  "win_pct": 59.77,
+  "wdl": [
+    60,
+    40,
+    28
+  ],
+  "without_best": 1.3464566929133859,
+  "without_shutouts": 1.4375,
+  "non_shut_pairs": 112,
+  "shutouts": [
+    15,
+    12
+  ],
+  "bombs": [
+    14,
+    17
+  ],
+  "modes": {
+    "v7": 981,
+    "forced": 1729,
+    "Codex": 863
+  },
+  "calls": 66,
+  "codex_decisions": 863,
+  "retries": 0
+}

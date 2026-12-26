@@ -1,0 +1,13 @@
+{
+  "corpus": "compute_data/timing-corpus-calibration.json",
+  "corpus_sha256": "34616b8bee2dc3efdc1f6639f38b46d78e618b109526fe05dfcde42577185850",
+  "warmup": "compute_data/timing-corpus-warmup.json",
+  "warmup_sha256": "edd0c7a6a71036bf620110c2421c1c821f779b1598ece30ad26e8f3a0f8d2f86",
+  "policies": {
+    "K8": "compute.timing:k8",
+    "V6-24x5": "compute.timing:v6_24x5"
+  },
+  "timeout_ms": 20.0,
+  "order_seed": 781003,
+  "timer_sha256": "7e72267104c6579feba80dc0e0afa22a6f0563aae5a3549c06ce47e9b7dd327d"
+}

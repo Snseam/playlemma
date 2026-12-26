@@ -1,0 +1,17 @@
+{
+  "job": "timex-cn2",
+  "archive": "8adc36926112a1da2e691a2eb8c0b1c43abfde03d02dd1714295394df3fd739a",
+  "bytes": 87944,
+  "totals": {
+    "deals": 2048,
+    "rescored_games": 32,
+    "games": 4096
+  },
+  "compute_s": 22.34194643399678,
+  "ci_polls": 31,
+  "ci_peak": 0,
+  "pauses": 0,
+  "min_memory_mb": 12213,
+  "checks_sha256": "c2a904eaa56ca2121d19d077cb13600aaa2fe083180c10ae8bf0fed24fb6f814",
+  "verified": true
+}

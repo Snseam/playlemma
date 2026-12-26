@@ -1,0 +1,181 @@
+{
+  "deals": 64,
+  "games": 128,
+  "wins": 65,
+  "losses": 63,
+  "total_net": 62,
+  "win_rate": {
+    "n": 64,
+    "mean": 0.5078125,
+    "ci95": [
+      0.46875,
+      0.546875
+    ],
+    "se": 0.02081006885557589
+  },
+  "net": {
+    "n": 64,
+    "mean": 0.484375,
+    "ci95": [
+      -0.1484375,
+      1.1953125
+    ],
+    "se": 0.34842487654192256
+  },
+  "passed": false,
+  "sign": {
+    "win_sweeps": 4,
+    "split_pairs": 57,
+    "loss_sweeps": 3,
+    "p_two_sided": 1.0,
+    "net_positive_pairs": 18,
+    "net_zero_pairs": 31,
+    "net_negative_pairs": 15,
+    "net_p_two_sided": 0.7283324808813632
+  },
+  "without_shutouts": {
+    "deals": 55,
+    "games": 110,
+    "wins": 56,
+    "losses": 54,
+    "total_net": 7,
+    "win_rate": {
+      "n": 55,
+      "mean": 0.509090909090909,
+      "ci95": [
+        0.4636363636363636,
+        0.5545454545454546
+      ],
+      "se": 0.024242424242424242
+    },
+    "net": {
+      "n": 55,
+      "mean": 0.06363636363636363,
+      "ci95": [
+        -0.4727272727272727,
+        0.5818181818181818
+      ],
+      "se": 0.2696969696969697
+    },
+    "passed": false,
+    "removed_pairs": 9
+  },
+  "initiative": {
+    "first": {
+      "games": 64,
+      "wins": 40,
+      "win_rate": {
+        "n": 64,
+        "mean": 0.625,
+        "ci95": [
+          0.5,
+          0.734375
+        ],
+        "se": 0.060993754559283325
+      },
+      "net": {
+        "n": 64,
+        "mean": 7.171875,
+        "ci95": [
+          4.40625,
+          10.03125
+        ],
+        "se": 1.4370996142714971
+      }
+    },
+    "second": {
+      "games": 64,
+      "wins": 25,
+      "win_rate": {
+        "n": 64,
+        "mean": 0.390625,
+        "ci95": [
+          0.265625,
+          0.515625
+        ],
+        "se": 0.06146842128667525
+      },
+      "net": {
+        "n": 64,
+        "mean": -6.203125,
+        "ci95": [
+          -8.90625,
+          -3.59375
+        ],
+        "se": 1.3687954688215
+      }
+    }
+  },
+  "shutouts": {
+    "ours": 9,
+    "opponent": 6
+  },
+  "bombs": {
+    "ours": 3,
+    "opponent": 5
+  },
+  "winner_with_negative_net_games": 7,
+  "largest_pair": {
+    "seed": 210010017,
+    "net_contribution": 27.0,
+    "pair_mean_net": 13.5,
+    "mean_without": 0.2777777777777778,
+    "win_rate_without": 0.5079365079365079
+  },
+  "smallest_pair": {
+    "seed": 210010047,
+    "net_contribution": -13.0,
+    "pair_mean_net": -6.5,
+    "mean_without": 0.5952380952380952,
+    "win_rate_without": 0.5079365079365079
+  },
+  "largest_absolute_pair": {
+    "seed": 210010017,
+    "net_contribution": 27.0,
+    "pair_mean_net": 13.5,
+    "mean_without": 0.2777777777777778,
+    "win_rate_without": 0.5079365079365079
+  },
+  "bootstrap": {
+    "unit": "whole shuffled deal, both swapped-seat games",
+    "draws": 20000,
+    "seed": 551311,
+    "interval": "percentile 95%"
+  },
+  "pass_criteria": {
+    "win_rate_lower_strictly_above": 0.5,
+    "mean_net_lower_strictly_above": 0
+  },
+  "replay": {
+    "deals": 64,
+    "games": 128,
+    "model_or_policy_choices": 868,
+    "forced": 819,
+    "actions": 1687,
+    "verified": true
+  },
+  "performance": {
+    "seconds": 3.7117303500001526,
+    "games_per_second": 34.48526372612028,
+    "runtime": {
+      "waves": 13,
+      "opponent_choices": 434,
+      "player_choices": 434,
+      "cpu_wait_seconds": 0.008512475000316044,
+      "parity_choices": 434
+    },
+    "player": {
+      "root_seconds": 0.13732338800105026,
+      "sample_seconds": 0.4834116710012495,
+      "rollout_seconds": 0.9473996040003385,
+      "batches": 13,
+      "searched_positions": 381,
+      "hypothetical_rollouts": 35622,
+      "forced": 0,
+      "finish": 30,
+      "root_only": 23
+    },
+    "scope": "Includes process startup, Python referee, root inference, sampling, GPU marshalling and continuation, CPU opponent decisions. Final statistical bootstrap excluded."
+  },
+  "plan_sha256": "fd66cd28c49775693c8e60f268608e4c122fe5f1101baba25e9ccd611ec68542"
+}

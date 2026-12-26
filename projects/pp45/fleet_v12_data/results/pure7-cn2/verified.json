@@ -1,0 +1,17 @@
+{
+  "job": "pure7-cn2",
+  "archive": "f58d3b66cae74c53f09b62fdc1dd1e0a3dbcdddb013e6ed4b6b928713f720b40",
+  "bytes": 1458788,
+  "totals": {
+    "deals": 24576,
+    "rescored_games": 128,
+    "games": 98304
+  },
+  "compute_s": 23.853430015966296,
+  "ci_polls": 34,
+  "ci_peak": 0,
+  "pauses": 0,
+  "min_memory_mb": 12228,
+  "checks_sha256": "ad942c444bf4b6e4a1fcf1d79253d470ac108a34a8245c153c9b5b8a63905121",
+  "verified": true
+}

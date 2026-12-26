@@ -1,0 +1,223 @@
+{
+  "deals": 3072,
+  "games": 6144,
+  "wins": 3218,
+  "losses": 2926,
+  "total_net": 1382,
+  "win_rate": {
+    "n": 3072,
+    "mean": 0.5237630208333334,
+    "ci95": [
+      0.5177408854166666,
+      0.52978515625
+    ],
+    "se": 0.003076031788583954
+  },
+  "net": {
+    "n": 3072,
+    "mean": 0.22493489583333334,
+    "ci95": [
+      0.14274088541666666,
+      0.3058268229166667
+    ],
+    "se": 0.04129602100837836
+  },
+  "passed": true,
+  "sign": {
+    "win_sweeps": 255,
+    "split_pairs": 2708,
+    "loss_sweeps": 109,
+    "p_two_sided": 1.3086373459811952e-14,
+    "net_positive_pairs": 726,
+    "net_zero_pairs": 1781,
+    "net_negative_pairs": 565,
+    "net_p_two_sided": 8.254082339659687e-06
+  },
+  "without_shutouts": {
+    "deals": 2590,
+    "games": 5180,
+    "wins": 2733,
+    "losses": 2447,
+    "total_net": 1173,
+    "win_rate": {
+      "n": 2590,
+      "mean": 0.5276061776061776,
+      "ci95": [
+        0.5206563706563706,
+        0.5347490347490348
+      ],
+      "se": 0.003618031780278843
+    },
+    "net": {
+      "n": 2590,
+      "mean": 0.22644787644787645,
+      "ci95": [
+        0.144980694980695,
+        0.3090733590733591
+      ],
+      "se": 0.04195633636389104
+    },
+    "passed": true,
+    "removed_pairs": 482
+  },
+  "initiative": {
+    "first": {
+      "games": 3072,
+      "wins": 1988,
+      "win_rate": {
+        "n": 3072,
+        "mean": 0.6471354166666666,
+        "ci95": [
+          0.6302083333333334,
+          0.6640625
+        ],
+        "se": 0.008623066027702296
+      },
+      "net": {
+        "n": 3072,
+        "mean": 6.2138671875,
+        "ci95": [
+          5.760091145833333,
+          6.6708984375
+        ],
+        "se": 0.23305731003850272
+      }
+    },
+    "second": {
+      "games": 3072,
+      "wins": 1230,
+      "win_rate": {
+        "n": 3072,
+        "mean": 0.400390625,
+        "ci95": [
+          0.3831380208333333,
+          0.4176432291666667
+        ],
+        "se": 0.008841709648350488
+      },
+      "net": {
+        "n": 3072,
+        "mean": -5.763997395833333,
+        "ci95": [
+          -6.225911458333333,
+          -5.311197916666667
+        ],
+        "se": 0.23412491363483653
+      }
+    }
+  },
+  "shutouts": {
+    "ours": 466,
+    "opponent": 459
+  },
+  "bombs": {
+    "ours": 422,
+    "opponent": 425
+  },
+  "winner_with_negative_net_games": 431,
+  "largest_pair": {
+    "seed": 731002786,
+    "net_contribution": 38.0,
+    "pair_mean_net": 19.0,
+    "mean_without": 0.21882123086942365,
+    "win_rate_without": 0.5236079452946922
+  },
+  "smallest_pair": {
+    "seed": 731002601,
+    "net_contribution": -27.0,
+    "pair_mean_net": -13.5,
+    "mean_without": 0.2294041028980788,
+    "win_rate_without": 0.5237707587105177
+  },
+  "largest_absolute_pair": {
+    "seed": 731002786,
+    "net_contribution": 38.0,
+    "pair_mean_net": 19.0,
+    "mean_without": 0.21882123086942365,
+    "win_rate_without": 0.5236079452946922
+  },
+  "bootstrap": {
+    "unit": "whole shuffled deal, both swapped-seat games",
+    "draws": 20000,
+    "seed": 551311,
+    "interval": "percentile 95%"
+  },
+  "pass_criteria": {
+    "win_rate_lower_strictly_above": 0.5,
+    "mean_net_lower_strictly_above": 0
+  },
+  "replay": {
+    "deals": 3072,
+    "games": 6144,
+    "model_or_policy_choices": 43520,
+    "forced": 40200,
+    "actions": 83720,
+    "verified": true
+  },
+  "counts": [
+    {
+      "rollouts": 41183566,
+      "searches": 18026,
+      "exact": 500
+    },
+    {
+      "rollouts": 3975102,
+      "searches": 20144
+    }
+  ],
+  "match": {
+    "batch": "A",
+    "deals": 3072,
+    "first": {
+      "alt": {
+        "follow": {
+          "bonus": 2.0,
+          "cut": 0.205,
+          "n": 544,
+          "power": 0.8,
+          "prior": 4.5,
+          "top": 6
+        },
+        "late": {
+          "bonus": 2.0,
+          "cut": 0.205,
+          "n": 576,
+          "power": 0.88,
+          "prior": 2.0,
+          "top": 6
+        },
+        "open": {
+          "bonus": 1.8,
+          "cut": 0.205,
+          "n": 576,
+          "power": 0,
+          "prior": 6.0,
+          "top": 6
+        },
+        "renew": {
+          "bonus": 2.0,
+          "cut": 0.205,
+          "n": 544,
+          "power": 0.8,
+          "prior": 4.5,
+          "top": 6
+        }
+      },
+      "mode": "time",
+      "model": "V12",
+      "opening_blend": 1,
+      "roller": "v12_data/roller/e11.bin",
+      "roller_sha": "ad66d4dab22a6c50db21e7c06a0892fa3fe5e14fa213a6ad598f8824418a3e29",
+      "root": "v12_data/imit/e7.bin",
+      "sha256": "d0b48569860a6edaf0aec18b3af3a30d9c0adf02a837457f2eae5970fb4e7a9f",
+      "threshold": 15
+    },
+    "name": "K48-A",
+    "second": {
+      "mode": "time",
+      "model": "K48"
+    },
+    "seed": 731000001
+  },
+  "games_sha256": "05c95a0fe56b2d8211a892f13b2d1fc6fc50ab43c2365debaa5a085b6ffb4b3a"
+}

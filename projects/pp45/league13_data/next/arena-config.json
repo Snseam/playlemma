@@ -1,0 +1,22 @@
+{
+  "config": {
+    "tag": "safe"
+  },
+  "tasks": [
+    [
+      "C",
+      758000001,
+      1024
+    ],
+    [
+      "D",
+      759000001,
+      1024
+    ]
+  ],
+  "opponents": [
+    "deep",
+    "specialist"
+  ],
+  "timing": "shared deterministic calls, not a latency benchmark"
+}

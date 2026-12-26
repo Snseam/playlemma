@@ -1,0 +1,68 @@
+{
+  "total": {
+    "deals": 8192,
+    "ordinary": -649,
+    "shutout": -270,
+    "bombs": -10,
+    "shutout_wins": 1169,
+    "shutout_losses": 1178,
+    "score": -929,
+    "extra_wins": 40,
+    "contribution": -0.05670166015625
+  },
+  "open": {
+    "deals": 3874,
+    "ordinary": -274,
+    "shutout": -90,
+    "bombs": -20,
+    "shutout_wins": 441,
+    "shutout_losses": 444,
+    "score": -384,
+    "extra_wins": 24,
+    "contribution": -0.0234375
+  },
+  "regain": {
+    "deals": 1389,
+    "ordinary": -136,
+    "shutout": -180,
+    "bombs": -20,
+    "shutout_wins": 181,
+    "shutout_losses": 187,
+    "score": -336,
+    "extra_wins": 5,
+    "contribution": -0.0205078125
+  },
+  "late": {
+    "deals": 779,
+    "ordinary": 181,
+    "shutout": 0,
+    "bombs": 0,
+    "shutout_wins": 0,
+    "shutout_losses": 0,
+    "score": 181,
+    "extra_wins": 29,
+    "contribution": 0.01104736328125
+  },
+  "follow": {
+    "deals": 938,
+    "ordinary": -420,
+    "shutout": 0,
+    "bombs": 30,
+    "shutout_wins": 0,
+    "shutout_losses": 0,
+    "score": -390,
+    "extra_wins": -18,
+    "contribution": -0.0238037109375
+  },
+  "same": {
+    "deals": 1212,
+    "ordinary": 0,
+    "shutout": 0,
+    "bombs": 0,
+    "shutout_wins": 547,
+    "shutout_losses": 547,
+    "score": 0,
+    "extra_wins": 0,
+    "contribution": 0.0
+  }
+}

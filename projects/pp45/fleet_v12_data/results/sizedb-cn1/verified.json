@@ -1,0 +1,17 @@
+{
+  "job": "sizedb-cn1",
+  "archive": "265575735947c67026da6f28b87fc7a573138ec6a6f704efca19a40fe1e15c4c",
+  "bytes": 184901,
+  "totals": {
+    "deals": 4096,
+    "rescored_games": 64,
+    "games": 8192
+  },
+  "compute_s": 222.80114285298623,
+  "ci_polls": 224,
+  "ci_peak": 0,
+  "pauses": 0,
+  "min_memory_mb": 55901,
+  "checks_sha256": "6ad70bde9cddbea75ad6d7df0ea53950a86dcedb2a5fb2c4b926b6a57bf93926",
+  "verified": true
+}

@@ -1,0 +1,191 @@
+{
+  "model": "frozen run_fast_2p_16 PP45 cross-rule adapter",
+  "corpus": {
+    "first_seed": 125000001,
+    "last_seed": 125000172,
+    "views": 2048,
+    "view_sha256": "ac921ac21a5fedb81399cde5d958540c63a8bc11cd00e7d2cbdcd02eed9419d9",
+    "generation": "random legal full PP45 trajectories; nonforced decisions only"
+  },
+  "device": "cuda",
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "torch_threads": 1,
+  "gpu_name": "Tesla T4",
+  "precision": "FP32",
+  "precision_control": "cuda.matmul.fp32_precision=ieee",
+  "checkpoint_sha256": "b6a37d604eca06c7b79b77b6d98881181ac17c5ea514f6b1c0fc5b4789194f9e",
+  "weights_sha256": "9ce172c82d02fb3f242bd2a04c4f22426284b8c8bb85ec1f4aaa51a7ece26fca",
+  "code_sha256": "8fc50621c60d156eb6a4ac751a0838048bf25e04d89c581d4eb5a3959375b1d1",
+  "parity": {
+    "passed": true,
+    "views": 2048,
+    "exact_actions": 2048,
+    "action_mismatches": 0,
+    "value_tolerance": {
+      "atol": 0.0005,
+      "rtol": 0.0003
+    },
+    "values_outside_tolerance": 0,
+    "maximum_absolute_error": {
+      "main": 0.000213623046875,
+      "kicker": 7.62939453125e-05,
+      "value": 2.002716064453125e-05
+    },
+    "first_mismatches": [],
+    "coverage": {
+      "fallback": 0,
+      "projection": 0,
+      "last_card_override": 77
+    }
+  },
+  "performance": {
+    "native_cpu": {
+      "forward_only": {
+        "states": 2048,
+        "repeats": 3,
+        "wall_seconds_median": 0.5424885140000697,
+        "states_per_second": 3775.195137126418,
+        "microseconds_per_state": 264.88696972659653,
+        "wall_seconds_min": 0.5000164369998856,
+        "wall_seconds_max": 0.6594176219998644
+      },
+      "complete_decision": {
+        "states": 2048,
+        "repeats": 3,
+        "wall_seconds_median": 0.6827310260000559,
+        "states_per_second": 2999.717197559779,
+        "microseconds_per_state": 333.36475878908976,
+        "wall_seconds_min": 0.5915000840000175,
+        "wall_seconds_max": 0.7570893609999985
+      }
+    },
+    "batches": [
+      {
+        "batch_size": 1,
+        "device_resident_forward": {
+          "states": 2048,
+          "repeats": 3,
+          "wall_seconds_median": 0.3772702500000378,
+          "states_per_second": 5428.4693797080345,
+          "microseconds_per_state": 184.21398925783095,
+          "wall_seconds_min": 0.3233986760001244,
+          "wall_seconds_max": 0.48156242699997165
+        },
+        "forward_with_host_transfers": {
+          "states": 2048,
+          "repeats": 3,
+          "wall_seconds_median": 1.3047611229999347,
+          "states_per_second": 1569.6359769604373,
+          "microseconds_per_state": 637.0903920898119,
+          "wall_seconds_min": 1.3033118779999313,
+          "wall_seconds_max": 1.3349529690001418
+        },
+        "complete_decision": {
+          "states": 2048,
+          "repeats": 3,
+          "wall_seconds_median": 1.7384624300000269,
+          "states_per_second": 1178.0524932022652,
+          "microseconds_per_state": 848.8586083984507,
+          "wall_seconds_min": 1.517230853000001,
+          "wall_seconds_max": 1.805961446999845
+        },
+        "complete_speedup_vs_native": 0.39272118523725896
+      },
+      {
+        "batch_size": 32,
+        "device_resident_forward": {
+          "states": 2048,
+          "repeats": 3,
+          "wall_seconds_median": 0.011977042000125948,
+          "states_per_second": 170993.8063153209,
+          "microseconds_per_state": 5.848165039123998,
+          "wall_seconds_min": 0.011960735000002387,
+          "wall_seconds_max": 0.012560178999819982
+        },
+        "forward_with_host_transfers": {
+          "states": 2048,
+          "repeats": 3,
+          "wall_seconds_median": 0.09362912799997503,
+          "states_per_second": 21873.534911064708,
+          "microseconds_per_state": 45.717347656237806,
+          "wall_seconds_min": 0.09053263999999217,
+          "wall_seconds_max": 0.09504138400006923
+        },
+        "complete_decision": {
+          "states": 2048,
+          "repeats": 3,
+          "wall_seconds_median": 0.24425094999992325,
+          "states_per_second": 8384.81897409465,
+          "microseconds_per_state": 119.26315917965002,
+          "wall_seconds_min": 0.22086501400008274,
+          "wall_seconds_max": 0.32253768300006413
+        },
+        "complete_speedup_vs_native": 2.795203154789246
+      },
+      {
+        "batch_size": 256,
+        "device_resident_forward": {
+          "states": 2048,
+          "repeats": 3,
+          "wall_seconds_median": 0.0024569109998537897,
+          "states_per_second": 833567.0279150837,
+          "microseconds_per_state": 1.1996635741473582,
+          "wall_seconds_min": 0.0023967899999206566,
+          "wall_seconds_max": 0.0025077509999391623
+        },
+        "forward_with_host_transfers": {
+          "states": 2048,
+          "repeats": 3,
+          "wall_seconds_median": 0.033998523000036585,
+          "states_per_second": 60237.91092330088,
+          "microseconds_per_state": 16.600841308611614,
+          "wall_seconds_min": 0.0332961440001327,
+          "wall_seconds_max": 0.03740576600011991
+        },
+        "complete_decision": {
+          "states": 2048,
+          "repeats": 3,
+          "wall_seconds_median": 0.17222261000006256,
+          "states_per_second": 11891.586127972721,
+          "microseconds_per_state": 84.09307128909305,
+          "wall_seconds_min": 0.17065133699998114,
+          "wall_seconds_max": 0.24886521200005518
+        },
+        "complete_speedup_vs_native": 3.9642357411713123
+      },
+      {
+        "batch_size": 1024,
+        "device_resident_forward": {
+          "states": 2048,
+          "repeats": 3,
+          "wall_seconds_median": 0.0006229430000530556,
+          "states_per_second": 3287620.2153737554,
+          "microseconds_per_state": 0.30417138674465605,
+          "wall_seconds_min": 0.0006214059999365418,
+          "wall_seconds_max": 0.0006371179999860033
+        },
+        "forward_with_host_transfers": {
+          "states": 2048,
+          "repeats": 3,
+          "wall_seconds_median": 0.06456980600000861,
+          "states_per_second": 31717.611169526,
+          "microseconds_per_state": 31.528225585941705,
+          "wall_seconds_min": 0.06441976600012822,
+          "wall_seconds_max": 0.06619780599999103
+        },
+        "complete_decision": {
+          "states": 2048,
+          "repeats": 3,
+          "wall_seconds_median": 0.17728402100010499,
+          "states_per_second": 11552.084550241487,
+          "microseconds_per_state": 86.56446337895751,
+          "wall_seconds_min": 0.1769350150000264,
+          "wall_seconds_max": 0.29018722399996477
+        },
+        "complete_speedup_vs_native": 3.8510578796024237
+      }
+    ],
+    "timing_scope": "wall clock with CUDA synchronization before and after each full corpus; no TF32/autocast; resident forward excludes transfer and decoding; complete includes encoding, host transfers, unchanged CPU semantic selection"
+  }
+}

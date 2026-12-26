@@ -1,0 +1,104 @@
+{
+  "training_deals": 4500,
+  "validation_deals": 200,
+  "training_actions": 602778,
+  "training_states": 35920,
+  "validation_actions": 25991,
+  "validation_states": 1596,
+  "holdout_null_mse": 22.56496810913086,
+  "selected_epoch": 16,
+  "selected": {
+    "epoch": 16,
+    "mse": 15.494950294494629,
+    "selected_minus_uniform": 2.2071070671081543
+  },
+  "curve": [
+    {
+      "epoch": 1,
+      "mse": 16.597490310668945,
+      "selected_minus_uniform": 2.0504655838012695
+    },
+    {
+      "epoch": 2,
+      "mse": 16.25151252746582,
+      "selected_minus_uniform": 2.1388113498687744
+    },
+    {
+      "epoch": 3,
+      "mse": 15.994311332702637,
+      "selected_minus_uniform": 2.208986759185791
+    },
+    {
+      "epoch": 4,
+      "mse": 15.937264442443848,
+      "selected_minus_uniform": 2.181417942047119
+    },
+    {
+      "epoch": 5,
+      "mse": 15.79359245300293,
+      "selected_minus_uniform": 2.2465806007385254
+    },
+    {
+      "epoch": 6,
+      "mse": 15.696612358093262,
+      "selected_minus_uniform": 2.1375579833984375
+    },
+    {
+      "epoch": 7,
+      "mse": 15.677688598632812,
+      "selected_minus_uniform": 2.174525499343872
+    },
+    {
+      "epoch": 8,
+      "mse": 15.674497604370117,
+      "selected_minus_uniform": 2.188936471939087
+    },
+    {
+      "epoch": 9,
+      "mse": 15.641379356384277,
+      "selected_minus_uniform": 2.0962047576904297
+    },
+    {
+      "epoch": 10,
+      "mse": 15.495195388793945,
+      "selected_minus_uniform": 2.1657538414001465
+    },
+    {
+      "epoch": 11,
+      "mse": 15.58322811126709,
+      "selected_minus_uniform": 2.2603650093078613
+    },
+    {
+      "epoch": 12,
+      "mse": 15.662599563598633,
+      "selected_minus_uniform": 2.1707661151885986
+    },
+    {
+      "epoch": 13,
+      "mse": 15.502222061157227,
+      "selected_minus_uniform": 2.1732723712921143
+    },
+    {
+      "epoch": 14,
+      "mse": 15.531272888183594,
+      "selected_minus_uniform": 2.1858036518096924
+    },
+    {
+      "epoch": 15,
+      "mse": 15.63357162475586,
+      "selected_minus_uniform": 2.201467990875244
+    },
+    {
+      "epoch": 16,
+      "mse": 15.494950294494629,
+      "selected_minus_uniform": 2.2071070671081543
+    }
+  ],
+  "labels_sha256": "d3ffcfc7d2931aead44d0046fb5bef9f026efd59c7172deeef5f7c1e5f7d4c6b",
+  "stage": 2,
+  "train_first": 340000,
+  "validation_first": 352000,
+  "numpy": "2.3.5",
+  "hidden_units": 24,
+  "exploration": 0.1
+}

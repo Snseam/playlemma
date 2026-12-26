@@ -1,0 +1,36 @@
+{
+  "sources": [
+    [
+      "v11_data/dev/late-strong-V9/games.jsonl",
+      "7375f481b0b0d16e65223b409cbfe2febe38719e3651d01a0d17c1c5bed311f0",
+      9600
+    ],
+    [
+      "v11_data/dev/confirmdev-V9/games.jsonl",
+      "04782853e15cddf50ffd416fa63fbb7e31697518617d6b2985a6e9f2fa3b1adf",
+      6500
+    ],
+    [
+      "v11_data/dev/late-V9/games.jsonl",
+      "4f5725ce6e691d6da9154f736445f971daca9e07c707c6873f440ad728417c06",
+      7400
+    ],
+    [
+      "v11_data/dev/soft-V9/games.jsonl",
+      "44622655e9ea62234f02fb1dc3f3623e86ff75c11a39f372281f8c7fe361dedb",
+      4096
+    ],
+    [
+      "v11_data/dev/four-parity-V9/games.jsonl",
+      "1cea1370b73332dcbe0f83bce4e7146e8f0a3f56d4ec9dd404f116fb71eff50f",
+      4096
+    ],
+    [
+      "v11_data/dev/cuda-parity-V9/games.jsonl",
+      "f00a3eeff940c43dd98401f9c343c8149a5e75b2bd45dedbbff6f7d06fc0d7a2",
+      2048
+    ]
+  ],
+  "deals": 33740,
+  "sha256": "b8f63c4dc1f14c42674c89324ec89c1ac5ab73a9257af9e9273f873d9cff6ce7"
+}

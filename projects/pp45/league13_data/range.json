@@ -1,0 +1,129 @@
+{
+  "rows": [
+    {
+      "seed": 754000327,
+      "hand": "99J",
+      "pair": "对99",
+      "alt": "单J",
+      "other": 2,
+      "support": 25,
+      "prior": 0.06796116504854369,
+      "posterior": 0.9577079758628034,
+      "covered": true,
+      "net": -3
+    },
+    {
+      "seed": 754000400,
+      "hand": "44A",
+      "pair": "对44",
+      "alt": "单A",
+      "other": 3,
+      "support": 167,
+      "prior": 0.19012345679012344,
+      "posterior": 0.7698139585147679,
+      "covered": false,
+      "net": 0
+    },
+    {
+      "seed": 754000613,
+      "hand": "77Q",
+      "pair": "对77",
+      "alt": "单Q",
+      "other": 2,
+      "support": 50,
+      "prior": 0.05147058823529412,
+      "posterior": 0.27020222480517114,
+      "covered": true,
+      "net": -3
+    },
+    {
+      "seed": 754000665,
+      "hand": "JJA",
+      "pair": "对JJ",
+      "alt": "单A",
+      "other": 3,
+      "support": 207,
+      "prior": 0.10784313725490197,
+      "posterior": 0.7872563634336369,
+      "covered": false,
+      "net": 0
+    },
+    {
+      "seed": 754000678,
+      "hand": "55A",
+      "pair": "对55",
+      "alt": "单A",
+      "other": 3,
+      "support": 176,
+      "prior": 0.17156862745098042,
+      "posterior": 0.8385010197707916,
+      "covered": true,
+      "net": -4
+    },
+    {
+      "seed": 754000918,
+      "hand": "44K",
+      "pair": "对44",
+      "alt": "单K",
+      "other": 3,
+      "support": 145,
+      "prior": 0.07677902621722847,
+      "posterior": 0.9706838905532704,
+      "covered": true,
+      "net": -4
+    },
+    {
+      "seed": 754000931,
+      "hand": "44K",
+      "pair": "对44",
+      "alt": "单K",
+      "other": 3,
+      "support": 142,
+      "prior": 0.2107843137254902,
+      "posterior": 0.7391712644782545,
+      "covered": true,
+      "net": -4
+    },
+    {
+      "seed": 754000950,
+      "hand": "JJK",
+      "pair": "对JJ",
+      "alt": "单K",
+      "other": 2,
+      "support": 42,
+      "prior": 0.007407407407407408,
+      "posterior": 0.039816034703822493,
+      "covered": false,
+      "net": 0
+    },
+    {
+      "seed": 755000395,
+      "hand": "33T",
+      "pair": "对33",
+      "alt": "单T",
+      "other": 2,
+      "support": 33,
+      "prior": 0.10294117647058823,
+      "posterior": 0.6828782576566375,
+      "covered": true,
+      "net": -3
+    },
+    {
+      "seed": 755000530,
+      "hand": "55T",
+      "pair": "对55",
+      "alt": "单T",
+      "other": 2,
+      "support": 49,
+      "prior": 0.04201680672268907,
+      "posterior": 0.6068778143520206,
+      "covered": true,
+      "net": -3
+    }
+  ],
+  "count": 10,
+  "actual": 7,
+  "net": -24,
+  "prior_count": 1.028895705323247,
+  "posterior_count": 6.662908804131177
+}

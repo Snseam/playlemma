@@ -1,0 +1,4982 @@
+[
+  {
+    "seed": 32001,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 0,
+    "hands": [
+      "34455679TJQKKK2",
+      "345667789TTTJQA"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 61,
+        "move": "顺34567",
+        "legal": 64,
+        "source": "8d014f7d2945269de98d0ac7e23ed2d13ed3f6e18b9fbcb6eef9f9e78d1894c0",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 4,
+        "move": "顺89TJQ",
+        "legal": 5,
+        "source": "35f1c1492fb418eb9e35c65b1d055228d61c75308dd4aa99d93450dadb7d8cb5",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "顺9TJQK",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 3,
+        "move": "对KK",
+        "legal": 5,
+        "source": "a072bcc349dbe7222ab5ef709eb2e7725e75391cc94492f4efc8600dfa88ab20",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单4",
+        "legal": 3,
+        "source": "599637d6168910adadfc5eca777e8df101255b5602c086db078d1be74dde3157",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 4,
+        "move": "单A",
+        "legal": 5,
+        "source": "5cd4347ab2b67d791d92a3c9744e5295d425725d7298c79bd14c3c33c3a5115d",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单5",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "3456677TT"
+    ],
+    "scores": [
+      9,
+      -9
+    ]
+  },
+  {
+    "seed": 32001,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 0,
+    "hands": [
+      "34455679TJQKKK2",
+      "345667789TTTJQA"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 61,
+        "move": "顺34567",
+        "legal": 64,
+        "source": "28e4e68d6f5fcb72892974a2fde7ea3c7a87c6e6ca1d2da6940165e212a5aa86",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 3,
+        "move": "顺789TJ",
+        "legal": 5,
+        "source": "01a5daba53b47c24b829a4f25140925e8efb9e70139e94d1cbe021e375155191",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "顺9TJQK",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单4",
+        "legal": 5,
+        "source": "9b13c47f7cf5ff2dba744aca354c74fa96028eb024021f58a4b9eba894bc9daf",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 4,
+        "move": "单Q",
+        "legal": 6,
+        "source": "689bd5ff19060d2b7e96570482932240e9c00770bd23224ed5747d4091bd67d7",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "单2",
+        "legal": 2,
+        "source": "48bb480b6886c6cc348a31ef4e2d49b33bee2ca0c9e3deec6f0b21df6dbdcf8a",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "对KK",
+        "legal": 3,
+        "source": "b2f0a2a0cbe2df375820077903629e19d8e2d2f5f7a45d3859f73d6c6f127aed",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单5",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "345667TTA"
+    ],
+    "scores": [
+      9,
+      -9
+    ]
+  },
+  {
+    "seed": 32002,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 1,
+    "hands": [
+      "335677899TJQQK2",
+      "3344445667889JQ"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 127,
+        "move": "顺56789",
+        "legal": 129,
+        "source": "28e4e68d6f5fcb72892974a2fde7ea3c7a87c6e6ca1d2da6940165e212a5aa86",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 3,
+        "move": "顺9TJQK",
+        "legal": 4,
+        "source": "01a5daba53b47c24b829a4f25140925e8efb9e70139e94d1cbe021e375155191",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "炸4444",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单3",
+        "legal": 6,
+        "source": "9b13c47f7cf5ff2dba744aca354c74fa96028eb024021f58a4b9eba894bc9daf",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 6,
+        "move": "单2",
+        "legal": 7,
+        "source": "599637d6168910adadfc5eca777e8df101255b5602c086db078d1be74dde3157",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 9,
+        "move": "顺56789",
+        "legal": 10,
+        "source": "d08b27a1f5743f41d56915aec885c9aca5897b18435e7bde121be33fe844b624",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "对33",
+        "legal": 4,
+        "source": "d8d26eb03d5965d9ca21a8d9369b92048897f05ff8384c3f56146d3a2026738e",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单7",
+        "legal": 2,
+        "source": "8f9bb523de2bd603ba12b00b98e7c5a6177d3de7e2983663512c7022ed66b9ab",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单Q",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单J",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单Q",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      1
+    ],
+    "left": [
+      "",
+      "368"
+    ],
+    "scores": [
+      -7,
+      7
+    ]
+  },
+  {
+    "seed": 32002,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 1,
+    "hands": [
+      "335677899TJQQK2",
+      "3344445667889JQ"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 127,
+        "move": "顺56789",
+        "legal": 129,
+        "source": "8d014f7d2945269de98d0ac7e23ed2d13ed3f6e18b9fbcb6eef9f9e78d1894c0",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 3,
+        "move": "顺9TJQK",
+        "legal": 4,
+        "source": "35f1c1492fb418eb9e35c65b1d055228d61c75308dd4aa99d93450dadb7d8cb5",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "炸4444",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对33",
+        "legal": 6,
+        "source": "a072bcc349dbe7222ab5ef709eb2e7725e75391cc94492f4efc8600dfa88ab20",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "对77",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "对33",
+        "legal": 8,
+        "source": "e77e6a7aa5857427d4b0fcf38a278e797bc91094b6059446838317c04966c43b",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 4,
+        "move": "单Q",
+        "legal": 6,
+        "source": "5cd4347ab2b67d791d92a3c9744e5295d425725d7298c79bd14c3c33c3a5115d",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单5",
+        "legal": 5,
+        "source": "b2f0a2a0cbe2df375820077903629e19d8e2d2f5f7a45d3859f73d6c6f127aed",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单6",
+        "legal": 4,
+        "source": "161e09354b495284127fac9d60c8bf8b3cac39bfa6bc73d69e4e79a5c6014e95",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单8",
+        "legal": 3,
+        "source": "49273d5318e96f1383cd8da309d28664a61f9521b27d91184cf2e0fea2ba150a",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单J",
+        "legal": 2,
+        "source": "c17071bc143213bbe927a6b9e5ecaf581a27f8870e0e8f017ae6dcb57303ed0b",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "单9",
+        "legal": 2,
+        "source": "3e952d895a30937efa5653b88cf34738f9edd1131ee5aa81a5e5cf100d171b27",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单Q",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单8",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      1
+    ],
+    "left": [
+      "6",
+      ""
+    ],
+    "scores": [
+      -11,
+      11
+    ]
+  },
+  {
+    "seed": 32003,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 0,
+    "hands": [
+      "3445667889JQKK2",
+      "33557799TTTTJQK"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 7,
+        "move": "单8",
+        "legal": 21,
+        "source": "8d014f7d2945269de98d0ac7e23ed2d13ed3f6e18b9fbcb6eef9f9e78d1894c0",
+        "row": 2
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单9",
+        "legal": 6,
+        "source": "35f1c1492fb418eb9e35c65b1d055228d61c75308dd4aa99d93450dadb7d8cb5",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "单Q",
+        "legal": 4,
+        "source": "a072bcc349dbe7222ab5ef709eb2e7725e75391cc94492f4efc8600dfa88ab20",
+        "row": 2
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "单K",
+        "legal": 2,
+        "source": "e77e6a7aa5857427d4b0fcf38a278e797bc91094b6059446838317c04966c43b",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "炸TTTT",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对33",
+        "legal": 9,
+        "source": "5cd4347ab2b67d791d92a3c9744e5295d425725d7298c79bd14c3c33c3a5115d",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "对44",
+        "legal": 3,
+        "source": "d8d26eb03d5965d9ca21a8d9369b92048897f05ff8384c3f56146d3a2026738e",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对77",
+        "legal": 2,
+        "source": "08077146b7528a954266d52c822f78f9391e6e332e2d4bd00229982dbbce0258",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "对KK",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 8,
+        "move": "顺56789",
+        "legal": 9,
+        "source": "23b7a49a2dd477acc4aa6828509f6c98fad94705cd694c0ad8245641b7051568",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单3",
+        "legal": 3,
+        "source": "c17071bc143213bbe927a6b9e5ecaf581a27f8870e0e8f017ae6dcb57303ed0b",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 3,
+        "move": "单Q",
+        "legal": 4,
+        "source": "3e952d895a30937efa5653b88cf34738f9edd1131ee5aa81a5e5cf100d171b27",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对55",
+        "legal": 4,
+        "source": "f47714eb4ee379ac70e54b2fb2901592748e342d156e3a19d2e87c1d54b725a3",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "单J",
+        "legal": 2,
+        "source": "848eb2f4991a858592055701c5627eee232286eb9098f00b59b9a46b6ceaf149",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单9",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      1
+    ],
+    "left": [
+      "6J",
+      ""
+    ],
+    "scores": [
+      -12,
+      12
+    ]
+  },
+  {
+    "seed": 32003,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 0,
+    "hands": [
+      "3445667889JQKK2",
+      "33557799TTTTJQK"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 17,
+        "move": "顺3456789",
+        "legal": 21,
+        "source": "28e4e68d6f5fcb72892974a2fde7ea3c7a87c6e6ca1d2da6940165e212a5aa86",
+        "row": 2
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "炸TTTT",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 3,
+        "move": "对55",
+        "legal": 11,
+        "source": "01a5daba53b47c24b829a4f25140925e8efb9e70139e94d1cbe021e375155191",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "对KK",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单4",
+        "legal": 6,
+        "source": "9b13c47f7cf5ff2dba744aca354c74fa96028eb024021f58a4b9eba894bc9daf",
+        "row": 2
+      },
+      {
+        "seat": 1,
+        "choice": 3,
+        "move": "单Q",
+        "legal": 5,
+        "source": "599637d6168910adadfc5eca777e8df101255b5602c086db078d1be74dde3157",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 3,
+        "move": "单Q",
+        "legal": 4,
+        "source": "48bb480b6886c6cc348a31ef4e2d49b33bee2ca0c9e3deec6f0b21df6dbdcf8a",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单K",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对33",
+        "legal": 7,
+        "source": "7d2cf31cc3cb47089ceb12fe68505c3319e09c9e07e79f860100ab0ac84a9029",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对77",
+        "legal": 5,
+        "source": "8f9bb523de2bd603ba12b00b98e7c5a6177d3de7e2983663512c7022ed66b9ab",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对99",
+        "legal": 3,
+        "source": "3c154e477100488389e358fd67a6c297e8853636c2f727dd3e8a12aa6eccd7b7",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单J",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      1
+    ],
+    "left": [
+      "68J",
+      ""
+    ],
+    "scores": [
+      -13,
+      13
+    ]
+  },
+  {
+    "seed": 32004,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 0,
+    "hands": [
+      "33347799TTJJQQK",
+      "55666899TJQQKA2"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 7,
+        "move": "三带3334K主3",
+        "legal": 47,
+        "source": "8d014f7d2945269de98d0ac7e23ed2d13ed3f6e18b9fbcb6eef9f9e78d1894c0",
+        "row": 3
+      },
+      {
+        "seat": 1,
+        "choice": 19,
+        "move": "三带6669Q主6",
+        "legal": 39,
+        "source": "35f1c1492fb418eb9e35c65b1d055228d61c75308dd4aa99d93450dadb7d8cb5",
+        "row": 3
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对55",
+        "legal": 16,
+        "source": "9b13c47f7cf5ff2dba744aca354c74fa96028eb024021f58a4b9eba894bc9daf",
+        "row": 3
+      },
+      {
+        "seat": 0,
+        "choice": 4,
+        "move": "对QQ",
+        "legal": 5,
+        "source": "599637d6168910adadfc5eca777e8df101255b5602c086db078d1be74dde3157",
+        "row": 3
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 9,
+        "move": "连对99TTJJ",
+        "legal": 11,
+        "source": "d08b27a1f5743f41d56915aec885c9aca5897b18435e7bde121be33fe844b624",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "对77",
+        "legal": 2,
+        "source": "d8d26eb03d5965d9ca21a8d9369b92048897f05ff8384c3f56146d3a2026738e",
+        "row": 2
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "89TJQKA2"
+    ],
+    "scores": [
+      8,
+      -8
+    ]
+  },
+  {
+    "seed": 32004,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 0,
+    "hands": [
+      "33347799TTJJQQK",
+      "55666899TJQQKA2"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 43,
+        "move": "连对99TTJJQQ",
+        "legal": 47,
+        "source": "28e4e68d6f5fcb72892974a2fde7ea3c7a87c6e6ca1d2da6940165e212a5aa86",
+        "row": 3
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 3,
+        "move": "三带3334K主3",
+        "legal": 10,
+        "source": "cabb7412e61f94df0105da7a4b4db75b7743e0c2b440fe047c5d1735255300fb",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 19,
+        "move": "三带6669Q主6",
+        "legal": 39,
+        "source": "a072bcc349dbe7222ab5ef709eb2e7725e75391cc94492f4efc8600dfa88ab20",
+        "row": 3
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 12,
+        "move": "顺89TJQKA",
+        "legal": 16,
+        "source": "689bd5ff19060d2b7e96570482932240e9c00770bd23224ed5747d4091bd67d7",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 2,
+        "move": "单2",
+        "legal": 3,
+        "source": "821fb0a27b09addb508d924393eb27156b6f9650526b60c194bafa904b2d8dbd",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对55",
+        "legal": 2,
+        "source": "7d2cf31cc3cb47089ceb12fe68505c3319e09c9e07e79f860100ab0ac84a9029",
+        "row": 1
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "77",
+      ""
+    ],
+    "scores": [
+      -2,
+      2
+    ]
+  },
+  {
+    "seed": 32005,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 1,
+    "hands": [
+      "3457778899TJJJQ",
+      "33345566689QQKA"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 4,
+        "move": "三带33348主3",
+        "legal": 76,
+        "source": "28e4e68d6f5fcb72892974a2fde7ea3c7a87c6e6ca1d2da6940165e212a5aa86",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 6,
+        "move": "三带3777Q主7",
+        "legal": 62,
+        "source": "01a5daba53b47c24b829a4f25140925e8efb9e70139e94d1cbe021e375155191",
+        "row": 3
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 9,
+        "move": "三带45JJJ主J",
+        "legal": 22,
+        "source": "a072bcc349dbe7222ab5ef709eb2e7725e75391cc94492f4efc8600dfa88ab20",
+        "row": 4
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 5,
+        "move": "连对8899",
+        "legal": 6,
+        "source": "599637d6168910adadfc5eca777e8df101255b5602c086db078d1be74dde3157",
+        "row": 4
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单T",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "556669QQKA"
+    ],
+    "scores": [
+      10,
+      -10
+    ]
+  },
+  {
+    "seed": 32005,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 1,
+    "hands": [
+      "3457778899TJJJQ",
+      "33345566689QQKA"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 33,
+        "move": "单4",
+        "legal": 76,
+        "source": "8d014f7d2945269de98d0ac7e23ed2d13ed3f6e18b9fbcb6eef9f9e78d1894c0",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 6,
+        "move": "单Q",
+        "legal": 7,
+        "source": "35f1c1492fb418eb9e35c65b1d055228d61c75308dd4aa99d93450dadb7d8cb5",
+        "row": 4
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单K",
+        "legal": 2,
+        "source": "84e258d9f1aaae9f18bc5456995510e5d6782877242d198bc6fca30d26a8fe5f",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 20,
+        "move": "单5",
+        "legal": 48,
+        "source": "689bd5ff19060d2b7e96570482932240e9c00770bd23224ed5747d4091bd67d7",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 3,
+        "move": "单T",
+        "legal": 5,
+        "source": "5cd4347ab2b67d791d92a3c9744e5295d425725d7298c79bd14c3c33c3a5115d",
+        "row": 3
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单Q",
+        "legal": 2,
+        "source": "d8d26eb03d5965d9ca21a8d9369b92048897f05ff8384c3f56146d3a2026738e",
+        "row": 3
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 37,
+        "move": "单8",
+        "legal": 41,
+        "source": "8f9bb523de2bd603ba12b00b98e7c5a6177d3de7e2983663512c7022ed66b9ab",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单9",
+        "legal": 2,
+        "source": "49273d5318e96f1383cd8da309d28664a61f9521b27d91184cf2e0fea2ba150a",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单Q",
+        "legal": 2,
+        "source": "c17071bc143213bbe927a6b9e5ecaf581a27f8870e0e8f017ae6dcb57303ed0b",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 9,
+        "move": "单5",
+        "legal": 21,
+        "source": "f44ce2e91c08709c5331c5085c9a894c7e7a8739f04cb44e8b4fe311538b3078",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "单9",
+        "legal": 4,
+        "source": "f47714eb4ee379ac70e54b2fb2901592748e342d156e3a19d2e87c1d54b725a3",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单A",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 7,
+        "move": "三带36669主6",
+        "legal": 9,
+        "source": "75b6c2e34ff430a3f41906f427e892294b5482305ecc4fe62d5c8e768ea6e874",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "三带34777主7",
+        "legal": 24,
+        "source": "a8fba47984d9bc8a6c2e7ea9d8795c994e98bacd6598fa3635bfa6da80fa0501",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 5,
+        "move": "三带58JJJ主J",
+        "legal": 7,
+        "source": "a4a5f64ad7fd550c50a8f091610ccd20e08d2d9bdb156cfd9e194979a60ba30c",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单8",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "33"
+    ],
+    "scores": [
+      2,
+      -2
+    ]
+  },
+  {
+    "seed": 32006,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 1,
+    "hands": [
+      "4447889TTTJJQKK",
+      "3556777999TJKA2"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 7,
+        "move": "三带36777主7",
+        "legal": 89,
+        "source": "28e4e68d6f5fcb72892974a2fde7ea3c7a87c6e6ca1d2da6940165e212a5aa86",
+        "row": 5
+      },
+      {
+        "seat": 0,
+        "choice": 8,
+        "move": "三带79TTT主T",
+        "legal": 25,
+        "source": "01a5daba53b47c24b829a4f25140925e8efb9e70139e94d1cbe021e375155191",
+        "row": 4
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "三带44488主4",
+        "legal": 18,
+        "source": "a072bcc349dbe7222ab5ef709eb2e7725e75391cc94492f4efc8600dfa88ab20",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 6,
+        "move": "三带999TJ主9",
+        "legal": 16,
+        "source": "e77e6a7aa5857427d4b0fcf38a278e797bc91094b6059446838317c04966c43b",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 2,
+        "move": "单K",
+        "legal": 5,
+        "source": "5cd4347ab2b67d791d92a3c9744e5295d425725d7298c79bd14c3c33c3a5115d",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对55",
+        "legal": 4,
+        "source": "b2f0a2a0cbe2df375820077903629e19d8e2d2f5f7a45d3859f73d6c6f127aed",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "对KK",
+        "legal": 2,
+        "source": "8f9bb523de2bd603ba12b00b98e7c5a6177d3de7e2983663512c7022ed66b9ab",
+        "row": 3
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "对JJ",
+        "legal": 3,
+        "source": "23b7a49a2dd477acc4aa6828509f6c98fad94705cd694c0ad8245641b7051568",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单Q",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "A2"
+    ],
+    "scores": [
+      2,
+      -2
+    ]
+  },
+  {
+    "seed": 32006,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 1,
+    "hands": [
+      "4447889TTTJJQKK",
+      "3556777999TJKA2"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 84,
+        "move": "单T",
+        "legal": 89,
+        "source": "8d014f7d2945269de98d0ac7e23ed2d13ed3f6e18b9fbcb6eef9f9e78d1894c0",
+        "row": 5
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "单K",
+        "legal": 3,
+        "source": "35f1c1492fb418eb9e35c65b1d055228d61c75308dd4aa99d93450dadb7d8cb5",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单A",
+        "legal": 2,
+        "source": "84e258d9f1aaae9f18bc5456995510e5d6782877242d198bc6fca30d26a8fe5f",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 54,
+        "move": "单J",
+        "legal": 57,
+        "source": "599637d6168910adadfc5eca777e8df101255b5602c086db078d1be74dde3157",
+        "row": 5
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "单K",
+        "legal": 2,
+        "source": "48bb480b6886c6cc348a31ef4e2d49b33bee2ca0c9e3deec6f0b21df6dbdcf8a",
+        "row": 2
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 7,
+        "move": "三带36777主7",
+        "legal": 33,
+        "source": "d8d26eb03d5965d9ca21a8d9369b92048897f05ff8384c3f56146d3a2026738e",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 9,
+        "move": "三带7TTTQ主T",
+        "legal": 18,
+        "source": "08077146b7528a954266d52c822f78f9391e6e332e2d4bd00229982dbbce0258",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "三带44488主4",
+        "legal": 12,
+        "source": "49273d5318e96f1383cd8da309d28664a61f9521b27d91184cf2e0fea2ba150a",
+        "row": 2
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "三带55999主9",
+        "legal": 2,
+        "source": "c17071bc143213bbe927a6b9e5ecaf581a27f8870e0e8f017ae6dcb57303ed0b",
+        "row": 3
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单K",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "9JJ",
+      ""
+    ],
+    "scores": [
+      -3,
+      3
+    ]
+  },
+  {
+    "seed": 32007,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 0,
+    "hands": [
+      "3456889TJQQQKK2",
+      "34456778899TJJQ"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 20,
+        "move": "三带45QQQ主Q",
+        "legal": 65,
+        "source": "8d014f7d2945269de98d0ac7e23ed2d13ed3f6e18b9fbcb6eef9f9e78d1894c0",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 3,
+        "move": "对88",
+        "legal": 10,
+        "source": "01a5daba53b47c24b829a4f25140925e8efb9e70139e94d1cbe021e375155191",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对JJ",
+        "legal": 2,
+        "source": "9b13c47f7cf5ff2dba744aca354c74fa96028eb024021f58a4b9eba894bc9daf",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "对KK",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单3",
+        "legal": 6,
+        "source": "599637d6168910adadfc5eca777e8df101255b5602c086db078d1be74dde3157",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 7,
+        "move": "单Q",
+        "legal": 8,
+        "source": "5cd4347ab2b67d791d92a3c9744e5295d425725d7298c79bd14c3c33c3a5115d",
+        "row": 5
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单6",
+        "legal": 4,
+        "source": "d8d26eb03d5965d9ca21a8d9369b92048897f05ff8384c3f56146d3a2026738e",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 3,
+        "move": "单T",
+        "legal": 4,
+        "source": "08077146b7528a954266d52c822f78f9391e6e332e2d4bd00229982dbbce0258",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单J",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "单T",
+        "legal": 2,
+        "source": "23b7a49a2dd477acc4aa6828509f6c98fad94705cd694c0ad8245641b7051568",
+        "row": 2
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单9",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "34456778899"
+    ],
+    "scores": [
+      11,
+      -11
+    ]
+  },
+  {
+    "seed": 32007,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 0,
+    "hands": [
+      "3456889TJQQQKK2",
+      "34456778899TJJQ"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 61,
+        "move": "顺89TJQ",
+        "legal": 65,
+        "source": "28e4e68d6f5fcb72892974a2fde7ea3c7a87c6e6ca1d2da6940165e212a5aa86",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 10,
+        "move": "连对QQKK",
+        "legal": 11,
+        "source": "35f1c1492fb418eb9e35c65b1d055228d61c75308dd4aa99d93450dadb7d8cb5",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单3",
+        "legal": 6,
+        "source": "5f0b2052779df9051f12b86101bff3f5610ef5955b6d54a7131fc751c05a587b",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 3,
+        "move": "单7",
+        "legal": 9,
+        "source": "689bd5ff19060d2b7e96570482932240e9c00770bd23224ed5747d4091bd67d7",
+        "row": 3
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "单2",
+        "legal": 2,
+        "source": "48bb480b6886c6cc348a31ef4e2d49b33bee2ca0c9e3deec6f0b21df6dbdcf8a",
+        "row": 3
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单4",
+        "legal": 4,
+        "source": "b2f0a2a0cbe2df375820077903629e19d8e2d2f5f7a45d3859f73d6c6f127aed",
+        "row": 3
+      },
+      {
+        "seat": 1,
+        "choice": 5,
+        "move": "单T",
+        "legal": 8,
+        "source": "8f9bb523de2bd603ba12b00b98e7c5a6177d3de7e2983663512c7022ed66b9ab",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 13,
+        "move": "顺34567",
+        "legal": 20,
+        "source": "3c154e477100488389e358fd67a6c297e8853636c2f727dd3e8a12aa6eccd7b7",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 8,
+        "move": "连对8899",
+        "legal": 9,
+        "source": "c17071bc143213bbe927a6b9e5ecaf581a27f8870e0e8f017ae6dcb57303ed0b",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 2,
+        "move": "对JJ",
+        "legal": 4,
+        "source": "f44ce2e91c08709c5331c5085c9a894c7e7a8739f04cb44e8b4fe311538b3078",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "单Q",
+        "legal": 2,
+        "source": "6d3d9909e1924a57d791fec241b39c1b4160ab88e8e10b11fd6e5b9f9e20acbb",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单4",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "568",
+      ""
+    ],
+    "scores": [
+      -3,
+      3
+    ]
+  },
+  {
+    "seed": 32008,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 1,
+    "hands": [
+      "3333567899TTJQ2",
+      "4455669TTJJQQKK"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 17,
+        "move": "连对445566",
+        "legal": 25,
+        "source": "28e4e68d6f5fcb72892974a2fde7ea3c7a87c6e6ca1d2da6940165e212a5aa86",
+        "row": 7
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "炸3333",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 14,
+        "move": "顺56789TJQ",
+        "legal": 22,
+        "source": "01a5daba53b47c24b829a4f25140925e8efb9e70139e94d1cbe021e375155191",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单9",
+        "legal": 3,
+        "source": "a072bcc349dbe7222ab5ef709eb2e7725e75391cc94492f4efc8600dfa88ab20",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 3,
+        "move": "单K",
+        "legal": 4,
+        "source": "e77e6a7aa5857427d4b0fcf38a278e797bc91094b6059446838317c04966c43b",
+        "row": 3
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单T",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      1,
+      0
+    ],
+    "left": [
+      "",
+      "9TTJJQQK"
+    ],
+    "scores": [
+      18,
+      -18
+    ]
+  },
+  {
+    "seed": 32008,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 1,
+    "hands": [
+      "3333567899TTJQ2",
+      "4455669TTJJQQKK"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 17,
+        "move": "连对445566",
+        "legal": 25,
+        "source": "8d014f7d2945269de98d0ac7e23ed2d13ed3f6e18b9fbcb6eef9f9e78d1894c0",
+        "row": 7
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "炸3333",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 14,
+        "move": "顺56789TJQ",
+        "legal": 22,
+        "source": "35f1c1492fb418eb9e35c65b1d055228d61c75308dd4aa99d93450dadb7d8cb5",
+        "row": 7
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单9",
+        "legal": 3,
+        "source": "9b13c47f7cf5ff2dba744aca354c74fa96028eb024021f58a4b9eba894bc9daf",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 3,
+        "move": "单K",
+        "legal": 4,
+        "source": "599637d6168910adadfc5eca777e8df101255b5602c086db078d1be74dde3157",
+        "row": 7
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单T",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      1,
+      0
+    ],
+    "left": [
+      "",
+      "9TTJJQQK"
+    ],
+    "scores": [
+      18,
+      -18
+    ]
+  },
+  {
+    "seed": 32009,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 0,
+    "hands": [
+      "3334455789TJQQK",
+      "44668899TTTJJK2"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 57,
+        "move": "顺89TJQK",
+        "legal": 62,
+        "source": "8d014f7d2945269de98d0ac7e23ed2d13ed3f6e18b9fbcb6eef9f9e78d1894c0",
+        "row": 8
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 9,
+        "move": "三带3337Q主3",
+        "legal": 19,
+        "source": "01a5daba53b47c24b829a4f25140925e8efb9e70139e94d1cbe021e375155191",
+        "row": 7
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "三带44TTT主T",
+        "legal": 26,
+        "source": "9b13c47f7cf5ff2dba744aca354c74fa96028eb024021f58a4b9eba894bc9daf",
+        "row": 6
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 10,
+        "move": "连对8899",
+        "legal": 11,
+        "source": "e77e6a7aa5857427d4b0fcf38a278e797bc91094b6059446838317c04966c43b",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对66",
+        "legal": 6,
+        "source": "5cd4347ab2b67d791d92a3c9744e5295d425725d7298c79bd14c3c33c3a5115d",
+        "row": 6
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对JJ",
+        "legal": 4,
+        "source": "b2f0a2a0cbe2df375820077903629e19d8e2d2f5f7a45d3859f73d6c6f127aed",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单K",
+        "legal": 2,
+        "source": "08077146b7528a954266d52c822f78f9391e6e332e2d4bd00229982dbbce0258",
+        "row": 3
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "4455",
+      ""
+    ],
+    "scores": [
+      -4,
+      4
+    ]
+  },
+  {
+    "seed": 32009,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 0,
+    "hands": [
+      "3334455789TJQQK",
+      "44668899TTTJJK2"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 55,
+        "move": "顺789TJQK",
+        "legal": 62,
+        "source": "28e4e68d6f5fcb72892974a2fde7ea3c7a87c6e6ca1d2da6940165e212a5aa86",
+        "row": 8
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 13,
+        "move": "连对334455",
+        "legal": 15,
+        "source": "35f1c1492fb418eb9e35c65b1d055228d61c75308dd4aa99d93450dadb7d8cb5",
+        "row": 8
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "连对8899TT",
+        "legal": 2,
+        "source": "a072bcc349dbe7222ab5ef709eb2e7725e75391cc94492f4efc8600dfa88ab20",
+        "row": 7
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 7,
+        "move": "单K",
+        "legal": 9,
+        "source": "599637d6168910adadfc5eca777e8df101255b5602c086db078d1be74dde3157",
+        "row": 8
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对44",
+        "legal": 8,
+        "source": "d08b27a1f5743f41d56915aec885c9aca5897b18435e7bde121be33fe844b624",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对66",
+        "legal": 6,
+        "source": "d8d26eb03d5965d9ca21a8d9369b92048897f05ff8384c3f56146d3a2026738e",
+        "row": 6
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 2,
+        "move": "对JJ",
+        "legal": 4,
+        "source": "8f9bb523de2bd603ba12b00b98e7c5a6177d3de7e2983663512c7022ed66b9ab",
+        "row": 5
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "单2",
+        "legal": 2,
+        "source": "23b7a49a2dd477acc4aa6828509f6c98fad94705cd694c0ad8245641b7051568",
+        "row": 3
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单T",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "3Q",
+      ""
+    ],
+    "scores": [
+      -2,
+      2
+    ]
+  },
+  {
+    "seed": 32010,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 1,
+    "hands": [
+      "3466678899TTJJQ",
+      "3334456778QQKKA"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 48,
+        "move": "顺45678",
+        "legal": 51,
+        "source": "28e4e68d6f5fcb72892974a2fde7ea3c7a87c6e6ca1d2da6940165e212a5aa86",
+        "row": 9
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "顺89TJQ",
+        "legal": 3,
+        "source": "01a5daba53b47c24b829a4f25140925e8efb9e70139e94d1cbe021e375155191",
+        "row": 8
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 32,
+        "move": "顺789TJ",
+        "legal": 33,
+        "source": "a072bcc349dbe7222ab5ef709eb2e7725e75391cc94492f4efc8600dfa88ab20",
+        "row": 8
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 4,
+        "move": "三带34666主6",
+        "legal": 5,
+        "source": "599637d6168910adadfc5eca777e8df101255b5602c086db078d1be74dde3157",
+        "row": 9
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "33347QQKKA"
+    ],
+    "scores": [
+      10,
+      -10
+    ]
+  },
+  {
+    "seed": 32010,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 1,
+    "hands": [
+      "3466678899TTJJQ",
+      "3334456778QQKKA"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 48,
+        "move": "顺45678",
+        "legal": 51,
+        "source": "8d014f7d2945269de98d0ac7e23ed2d13ed3f6e18b9fbcb6eef9f9e78d1894c0",
+        "row": 9
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "顺89TJQ",
+        "legal": 3,
+        "source": "35f1c1492fb418eb9e35c65b1d055228d61c75308dd4aa99d93450dadb7d8cb5",
+        "row": 9
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 32,
+        "move": "顺789TJ",
+        "legal": 33,
+        "source": "9b13c47f7cf5ff2dba744aca354c74fa96028eb024021f58a4b9eba894bc9daf",
+        "row": 7
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 4,
+        "move": "三带34666主6",
+        "legal": 5,
+        "source": "e77e6a7aa5857427d4b0fcf38a278e797bc91094b6059446838317c04966c43b",
+        "row": 5
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "33347QQKKA"
+    ],
+    "scores": [
+      10,
+      -10
+    ]
+  },
+  {
+    "seed": 32011,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 1,
+    "hands": [
+      "334445778899JQK",
+      "456667889TTQQQK"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 77,
+        "move": "顺456789T",
+        "legal": 81,
+        "source": "f9c4d3ab8005152885196b24854ca9c0525c1289b1c5a3c918e67988adcc1086",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 10,
+        "move": "三带8TQQQ主Q",
+        "legal": 14,
+        "source": "cabb7412e61f94df0105da7a4b4db75b7743e0c2b440fe047c5d1735255300fb",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对66",
+        "legal": 3,
+        "source": "9b13c47f7cf5ff2dba744aca354c74fa96028eb024021f58a4b9eba894bc9daf",
+        "row": 8
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "对77",
+        "legal": 3,
+        "source": "689bd5ff19060d2b7e96570482932240e9c00770bd23224ed5747d4091bd67d7",
+        "row": 4
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 11,
+        "move": "三带4445J主4",
+        "legal": 31,
+        "source": "d08b27a1f5743f41d56915aec885c9aca5897b18435e7bde121be33fe844b624",
+        "row": 3
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 4,
+        "move": "连对8899",
+        "legal": 5,
+        "source": "d8d26eb03d5965d9ca21a8d9369b92048897f05ff8384c3f56146d3a2026738e",
+        "row": 7
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "对33",
+        "legal": 2,
+        "source": "8f9bb523de2bd603ba12b00b98e7c5a6177d3de7e2983663512c7022ed66b9ab",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单K",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单Q",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "K"
+    ],
+    "scores": [
+      1,
+      -1
+    ]
+  },
+  {
+    "seed": 32011,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 1,
+    "hands": [
+      "334445778899JQK",
+      "456667889TTQQQK"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 68,
+        "move": "三带8TQQQ主Q",
+        "legal": 81,
+        "source": "017eb5ad8673464259cd7b14ff66257a94d4b7d3e31faf69561da1494fca1611",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 32,
+        "move": "顺456789T",
+        "legal": 36,
+        "source": "01a5daba53b47c24b829a4f25140925e8efb9e70139e94d1cbe021e375155191",
+        "row": 9
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 2,
+        "move": "单K",
+        "legal": 3,
+        "source": "a072bcc349dbe7222ab5ef709eb2e7725e75391cc94492f4efc8600dfa88ab20",
+        "row": 9
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对66",
+        "legal": 2,
+        "source": "2e4fc67397e8e4fdd82be4375475d2ca76a23ef865b6900989c21f85eb849db7",
+        "row": 0
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "334445778899JQK",
+      ""
+    ],
+    "scores": [
+      -30,
+      30
+    ]
+  },
+  {
+    "seed": 32012,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 0,
+    "hands": [
+      "334678889TTJQQK",
+      "34445557789JJQ2"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 54,
+        "move": "顺6789TJ",
+        "legal": 63,
+        "source": "017eb5ad8673464259cd7b14ff66257a94d4b7d3e31faf69561da1494fca1611",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "单4",
+        "legal": 9,
+        "source": "ea45e5d426d4c376dbad5380786432a77964d0bf461606e1180bc0fd31971b3d",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 6,
+        "move": "单2",
+        "legal": 7,
+        "source": "9b13c47f7cf5ff2dba744aca354c74fa96028eb024021f58a4b9eba894bc9daf",
+        "row": 9
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 73,
+        "move": "飞机344455589Q主5",
+        "legal": 97,
+        "source": "e77e6a7aa5857427d4b0fcf38a278e797bc91094b6059446838317c04966c43b",
+        "row": 6
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 3,
+        "move": "对JJ",
+        "legal": 4,
+        "source": "5cd4347ab2b67d791d92a3c9744e5295d425725d7298c79bd14c3c33c3a5115d",
+        "row": 7
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "对QQ",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 3,
+        "move": "对88",
+        "legal": 6,
+        "source": "d8d26eb03d5965d9ca21a8d9369b92048897f05ff8384c3f56146d3a2026738e",
+        "row": 8
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "对33",
+        "legal": 4,
+        "source": "8f9bb523de2bd603ba12b00b98e7c5a6177d3de7e2983663512c7022ed66b9ab",
+        "row": 7
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "对77",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "TK",
+      ""
+    ],
+    "scores": [
+      -2,
+      2
+    ]
+  },
+  {
+    "seed": 32012,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 0,
+    "hands": [
+      "334678889TTJQQK",
+      "34445557789JJQ2"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 56,
+        "move": "顺6789TJQK",
+        "legal": 63,
+        "source": "f9c4d3ab8005152885196b24854ca9c0525c1289b1c5a3c918e67988adcc1086",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "对33",
+        "legal": 7,
+        "source": "cabb7412e61f94df0105da7a4b4db75b7743e0c2b440fe047c5d1735255300fb",
+        "row": 2
+      },
+      {
+        "seat": 1,
+        "choice": 3,
+        "move": "对JJ",
+        "legal": 4,
+        "source": "84e258d9f1aaae9f18bc5456995510e5d6782877242d198bc6fca30d26a8fe5f",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 68,
+        "move": "飞机344455589Q主5",
+        "legal": 83,
+        "source": "689bd5ff19060d2b7e96570482932240e9c00770bd23224ed5747d4091bd67d7",
+        "row": 5
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 2,
+        "move": "单2",
+        "legal": 3,
+        "source": "d08b27a1f5743f41d56915aec885c9aca5897b18435e7bde121be33fe844b624",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对77",
+        "legal": 2,
+        "source": "7d2cf31cc3cb47089ceb12fe68505c3319e09c9e07e79f860100ab0ac84a9029",
+        "row": 2
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "488TQ",
+      ""
+    ],
+    "scores": [
+      -5,
+      5
+    ]
+  },
+  {
+    "seed": 32013,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 1,
+    "hands": [
+      "34445788TJQQKA2",
+      "3456667899TJQKK"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 66,
+        "move": "顺3456789TJQ",
+        "legal": 89,
+        "source": "f9c4d3ab8005152885196b24854ca9c0525c1289b1c5a3c918e67988adcc1086",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 4,
+        "move": "对KK",
+        "legal": 5,
+        "source": "cabb7412e61f94df0105da7a4b4db75b7743e0c2b440fe047c5d1735255300fb",
+        "row": 3
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对66",
+        "legal": 3,
+        "source": "5f0b2052779df9051f12b86101bff3f5610ef5955b6d54a7131fc751c05a587b",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "对88",
+        "legal": 2,
+        "source": "689bd5ff19060d2b7e96570482932240e9c00770bd23224ed5747d4091bd67d7",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "三带34445主4",
+        "legal": 41,
+        "source": "d08b27a1f5743f41d56915aec885c9aca5897b18435e7bde121be33fe844b624",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "顺TJQKA",
+        "legal": 3,
+        "source": "d8d26eb03d5965d9ca21a8d9369b92048897f05ff8384c3f56146d3a2026738e",
+        "row": 9
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单Q",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单7",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "9"
+    ],
+    "scores": [
+      1,
+      -1
+    ]
+  },
+  {
+    "seed": 32013,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 1,
+    "hands": [
+      "34445788TJQQKA2",
+      "3456667899TJQKK"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 66,
+        "move": "顺3456789TJQ",
+        "legal": 89,
+        "source": "017eb5ad8673464259cd7b14ff66257a94d4b7d3e31faf69561da1494fca1611",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对66",
+        "legal": 5,
+        "source": "ea45e5d426d4c376dbad5380786432a77964d0bf461606e1180bc0fd31971b3d",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "对QQ",
+        "legal": 2,
+        "source": "ed790008a218c763fd78658d5d6ec3c3f4974a4527f9fc0cedc8adb9ff4e7773",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "对KK",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单9",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "34445788TJKA2",
+      ""
+    ],
+    "scores": [
+      -13,
+      13
+    ]
+  },
+  {
+    "seed": 32014,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 1,
+    "hands": [
+      "44456777899TTJ2",
+      "33456889JQQQKKA"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 20,
+        "move": "三带45QQQ主Q",
+        "legal": 54,
+        "source": "f9c4d3ab8005152885196b24854ca9c0525c1289b1c5a3c918e67988adcc1086",
+        "row": 3
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对33",
+        "legal": 10,
+        "source": "cabb7412e61f94df0105da7a4b4db75b7743e0c2b440fe047c5d1735255300fb",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 3,
+        "move": "对TT",
+        "legal": 4,
+        "source": "84e258d9f1aaae9f18bc5456995510e5d6782877242d198bc6fca30d26a8fe5f",
+        "row": 3
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "对KK",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 2,
+        "move": "对88",
+        "legal": 6,
+        "source": "e77e6a7aa5857427d4b0fcf38a278e797bc91094b6059446838317c04966c43b",
+        "row": 7
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "对99",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "三带44456主4",
+        "legal": 42,
+        "source": "d08b27a1f5743f41d56915aec885c9aca5897b18435e7bde121be33fe844b624",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "三带7778J主7",
+        "legal": 8,
+        "source": "7d2cf31cc3cb47089ceb12fe68505c3319e09c9e07e79f860100ab0ac84a9029",
+        "row": 3
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "69JA"
+    ],
+    "scores": [
+      4,
+      -4
+    ]
+  },
+  {
+    "seed": 32014,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 1,
+    "hands": [
+      "44456777899TTJ2",
+      "33456889JQQQKKA"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 21,
+        "move": "三带46QQQ主Q",
+        "legal": 54,
+        "source": "017eb5ad8673464259cd7b14ff66257a94d4b7d3e31faf69561da1494fca1611",
+        "row": 3
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对33",
+        "legal": 10,
+        "source": "ea45e5d426d4c376dbad5380786432a77964d0bf461606e1180bc0fd31971b3d",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "对77",
+        "legal": 4,
+        "source": "5f0b2052779df9051f12b86101bff3f5610ef5955b6d54a7131fc751c05a587b",
+        "row": 2
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "对88",
+        "legal": 2,
+        "source": "689bd5ff19060d2b7e96570482932240e9c00770bd23224ed5747d4091bd67d7",
+        "row": 7
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "对TT",
+        "legal": 2,
+        "source": "5cd4347ab2b67d791d92a3c9744e5295d425725d7298c79bd14c3c33c3a5115d",
+        "row": 8
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "对KK",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单5",
+        "legal": 4,
+        "source": "e848f80b8fca9ab43fbb0e19ac0d5ef69687c4eda42c69866baed41cbc44fe50",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 4,
+        "move": "单J",
+        "legal": 6,
+        "source": "08077146b7528a954266d52c822f78f9391e6e332e2d4bd00229982dbbce0258",
+        "row": 4
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单A",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 21,
+        "move": "顺56789",
+        "legal": 22,
+        "source": "49273d5318e96f1383cd8da309d28664a61f9521b27d91184cf2e0fea2ba150a",
+        "row": 3
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "三带4449主4",
+        "legal": 4,
+        "source": "d6c522742cf0028bb5faae01c7c7d384519958d5cb327729084c9d8e2cbdf64b",
+        "row": 0
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "9J"
+    ],
+    "scores": [
+      2,
+      -2
+    ]
+  },
+  {
+    "seed": 32015,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 1,
+    "hands": [
+      "3455667899TTJJK",
+      "3445667899QQKKA"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 17,
+        "move": "顺3456789",
+        "legal": 22,
+        "source": "f9c4d3ab8005152885196b24854ca9c0525c1289b1c5a3c918e67988adcc1086",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "顺456789T",
+        "legal": 2,
+        "source": "ea45e5d426d4c376dbad5380786432a77964d0bf461606e1180bc0fd31971b3d",
+        "row": 3
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 4,
+        "move": "单T",
+        "legal": 8,
+        "source": "84e258d9f1aaae9f18bc5456995510e5d6782877242d198bc6fca30d26a8fe5f",
+        "row": 4
+      },
+      {
+        "seat": 1,
+        "choice": 2,
+        "move": "单A",
+        "legal": 3,
+        "source": "e77e6a7aa5857427d4b0fcf38a278e797bc91094b6059446838317c04966c43b",
+        "row": 8
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 4,
+        "move": "对QQ",
+        "legal": 8,
+        "source": "5cd4347ab2b67d791d92a3c9744e5295d425725d7298c79bd14c3c33c3a5115d",
+        "row": 9
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单4",
+        "legal": 5,
+        "source": "b2f0a2a0cbe2df375820077903629e19d8e2d2f5f7a45d3859f73d6c6f127aed",
+        "row": 5
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单5",
+        "legal": 5,
+        "source": "8f9bb523de2bd603ba12b00b98e7c5a6177d3de7e2983663512c7022ed66b9ab",
+        "row": 8
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单6",
+        "legal": 3,
+        "source": "49273d5318e96f1383cd8da309d28664a61f9521b27d91184cf2e0fea2ba150a",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "单J",
+        "legal": 3,
+        "source": "c17071bc143213bbe927a6b9e5ecaf581a27f8870e0e8f017ae6dcb57303ed0b",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单K",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "单K",
+        "legal": 2,
+        "source": "3e952d895a30937efa5653b88cf34738f9edd1131ee5aa81a5e5cf100d171b27",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单9",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "369JK",
+      ""
+    ],
+    "scores": [
+      -5,
+      5
+    ]
+  },
+  {
+    "seed": 32015,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 1,
+    "hands": [
+      "3455667899TTJJK",
+      "3445667899QQKKA"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 9,
+        "move": "对99",
+        "legal": 22,
+        "source": "017eb5ad8673464259cd7b14ff66257a94d4b7d3e31faf69561da1494fca1611",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "对JJ",
+        "legal": 2,
+        "source": "cabb7412e61f94df0105da7a4b4db75b7743e0c2b440fe047c5d1735255300fb",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "对QQ",
+        "legal": 2,
+        "source": "a420403b9b0dcfda70223057735b30bb081eade7ff78022bb771bb943cc76b71",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 4,
+        "move": "单6",
+        "legal": 14,
+        "source": "689bd5ff19060d2b7e96570482932240e9c00770bd23224ed5747d4091bd67d7",
+        "row": 8
+      },
+      {
+        "seat": 0,
+        "choice": 4,
+        "move": "单K",
+        "legal": 5,
+        "source": "48bb480b6886c6cc348a31ef4e2d49b33bee2ca0c9e3deec6f0b21df6dbdcf8a",
+        "row": 4
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单A",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 10,
+        "move": "顺345678",
+        "legal": 12,
+        "source": "7d2cf31cc3cb47089ceb12fe68505c3319e09c9e07e79f860100ab0ac84a9029",
+        "row": 4
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "顺456789",
+        "legal": 2,
+        "source": "08077146b7528a954266d52c822f78f9391e6e332e2d4bd00229982dbbce0258",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 5,
+        "move": "对TT",
+        "legal": 6,
+        "source": "00ad2760958a198d803b41f7972c474fa3594d03135cef1e99fbc806924cb445",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "对KK",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单4",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "3569",
+      ""
+    ],
+    "scores": [
+      -4,
+      4
+    ]
+  },
+  {
+    "seed": 32016,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 0,
+    "hands": [
+      "445677788JQKKKA",
+      "3335567889TTQQ2"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 37,
+        "move": "单8",
+        "legal": 77,
+        "source": "017eb5ad8673464259cd7b14ff66257a94d4b7d3e31faf69561da1494fca1611",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 3,
+        "move": "单2",
+        "legal": 4,
+        "source": "cabb7412e61f94df0105da7a4b4db75b7743e0c2b440fe047c5d1735255300fb",
+        "row": 6
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 39,
+        "move": "顺56789T",
+        "legal": 41,
+        "source": "5f0b2052779df9051f12b86101bff3f5610ef5955b6d54a7131fc751c05a587b",
+        "row": 3
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 13,
+        "move": "对QQ",
+        "legal": 14,
+        "source": "e77e6a7aa5857427d4b0fcf38a278e797bc91094b6059446838317c04966c43b",
+        "row": 9
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "对KK",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 37,
+        "move": "单Q",
+        "legal": 41,
+        "source": "d08b27a1f5743f41d56915aec885c9aca5897b18435e7bde121be33fe844b624",
+        "row": 7
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 32,
+        "move": "顺45678",
+        "legal": 33,
+        "source": "7d2cf31cc3cb47089ceb12fe68505c3319e09c9e07e79f860100ab0ac84a9029",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "单7",
+        "legal": 6,
+        "source": "8f9bb523de2bd603ba12b00b98e7c5a6177d3de7e2983663512c7022ed66b9ab",
+        "row": 9
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "单T",
+        "legal": 2,
+        "source": "49273d5318e96f1383cd8da309d28664a61f9521b27d91184cf2e0fea2ba150a",
+        "row": 5
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "单K",
+        "legal": 3,
+        "source": "c17071bc143213bbe927a6b9e5ecaf581a27f8870e0e8f017ae6dcb57303ed0b",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单4",
+        "legal": 4,
+        "source": "f44ce2e91c08709c5331c5085c9a894c7e7a8739f04cb44e8b4fe311538b3078",
+        "row": 2
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单5",
+        "legal": 2,
+        "source": "f47714eb4ee379ac70e54b2fb2901592748e342d156e3a19d2e87c1d54b725a3",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "单J",
+        "legal": 3,
+        "source": "75b6c2e34ff430a3f41906f427e892294b5482305ecc4fe62d5c8e768ea6e874",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "单A",
+        "legal": 2,
+        "source": "ecb9eb9139dbb1259a84da08bc42df971244f0088e6daecf96feda1022adfa64",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单7",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "3338"
+    ],
+    "scores": [
+      4,
+      -4
+    ]
+  },
+  {
+    "seed": 32016,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 0,
+    "hands": [
+      "445677788JQKKKA",
+      "3335567889TTQQ2"
+    ],
+    "moves": [
+      {
+        "seat": 0,
+        "choice": 51,
+        "move": "三带56KKK主K",
+        "legal": 77,
+        "source": "f9c4d3ab8005152885196b24854ca9c0525c1289b1c5a3c918e67988adcc1086",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 13,
+        "move": "三带777JQ主7",
+        "legal": 22,
+        "source": "536f088ef56f2857fc63626be4c57dc441520c4f8e4378e1342fd0ec79aba385",
+        "row": 0
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 4,
+        "move": "单A",
+        "legal": 5,
+        "source": "ed790008a218c763fd78658d5d6ec3c3f4974a4527f9fc0cedc8adb9ff4e7773",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 5,
+        "move": "三带33358主3",
+        "legal": 41,
+        "source": "689bd5ff19060d2b7e96570482932240e9c00770bd23224ed5747d4091bd67d7",
+        "row": 9
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 9,
+        "move": "顺56789",
+        "legal": 12,
+        "source": "821fb0a27b09addb508d924393eb27156b6f9650526b60c194bafa904b2d8dbd",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 3,
+        "move": "对QQ",
+        "legal": 4,
+        "source": "e848f80b8fca9ab43fbb0e19ac0d5ef69687c4eda42c69866baed41cbc44fe50",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 1,
+        "move": "对TT",
+        "legal": 2,
+        "source": "161e09354b495284127fac9d60c8bf8b3cac39bfa6bc73d69e4e79a5c6014e95",
+        "row": 1
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "4488",
+      ""
+    ],
+    "scores": [
+      -4,
+      4
+    ]
+  },
+  {
+    "seed": 32017,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 1,
+    "hands": [
+      "3336677999TJQA2",
+      "344457888TJJQQK"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 39,
+        "move": "三带35888主8",
+        "legal": 76,
+        "source": "f9c4d3ab8005152885196b24854ca9c0525c1289b1c5a3c918e67988adcc1086",
+        "row": 6
+      },
+      {
+        "seat": 0,
+        "choice": 15,
+        "move": "三带77999主9",
+        "legal": 31,
+        "source": "ea45e5d426d4c376dbad5380786432a77964d0bf461606e1180bc0fd31971b3d",
+        "row": 4
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "三带33366主3",
+        "legal": 25,
+        "source": "84e258d9f1aaae9f18bc5456995510e5d6782877242d198bc6fca30d26a8fe5f",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "三带4447T主4",
+        "legal": 12,
+        "source": "cf1830edcc62cca2fea0fbfc94f1822c568c807596e39002637b432cd86a0976",
+        "row": 0
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 5,
+        "move": "连对JJQQ",
+        "legal": 6,
+        "source": "48bb480b6886c6cc348a31ef4e2d49b33bee2ca0c9e3deec6f0b21df6dbdcf8a",
+        "row": 5
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单K",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "TJQA2",
+      ""
+    ],
+    "scores": [
+      -5,
+      5
+    ]
+  },
+  {
+    "seed": 32017,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 1,
+    "hands": [
+      "3336677999TJQA2",
+      "344457888TJJQQK"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 3,
+        "move": "三带34445主4",
+        "legal": 76,
+        "source": "017eb5ad8673464259cd7b14ff66257a94d4b7d3e31faf69561da1494fca1611",
+        "row": 6
+      },
+      {
+        "seat": 0,
+        "choice": 21,
+        "move": "三带999TJ主9",
+        "legal": 31,
+        "source": "cabb7412e61f94df0105da7a4b4db75b7743e0c2b440fe047c5d1735255300fb",
+        "row": 7
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 11,
+        "move": "三带333QA主3",
+        "legal": 22,
+        "source": "5f0b2052779df9051f12b86101bff3f5610ef5955b6d54a7131fc751c05a587b",
+        "row": 4
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "三带7888T主8",
+        "legal": 12,
+        "source": "2e4fc67397e8e4fdd82be4375475d2ca76a23ef865b6900989c21f85eb849db7",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 5,
+        "move": "连对JJQQ",
+        "legal": 6,
+        "source": "d08b27a1f5743f41d56915aec885c9aca5897b18435e7bde121be33fe844b624",
+        "row": 8
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单K",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 1,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "66772",
+      ""
+    ],
+    "scores": [
+      -5,
+      5
+    ]
+  },
+  {
+    "seed": 32018,
+    "players": [
+      "sol/v2/low",
+      "sol/v1/low"
+    ],
+    "first": 1,
+    "hands": [
+      "334567789TQQKKA",
+      "3468899TTJJQQK2"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 21,
+        "move": "连对8899TTJJQQ",
+        "legal": 28,
+        "source": "f9c4d3ab8005152885196b24854ca9c0525c1289b1c5a3c918e67988adcc1086",
+        "row": 7
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单3",
+        "legal": 5,
+        "source": "cabb7412e61f94df0105da7a4b4db75b7743e0c2b440fe047c5d1735255300fb",
+        "row": 8
+      },
+      {
+        "seat": 0,
+        "choice": 8,
+        "move": "单K",
+        "legal": 10,
+        "source": "84e258d9f1aaae9f18bc5456995510e5d6782877242d198bc6fca30d26a8fe5f",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单4",
+        "legal": 3,
+        "source": "cf1830edcc62cca2fea0fbfc94f1822c568c807596e39002637b432cd86a0976",
+        "row": 1
+      },
+      {
+        "seat": 0,
+        "choice": 7,
+        "move": "单K",
+        "legal": 9,
+        "source": "d08b27a1f5743f41d56915aec885c9aca5897b18435e7bde121be33fe844b624",
+        "row": 9
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 19,
+        "move": "顺456789T",
+        "legal": 23,
+        "source": "7d2cf31cc3cb47089ceb12fe68505c3319e09c9e07e79f860100ab0ac84a9029",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 4,
+        "move": "对QQ",
+        "legal": 6,
+        "source": "161e09354b495284127fac9d60c8bf8b3cac39bfa6bc73d69e4e79a5c6014e95",
+        "row": 2
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "对33",
+        "legal": 4,
+        "source": "23b7a49a2dd477acc4aa6828509f6c98fad94705cd694c0ad8245641b7051568",
+        "row": 4
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "单A",
+        "legal": 2,
+        "source": "c17071bc143213bbe927a6b9e5ecaf581a27f8870e0e8f017ae6dcb57303ed0b",
+        "row": 7
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单7",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "6K"
+    ],
+    "scores": [
+      2,
+      -2
+    ]
+  },
+  {
+    "seed": 32018,
+    "players": [
+      "sol/v1/low",
+      "sol/v2/low"
+    ],
+    "first": 1,
+    "hands": [
+      "334567789TQQKKA",
+      "3468899TTJJQQK2"
+    ],
+    "moves": [
+      {
+        "seat": 1,
+        "choice": 19,
+        "move": "连对8899TT",
+        "legal": 28,
+        "source": "017eb5ad8673464259cd7b14ff66257a94d4b7d3e31faf69561da1494fca1611",
+        "row": 7
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单3",
+        "legal": 10,
+        "source": "ea45e5d426d4c376dbad5380786432a77964d0bf461606e1180bc0fd31971b3d",
+        "row": 5
+      },
+      {
+        "seat": 0,
+        "choice": 3,
+        "move": "单7",
+        "legal": 10,
+        "source": "5f0b2052779df9051f12b86101bff3f5610ef5955b6d54a7131fc751c05a587b",
+        "row": 5
+      },
+      {
+        "seat": 1,
+        "choice": 2,
+        "move": "单K",
+        "legal": 4,
+        "source": "2e4fc67397e8e4fdd82be4375475d2ca76a23ef865b6900989c21f85eb849db7",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单A",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单2",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "单4",
+        "legal": 7,
+        "source": "821fb0a27b09addb508d924393eb27156b6f9650526b60c194bafa904b2d8dbd",
+        "row": 2
+      },
+      {
+        "seat": 0,
+        "choice": 6,
+        "move": "单Q",
+        "legal": 8,
+        "source": "b2f0a2a0cbe2df375820077903629e19d8e2d2f5f7a45d3859f73d6c6f127aed",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 15,
+        "move": "顺3456789T",
+        "legal": 22,
+        "source": "08077146b7528a954266d52c822f78f9391e6e332e2d4bd00229982dbbce0258",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 1,
+        "move": "单Q",
+        "legal": 4,
+        "source": "49273d5318e96f1383cd8da309d28664a61f9521b27d91184cf2e0fea2ba150a",
+        "row": 6
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 2,
+        "move": "对KK",
+        "legal": 3,
+        "source": "d6c522742cf0028bb5faae01c7c7d384519958d5cb327729084c9d8e2cbdf64b",
+        "row": 1
+      },
+      {
+        "seat": 1,
+        "choice": 0,
+        "move": "过",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      },
+      {
+        "seat": 0,
+        "choice": 0,
+        "move": "单3",
+        "legal": 1,
+        "source": "forced",
+        "row": null
+      }
+    ],
+    "winner": 0,
+    "bombs": [
+      0,
+      0
+    ],
+    "left": [
+      "",
+      "6JJQQ"
+    ],
+    "scores": [
+      5,
+      -5
+    ]
+  }
+]

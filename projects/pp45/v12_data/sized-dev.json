@@ -1,0 +1,81 @@
+{
+ "purpose": "development",
+ "specs": {
+  "sized": [
+   {
+    "model": "V12",
+    "mode": "time",
+    "root": "v12_data/imit/e7.bin",
+    "sha256": "d0b48569860a6edaf0aec18b3af3a30d9c0adf02a837457f2eae5970fb4e7a9f",
+    "threshold": 15,
+    "opening_blend": 1,
+    "alt": {
+     "open": {
+      "n": 576,
+      "top": 6,
+      "cut": 0.205,
+      "prior": 6.0,
+      "bonus": 1.8,
+      "power": 0
+     },
+     "follow": {
+      "n": 544,
+      "top": 6,
+      "cut": 0.205,
+      "prior": 4.5,
+      "bonus": 2.0,
+      "power": 0.8
+     },
+     "late": {
+      "n": 576,
+      "top": 6,
+      "cut": 0.205,
+      "prior": 2.0,
+      "bonus": 2.0,
+      "power": 0.88
+     },
+     "renew": {
+      "n": 544,
+      "top": 6,
+      "cut": 0.205,
+      "prior": 4.5,
+      "bonus": 2.0,
+      "power": 0.8
+     }
+    },
+    "rollfile": "v12_data/roller/e11.bin",
+    "rollsha": "ad66d4dab22a6c50db21e7c06a0892fa3fe5e14fa213a6ad598f8824418a3e29"
+   },
+   {
+    "model": "K48",
+    "mode": "time"
+   }
+  ]
+ },
+ "results": {
+  "sized": {
+   "win": {
+    "n": 4096,
+    "mean": 0.520751953125,
+    "ci95": [
+     0.515625,
+     0.5260009765625
+    ]
+   },
+   "net": {
+    "n": 4096,
+    "mean": 0.1761474609375,
+    "ci95": [
+     0.102294921875,
+     0.25
+    ]
+   },
+   "pairs": [
+    319,
+    3628,
+    149
+   ],
+   "p": 2.7949831443546105e-15
+  }
+ }
+}

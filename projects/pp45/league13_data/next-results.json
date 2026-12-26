@@ -1,0 +1,302 @@
+{
+  "C": {
+    "bootstrap": {
+      "unit": "whole deal, both swapped seats",
+      "draws": 100000,
+      "seed": 751137,
+      "adjusted_endpoints": 8
+    },
+    "opponents": {
+      "deep": {
+        "deals": 1024,
+        "games": 2048,
+        "win": {
+          "mean": 0.50146484375,
+          "ci95": [
+            0.5,
+            0.50341796875
+          ],
+          "ci_adjusted": [
+            0.5,
+            0.50439453125
+          ]
+        },
+        "net": {
+          "mean": 0.01611328125,
+          "ci95": [
+            0.00537109375,
+            0.0283203125
+          ],
+          "ci_adjusted": [
+            0.00146484375,
+            0.0341796875
+          ]
+        },
+        "sweeps": [
+          3,
+          1021,
+          0
+        ],
+        "sign": {
+          "win": 0.25,
+          "net": 1.0967254638671875e-05
+        },
+        "passed": false,
+        "passed_adjusted": false,
+        "replay": {
+          "deals": 1024,
+          "games": 2048,
+          "model_or_policy_choices": 14552,
+          "forced": 13451,
+          "actions": 28003,
+          "verified": true
+        }
+      },
+      "specialist": {
+        "deals": 1024,
+        "games": 2048,
+        "win": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "ci_adjusted": [
+            0.5,
+            0.5
+          ]
+        },
+        "net": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_adjusted": [
+            0.0,
+            0.0
+          ]
+        },
+        "sweeps": [
+          0,
+          1024,
+          0
+        ],
+        "sign": {
+          "win": 1.0,
+          "net": 1.0
+        },
+        "passed": false,
+        "passed_adjusted": false,
+        "replay": {
+          "deals": 1024,
+          "games": 2048,
+          "model_or_policy_choices": 14540,
+          "forced": 13482,
+          "actions": 28022,
+          "verified": true
+        }
+      }
+    }
+  },
+  "D": {
+    "bootstrap": {
+      "unit": "whole deal, both swapped seats",
+      "draws": 100000,
+      "seed": 751137,
+      "adjusted_endpoints": 8
+    },
+    "opponents": {
+      "deep": {
+        "deals": 1024,
+        "games": 2048,
+        "win": {
+          "mean": 0.5,
+          "ci95": [
+            0.49755859375,
+            0.50244140625
+          ],
+          "ci_adjusted": [
+            0.49658203125,
+            0.50341796875
+          ]
+        },
+        "net": {
+          "mean": 0.01318359375,
+          "ci95": [
+            0.00244140625,
+            0.02490234375
+          ],
+          "ci_adjusted": [
+            -0.00146484375,
+            0.0302734375
+          ]
+        },
+        "sweeps": [
+          3,
+          1018,
+          3
+        ],
+        "sign": {
+          "win": 1.0,
+          "net": 0.002493917942047119
+        },
+        "passed": false,
+        "passed_adjusted": false,
+        "replay": {
+          "deals": 1024,
+          "games": 2048,
+          "model_or_policy_choices": 14485,
+          "forced": 13235,
+          "actions": 27720,
+          "verified": true
+        }
+      },
+      "specialist": {
+        "deals": 1024,
+        "games": 2048,
+        "win": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "ci_adjusted": [
+            0.5,
+            0.5
+          ]
+        },
+        "net": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_adjusted": [
+            0.0,
+            0.0
+          ]
+        },
+        "sweeps": [
+          0,
+          1024,
+          0
+        ],
+        "sign": {
+          "win": 1.0,
+          "net": 1.0
+        },
+        "passed": false,
+        "passed_adjusted": false,
+        "replay": {
+          "deals": 1024,
+          "games": 2048,
+          "model_or_policy_choices": 14500,
+          "forced": 13224,
+          "actions": 27724,
+          "verified": true
+        }
+      }
+    }
+  },
+  "combined": {
+    "bootstrap": {
+      "unit": "whole deal, both swapped seats",
+      "draws": 100000,
+      "seed": 751137,
+      "adjusted_endpoints": 8
+    },
+    "opponents": {
+      "deep": {
+        "deals": 2048,
+        "games": 4096,
+        "win": {
+          "mean": 0.500732421875,
+          "ci95": [
+            0.499267578125,
+            0.502197265625
+          ],
+          "ci_adjusted": [
+            0.498779296875,
+            0.5029296875
+          ]
+        },
+        "net": {
+          "mean": 0.0146484375,
+          "ci95": [
+            0.0068359375,
+            0.02294921875
+          ],
+          "ci_adjusted": [
+            0.00390625,
+            0.02685546875
+          ]
+        },
+        "sweeps": [
+          6,
+          2039,
+          3
+        ],
+        "sign": {
+          "win": 0.5078125,
+          "net": 1.0087482138487758e-07
+        },
+        "passed": false,
+        "passed_adjusted": false,
+        "replay": {
+          "deals": 2048,
+          "games": 4096,
+          "model_or_policy_choices": 29037,
+          "forced": 26686,
+          "actions": 55723,
+          "verified": true
+        }
+      },
+      "specialist": {
+        "deals": 2048,
+        "games": 4096,
+        "win": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "ci_adjusted": [
+            0.5,
+            0.5
+          ]
+        },
+        "net": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_adjusted": [
+            0.0,
+            0.0
+          ]
+        },
+        "sweeps": [
+          0,
+          2048,
+          0
+        ],
+        "sign": {
+          "win": 1.0,
+          "net": 1.0
+        },
+        "passed": false,
+        "passed_adjusted": false,
+        "replay": {
+          "deals": 2048,
+          "games": 4096,
+          "model_or_policy_choices": 29040,
+          "forced": 26706,
+          "actions": 55746,
+          "verified": true
+        }
+      }
+    }
+  }
+}

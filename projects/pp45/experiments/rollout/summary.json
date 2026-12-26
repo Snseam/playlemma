@@ -1,0 +1,63 @@
+{
+  "summary": {
+    "sol/v2/low": {
+      "games": 36,
+      "deals": 18,
+      "wins": 25,
+      "win_pct": 69.44,
+      "first": 18,
+      "net": 94,
+      "mean": 2.6111,
+      "ci95": [
+        0.972,
+        4.639
+      ],
+      "pair_wdl": [
+        11,
+        4,
+        3
+      ],
+      "min_leave_one_out": 1.8529,
+      "bombs": 3,
+      "opp_bombs": 3,
+      "full_shut": 1,
+      "shut_by": 0,
+      "model_decisions": 142,
+      "forced": 112
+    },
+    "sol/v1/low": {
+      "games": 36,
+      "deals": 18,
+      "wins": 11,
+      "win_pct": 30.56,
+      "first": 18,
+      "net": -94,
+      "mean": -2.6111,
+      "ci95": [
+        -4.639,
+        -0.972
+      ],
+      "pair_wdl": [
+        3,
+        4,
+        11
+      ],
+      "min_leave_one_out": -2.8529,
+      "bombs": 3,
+      "opp_bombs": 3,
+      "full_shut": 0,
+      "shut_by": 1,
+      "model_decisions": 117,
+      "forced": 130
+    }
+  },
+  "recorded_usage": {
+    "input_tokens": 1098430,
+    "cached_input_tokens": 711680,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1613,
+    "reasoning_output_tokens": 481,
+    "calls": 46,
+    "retries": 0
+  }
+}

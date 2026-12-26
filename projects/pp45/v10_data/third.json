@@ -1,0 +1,52 @@
+{
+  "start": 184200001,
+  "deals": 12288,
+  "split_deals": 11059,
+  "training": {
+    "groups": 25266,
+    "rows": 181351,
+    "early": 18505,
+    "lead": 16886,
+    "relead": 10801,
+    "late": 1581,
+    "changed": 9859,
+    "outside5": 1355,
+    "extra": 105,
+    "trajectories": 22808917,
+    "deals": 11059
+  },
+  "all": {
+    "groups": 28094,
+    "rows": 201946,
+    "early": 20592,
+    "lead": 18784,
+    "relead": 12005,
+    "late": 1755,
+    "changed": 10974,
+    "outside5": 1492,
+    "extra": 119,
+    "trajectories": 25412367,
+    "deals": 12288
+  },
+  "split_row": 181351,
+  "rows": 201946,
+  "width": 391,
+  "worlds": 128,
+  "sha256": "a967102fc3c0c8cd19c0924d9df08c9c5cfc663df951e2d6349bfaeaf5ce4a51",
+  "snapshots": {
+    "v6-4.bin": "1e99cf0c42863e2fb495b272dec08e604a0d57938bed6522a5e96ae726a9cb93",
+    "student-8.bin": "a33cd5cc629299e3ebd19305493ed598efd8ca8d40cd790bfafddcb6c554b052",
+    "student-5.bin": "bda5e391c2f23256b54b45c2cd0ad3793b30d044bbede09d946db5d55c8dcce0",
+    "v8-6.bin": "cf2234283c513bd4fa18b71ee6df2d83fd9f82f330846a2127ce89d1da9f63a1"
+  },
+  "groups_sha256": "8c8f79bc881cfb636a2a0df4934c9623984db3234050e3ca89db096a26b944c1",
+  "plan_sha256": "b41a36eeaea2fde1acfc8fedbda805c17233d1c31973768079b5e844b5fabded",
+  "backend": "cuda-sm75",
+  "rollout_weights_sha256": "7ed04df6ae849e28214c922231b9108a7cd7989935344b4b1911ce5f9dc541a5",
+  "trajectory_policy": "V9",
+  "candidate_top": 8,
+  "candidate_extra": 2,
+  "elapsed_this_invocation": 485.3981627630001,
+  "validation_start": 184211060,
+  "validation_deals": 1229
+}

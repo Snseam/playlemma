@@ -1,0 +1,77 @@
+{
+  "rule": "Nonforced mean thread CPU and wall must each not exceed simultaneous V9 and K8fast.",
+  "p95_rule": "Reported separately; does not alter the registered mean-time gate.",
+  "references": {
+    "V9": "V9",
+    "K8fast": "K8fast"
+  },
+  "candidates": {
+    "V11": {
+      "references": {
+        "V9": {
+          "clocks": {
+            "thread_cpu_ms": {
+              "mean_ms": 1.4014122393333335,
+              "reference_mean_ms": 1.7714717526666666,
+              "mean_pass": true,
+              "p50_ms": 1.106875,
+              "reference_p50_ms": 1.085792,
+              "p95_ms": 3.552333,
+              "reference_p95_ms": 5.251875,
+              "p95_pass": true,
+              "over_20ms_rate": 0.0,
+              "reference_over_20ms_rate": 0.0026666666666666666
+            },
+            "wall_ms": {
+              "mean_ms": 1.4053602606666666,
+              "reference_mean_ms": 1.7751442020000001,
+              "mean_pass": true,
+              "p50_ms": 1.109042,
+              "reference_p50_ms": 1.086208,
+              "p95_ms": 3.561959,
+              "reference_p95_ms": 5.252458,
+              "p95_pass": true,
+              "over_20ms_rate": 0.0,
+              "reference_over_20ms_rate": 0.0026666666666666666
+            }
+          },
+          "mean_pass": true,
+          "p95_pass": true
+        },
+        "K8fast": {
+          "clocks": {
+            "thread_cpu_ms": {
+              "mean_ms": 1.4014122393333335,
+              "reference_mean_ms": 2.1431649413333336,
+              "mean_pass": true,
+              "p50_ms": 1.106875,
+              "reference_p50_ms": 1.108333,
+              "p95_ms": 3.552333,
+              "reference_p95_ms": 7.552667,
+              "p95_pass": true,
+              "over_20ms_rate": 0.0,
+              "reference_over_20ms_rate": 0.0
+            },
+            "wall_ms": {
+              "mean_ms": 1.4053602606666666,
+              "reference_mean_ms": 2.146400059333333,
+              "mean_pass": true,
+              "p50_ms": 1.109042,
+              "reference_p50_ms": 1.108791,
+              "p95_ms": 3.561959,
+              "reference_p95_ms": 7.553083,
+              "p95_pass": true,
+              "over_20ms_rate": 0.0,
+              "reference_over_20ms_rate": 0.0
+            }
+          },
+          "mean_pass": true,
+          "p95_pass": true
+        }
+      },
+      "eligible": true,
+      "p95_eligible": true
+    }
+  },
+  "K8_vs_K8fast_action_disagreements": 0
+}

@@ -1,0 +1,117 @@
+{
+  "gpu": "T4",
+  "method": "6 CPU workers + CUDA mixed-trajectory labels, independent opening producer and CUDA labels, includes both process launches, no compilation. Same work replayed. Never counted as new training data.",
+  "trials": [
+    {
+      "turn": 0,
+      "mode": "serial",
+      "begin": 1798262822.5641978,
+      "end": 1798262841.1287892,
+      "elapsed": 18.56459140777588,
+      "mixed": {
+        "elapsed": 11.595949304999976,
+        "sha256": "e75ce22c82842223905655954e153b967c692c023c3f267e35bb5f6eb679b8e3",
+        "rollouts": 1158106
+      },
+      "opening": {
+        "elapsed": 6.968214869999883,
+        "sha256": "d9404d4db7d0835e184a8e2d649b0a8040025ca7e0d5c1f131e66e2f67768c59",
+        "rollouts": 589824
+      },
+      "rate": 94153.97094427136
+    },
+    {
+      "turn": 0,
+      "mode": "parallel",
+      "begin": 1798262841.1290667,
+      "end": 1798262857.240815,
+      "elapsed": 16.111748218536377,
+      "mixed": {
+        "elapsed": 16.111215127999913,
+        "sha256": "e75ce22c82842223905655954e153b967c692c023c3f267e35bb5f6eb679b8e3",
+        "rollouts": 1158106
+      },
+      "opening": {
+        "elapsed": 11.603900536999845,
+        "sha256": "d9404d4db7d0835e184a8e2d649b0a8040025ca7e0d5c1f131e66e2f67768c59",
+        "rollouts": 589824
+      },
+      "rate": 108487.91678540675
+    },
+    {
+      "turn": 1,
+      "mode": "parallel",
+      "begin": 1798262857.241222,
+      "end": 1798262873.6622493,
+      "elapsed": 16.421027421951294,
+      "mixed": {
+        "elapsed": 16.42060268099999,
+        "sha256": "e75ce22c82842223905655954e153b967c692c023c3f267e35bb5f6eb679b8e3",
+        "rollouts": 1158106
+      },
+      "opening": {
+        "elapsed": 12.115086530000099,
+        "sha256": "d9404d4db7d0835e184a8e2d649b0a8040025ca7e0d5c1f131e66e2f67768c59",
+        "rollouts": 589824
+      },
+      "rate": 106444.61854216277
+    },
+    {
+      "turn": 1,
+      "mode": "serial",
+      "begin": 1798262873.6627505,
+      "end": 1798262892.7175162,
+      "elapsed": 19.054765701293945,
+      "mixed": {
+        "elapsed": 11.964998969000135,
+        "sha256": "e75ce22c82842223905655954e153b967c692c023c3f267e35bb5f6eb679b8e3",
+        "rollouts": 1158106
+      },
+      "opening": {
+        "elapsed": 7.089245914999992,
+        "sha256": "d9404d4db7d0835e184a8e2d649b0a8040025ca7e0d5c1f131e66e2f67768c59",
+        "rollouts": 589824
+      },
+      "rate": 91731.90725096682
+    },
+    {
+      "turn": 2,
+      "mode": "serial",
+      "begin": 1798262892.7178836,
+      "end": 1798262911.3601747,
+      "elapsed": 18.64229106903076,
+      "mixed": {
+        "elapsed": 11.605626104000066,
+        "sha256": "e75ce22c82842223905655954e153b967c692c023c3f267e35bb5f6eb679b8e3",
+        "rollouts": 1158106
+      },
+      "opening": {
+        "elapsed": 7.036216934999857,
+        "sha256": "d9404d4db7d0835e184a8e2d649b0a8040025ca7e0d5c1f131e66e2f67768c59",
+        "rollouts": 589824
+      },
+      "rate": 93761.54430416139
+    },
+    {
+      "turn": 2,
+      "mode": "parallel",
+      "begin": 1798262911.360545,
+      "end": 1798262927.508961,
+      "elapsed": 16.14841604232788,
+      "mixed": {
+        "elapsed": 16.14801023799987,
+        "sha256": "e75ce22c82842223905655954e153b967c692c023c3f267e35bb5f6eb679b8e3",
+        "rollouts": 1158106
+      },
+      "opening": {
+        "elapsed": 11.729888849999952,
+        "sha256": "d9404d4db7d0835e184a8e2d649b0a8040025ca7e0d5c1f131e66e2f67768c59",
+        "rollouts": 589824
+      },
+      "rate": 108241.57585600739
+    }
+  ],
+  "serial": 18.64229106903076,
+  "parallel": 16.14841604232788,
+  "speedup": 1.1544346529198894
+}

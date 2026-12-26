@@ -1,0 +1,249 @@
+{
+  "verified": true,
+  "job": "cn2",
+  "archive": "6d9b64a656e5bfcce987fb57837753bae4da60eeabc226252428de0ffda73dd3",
+  "feature_checks": 17,
+  "max_error": 3.814697265625e-06,
+  "mac_replay_games": 96,
+  "rows": 1092,
+  "skip": 0,
+  "scores": {
+    "league-deep": {
+      "deals": 1024,
+      "games": 2048,
+      "win": {
+        "mean": 0.498046875,
+        "ci95": [
+          0.4951171875,
+          0.5009765625
+        ],
+        "ci_adjusted": [
+          0.49365234375,
+          0.501953125
+        ]
+      },
+      "net": {
+        "mean": 0.00537109375,
+        "ci95": [
+          -0.00927734375,
+          0.0244140625
+        ],
+        "ci_adjusted": [
+          -0.01416015625,
+          0.03369140625
+        ]
+      },
+      "sweeps": [
+        3,
+        1014,
+        7
+      ],
+      "sign": {
+        "win": 0.34375,
+        "net": 0.8238029479980469
+      },
+      "passed": false,
+      "passed_adjusted": false,
+      "replay": {
+        "deals": 1024,
+        "games": 2048,
+        "model_or_policy_choices": 14691,
+        "forced": 13559,
+        "actions": 28250,
+        "verified": true
+      }
+    },
+    "extra-deep": {
+      "deals": 1024,
+      "games": 2048,
+      "win": {
+        "mean": 0.49755859375,
+        "ci95": [
+          0.494140625,
+          0.50048828125
+        ],
+        "ci_adjusted": [
+          0.49267578125,
+          0.501953125
+        ]
+      },
+      "net": {
+        "mean": 0.0068359375,
+        "ci95": [
+          -0.01025390625,
+          0.02783203125
+        ],
+        "ci_adjusted": [
+          -0.015625,
+          0.0380859375
+        ]
+      },
+      "sweeps": [
+        3,
+        1013,
+        8
+      ],
+      "sign": {
+        "win": 0.2265625,
+        "net": 1.0
+      },
+      "passed": false,
+      "passed_adjusted": false,
+      "replay": {
+        "deals": 1024,
+        "games": 2048,
+        "model_or_policy_choices": 14697,
+        "forced": 13566,
+        "actions": 28263,
+        "verified": true
+      }
+    },
+    "league-specialist": {
+      "deals": 1024,
+      "games": 2048,
+      "win": {
+        "mean": 0.4970703125,
+        "ci95": [
+          0.49462890625,
+          0.4990234375
+        ],
+        "ci_adjusted": [
+          0.4931640625,
+          0.49951171875
+        ]
+      },
+      "net": {
+        "mean": -0.00830078125,
+        "ci95": [
+          -0.01611328125,
+          -0.001953125
+        ],
+        "ci_adjusted": [
+          -0.01953125,
+          -0.0009765625
+        ]
+      },
+      "sweeps": [
+        0,
+        1018,
+        6
+      ],
+      "sign": {
+        "win": 0.03125,
+        "net": 0.03125
+      },
+      "passed": false,
+      "passed_adjusted": false,
+      "replay": {
+        "deals": 1024,
+        "games": 2048,
+        "model_or_policy_choices": 14702,
+        "forced": 13574,
+        "actions": 28276,
+        "verified": true
+      }
+    },
+    "extra-specialist": {
+      "deals": 1024,
+      "games": 2048,
+      "win": {
+        "mean": 0.49658203125,
+        "ci95": [
+          0.49365234375,
+          0.4990234375
+        ],
+        "ci_adjusted": [
+          0.49267578125,
+          0.49951171875
+        ]
+      },
+      "net": {
+        "mean": -0.0068359375,
+        "ci95": [
+          -0.01708984375,
+          0.00439453125
+        ],
+        "ci_adjusted": [
+          -0.021484375,
+          0.00927734375
+        ]
+      },
+      "sweeps": [
+        0,
+        1017,
+        7
+      ],
+      "sign": {
+        "win": 0.015625,
+        "net": 0.021484375
+      },
+      "passed": false,
+      "passed_adjusted": false,
+      "replay": {
+        "deals": 1024,
+        "games": 2048,
+        "model_or_policy_choices": 14708,
+        "forced": 13581,
+        "actions": 28289,
+        "verified": true
+      }
+    },
+    "change-deep": {
+      "deals_changed": 7,
+      "win": {
+        "mean": -0.00048828125,
+        "ci95": [
+          -0.00146484375,
+          0.0
+        ],
+        "ci_adjusted": [
+          -0.00244140625,
+          0.0
+        ]
+      },
+      "net": {
+        "mean": 0.00146484375,
+        "ci95": [
+          -0.0048828125,
+          0.01123046875
+        ],
+        "ci_adjusted": [
+          -0.00732421875,
+          0.015625
+        ]
+      }
+    },
+    "change-specialist": {
+      "deals_changed": 7,
+      "win": {
+        "mean": -0.00048828125,
+        "ci95": [
+          -0.00146484375,
+          0.0
+        ],
+        "ci_adjusted": [
+          -0.00244140625,
+          0.0
+        ]
+      },
+      "net": {
+        "mean": 0.00146484375,
+        "ci95": [
+          -0.0048828125,
+          0.01123046875
+        ],
+        "ci_adjusted": [
+          -0.00732421875,
+          0.015625
+        ]
+      }
+    }
+  },
+  "events": {
+    "start": 1,
+    "active": 326,
+    "finished": 1
+  },
+  "elapsed": 251.41523933410645,
+  "hashes": 515
+}

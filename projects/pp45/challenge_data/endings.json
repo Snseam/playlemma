@@ -1,0 +1,190 @@
+{
+  "games": [
+    {
+      "source": {
+        "experiment": "holdout",
+        "seed": 51051,
+        "leg": 1,
+        "ply": 12
+      },
+      "counts": [
+        2,
+        2
+      ],
+      "worlds": 2866,
+      "nodes": 22163,
+      "choices": 1641,
+      "policy_sha256": "555e38fe9f31ba2a6c14ae4061223feba713427399a9b2db15d0980477907e38",
+      "upper": "-11846/17527",
+      "lower": "-11846/17527",
+      "gap": "0",
+      "numeric": 0.0,
+      "same_as_v4": true,
+      "v4": "0",
+      "v2max": "5/17527"
+    },
+    {
+      "source": {
+        "experiment": "transfer",
+        "seed": 63054,
+        "leg": 1,
+        "ply": 15
+      },
+      "counts": [
+        2,
+        2
+      ],
+      "worlds": 1417,
+      "nodes": 11407,
+      "choices": 1081,
+      "policy_sha256": "47fc07657ee3586906b911df3222c489953e531a76a8d4792960f553193fd906",
+      "upper": "-172409/18088",
+      "lower": "-172409/18088",
+      "gap": "0",
+      "numeric": 0.0,
+      "same_as_v4": true,
+      "v4": "0",
+      "v2max": "3/4522"
+    },
+    {
+      "source": {
+        "experiment": "transfer",
+        "seed": 63059,
+        "leg": 1,
+        "ply": 16
+      },
+      "counts": [
+        3,
+        2
+      ],
+      "worlds": 1875,
+      "nodes": 34305,
+      "choices": 3135,
+      "policy_sha256": "244aae5fa32977e2f4dc6d59cc42d2c2a2bdb9de8206856e322f6cb8e6cf7239",
+      "upper": "3731/6460",
+      "lower": "3731/6460",
+      "gap": "0",
+      "numeric": 0.0,
+      "same_as_v4": true,
+      "v4": "0",
+      "v2max": "0"
+    },
+    {
+      "source": {
+        "experiment": "rollout",
+        "seed": 32003,
+        "leg": 1,
+        "ply": 20
+      },
+      "counts": [
+        2,
+        2
+      ],
+      "worlds": 1632,
+      "nodes": 12250,
+      "choices": 1002,
+      "policy_sha256": "2ff1d407f64a17492be631ae823515405ce2bef23598cdb989a383e745fe27d7",
+      "upper": "-70235/6392",
+      "lower": "-70235/6392",
+      "gap": "0",
+      "numeric": 0.0,
+      "same_as_v4": true,
+      "v4": "0",
+      "v2max": "43/38352"
+    },
+    {
+      "source": {
+        "experiment": "rollout",
+        "seed": 32006,
+        "leg": 1,
+        "ply": 12
+      },
+      "counts": [
+        3,
+        2
+      ],
+      "worlds": 2602,
+      "nodes": 46019,
+      "choices": 3735,
+      "policy_sha256": "62eeb5af201512bf40d41e56604fd11861a2b212c38b70e08468d950759428b5",
+      "upper": "18290/108073",
+      "lower": "18290/108073",
+      "gap": "0",
+      "numeric": 0.0,
+      "same_as_v4": true,
+      "v4": "0",
+      "v2max": "1031/216146"
+    },
+    {
+      "source": {
+        "experiment": "rollout",
+        "seed": 32009,
+        "leg": 2,
+        "ply": 14
+      },
+      "counts": [
+        2,
+        2
+      ],
+      "worlds": 2659,
+      "nodes": 20033,
+      "choices": 1454,
+      "policy_sha256": "fa1f11723159bf427541c06a95aac3e3dd6a763f0dd4914b736adff132a6fc52",
+      "upper": "-5659/5656",
+      "lower": "-5659/5656",
+      "gap": "0",
+      "numeric": 0.0,
+      "same_as_v4": true,
+      "v4": "0",
+      "v2max": "1/1414"
+    },
+    {
+      "source": {
+        "experiment": "rollout",
+        "seed": 32002,
+        "leg": 2,
+        "ply": 15
+      },
+      "counts": [
+        3,
+        3
+      ],
+      "worlds": 7240,
+      "nodes": 167301,
+      "choices": 17626,
+      "policy_sha256": "7fe7e43422662586d6a67684d40b9a185b19e74e573dd2bc25e854c1ced48c14",
+      "upper": "-54272/5593",
+      "lower": "-54272/5593",
+      "gap": "0",
+      "numeric": 0.0,
+      "same_as_v4": true,
+      "v4": "0",
+      "v2max": "3/5593"
+    },
+    {
+      "source": {
+        "experiment": "tiers",
+        "seed": 14028,
+        "leg": 1,
+        "ply": 18
+      },
+      "counts": [
+        3,
+        3
+      ],
+      "worlds": 7842,
+      "nodes": 283477,
+      "choices": 28021,
+      "policy_sha256": "5c92e1e9cccf37a5769e26f74cb1ad0358aab7aa2340ae240a866ae9721702c6",
+      "upper": "-49485/233576",
+      "lower": "-49709/233576",
+      "gap": "2/4171",
+      "numeric": 0.0004795013186286262,
+      "same_as_v4": true,
+      "v4": "2/4171",
+      "v2max": "2557/467152"
+    }
+  ],
+  "worlds": 28133,
+  "definition": "Half the sum of the two exact unilateral BR gains, conditioned on public legality."
+}

@@ -1,0 +1,157 @@
+{
+  "deals": 5200,
+  "games": 10400,
+  "wins": 5304,
+  "losses": 5096,
+  "total_net": 1377,
+  "win_rate": {
+    "n": 5200,
+    "mean": 0.51,
+    "ci95": [
+      0.5048076923076923,
+      0.5151923076923077
+    ],
+    "se": 0.0026578616081227567
+  },
+  "net": {
+    "n": 5200,
+    "mean": 0.13240384615384615,
+    "ci95": [
+      0.05490384615384616,
+      0.21028846153846154
+    ],
+    "se": 0.03999487199877809
+  },
+  "passed": true,
+  "sign": {
+    "win_sweeps": 435,
+    "split_pairs": 4434,
+    "loss_sweeps": 331,
+    "p_two_sided": 0.00019394317869084516,
+    "net_positive_pairs": 1325,
+    "net_zero_pairs": 2672,
+    "net_negative_pairs": 1203,
+    "net_p_two_sided": 0.0160867602183233
+  },
+  "without_shutouts": {
+    "deals": 4358,
+    "games": 8716,
+    "wins": 4454,
+    "losses": 4262,
+    "total_net": 753,
+    "win_rate": {
+      "n": 4358,
+      "mean": 0.5110142267094998,
+      "ci95": [
+        0.5050481872418541,
+        0.5170949977053695
+      ],
+      "se": 0.0031295766335610047
+    },
+    "net": {
+      "n": 4358,
+      "mean": 0.08639284075263882,
+      "ci95": [
+        0.009981642955484166,
+        0.16257457549334556
+      ],
+      "se": 0.038885230025566035
+    },
+    "passed": true,
+    "removed_pairs": 842
+  },
+  "initiative": {
+    "first": {
+      "games": 5200,
+      "wins": 3282,
+      "win_rate": {
+        "n": 5200,
+        "mean": 0.6311538461538462,
+        "ci95": [
+          0.6178846153846154,
+          0.6442307692307693
+        ],
+        "se": 0.006691605622903533
+      },
+      "net": {
+        "n": 5200,
+        "mean": 6.2051923076923075,
+        "ci95": [
+          5.850384615384615,
+          6.560576923076923
+        ],
+        "se": 0.18177745469036616
+      }
+    },
+    "second": {
+      "games": 5200,
+      "wins": 2022,
+      "win_rate": {
+        "n": 5200,
+        "mean": 0.38884615384615384,
+        "ci95": [
+          0.3755769230769231,
+          0.4023076923076923
+        ],
+        "se": 0.00676089622249405
+      },
+      "net": {
+        "n": 5200,
+        "mean": -5.940384615384615,
+        "ci95": [
+          -6.295576923076923,
+          -5.587692307692308
+        ],
+        "se": 0.18150757898552047
+      }
+    }
+  },
+  "shutouts": {
+    "ours": 801,
+    "opponent": 778
+  },
+  "bombs": {
+    "ours": 693,
+    "opponent": 690
+  },
+  "winner_with_negative_net_games": 592,
+  "largest_pair": {
+    "seed": 129041866,
+    "net_contribution": 40.0,
+    "pair_mean_net": 20.0,
+    "mean_without": 0.1285824196960954,
+    "win_rate_without": 0.5099057511059819
+  },
+  "smallest_pair": {
+    "seed": 129040983,
+    "net_contribution": -36.0,
+    "pair_mean_net": -18.0,
+    "mean_without": 0.13589151759953838,
+    "win_rate_without": 0.5100980957876514
+  },
+  "largest_absolute_pair": {
+    "seed": 129041866,
+    "net_contribution": 40.0,
+    "pair_mean_net": 20.0,
+    "mean_without": 0.1285824196960954,
+    "win_rate_without": 0.5099057511059819
+  },
+  "bootstrap": {
+    "unit": "whole shuffled deal, both swapped-seat games",
+    "draws": 20000,
+    "seed": 551311,
+    "interval": "percentile 95%"
+  },
+  "pass_criteria": {
+    "win_rate_lower_strictly_above": 0.5,
+    "mean_net_lower_strictly_above": 0
+  },
+  "replay": {
+    "deals": 5200,
+    "games": 10400,
+    "model_or_policy_choices": 72213,
+    "forced": 66641,
+    "actions": 138854,
+    "verified": true
+  }
+}

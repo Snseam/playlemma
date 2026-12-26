@@ -1,0 +1,2 @@
+# Offline PP45 players and benchmark scripts, tested with CPython 3.12
+numpy==2.3.5

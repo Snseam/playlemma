@@ -1,0 +1,51 @@
+{
+  "start": 664001001,
+  "deals": 2048,
+  "batch": 256,
+  "cfg": {
+    "model": "V11",
+    "filter": "v11_data/selected/filter.npz",
+    "filter_sha": "7e8290eadbc809fbd049a878a43ee1fd74ab974c2c93d678176f578391f33888",
+    "power": 0.75,
+    "worlds": 48,
+    "top": 3,
+    "bonus": 1.8,
+    "prior": 6,
+    "late": 1,
+    "opening": {
+      "worlds": 34,
+      "top": 3,
+      "power": 0,
+      "bonus": 1,
+      "prior": 6
+    },
+    "follow": {
+      "worlds": 34,
+      "top": 3,
+      "power": 0,
+      "bonus": 1,
+      "prior": 6
+    },
+    "end": {
+      "worlds": 110,
+      "top": 6,
+      "power": 0.9,
+      "bonus": 2,
+      "prior": 2.5
+    },
+    "renew": {
+      "worlds": 34,
+      "top": 3,
+      "power": 0,
+      "bonus": 1,
+      "prior": 6
+    },
+    "end_threshold": 6,
+    "mode": "time",
+    "cut": 0.21,
+    "mix": 0.12,
+    "late_bonus": 3.0
+  },
+  "code": "cf2d5662030e3be3d099c20fa5b8ed491d7dcc6f5e13b132a6b9d885afeaca6d",
+  "description": "Frozen V11 and V9 both using shared CUDA roots and rollouts. Throughput and CPU parity only."
+}

@@ -1,0 +1,88 @@
+{
+  "deals": 2048,
+  "games": 4096,
+  "wins": 2615,
+  "losses": 1481,
+  "total_net": 8804,
+  "win_rate": {
+    "n": 2048,
+    "mean": 0.638427734375,
+    "ci95": [
+      0.627685546875,
+      0.6494140625
+    ],
+    "se": 0.005558026420494571
+  },
+  "net": {
+    "n": 2048,
+    "mean": 2.1494140625,
+    "ci95": [
+      1.965087890625,
+      2.331787109375
+    ],
+    "se": 0.09520838779403651
+  },
+  "passed": true,
+  "replay": {
+    "deals": 2048,
+    "games": 4096,
+    "model_or_policy_choices": 30422,
+    "forced": 28665,
+    "actions": 59087,
+    "verified": true
+  },
+  "coverage": {
+    "mapped": 244696,
+    "actions": 244707,
+    "unmapped": 11,
+    "override": 312,
+    "kicker_projection": 0,
+    "fallback": 0,
+    "decisions": 14376
+  },
+  "ours": {
+    "model": "V11",
+    "filter": "v11_data/selected/filter.npz",
+    "filter_sha": "7e8290eadbc809fbd049a878a43ee1fd74ab974c2c93d678176f578391f33888",
+    "power": 0.75,
+    "worlds": 48,
+    "top": 3,
+    "bonus": 1.8,
+    "prior": 6,
+    "late": 1,
+    "opening": {
+      "worlds": 34,
+      "top": 3,
+      "power": 0,
+      "bonus": 1,
+      "prior": 6
+    },
+    "follow": {
+      "worlds": 34,
+      "top": 3,
+      "power": 0,
+      "bonus": 1,
+      "prior": 6
+    },
+    "end": {
+      "worlds": 110,
+      "top": 6,
+      "power": 0.9,
+      "bonus": 2,
+      "prior": 2.5
+    },
+    "renew": {
+      "worlds": 34,
+      "top": 3,
+      "power": 0,
+      "bonus": 1,
+      "prior": 6
+    },
+    "end_threshold": 6,
+    "mode": "time",
+    "cut": 0.21,
+    "mix": 0.12,
+    "late_bonus": 3.0
+  },
+  "journal": "7ace766d503e88a9af79cd5a6cea5575f43cbdfc03d729b1317fc43b1af40963"
+}

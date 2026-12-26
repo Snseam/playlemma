@@ -1,0 +1,504 @@
+{
+  "runs": {
+    "holdout": {
+      "matchups": {
+        "sol/v2/low vs sol/v0/low": {
+          "games": 64,
+          "deals": 32,
+          "wins": 45,
+          "win_pct": 70.31,
+          "first": 32,
+          "net": 274,
+          "mean": 4.2812,
+          "ci95": [
+            2.531,
+            6.297
+          ],
+          "pair_wdl": [
+            25,
+            4,
+            3
+          ],
+          "min_leave_one_out": 3.7903,
+          "bombs": 4,
+          "opp_bombs": 5,
+          "full_shut": 7,
+          "shut_by": 2,
+          "model_decisions": 252,
+          "forced": 193,
+          "no_shutout_pairs": {
+            "removed_pairs": 7,
+            "games": 50,
+            "net": 137,
+            "mean": 2.74
+          }
+        }
+      },
+      "follow_estimates": {
+        "sol/v2/low": {
+          "scored": 252,
+          "top_including_ties": 233
+        }
+      },
+      "replay": {
+        "deals": 32,
+        "games": 64,
+        "calls": 51,
+        "decisions": 448,
+        "forced": 429,
+        "retries": 0
+      }
+    },
+    "replication": {
+      "matchups": {
+        "luna/v2/low vs astra/v0/low": {
+          "games": 80,
+          "deals": 40,
+          "wins": 44,
+          "win_pct": 55.0,
+          "first": 40,
+          "net": 19,
+          "mean": 0.2375,
+          "ci95": [
+            -1.163,
+            1.625
+          ],
+          "pair_wdl": [
+            20,
+            5,
+            15
+          ],
+          "min_leave_one_out": -0.1026,
+          "bombs": 5,
+          "opp_bombs": 5,
+          "full_shut": 4,
+          "shut_by": 3,
+          "model_decisions": 312,
+          "forced": 308,
+          "no_shutout_pairs": {
+            "removed_pairs": 5,
+            "games": 70,
+            "net": 4,
+            "mean": 0.0571
+          }
+        }
+      },
+      "follow_estimates": {
+        "luna/v2/low": {
+          "scored": 312,
+          "top_including_ties": 310
+        }
+      },
+      "replay": {
+        "deals": 40,
+        "games": 80,
+        "calls": 66,
+        "decisions": 617,
+        "forced": 619,
+        "retries": 0
+      }
+    },
+    "transfer": {
+      "matchups": {
+        "sol/v2/low vs astra/v0/low": {
+          "games": 32,
+          "deals": 16,
+          "wins": 18,
+          "win_pct": 56.25,
+          "first": 16,
+          "net": 38,
+          "mean": 1.1875,
+          "ci95": [
+            -0.812,
+            3.531
+          ],
+          "pair_wdl": [
+            7,
+            5,
+            4
+          ],
+          "min_leave_one_out": 0.3333,
+          "bombs": 6,
+          "opp_bombs": 5,
+          "full_shut": 3,
+          "shut_by": 2,
+          "model_decisions": 116,
+          "forced": 113,
+          "no_shutout_pairs": {
+            "removed_pairs": 3,
+            "games": 26,
+            "net": 0,
+            "mean": 0.0
+          }
+        }
+      },
+      "follow_estimates": {
+        "sol/v2/low": {
+          "scored": 116,
+          "top_including_ties": 104
+        }
+      },
+      "replay": {
+        "deals": 16,
+        "games": 32,
+        "calls": 40,
+        "decisions": 230,
+        "forced": 226,
+        "retries": 0
+      }
+    },
+    "league": {
+      "matchups": {
+        "luna/v2/low vs sol/v2/low": {
+          "games": 24,
+          "deals": 12,
+          "wins": 14,
+          "win_pct": 58.33,
+          "first": 12,
+          "net": 38,
+          "mean": 1.5833,
+          "ci95": [
+            0.167,
+            3.417
+          ],
+          "pair_wdl": [
+            5,
+            5,
+            2
+          ],
+          "min_leave_one_out": 0.8636,
+          "bombs": 0,
+          "opp_bombs": 1,
+          "full_shut": 2,
+          "shut_by": 1,
+          "model_decisions": 98,
+          "forced": 84,
+          "no_shutout_pairs": {
+            "removed_pairs": 2,
+            "games": 20,
+            "net": 19,
+            "mean": 0.95
+          }
+        },
+        "luna/v2/low vs astra/v2/low": {
+          "games": 24,
+          "deals": 12,
+          "wins": 12,
+          "win_pct": 50.0,
+          "first": 12,
+          "net": 5,
+          "mean": 0.2083,
+          "ci95": [
+            -0.083,
+            0.625
+          ],
+          "pair_wdl": [
+            2,
+            9,
+            1
+          ],
+          "min_leave_one_out": 0.0455,
+          "bombs": 3,
+          "opp_bombs": 3,
+          "full_shut": 2,
+          "shut_by": 2,
+          "model_decisions": 91,
+          "forced": 74,
+          "no_shutout_pairs": {
+            "removed_pairs": 2,
+            "games": 20,
+            "net": 5,
+            "mean": 0.25
+          }
+        },
+        "sol/v2/low vs astra/v2/low": {
+          "games": 24,
+          "deals": 12,
+          "wins": 12,
+          "win_pct": 50.0,
+          "first": 12,
+          "net": -7,
+          "mean": -0.2917,
+          "ci95": [
+            -0.833,
+            0.083
+          ],
+          "pair_wdl": [
+            1,
+            9,
+            2
+          ],
+          "min_leave_one_out": -0.3636,
+          "bombs": 3,
+          "opp_bombs": 3,
+          "full_shut": 2,
+          "shut_by": 2,
+          "model_decisions": 70,
+          "forced": 73,
+          "no_shutout_pairs": {
+            "removed_pairs": 2,
+            "games": 20,
+            "net": -7,
+            "mean": -0.35
+          }
+        }
+      },
+      "follow_estimates": {
+        "luna/v2/low": {
+          "scored": 189,
+          "top_including_ties": 189
+        },
+        "sol/v2/low": {
+          "scored": 158,
+          "top_including_ties": 139
+        },
+        "astra/v2/low": {
+          "scored": 168,
+          "top_including_ties": 156
+        }
+      },
+      "replay": {
+        "deals": 36,
+        "games": 72,
+        "calls": 76,
+        "decisions": 515,
+        "forced": 463,
+        "retries": 0
+      }
+    },
+    "rollout": {
+      "matchups": {
+        "sol/v2/low vs sol/v1/low": {
+          "games": 36,
+          "deals": 18,
+          "wins": 25,
+          "win_pct": 69.44,
+          "first": 18,
+          "net": 94,
+          "mean": 2.6111,
+          "ci95": [
+            0.972,
+            4.639
+          ],
+          "pair_wdl": [
+            11,
+            4,
+            3
+          ],
+          "min_leave_one_out": 1.8529,
+          "bombs": 3,
+          "opp_bombs": 3,
+          "full_shut": 1,
+          "shut_by": 0,
+          "model_decisions": 142,
+          "forced": 112,
+          "no_shutout_pairs": {
+            "removed_pairs": 1,
+            "games": 34,
+            "net": 63,
+            "mean": 1.8529
+          }
+        }
+      },
+      "follow_estimates": {
+        "sol/v2/low": {
+          "scored": 142,
+          "top_including_ties": 127
+        }
+      },
+      "replay": {
+        "deals": 18,
+        "games": 36,
+        "calls": 46,
+        "decisions": 259,
+        "forced": 242,
+        "retries": 0
+      }
+    },
+    "improvement": {
+      "matchups": {
+        "sol/v1/low vs sol/v0/low": {
+          "games": 24,
+          "deals": 12,
+          "wins": 12,
+          "win_pct": 50.0,
+          "first": 12,
+          "net": 15,
+          "mean": 0.625,
+          "ci95": [
+            -2.167,
+            4.042
+          ],
+          "pair_wdl": [
+            5,
+            2,
+            5
+          ],
+          "min_leave_one_out": -0.7727,
+          "bombs": 2,
+          "opp_bombs": 3,
+          "full_shut": 1,
+          "shut_by": 0,
+          "model_decisions": 79,
+          "forced": 83,
+          "no_shutout_pairs": {
+            "removed_pairs": 1,
+            "games": 22,
+            "net": -17,
+            "mean": -0.7727
+          }
+        }
+      },
+      "follow_estimates": {},
+      "replay": {
+        "deals": 12,
+        "games": 24,
+        "calls": 32,
+        "decisions": 158,
+        "forced": 166,
+        "retries": 0
+      }
+    },
+    "tiers": {
+      "matchups": {
+        "luna/v0/low vs sol/v0/low": {
+          "games": 8,
+          "deals": 4,
+          "wins": 2,
+          "win_pct": 25.0,
+          "first": 4,
+          "net": -28,
+          "mean": -3.5,
+          "ci95": [
+            -6.25,
+            -0.75
+          ],
+          "pair_wdl": [
+            0,
+            1,
+            3
+          ],
+          "min_leave_one_out": -4.6667,
+          "bombs": 2,
+          "opp_bombs": 3,
+          "full_shut": 0,
+          "shut_by": 0,
+          "model_decisions": 24,
+          "forced": 34,
+          "no_shutout_pairs": {
+            "removed_pairs": 0,
+            "games": 8,
+            "net": -28,
+            "mean": -3.5
+          }
+        },
+        "luna/v0/low vs astra/v0/low": {
+          "games": 8,
+          "deals": 4,
+          "wins": 4,
+          "win_pct": 50.0,
+          "first": 4,
+          "net": -5,
+          "mean": -0.625,
+          "ci95": [
+            -2.875,
+            0.75
+          ],
+          "pair_wdl": [
+            2,
+            1,
+            1
+          ],
+          "min_leave_one_out": -1.1667,
+          "bombs": 0,
+          "opp_bombs": 0,
+          "full_shut": 0,
+          "shut_by": 0,
+          "model_decisions": 40,
+          "forced": 38,
+          "no_shutout_pairs": {
+            "removed_pairs": 0,
+            "games": 8,
+            "net": -5,
+            "mean": -0.625
+          }
+        },
+        "sol/v0/low vs astra/v0/low": {
+          "games": 8,
+          "deals": 4,
+          "wins": 2,
+          "win_pct": 25.0,
+          "first": 4,
+          "net": -13,
+          "mean": -1.625,
+          "ci95": [
+            -3.0,
+            -0.125
+          ],
+          "pair_wdl": [
+            1,
+            0,
+            3
+          ],
+          "min_leave_one_out": -2.3333,
+          "bombs": 0,
+          "opp_bombs": 0,
+          "full_shut": 0,
+          "shut_by": 0,
+          "model_decisions": 25,
+          "forced": 29,
+          "no_shutout_pairs": {
+            "removed_pairs": 0,
+            "games": 8,
+            "net": -13,
+            "mean": -1.625
+          }
+        }
+      },
+      "follow_estimates": {},
+      "replay": {
+        "deals": 12,
+        "games": 24,
+        "calls": 52,
+        "decisions": 182,
+        "forced": 202,
+        "retries": 0
+      }
+    }
+  },
+  "totals": {
+    "deals": 166,
+    "games": 332,
+    "calls": 363,
+    "decisions": 2409,
+    "forced": 2347,
+    "retries": 0
+  },
+  "model_threads_including_endings": 372,
+  "endings": {
+    "sol/v0/low": {
+      "n": 32,
+      "optimal": 32,
+      "mean_regret": 0.0,
+      "bomb": "四带3457777主7",
+      "bomb_regret": 8.0625
+    },
+    "sol/v1/low": {
+      "n": 32,
+      "optimal": 32,
+      "mean_regret": 0.0,
+      "bomb": "四带3457777主7",
+      "bomb_regret": 8.0625
+    },
+    "sol/v2/low": {
+      "n": 32,
+      "optimal": 32,
+      "mean_regret": 0.0,
+      "bomb": "炸7777",
+      "bomb_regret": 0.0
+    }
+  },
+  "main_pass": true,
+  "transfer_positive": true,
+  "replication_positive_interval": false
+}

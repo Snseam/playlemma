@@ -1,0 +1,55 @@
+{
+ "mode": "arena",
+ "start": 716030001,
+ "deals": 4096,
+ "shard": 32,
+ "fixtures": {
+  "reverse-v11": [
+   {
+    "model": "V12",
+    "mode": "strict",
+    "root": "v12_data/imit/e6.bin",
+    "sha256": "7d8718b9f058d206f7bf2df81b5b5661e4053dfbd6fc792cac1530532accd7df",
+    "power": 0.52,
+    "prior": 6,
+    "bonus": 2.2,
+    "likelihood": {
+     "last": 12,
+     "w": {
+      "1": 0.95
+     },
+     "mix": 0.1
+    }
+   },
+   {
+    "model": "V11",
+    "mode": "strict"
+   }
+  ],
+  "reverse-k48": [
+   {
+    "model": "V12",
+    "mode": "strict",
+    "root": "v12_data/imit/e6.bin",
+    "sha256": "7d8718b9f058d206f7bf2df81b5b5661e4053dfbd6fc792cac1530532accd7df",
+    "power": 0.52,
+    "prior": 6,
+    "bonus": 2.2,
+    "likelihood": {
+     "last": 12,
+     "w": {
+      "1": 0.95
+     },
+     "mix": 0.1
+    }
+   },
+   {
+    "model": "K48",
+    "mode": "strict"
+   }
+  ]
+ },
+ "node": 1,
+ "name": "reverse1-cn1",
+ "cpus": 18
+}

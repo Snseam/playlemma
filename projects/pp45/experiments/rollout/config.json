@@ -1,0 +1,13 @@
+{
+  "players": [
+    "sol/v2/low",
+    "sol/v1/low"
+  ],
+  "seed": 32001,
+  "deals": 18,
+  "batch": 10,
+  "models": {
+    "sol": "gpt-6.2-sol"
+  },
+  "cli": "codex-cli 0.171.0"
+}

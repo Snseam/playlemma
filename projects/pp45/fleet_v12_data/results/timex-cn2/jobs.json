@@ -1,0 +1,44 @@
+{
+ "mode": "arena",
+ "start": 716025001,
+ "deals": 2048,
+ "shard": 16,
+ "fixtures": {
+  "earlier": [
+   {
+    "model": "V12",
+    "mode": "time",
+    "root": "v12_data/fit1/e6.bin",
+    "sha256": "c46e5aa3eee020300d9ad76bb213e3265b1ace2aaa0be294efa7319ef745b4b9",
+    "blend": 0.65,
+    "opening_blend": 0.35,
+    "threshold": 14,
+    "power": 0.85,
+    "prior": 5,
+    "bonus": 2.4,
+    "worlds": 30,
+    "late_n": 80,
+    "alt": {
+     "open": {
+      "n": 39,
+      "top": 3,
+      "prior": 6,
+      "bonus": 2
+     },
+     "late": {
+      "power": 0.9,
+      "prior": 2.5,
+      "bonus": 3.5
+     }
+    }
+   },
+   {
+    "model": "V11",
+    "mode": "time"
+   }
+  ]
+ },
+ "node": 2,
+ "name": "timex-cn2",
+ "cpus": 8
+}

@@ -1,0 +1,55 @@
+{
+  "deals": 384,
+  "seed": 224500001,
+  "repeats": 3,
+  "cpu_workers": 7,
+  "opponent_workers": 6,
+  "seat_swapped": true,
+  "identical_sha256": "15c35c6e6fb2e667a712ff1a44b5769e13262e4fceab0bab944984c59dd0c335",
+  "verified": {
+    "deals": 384,
+    "games": 768,
+    "model_or_policy_choices": 5579,
+    "forced": 5177,
+    "actions": 10756,
+    "verified": true
+  },
+  "rows": [
+    {
+      "cpu": {
+        "seconds": 8.74376475500003,
+        "games_per_second": 87.8340190432076
+      },
+      "gpu": {
+        "seconds": 7.132273625999915,
+        "games_per_second": 107.67954796354712
+      }
+    },
+    {
+      "gpu": {
+        "seconds": 7.10804819499981,
+        "games_per_second": 108.04653808344366
+      },
+      "cpu": {
+        "seconds": 8.848923186999855,
+        "games_per_second": 86.79022111168119
+      }
+    },
+    {
+      "cpu": {
+        "seconds": 9.056018212999788,
+        "games_per_second": 84.80548315346215
+      },
+      "gpu": {
+        "seconds": 7.019142482999996,
+        "games_per_second": 109.41507482716824
+      }
+    }
+  ],
+  "cpu_median_seconds": 8.848923186999855,
+  "gpu_median_seconds": 7.10804819499981,
+  "cpu_games_per_second": 86.79022111168119,
+  "gpu_games_per_second": 108.04653808344366,
+  "speedup": 1.2449160366167284,
+  "scope": "Same K8, V9 and deals. Original CPU independent game workers versus one GPU batch driver and CPU opponent workers. Includes workers, games, journal and pool shutdown. Excludes final statistics, interpreter startup and model/driver setup in parent."
+}

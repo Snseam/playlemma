@@ -1,0 +1,207 @@
+{
+  "deals": 14000,
+  "games": 28000,
+  "wins": 14482,
+  "losses": 13518,
+  "total_net": 3782,
+  "win_rate": {
+    "n": 14000,
+    "mean": 0.5172142857142857,
+    "ci95": [
+      0.5140714285714286,
+      0.5203571428571429
+    ],
+    "se": 0.0016136974487803543
+  },
+  "net": {
+    "n": 14000,
+    "mean": 0.13507142857142856,
+    "ci95": [
+      0.09035714285714286,
+      0.18021428571428572
+    ],
+    "se": 0.022926895680219727
+  },
+  "passed": true,
+  "sign": {
+    "win_sweeps": 1270,
+    "split_pairs": 11942,
+    "loss_sweeps": 788,
+    "p_two_sided": 1.713062891502091e-26,
+    "net_positive_pairs": 3705,
+    "net_zero_pairs": 7068,
+    "net_negative_pairs": 3227,
+    "net_p_two_sided": 9.964553530198516e-09
+  },
+  "without_shutouts": {
+    "deals": 11831,
+    "games": 23662,
+    "wins": 12313,
+    "losses": 11349,
+    "total_net": 3301,
+    "win_rate": {
+      "n": 11831,
+      "mean": 0.5203702138449835,
+      "ci95": [
+        0.5166934325078184,
+        0.5240892570365988
+      ],
+      "se": 0.0018883681782093597
+    },
+    "net": {
+      "n": 11831,
+      "mean": 0.13950638154002198,
+      "ci95": [
+        0.09453976840503761,
+        0.18519144620065928
+      ],
+      "se": 0.02323185766673955
+    },
+    "passed": true,
+    "removed_pairs": 2169
+  },
+  "initiative": {
+    "first": {
+      "games": 14000,
+      "wins": 8958,
+      "win_rate": {
+        "n": 14000,
+        "mean": 0.6398571428571429,
+        "ci95": [
+          0.6318571428571429,
+          0.6477857142857143
+        ],
+        "se": 0.004057237279287622
+      },
+      "net": {
+        "n": 14000,
+        "mean": 6.035071428571428,
+        "ci95": [
+          5.815642857142858,
+          6.2495714285714286
+        ],
+        "se": 0.1098107973410692
+      }
+    },
+    "second": {
+      "games": 14000,
+      "wins": 5524,
+      "win_rate": {
+        "n": 14000,
+        "mean": 0.3945714285714286,
+        "ci95": [
+          0.3865,
+          0.4027142857142857
+        ],
+        "se": 0.004130910317754118
+      },
+      "net": {
+        "n": 14000,
+        "mean": -5.764928571428571,
+        "ci95": [
+          -5.983214285714285,
+          -5.5515
+        ],
+        "se": 0.10992521923975761
+      }
+    }
+  },
+  "shutouts": {
+    "ours": 2059,
+    "opponent": 2035
+  },
+  "bombs": {
+    "ours": 2042,
+    "opponent": 2073
+  },
+  "winner_with_negative_net_games": 1896,
+  "largest_pair": {
+    "seed": 678001176,
+    "net_contribution": 39.0,
+    "pair_mean_net": 19.5,
+    "mean_without": 0.13368812058004143,
+    "win_rate_without": 0.5171797985570398
+  },
+  "smallest_pair": {
+    "seed": 678005512,
+    "net_contribution": -40.0,
+    "pair_mean_net": -20.0,
+    "mean_without": 0.13650975069647833,
+    "win_rate_without": 0.5172512322308737
+  },
+  "largest_absolute_pair": {
+    "seed": 678005512,
+    "net_contribution": -40.0,
+    "pair_mean_net": -20.0,
+    "mean_without": 0.13650975069647833,
+    "win_rate_without": 0.5172512322308737
+  },
+  "bootstrap": {
+    "unit": "whole shuffled deal, both swapped-seat games",
+    "draws": 20000,
+    "seed": 551311,
+    "interval": "percentile 95%"
+  },
+  "pass_criteria": {
+    "win_rate_lower_strictly_above": 0.5,
+    "mean_net_lower_strictly_above": 0
+  },
+  "first": {
+    "bonus": 1.8,
+    "cut": 0.21,
+    "end": {
+      "bonus": 2,
+      "power": 0.9,
+      "prior": 2.5,
+      "top": 6,
+      "worlds": 110
+    },
+    "end_threshold": 6,
+    "filter": "v11_data/selected/filter.npz",
+    "filter_sha": "7e8290eadbc809fbd049a878a43ee1fd74ab974c2c93d678176f578391f33888",
+    "follow": {
+      "bonus": 1,
+      "power": 0,
+      "prior": 6,
+      "top": 3,
+      "worlds": 34
+    },
+    "late": 1,
+    "late_bonus": 3.0,
+    "mix": 0.12,
+    "mode": "time",
+    "model": "V11",
+    "opening": {
+      "bonus": 1,
+      "power": 0,
+      "prior": 6,
+      "top": 3,
+      "worlds": 34
+    },
+    "power": 0.75,
+    "prior": 6,
+    "renew": {
+      "bonus": 1,
+      "power": 0,
+      "prior": 6,
+      "top": 3,
+      "worlds": 34
+    },
+    "top": 3,
+    "worlds": 48
+  },
+  "second": {
+    "mode": "time",
+    "model": "K8"
+  },
+  "replay": {
+    "deals": 14000,
+    "games": 28000,
+    "model_or_policy_choices": 198104,
+    "forced": 182140,
+    "actions": 380244,
+    "verified": true
+  },
+  "plan_sha256": "0a7a81975bfb4226c6756aa8020d553a6f67d2caa9fd2fe3913d244e74e4fa48",
+  "games_sha256": "af0fbce85857f0c49e22409c4f91b22fbd69cd69267e1cbb90666642a4e7c3fb"
+}

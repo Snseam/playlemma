@@ -1,0 +1,56 @@
+{
+  "data": [
+    "bfa3d751bf9aee181c1a0b35373e9e3e76533be6624e1fde0aa1ec0fa4946bfd",
+    "7041b39c393220d27e915bdd6c8770014ecb6c8c3dbdb0ea07fe9f475db08082"
+  ],
+  "groups": {
+    "all": {
+      "groups": 2077,
+      "legal": 28.153586904188735,
+      "candidates": 7.377467501203659,
+      "first_in_group": 0.9995185363505056,
+      "top3_hit": 0.8753009147809341,
+      "top5_hit": 0.9378911892152143,
+      "top8_hit": 0.9836302359171882,
+      "V11_minus_K48_net": 0.04985907032088586,
+      "V11_minus_K48_utility": 0.07727240112807009,
+      "best_minus_V11_utility": 0.20525459605495575
+    },
+    "opening": {
+      "groups": 621,
+      "legal": 66.78582930756843,
+      "candidates": 9.938808373590982,
+      "first_in_group": 1.0,
+      "top3_hit": 0.7294685990338164,
+      "top5_hit": 0.8615136876006442,
+      "top8_hit": 0.9581320450885669,
+      "V11_minus_K48_net": 0.10104250384797604,
+      "V11_minus_K48_utility": 0.1520690679454189,
+      "best_minus_V11_utility": 0.41047284965689823
+    },
+    "relead": {
+      "groups": 800,
+      "legal": 14.93,
+      "candidates": 7.7,
+      "first_in_group": 0.99875,
+      "top3_hit": 0.9275,
+      "top5_hit": 0.96625,
+      "top8_hit": 0.99625,
+      "V11_minus_K48_net": 0.022400713916867973,
+      "V11_minus_K48_utility": 0.04614093717187643,
+      "best_minus_V11_utility": 0.10754069034010172
+    },
+    "reply": {
+      "groups": 656,
+      "legal": 7.708841463414634,
+      "candidates": 4.559451219512195,
+      "first_in_group": 1.0,
+      "top3_hit": 0.9496951219512195,
+      "top5_hit": 0.975609756097561,
+      "top8_hit": 0.9923780487804879,
+      "V11_minus_K48_net": 0.0348922607216348,
+      "V11_minus_K48_utility": 0.04443161007834644,
+      "best_minus_V11_utility": 0.1301487867334267
+    }
+  }
+}

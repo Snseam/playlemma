@@ -1,0 +1,61 @@
+{
+  "train": [
+    {
+      "shard": "v10/cache/search/train",
+      "groups": 12649,
+      "actions": 91071,
+      "events": 58943
+    },
+    {
+      "shard": "v10/cache/search2/train",
+      "groups": 8485,
+      "actions": 61083,
+      "events": 39118
+    },
+    {
+      "shard": "v10/cache/search3/train",
+      "groups": 25266,
+      "actions": 181351,
+      "events": 118014
+    },
+    {
+      "shard": "v10/cache/fleet13k/train",
+      "groups": 27233,
+      "actions": 270979,
+      "events": 91011
+    }
+  ],
+  "validation": [
+    {
+      "shard": "v10/cache/search/validation",
+      "groups": 1388,
+      "actions": 9973,
+      "events": 6427
+    },
+    {
+      "shard": "v10/cache/search2/validation",
+      "groups": 921,
+      "actions": 6507,
+      "events": 4404
+    },
+    {
+      "shard": "v10/cache/search3/validation",
+      "groups": 2828,
+      "actions": 20595,
+      "events": 12951
+    },
+    {
+      "shard": "v10/cache/fleet13k/validation",
+      "groups": 3001,
+      "actions": 30034,
+      "events": 9922
+    }
+  ],
+  "archive": "759496bdb14862267227351b194025edd69c31c724e640837280e5a4ca8a532e",
+  "initialization": [
+    "round3/T-deep",
+    "round2/M-deep",
+    "round2/L-deep"
+  ],
+  "teacher": "round3/T-pool"
+}

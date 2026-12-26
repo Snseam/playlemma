@@ -1,0 +1,84 @@
+{
+  "step": 110000128,
+  "win_rate": 0.862,
+  "eval": {
+    "random_legal": 0.886,
+    "greedy_low": 0.862
+  },
+  "config": {
+    "training": {
+      "total_steps": 400000000,
+      "n_steps": 2048,
+      "num_envs": 16,
+      "batch_size": 512,
+      "n_epochs": 4,
+      "eval_freq": 1000000,
+      "eval_games": 500,
+      "checkpoint_freq": 2000000,
+      "log_freq": 100000
+    },
+    "ppo": {
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_eps": 0.2,
+      "value_coeff": 0.5,
+      "entropy_coeff": 0.05,
+      "max_grad_norm": 0.5,
+      "normalize_advantages": true
+    },
+    "network": {
+      "obs_dim": 80,
+      "act_dim": 294,
+      "hidden_dim": 256
+    },
+    "self_play": {
+      "enabled": false
+    },
+    "league": {
+      "enabled": true,
+      "tracker_n": 200,
+      "last_num": 30,
+      "sp_prob": 0.2,
+      "switch_prob": 0.01,
+      "snapshot_upscore": 1.0,
+      "snapshot_gap": 2000
+    },
+    "eval_opponents": [
+      "random_legal",
+      "greedy_low"
+    ],
+    "eval_thresholds": {
+      "stage_6_baseline": 0.65,
+      "stage_7_main": 0.8,
+      "stage_7_heuristic": 0.65
+    },
+    "paths": {
+      "checkpoint_dir": "checkpoints/",
+      "log_dir": "logs/training/"
+    }
+  },
+  "source": {
+    "revision": "69ea9c37079b0fed1e1aeb9bc81a171a3dce4eea",
+    "files": {
+      "game/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "game/action.py": "1e5642155898602c54d4c97f22107ad6833e10ad4a8d1c4b9d4c0e64afdb5f42",
+      "game/cards.py": "45706297e3c35d492e29b864e15c96e39a163481c5ad553e9aa85a851c39675a",
+      "game/config.py": "3652adc3220d434cc91f1711ea48ac5306043872d211e8f8d25c1388631dbd1b",
+      "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/engine/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/engine/obs_encoder.py": "521b7bde4f30da7c27db877d852bc9685aa57e2856f66c6c26d0b83457e40fae",
+      "src/engine/action_generator.py": "d94671d9a26174d3d4c61c7739ad43d98b10f3857c7afea98b6cb363c676ec10",
+      "src/training/actor_critic.py": "b4c44e25a9afce6fa9cfb177804b163107bafc2e8cd895dfadaa67d01f4ddd7b",
+      "src/eval/heuristic_overrides.py": "b6b8661d59057cffd7d31ce8aaf1097f71c21c75499e58d2c336d9095ba2fd7d",
+      "src/eval/ai_vs_ai.py": "9ec1fdd42b9df5d8b63ef5574690f426b64e4b42250afbb14ffd3dc1f3feea1b",
+      "src/service/service.py": "3aadd02114bd5bae445777b0ffd7b86743b9eefa788ee43cbb892ce395e46777",
+      "PROJECT.md": "0b980d6a060cfcb573f19e0f30256e9f57be1c248249211a440767bfed9dd2f9",
+      "checkpoints/manifest.json": "bf2c36b3ab2be355c161e7adad5edcb5eb9634bb26833e5ac539be363b8d6006"
+    }
+  },
+  "local_binary": {
+    "infer.so": "d33222a058e9c99ac0f9032affe46afa5a31747520449f0a32e034667a27ec00",
+    "weights.bin": "9ce172c82d02fb3f242bd2a04c4f22426284b8c8bb85ec1f4aaa51a7ece26fca"
+  }
+}

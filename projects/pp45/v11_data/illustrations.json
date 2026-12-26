@@ -1,0 +1,296 @@
+[
+  {
+    "seed": 659004928,
+    "seat": 0,
+    "ply": 15,
+    "hand": "33K",
+    "opponent_cards": 2,
+    "legal": [
+      "3",
+      "33",
+      "K"
+    ],
+    "public_history": [
+      [
+        1,
+        "345678"
+      ],
+      [
+        0,
+        "pass"
+      ],
+      [
+        1,
+        "6789TJ"
+      ],
+      [
+        0,
+        "pass"
+      ],
+      [
+        1,
+        "K"
+      ],
+      [
+        0,
+        "A"
+      ],
+      [
+        1,
+        "pass"
+      ],
+      [
+        0,
+        "QQ"
+      ],
+      [
+        1,
+        "pass"
+      ],
+      [
+        0,
+        "4555J"
+      ],
+      [
+        1,
+        "pass"
+      ],
+      [
+        0,
+        "99"
+      ],
+      [
+        1,
+        "pass"
+      ],
+      [
+        0,
+        "66"
+      ],
+      [
+        1,
+        "pass"
+      ]
+    ],
+    "journal_hashes": [
+      "04782853e15cddf50ffd416fa63fbb7e31697518617d6b2985a6e9f2fa3b1adf",
+      "ff3609fdb1196ec32973779719fa161a854d7340d2699c9b267b8db8124cb505"
+    ],
+    "full_enumeration": {
+      "physical_combinations": 136,
+      "compatible": 113,
+      "unweighted": {
+        "chosen": 1,
+        "play": "33",
+        "scores": {
+          "33": 4.341031681515474,
+          "K": 4.330746695399284,
+          "3": 2.1884287225857246
+        },
+        "prob_of_higher_pair": 0.008849557522123894,
+        "prob_beat_single": 0.0
+      },
+      "weighted": {
+        "chosen": 2,
+        "play": "K",
+        "scores": {
+          "33": 3.6485761371070304,
+          "K": 4.33074653557444,
+          "3": 2.006559219046504
+        },
+        "prob_of_higher_pair": 0.10777175962593218,
+        "prob_beat_single": 0.0
+      }
+    },
+    "sampled_worlds": 110,
+    "unweighted": {
+      "chosen": 1,
+      "play": "33",
+      "scores": {
+        "33": 4.339342220533978,
+        "K": 4.330746695399284,
+        "3": 2.481268626045097
+      },
+      "prob_of_higher_pair": 0.00909090909090909,
+      "prob_beat_single": 0.0
+    },
+    "weighted": {
+      "chosen": 2,
+      "play": "K",
+      "scores": {
+        "33": 3.5998837907205927,
+        "K": 4.3307469305667015,
+        "3": 2.4222261384129524
+      },
+      "prob_of_higher_pair": 0.11472785448596033,
+      "prob_beat_single": 0.0
+    },
+    "referee_only": {
+      "other_hand": "44",
+      "unweighted": {
+        "moves": [
+          "33",
+          "44"
+        ],
+        "won": false,
+        "score": -1
+      },
+      "weighted": {
+        "moves": [
+          "K",
+          "pass",
+          "33"
+        ],
+        "won": true,
+        "score": 2
+      }
+    }
+  },
+  {
+    "seed": 659005092,
+    "seat": 1,
+    "ply": 16,
+    "hand": "33J",
+    "opponent_cards": 2,
+    "legal": [
+      "3",
+      "33",
+      "J"
+    ],
+    "public_history": [
+      [
+        1,
+        "77"
+      ],
+      [
+        0,
+        "99"
+      ],
+      [
+        1,
+        "QQ"
+      ],
+      [
+        0,
+        "8888"
+      ],
+      [
+        1,
+        "pass"
+      ],
+      [
+        0,
+        "34447"
+      ],
+      [
+        1,
+        "6666"
+      ],
+      [
+        0,
+        "pass"
+      ],
+      [
+        1,
+        "5"
+      ],
+      [
+        0,
+        "K"
+      ],
+      [
+        1,
+        "A"
+      ],
+      [
+        0,
+        "pass"
+      ],
+      [
+        1,
+        "4"
+      ],
+      [
+        0,
+        "Q"
+      ],
+      [
+        1,
+        "2"
+      ],
+      [
+        0,
+        "pass"
+      ]
+    ],
+    "journal_hashes": [
+      "04782853e15cddf50ffd416fa63fbb7e31697518617d6b2985a6e9f2fa3b1adf",
+      "ff3609fdb1196ec32973779719fa161a854d7340d2699c9b267b8db8124cb505"
+    ],
+    "full_enumeration": {
+      "physical_combinations": 136,
+      "compatible": 136,
+      "unweighted": {
+        "chosen": 1,
+        "play": "33",
+        "scores": {
+          "33": 3.543540602440343,
+          "J": 1.1273558126652943
+        },
+        "prob_of_higher_pair": 0.10294117647058823,
+        "prob_beat_single": 0.33088235294117646
+      },
+      "weighted": {
+        "chosen": 2,
+        "play": "J",
+        "scores": {
+          "33": 0.25239563782644625,
+          "J": 2.640066286877674
+        },
+        "prob_of_higher_pair": 0.5731047429265544,
+        "prob_beat_single": 0.1417935260227706
+      }
+    },
+    "sampled_worlds": 110,
+    "unweighted": {
+      "chosen": 1,
+      "play": "33",
+      "scores": {
+        "33": 3.691401565007188,
+        "J": 1.2289600907401605
+      },
+      "prob_of_higher_pair": 0.08181818181818182,
+      "prob_beat_single": 0.3181818181818182
+    },
+    "weighted": {
+      "chosen": 2,
+      "play": "J",
+      "scores": {
+        "33": 0.3835255872796882,
+        "J": 2.5664394594051623
+      },
+      "prob_of_higher_pair": 0.5543718926009391,
+      "prob_beat_single": 0.15099689052708687
+    },
+    "referee_only": {
+      "other_hand": "JJ",
+      "unweighted": {
+        "moves": [
+          "33",
+          "JJ"
+        ],
+        "won": false,
+        "score": -1
+      },
+      "weighted": {
+        "moves": [
+          "J",
+          "pass",
+          "33"
+        ],
+        "won": true,
+        "score": 2
+      }
+    }
+  }
+]

@@ -1,0 +1,43 @@
+{
+ "mode": "arena",
+ "start": 716080001,
+ "deals": 8192,
+ "shard": 32,
+ "fixtures": {
+  "strongroll-v11": [
+   {
+    "model": "V12",
+    "mode": "strict",
+    "root": "v12_data/imit/e7.bin",
+    "sha256": "d0b48569860a6edaf0aec18b3af3a30d9c0adf02a837457f2eae5970fb4e7a9f",
+    "power": 0.78,
+    "prior": 7,
+    "bonus": 2,
+    "continuation": "root"
+   },
+   {
+    "model": "V11",
+    "mode": "strict"
+   }
+  ],
+  "strongroll-k48": [
+   {
+    "model": "V12",
+    "mode": "strict",
+    "root": "v12_data/imit/e7.bin",
+    "sha256": "d0b48569860a6edaf0aec18b3af3a30d9c0adf02a837457f2eae5970fb4e7a9f",
+    "power": 0.78,
+    "prior": 7,
+    "bonus": 2,
+    "continuation": "root"
+   },
+   {
+    "model": "K48",
+    "mode": "strict"
+   }
+  ]
+ },
+ "node": 1,
+ "name": "rollb-cn1",
+ "cpus": 18
+}

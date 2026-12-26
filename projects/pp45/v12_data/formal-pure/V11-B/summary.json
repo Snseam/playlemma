@@ -1,0 +1,184 @@
+{
+  "deals": 24576,
+  "games": 49152,
+  "wins": 24989,
+  "losses": 24163,
+  "total_net": 7336,
+  "win_rate": {
+    "n": 24576,
+    "mean": 0.5084025065104166,
+    "ci95": [
+      0.5066731770833334,
+      0.5101725260416666
+    ],
+    "se": 0.0008877852046994885
+  },
+  "net": {
+    "n": 24576,
+    "mean": 0.14925130208333334,
+    "ci95": [
+      0.12654622395833334,
+      0.17185465494791666
+    ],
+    "se": 0.011598382282628106
+  },
+  "passed": true,
+  "sign": {
+    "win_sweeps": 1162,
+    "split_pairs": 22665,
+    "loss_sweeps": 749,
+    "p_two_sided": 3.0385236318204008e-21,
+    "net_positive_pairs": 4224,
+    "net_zero_pairs": 17706,
+    "net_negative_pairs": 2646,
+    "net_p_two_sided": 2.0377382004827419e-81
+  },
+  "without_shutouts": {
+    "deals": 21004,
+    "games": 42008,
+    "wins": 21409,
+    "losses": 20599,
+    "total_net": 7357,
+    "win_rate": {
+      "n": 21004,
+      "mean": 0.5096410207579508,
+      "ci95": [
+        0.5076175966482575,
+        0.5116406398781185
+      ],
+      "se": 0.0010314128522934884
+    },
+    "net": {
+      "n": 21004,
+      "mean": 0.17513330794134452,
+      "ci95": [
+        0.1517806132165302,
+        0.19843839268710722
+      ],
+      "se": 0.011942706582160652
+    },
+    "passed": true,
+    "removed_pairs": 3572
+  },
+  "initiative": {
+    "first": {
+      "games": 24576,
+      "wins": 15473,
+      "win_rate": {
+        "n": 24576,
+        "mean": 0.6295979817708334,
+        "ci95": [
+          0.62353515625,
+          0.6356608072916666
+        ],
+        "se": 0.003080502549275136
+      },
+      "net": {
+        "n": 24576,
+        "mean": 5.866658528645833,
+        "ci95": [
+          5.706868489583333,
+          6.025227864583333
+        ],
+        "se": 0.08128286425820318
+      }
+    },
+    "second": {
+      "games": 24576,
+      "wins": 9516,
+      "win_rate": {
+        "n": 24576,
+        "mean": 0.38720703125,
+        "ci95": [
+          0.381103515625,
+          0.393310546875
+        ],
+        "se": 0.003107289668251685
+      },
+      "net": {
+        "n": 24576,
+        "mean": -5.568155924479167,
+        "ci95": [
+          -5.729899088541667,
+          -5.408650716145833
+        ],
+        "se": 0.08196602050397711
+      }
+    }
+  },
+  "shutouts": {
+    "ours": 3486,
+    "opponent": 3497
+  },
+  "bombs": {
+    "ours": 3551,
+    "opponent": 3568
+  },
+  "winner_with_negative_net_games": 3329,
+  "largest_pair": {
+    "seed": 722006053,
+    "net_contribution": 39.0,
+    "pair_mean_net": 19.5,
+    "mean_without": 0.14846388606307223,
+    "win_rate_without": 0.508382502543235
+  },
+  "smallest_pair": {
+    "seed": 722016531,
+    "net_contribution": -37.0,
+    "pair_mean_net": -18.5,
+    "mean_without": 0.15001017293997965,
+    "win_rate_without": 0.5084231943031536
+  },
+  "largest_absolute_pair": {
+    "seed": 722006053,
+    "net_contribution": 39.0,
+    "pair_mean_net": 19.5,
+    "mean_without": 0.14846388606307223,
+    "win_rate_without": 0.508382502543235
+  },
+  "bootstrap": {
+    "unit": "whole shuffled deal, both swapped-seat games",
+    "draws": 20000,
+    "seed": 551311,
+    "interval": "percentile 95%"
+  },
+  "pass_criteria": {
+    "win_rate_lower_strictly_above": 0.5,
+    "mean_net_lower_strictly_above": 0
+  },
+  "replay": {
+    "deals": 24576,
+    "games": 49152,
+    "model_or_policy_choices": 352586,
+    "forced": 323037,
+    "actions": 675623,
+    "verified": true
+  },
+  "counts": [
+    {
+      "rollouts": 0,
+      "searches": 0
+    },
+    {
+      "rollouts": 0,
+      "searches": 0
+    }
+  ],
+  "match": {
+    "batch": "B",
+    "deals": 24576,
+    "first": {
+      "mode": "pure",
+      "model": "V12",
+      "root": "v12_data/imit/e7.bin",
+      "sha256": "d0b48569860a6edaf0aec18b3af3a30d9c0adf02a837457f2eae5970fb4e7a9f"
+    },
+    "name": "V11-B",
+    "second": {
+      "mode": "pure",
+      "model": "V11"
+    },
+    "seed": 722000001
+  },
+  "games_sha256": "0dfc84264d49ca217ce1103ee85917b49d59809ffe33726cf2f59f862b582a63"
+}

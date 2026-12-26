@@ -1,0 +1,17 @@
+{
+  "job": "check11-cn2",
+  "archive": "13aebd138a7a0eb950a26b3aeeffec4ea4f06ef74d99198e38535f5e1edc57dd",
+  "bytes": 202114,
+  "totals": {
+    "deals": 4096,
+    "rescored_games": 64,
+    "games": 16384
+  },
+  "compute_s": 251.70009702298557,
+  "ci_polls": 257,
+  "ci_peak": 0,
+  "pauses": 0,
+  "min_memory_mb": 11588,
+  "checks_sha256": "a6e53b8ed2cf0c547763ec648437d5983250e94680f491c0c3466422eedfae35",
+  "verified": true
+}

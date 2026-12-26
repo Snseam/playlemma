@@ -1,0 +1,17 @@
+{
+  "job": "reverse1-cn1",
+  "archive": "ef013ff9c2e3c7f6d0aae8e53c5802de670a6488b53d761d683c24efa21ae993",
+  "bytes": 258389,
+  "totals": {
+    "deals": 4096,
+    "rescored_games": 64,
+    "games": 16384
+  },
+  "compute_s": 137.7012409280287,
+  "ci_polls": 142,
+  "ci_peak": 0,
+  "pauses": 0,
+  "min_memory_mb": 55482,
+  "checks_sha256": "0f599561ea6a1a0da58577d29af1c8d55cc730dc253d479e71f102cc169b90df",
+  "verified": true
+}

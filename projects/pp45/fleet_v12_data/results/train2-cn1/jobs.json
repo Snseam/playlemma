@@ -1,0 +1,10 @@
+{
+ "mode": "labels",
+ "start": 715010001,
+ "deals": 4096,
+ "worlds": 256,
+ "shard": 16,
+ "node": 1,
+ "name": "train2-cn1",
+ "cpus": 18
+}

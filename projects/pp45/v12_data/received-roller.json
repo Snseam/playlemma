@@ -1,0 +1,20 @@
+{
+  "sha256": "20ac7a6c357123eb42e1a605ebb133211d5d41aac72c4a350dd9846b154b8a78",
+  "size": 1226132,
+  "files": {
+    "v12_data/roller/e1.bin": "86caf511f7e64a0468216e0a0b80da04d1b6145234bd68dd3491f48659d4183c",
+    "v12_data/roller/e10.bin": "9cb94dbc8cf60fb21b9f45bd9da0fbc223e5a3d0809d7fcfd069bdb50d819096",
+    "v12_data/roller/e11.bin": "ad66d4dab22a6c50db21e7c06a0892fa3fe5e14fa213a6ad598f8824418a3e29",
+    "v12_data/roller/e12.bin": "fa17928f4a070532d47bc00ce8744c29111cff37438f1b04d426764b37e0673d",
+    "v12_data/roller/e2.bin": "f0ff708a5e9868bfba786e4ec450a2c0c92d5de5b21fb949204a90e42d4f1569",
+    "v12_data/roller/e3.bin": "481307dec5e9b7b696e25e3526ad164aa8c23337ff9e7c5e877ac4a7e3801d52",
+    "v12_data/roller/e4.bin": "a4652d819733f6a0a31f5ee6621ba5bbdbfdf0fc819bbf8705262c30e52a7606",
+    "v12_data/roller/e5.bin": "677fbfed49ac1eb3c51665a02707feb9c71a31f92b2f08a8bd73aaa52efa43ff",
+    "v12_data/roller/e6.bin": "543000da9fcbeded8d11ad4782d71dd91f7376edc9f27220f002eb06deccba4c",
+    "v12_data/roller/e7.bin": "d2f531baaffdbc199339c7c98a5294b6022a380aa7f6afa3b89a4931591d3996",
+    "v12_data/roller/e8.bin": "5df8905932a30d197c1e4adeab25d3e0e96b5b9c9eef46727064cb3f78b6126b",
+    "v12_data/roller/e9.bin": "7c65effde669af82ad796750a61eedb48c47d3fb4bd72a8bfc8237a4967ba96f",
+    "v12_data/roller/report.json": "9fba7ecee017299a3bbeee3560f59d0dd27abfc32276eee344d988f38ff24c46",
+    "v12_data/roller.log": "adb1dfcabea510f74243c406e4726ddde3fbfdfcbb70c3713b6e740b4ced9f8a"
+  }
+}
