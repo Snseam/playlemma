@@ -5,6 +5,8 @@
 ```sh
 make demo ARGS="--moves"
 make demo ARGS="--a v11 --b safe --seed 751500001"
+make demo ARGS="--a net --b win --seed 873000001 --moves"
+make demo ARGS="--a balanced --b deep --seed 873000002"
 ```
 
 可选玩家见 [Engines](../engines/)。构建完成后可以直接执行 `python3 -B arena/pp45_match.py --help`。

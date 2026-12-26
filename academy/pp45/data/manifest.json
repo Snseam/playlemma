@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "purpose": "仅开发训练，不作真人未见测验",
+  "generation": {
+    "start_seed": 880000001,
+    "scan_limit": 20000,
+    "last_scanned_seed": 880013031,
+    "candidate_count": 1200,
+    "question_count": 100,
+    "one_question_per_deal": true,
+    "targeted_ids": [
+      "pp45-8d39343579a2a0",
+      "pp45-0660aedadc87d5",
+      "pp45-2a8534d5906574",
+      "pp45-b0a775fbd7cc9f",
+      "pp45-a2d20b766a9ffa",
+      "pp45-790c0c7f977d3b",
+      "pp45-2992ed3bfb725d",
+      "pp45-b918e0225d701b",
+      "pp45-0dcfcc3dab8c00",
+      "pp45-2fb2e899a2182b",
+      "pp45-64647e999fa3ae",
+      "pp45-0f735e026c7c4a"
+    ],
+    "bomb_constructor_start": 880020001,
+    "bomb_constructor_last": 880220000,
+    "bomb_constructor_count": 3,
+    "construction_note": "十二题由指定动作前缀构造，保炸例用完整状态搜索合法轨迹。题面与求解只用公开视角。"
+  },
+  "difficulty": {
+    "进阶": 26,
+    "挑战": 29,
+    "入门": 45
+  },
+  "tags": {
+    "pair": 68,
+    "pairs": 18,
+    "自由领出": 94,
+    "目标改变答案": 47,
+    "并列最优": 63,
+    "single": 10,
+    "triple": 29,
+    "straight": 8,
+    "可直接走完": 17,
+    "plane": 4,
+    "bomb": 11,
+    "应牌": 6
+  },
+  "available_actions": {
+    "pair": 151,
+    "single": 100,
+    "pairs": 32,
+    "triple": 172,
+    "straight": 11,
+    "plane": 4,
+    "bomb": 11,
+    "four": 5
+  },
+  "hashes": {
+    "questions.jsonl": "9bd84c50ceaf1f681895d066b84656b7c11db2b73122dd523923ae1dd5ae8155",
+    "answers.jsonl": "b14310f03e3a53a5db9fd994a31b9eaadcc5df7e6cfc09499993ca0783babb80"
+  }
+}

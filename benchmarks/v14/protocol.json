@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "archive": "498668b45c3b5ea801f3ff998a78f2e9cb60d5c2",
+  "scope": "First public action only, fixed V12 e7 ranking, net primary, rank breaks ties",
+  "first_seed": 871000001,
+  "openings": 96,
+  "min_legal": 12,
+  "budget": 3456,
+  "arms": {
+    "six": {"top": 6, "worlds": 576, "models": ["e11"]},
+    "twelve": {"top": 12, "worlds": 288, "models": ["e11"]},
+    "blend": {"top": 12, "worlds": 144, "models": ["e11", "small5"]}
+  },
+  "selection_domain": "pl-opening-design-v1:",
+  "audit_domain": "pl-opening-independent-v1:",
+  "audit_worlds": 128,
+  "audit_models": ["e11", "small5"],
+  "audit_endpoints": ["net", "win", "opponent_shut_out", "net_le_minus15"],
+  "unit": "opening hand, paired, descriptive normal 95% intervals on mean net differences only",
+  "confirmation_design": {
+    "status": "planned_only",
+    "seeds": [891000001, 892000001],
+    "deals_per_block": 4096,
+    "opponents": ["deep", "v11", "specialist"],
+    "paired_roles": true,
+    "primary": "per-deal mean net change vs deep against the same opponent",
+    "win_noninferiority_margin": 0.005,
+    "bootstrap_seed": 140731,
+    "bootstrap_samples": 50000
+  }
+}

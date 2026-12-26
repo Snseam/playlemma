@@ -1,0 +1,13 @@
+{
+  "different_optimal_sets": 47,
+  "legal_actions": 486,
+  "net_balanced_different_choice": 0,
+  "net_balanced_disjoint": 0,
+  "objective_values": 1458,
+  "questions": 100,
+  "tie_in_any_goal": 77,
+  "win_balanced_different_choice": 6,
+  "win_balanced_disjoint": 6,
+  "win_net_different_choice": 6,
+  "win_net_disjoint": 6
+}

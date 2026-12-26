@@ -1,5 +1,6 @@
 import unittest
-from pp45_match import View, paired
+from pp45_match import View, paired, player
+from pp45.endings import bomb_case
 
 
 class PairedMatchTests(unittest.TestCase):
@@ -18,6 +19,15 @@ class PairedMatchTests(unittest.TestCase):
         self.assertEqual(calls[:len(left.moves)], calls[len(left.moves):])
         self.assertNotEqual(left.a_won, right.a_won)
         self.assertEqual(left.a_net, -right.a_net)
+
+    def test_goals_compare_finishing_moves(self):
+        view = View.from_state(bomb_case())
+        expected = {"net": "bomb", "balanced": "bomb", "win": "four"}
+        for goal, kind in expected.items():
+            with self.subTest(goal=goal):
+                actor = player(goal)
+                self.assertEqual(view.actions[actor(view)].kind, kind)
+                self.assertTrue(actor.last_report.exact)
 
     def test_no_negative_index_shortcut(self):
         with self.assertRaises(ValueError):

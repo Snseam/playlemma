@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "archive": "498668b45c3b5ea801f3ff998a78f2e9cb60d5c2",
+  "first_seed": 861000001,
+  "pure_deals": 4096,
+  "deep_deals": 512,
+  "hand_seed": 862000001,
+  "hands": 24,
+  "opponents_per_hand": 128,
+  "intervention": "First pass with both players holding >=2 cards on the natural pure path. Transfer free lead once, preserving history, hands and secured bombs.",
+  "unit": "One physical deal for paired starts or intervention. One independent opponent draw within each fixed hand for conditional estimates.",
+  "interval": "Descriptive 95% by independent unit. Wilson for binary indicators, normal approximation for means (including paired first-win shares and changes). No multiplicity adjustment."
+}

@@ -7,14 +7,22 @@ export VECLIB_MAXIMUM_THREADS := 1
 export MKL_NUM_THREADS := 1
 export NUMEXPR_NUM_THREADS := 1
 
-.PHONY: help lesson build demo test verify audit
+.PHONY: help lesson goals practice build demo test verify audit stage1 reproduce-stage1
 help:
+	@echo 'goals    比较第一课的胜率、净分与综合策略'
+	@echo 'practice 报单练习，可指定 ARGS="--count 5 --objective win"'
+	@echo 'stage1   验证三目标、数学证书、完整牌谱、开局实验和教学题库'
+	@echo 'reproduce-stage1  从头重算第一阶段全部数据并比对，耗时较长'
 	@echo 'lesson   跑得快第一课，先炸还是直接走完'
 	@echo 'demo     同牌换座对弈，可指定 ARGS="--a deep --b safe --seed 751500001 --moves"'
 	@echo 'build    构建 PP45 本地推理库'
 	@echo 'test     验证第一期裁判、牌谱与换座逻辑'
 	@echo 'verify   检查归档文件完整性'
 	@echo 'audit    复核 V11 到 League13 主赛与补充实验，耗时较长'
+goals:
+	"$(PYTHON)" -B -m engines.pp45
+practice:
+	"$(PYTHON)" -B academy/pp45/train.py practice $(ARGS)
 lesson:
 	cd $(PP45) && "$(PYTHON)" -B -m pp45.review
 build:
@@ -35,4 +43,21 @@ audit: verify build
 	cd $(PP45) && "$(PYTHON)" -B -m league13.recheck
 	cd $(PP45) && "$(PYTHON)" -B -m league13.check_next
 	cd $(PP45) && "$(PYTHON)" -B -m league13.supplement_check fresh
+	"$(PYTHON)" -B benchmarks/check_archive.py
+
+stage1: verify build test
+	"$(PYTHON)" -B -m unittest discover -s research/pp45 -p 'test_*.py'
+	"$(PYTHON)" -B -m unittest research.pp45_full.test_run benchmarks.v14.test_opening engines.pp45.test_objectives
+	"$(PYTHON)" -B -m unittest discover -s academy/pp45 -p 'test_*.py'
+	"$(PYTHON)" -B research/pp45/experiment.py
+	"$(PYTHON)" -B research/pp45_full/run.py
+	"$(PYTHON)" -B -m engines.pp45.experiment --check
+	"$(PYTHON)" -B benchmarks/v14/opening.py
+	"$(PYTHON)" -B benchmarks/stage1/check.py
+	"$(PYTHON)" -B benchmarks/stage1/matches.py
+reproduce-stage1: stage1
+	"$(PYTHON)" -B benchmarks/stage1/reproduce.py
+	"$(PYTHON)" -B research/pp45_full/run.py --rerun
+	"$(PYTHON)" -B benchmarks/v14/opening.py --rerun
+	"$(PYTHON)" -B benchmarks/stage1/matches.py --rerun
 	"$(PYTHON)" -B benchmarks/check_archive.py

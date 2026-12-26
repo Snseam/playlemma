@@ -5,14 +5,19 @@ from functools import partial
 from pathlib import Path
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "projects" / "pp45"))
+ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(ROOT), str(ROOT / "projects" / "pp45")]
 from pp45.engine import deal
 from pp45.player import View, label
 
-PLAYERS = ("v11", "pure", "strict", "time", "deep", "specialist", "safe", "guard", "pool", "adaptive")
+GOALS = ("win", "net", "balanced")
+PLAYERS = ("v11", "pure", "strict", "time", "deep", "specialist", "safe", "guard", "pool", "adaptive") + GOALS
 
 
 def player(name):
+    if name in GOALS:
+        from engines.pp45 import make_player
+        return make_player(name)
     if name == "v11":
         from v11.player import choose
         return choose

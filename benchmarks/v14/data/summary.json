@@ -1,0 +1,70 @@
+{
+  "actions": 6086,
+  "arms": {
+    "blend": {
+      "changed": 32,
+      "ci95_net_vs_six": [
+        -0.043971,
+        0.042588
+      ],
+      "mean_net_vs_six": -0.000692,
+      "means": {
+        "net": 6.203573,
+        "net_le_minus15": 0.025431,
+        "opponent_shut_out": 0.166504,
+        "rank": 2.697917,
+        "regret": 0.128906,
+        "win": 0.623332
+      },
+      "outside_six": 9
+    },
+    "six": {
+      "changed": 0,
+      "ci95_net_vs_six": [
+        0.0,
+        0.0
+      ],
+      "mean_net_vs_six": 0.0,
+      "means": {
+        "net": 6.204264,
+        "net_le_minus15": 0.024089,
+        "opponent_shut_out": 0.167684,
+        "rank": 2.03125,
+        "regret": 0.128215,
+        "win": 0.630127
+      },
+      "outside_six": 0
+    },
+    "twelve": {
+      "changed": 25,
+      "ci95_net_vs_six": [
+        -0.048542,
+        0.082559
+      ],
+      "mean_net_vs_six": 0.017008,
+      "means": {
+        "net": 6.221273,
+        "net_le_minus15": 0.02478,
+        "opponent_shut_out": 0.1663,
+        "rank": 2.90625,
+        "regret": 0.111206,
+        "win": 0.626546
+      },
+      "outside_six": 12
+    }
+  },
+  "audit_rollouts": 1558016,
+  "first_rank_agreement": 64,
+  "hashes": {
+    "openings.jsonl": "68286e0b4359b463806d25a89eb06063219a8a2752bb6e8f07be9e35b113d994",
+    "protocol.json": "7965e3ec4bf8ea8fffd4c9f9d8a28b93a6d364bb70e166470085f0992df8947c",
+    "shutout.cpp": "c042610484dc08a68e8fa32c6f13b8eb79be4cc8a45739794cc6cfba0cf2e927"
+  },
+  "last_seed": 871000096,
+  "openings": 96,
+  "reference_hits": {
+    "12": 92,
+    "6": 85
+  },
+  "selection_rollouts": 995328
+}
