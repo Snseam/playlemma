@@ -1,0 +1,1432 @@
+{
+  "format": 2,
+  "license": "LicenseRef-PlayLemma-NC-NoClaude-1.0",
+  "repos": {
+    "revision": "main",
+    "models": {
+      "hf": "Snseam/PlayLemma-Models",
+      "modelscope": "Snseam/PlayLemma-Models"
+    },
+    "benchmarks": {
+      "hf": "Snseam/PlayLemma-Benchmarks",
+      "modelscope": "Snseam/PlayLemma-Benchmarks"
+    }
+  },
+  "entries": [
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/belief/ranker.json",
+      "remote_path": "benchmarks/guandan/belief/ranker.json",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 51158,
+      "file_count": 1,
+      "sha256": "c91c0ee9f6c3f637d23d5c4bfe694d50f6307b2495d5f6f745bdd5fe09d6f7e1"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/initiative/model.json",
+      "remote_path": "benchmarks/guandan/initiative/model.json",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 71290,
+      "file_count": 1,
+      "sha256": "4f739f92e1cf96490a7409153f8a15f74a9b467596ab651377ee32cbcaf3c558"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/pressure/model.json",
+      "remote_path": "benchmarks/guandan/pressure/model.json",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 1314,
+      "file_count": 1,
+      "sha256": "f722859efe9b16e559ad6f5fce33b15480512cc38e5cf27b8baabd3cef84d33b"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/v3/model.json",
+      "remote_path": "benchmarks/guandan/v3/model.json",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 981,
+      "file_count": 1,
+      "sha256": "e228ca4681b75259c457662b13c3ce2bb2dd80c3ce2ee8cb1c7fefd436997e5e"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/v8/a1/actor-2000.bin",
+      "remote_path": "benchmarks/guandan/v8/a1/actor-2000.bin",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 4416,
+      "file_count": 1,
+      "sha256": "5b08395362b75a8821e13a72eb7eebc0163c095834c0b98be5063c96da5f930c"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/v8/a1/actor-400.bin",
+      "remote_path": "benchmarks/guandan/v8/a1/actor-400.bin",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 4416,
+      "file_count": 1,
+      "sha256": "ac177d81a2633b1dc3775205ebf19defa0d1901e6676dc7a2b0f87d6452407aa"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/v8/a1/belief.bin",
+      "remote_path": "benchmarks/guandan/v8/a1/belief.bin",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 192,
+      "file_count": 1,
+      "sha256": "2e7bfe108cdc735c0bde194da8ce08db52c75e1f06eb93672d13530c12ef4670"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/v8/a1/return.bin",
+      "remote_path": "benchmarks/guandan/v8/a1/return.bin",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 88216,
+      "file_count": 1,
+      "sha256": "1a5be3feae303b2e1b3912bcfcacf15de371bd66b06060df5da2d27a1de84eb5"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/v8/a2/actor-2000.bin",
+      "remote_path": "benchmarks/guandan/v8/a2/actor-2000.bin",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 4416,
+      "file_count": 1,
+      "sha256": "58dd8715f529cbccb21fedf82e89662282b593f69d641aca7253ca07c615e879"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/v8/a2/belief.bin",
+      "remote_path": "benchmarks/guandan/v8/a2/belief.bin",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 192,
+      "file_count": 1,
+      "sha256": "f4f29398025e681bb7ef4d72649301abe2cf6740303b89dee64c16b9f4722bd2"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/v9/model.json",
+      "remote_path": "benchmarks/guandan/v9/model.json",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 504,
+      "file_count": 1,
+      "sha256": "fb685af940424fbd547c39a4d8a34d0d9b5e2d66a27cc0f2baf4cbe41354a6a5"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/v9/policy.bin",
+      "remote_path": "benchmarks/guandan/v9/policy.bin",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 358648,
+      "file_count": 1,
+      "sha256": "5e7109ac81a79208e19432b9853f43f6eaeb89e9547fef52ed75fef3277402dd"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/v9/s1/net-11.bin",
+      "remote_path": "benchmarks/guandan/v9/s1/net-11.bin",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 265996,
+      "file_count": 1,
+      "sha256": "3fabbf7c0be9c8f1843ec6bb7388409da3bce31723ba8b2e26662e7947921c49"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/guandan/v9/s2/net-11.bin",
+      "remote_path": "benchmarks/guandan/v9/s2/net-11.bin",
+      "repo": "models",
+      "group": "guandan-benchmarks",
+      "bytes": 265996,
+      "file_count": 1,
+      "sha256": "4b7321f6d745283e87cc35e9a460d1ba6bebd0d3b52bb8cd616207683e876cc9"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/pp45_adapt/calibration.json",
+      "remote_path": "benchmarks/pp45_adapt/calibration.json",
+      "repo": "models",
+      "group": "pp45-rules",
+      "bytes": 145767,
+      "file_count": 1,
+      "sha256": "66fd64aa1bcda9427e4d3b8ae11b9d225878a35fed835553c2599960346dd4cc"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/pp45_adapt/heads.npz",
+      "remote_path": "benchmarks/pp45_adapt/heads.npz",
+      "repo": "models",
+      "group": "pp45-rules",
+      "bytes": 2271038,
+      "file_count": 1,
+      "sha256": "92e21266d02fb521cc334eee5239960ef3f9353686acb6617cdd2523cef11b6b"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/pp45_dynamic/policies.json",
+      "remote_path": "benchmarks/pp45_dynamic/policies.json",
+      "repo": "models",
+      "group": "pp45-rules",
+      "bytes": 1138865,
+      "file_count": 1,
+      "sha256": "7b8db879f3aeaa18126244df97ac8478e428f54f5514cc15461687480828a573"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/pp45_kl/duel_policies.json",
+      "remote_path": "benchmarks/pp45_kl/duel_policies.json",
+      "repo": "models",
+      "group": "pp45-rules",
+      "bytes": 243337,
+      "file_count": 1,
+      "sha256": "20b0977a4be54302a9e3aa47510c82e32a3a2f48ab70653c49719400ede2a905"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/pp45_kl/policies.json",
+      "remote_path": "benchmarks/pp45_kl/policies.json",
+      "repo": "models",
+      "group": "pp45-rules",
+      "bytes": 243889,
+      "file_count": 1,
+      "sha256": "aa082501a3735f9a7fd1152e03416336f5bbc2adc81eecd01323fe222d0d6339"
+    },
+    {
+      "kind": "file",
+      "path": "benchmarks/pp45_transfer/models.json",
+      "remote_path": "benchmarks/pp45_transfer/models.json",
+      "repo": "models",
+      "group": "pp45-rules",
+      "bytes": 47169,
+      "file_count": 1,
+      "sha256": "03133aaec4beaa6a498e2e222add9a6c3322ded0870150e8d5bcc0e186da8174"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/challenge_data/student-1.bin",
+      "remote_path": "projects/pp45/challenge_data/student-1.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "b182b5e12fb5f2d82ca28b6a6690d5c3f1507402585a7fe9889206d9e480dc6f"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/challenge_data/student-2.bin",
+      "remote_path": "projects/pp45/challenge_data/student-2.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "e3d25751fe0af712c51c971902df7b5a0cdb290ed73dd08ee46aecae88567a9d"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/challenge_data/student-3.bin",
+      "remote_path": "projects/pp45/challenge_data/student-3.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "442e551a1ab9c2da2b782962035f690a42b55e044aa638290e12a29276f6424a"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/challenge_data/student-4.bin",
+      "remote_path": "projects/pp45/challenge_data/student-4.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "8e39e8be936a6bbc0a9f5a70d13fad1944582a099f1c7c47eb39d3612463900d"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/challenge_data/student-5.bin",
+      "remote_path": "projects/pp45/challenge_data/student-5.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "bda5e391c2f23256b54b45c2cd0ad3793b30d044bbede09d946db5d55c8dcce0"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/challenge_data/student-6.bin",
+      "remote_path": "projects/pp45/challenge_data/student-6.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "9c373ef1964cfded676eca924edb53e12e4561a06bc2f64f73b30e453a81f0cd"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/challenge_data/student-7.bin",
+      "remote_path": "projects/pp45/challenge_data/student-7.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "810842096102421bc6e8a8073f56c519466329b75ca8f95141dbbddb3762de5e"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/challenge_data/student-8.bin",
+      "remote_path": "projects/pp45/challenge_data/student-8.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "a33cd5cc629299e3ebd19305493ed598efd8ca8d40cd790bfafddcb6c554b052"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/challenge_data/v6-1.bin",
+      "remote_path": "projects/pp45/challenge_data/v6-1.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "6c7b441ebe9feb8fb93a43f774ff0fbcf9e513c597e433538268d27517f1d479"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/challenge_data/v6-2.bin",
+      "remote_path": "projects/pp45/challenge_data/v6-2.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "ba1a11ef0912a6e1053d7e68ceab5325b043db219a382cde0c420da722e81210"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/challenge_data/v6-3.bin",
+      "remote_path": "projects/pp45/challenge_data/v6-3.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "466511013a35129a458339d79cd23e13b444dbe2867554038503ed3a3d5e25f0"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/challenge_data/v6-4.bin",
+      "remote_path": "projects/pp45/challenge_data/v6-4.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "1e99cf0c42863e2fb495b272dec08e604a0d57938bed6522a5e96ae726a9cb93"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/challenge_data/v6-5.bin",
+      "remote_path": "projects/pp45/challenge_data/v6-5.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "a73b11b43fe92b2d8d755bbd95c2daee8e17b4a181d08680f97ca1ffaa891b01"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/light-1.bin",
+      "remote_path": "projects/pp45/compact_data/light-1.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "26d36fb57887e41b2692e037028abcedbbbbc49b7d24ef4c5f3c5f171bfa451e"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/light-2.bin",
+      "remote_path": "projects/pp45/compact_data/light-2.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "b9d1a0bb3c9cf24b4852ea5e8778ec58cbe82c6941f9b8cf9113dcf9c2368f51"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/light-3.bin",
+      "remote_path": "projects/pp45/compact_data/light-3.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "5ee74a1ed4aecdd107196ded9789aa93c7708409ee907d70c8bff56c6d244fb0"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/light-4.bin",
+      "remote_path": "projects/pp45/compact_data/light-4.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "0ec97026eff8b46c5b07dab3863b1ed9a922be7571e5c4ea5e048a58ef3ef242"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/light-5.bin",
+      "remote_path": "projects/pp45/compact_data/light-5.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "bf5933287e7e7c3535fd58ccf629b19bd9402f0b036484f5f0068cfe41c3f8d1"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/light-6.bin",
+      "remote_path": "projects/pp45/compact_data/light-6.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "9dbb6fa2a2a6b0f28f3e2dac5f2528ef2801b2a78c061aa4429b3e743c73c3a5"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/light-7.bin",
+      "remote_path": "projects/pp45/compact_data/light-7.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "777cb30244875189508ea626aab7ace9c19efb96ea4aab8a824610bd18bcfa35"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/light-8.bin",
+      "remote_path": "projects/pp45/compact_data/light-8.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "89772be289c5eed274ce0ecec9c101302eb1544a3194dce223bb54ef4e5e4a98"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/small-1.bin",
+      "remote_path": "projects/pp45/compact_data/small-1.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "5b21adb6e5838a094b7269cb36685055087bfbc6ce5eeb7633319a3f26b446dc"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/small-2.bin",
+      "remote_path": "projects/pp45/compact_data/small-2.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "3338e81c884b321ceb92f59c2f14fef4acb508219ce9c3b271d400b97418da55"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/small-3.bin",
+      "remote_path": "projects/pp45/compact_data/small-3.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "d7ab5d449b5f55759b528dd3ed37d4f80e4b38f3f524c469df5bf9c9a8e9cca0"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/small-4.bin",
+      "remote_path": "projects/pp45/compact_data/small-4.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "5751f218e674d73f25db5e75aa43c1c53f6d0fb97e80dfff717af331769cf535"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/small-6.bin",
+      "remote_path": "projects/pp45/compact_data/small-6.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "94f767c05388f83b48095521c21d8422431820517794e4aefb63f069b508aec2"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/small-7.bin",
+      "remote_path": "projects/pp45/compact_data/small-7.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "7cbfeb6d7e85c527622a73e25778f72db65e8bc3e7bdc00026132483da31410e"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/small-8.bin",
+      "remote_path": "projects/pp45/compact_data/small-8.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "ccd5552940ad49c8551d7e3cb2914c2e419378d183e61017691744b23bdb109b"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/v8-1.bin",
+      "remote_path": "projects/pp45/compact_data/v8-1.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "5b1fb01e2f3ead93d6386932d8d5863e7d832978092347ebb8bd077289cf79f1"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/v8-2.bin",
+      "remote_path": "projects/pp45/compact_data/v8-2.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "c1e372093d296ebeb959bd93a4d431f8ac2e7aa261c34ef23765fd4110e6104f"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/v8-3.bin",
+      "remote_path": "projects/pp45/compact_data/v8-3.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "03855f014610ab6b2dedad5178a585c27393729677cc17bf6fd7d08de3f653d8"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/v8-4.bin",
+      "remote_path": "projects/pp45/compact_data/v8-4.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "915523e4a090d3c76798b6041e133d2359cf67e95dd3aca40818161dcbe5320f"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/v8-5.bin",
+      "remote_path": "projects/pp45/compact_data/v8-5.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "bd549a36602abd2194b22c5317389f2e285734ec9ba6ad1db12693dcce17d1d7"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/v8-7.bin",
+      "remote_path": "projects/pp45/compact_data/v8-7.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "811aae7db7848f4e68aefdd6da7fe491fb2cea988f5d998aaa9f0949ba900ab7"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/compact_data/v8-8.bin",
+      "remote_path": "projects/pp45/compact_data/v8-8.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "092decb9937ffc757f307118e1e83128b692069a78eb48aa90250b8468dbfd89"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/league13_data/guard.npz",
+      "remote_path": "projects/pp45/league13_data/guard.npz",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 233162,
+      "file_count": 1,
+      "sha256": "545cb2ac8fa7e0c0378765c8ce0575e51b5b36b3cbaffddade223247fe48ca9a"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/league13_data/m0_b4096.npz",
+      "remote_path": "projects/pp45/league13_data/m0_b4096.npz",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 233162,
+      "file_count": 1,
+      "sha256": "0d6f753a50f4e62477b88dd10b61899c2ed6b43aedc9dd328ff421d422b3ae28"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/league13_data/m1_b4096.npz",
+      "remote_path": "projects/pp45/league13_data/m1_b4096.npz",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 233162,
+      "file_count": 1,
+      "sha256": "ec84b58480aed4d2efd795c61b0e16b2f2ef10a14bb5127a683c01870b970ced"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/league13_data/m2_b4096.npz",
+      "remote_path": "projects/pp45/league13_data/m2_b4096.npz",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 233162,
+      "file_count": 1,
+      "sha256": "6cb20eb1592667baf82cdf9cef83b03ba093778798498e067b31eaae94267d35"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/league13_data/pool.npz",
+      "remote_path": "projects/pp45/league13_data/pool.npz",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 233162,
+      "file_count": 1,
+      "sha256": "7299d50332e79b955896139368089b1e53044b2ef4c811043da21ddee274c50f"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/league13_data/safe.npz",
+      "remote_path": "projects/pp45/league13_data/safe.npz",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 233162,
+      "file_count": 1,
+      "sha256": "bb4339230241a5e8259a9b53564eb899a9370da083652ef81f6caa20b25ef5e6"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v10_data/round2/L-deep/weights.npz",
+      "remote_path": "projects/pp45/v10_data/round2/L-deep/weights.npz",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 5620082,
+      "file_count": 1,
+      "sha256": "84ba04c4a28e7db9f49cccdf3c1178c237190bd079adf8986b77839a4df49101"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v10_data/round2/M-deep/weights.npz",
+      "remote_path": "projects/pp45/v10_data/round2/M-deep/weights.npz",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 1879410,
+      "file_count": 1,
+      "sha256": "a42c27fd21949486c305283f0b55c7aaf1c33d0e2bd87839724a343ce985846d"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit1/e1.bin",
+      "remote_path": "projects/pp45/v12_data/fit1/e1.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "42f4de8b2c02ce7b9e19d37782f625b5dc187081f1d51bd2a4fb9b79a2cc148f"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit1/e10.bin",
+      "remote_path": "projects/pp45/v12_data/fit1/e10.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "e159c9a2c25fb5b36b48d4a02968bb1b81771da1ed2da70f18b5d2143d2e0c1d"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit1/e11.bin",
+      "remote_path": "projects/pp45/v12_data/fit1/e11.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "4de3fa08e1d8fde192863c340c47136879f8ed0586d12930298353286fdb0b7a"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit1/e12.bin",
+      "remote_path": "projects/pp45/v12_data/fit1/e12.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "fb29c02f48e0719ec839eed3df01799fcdd9325a2c544e3c69a4746ffcf1cb1f"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit1/e2.bin",
+      "remote_path": "projects/pp45/v12_data/fit1/e2.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "958f475189488bf8f1f185b69a4c25d0a2a631403707a4fed20286d47a2506fe"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit1/e3.bin",
+      "remote_path": "projects/pp45/v12_data/fit1/e3.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "8aee3e303dc9f1eda54c9f1507ac26e39555b11f97319597cb88d103768043c9"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit1/e4.bin",
+      "remote_path": "projects/pp45/v12_data/fit1/e4.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "89217d2779405a4b10b6bd59fa28c6b645c0461a3dc96e0846d4db90ad11934c"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit1/e5.bin",
+      "remote_path": "projects/pp45/v12_data/fit1/e5.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "bb412ec91b8008961a269ace2f364cd2bcb5f21376ffbf61f32a148ba3ea3f8b"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit1/e6.bin",
+      "remote_path": "projects/pp45/v12_data/fit1/e6.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "c46e5aa3eee020300d9ad76bb213e3265b1ace2aaa0be294efa7319ef745b4b9"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit1/e7.bin",
+      "remote_path": "projects/pp45/v12_data/fit1/e7.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "3b5e0cd53e2c79d7fefbcd486f10d6d52be3eb211256379ee9d931b4d9f86ed4"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit1/e8.bin",
+      "remote_path": "projects/pp45/v12_data/fit1/e8.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "003049c500af35c7e2c134530b67a6c36919d0d19866f95bc2b8e5afe8053acd"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit1/e9.bin",
+      "remote_path": "projects/pp45/v12_data/fit1/e9.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "6e95dc69741334822b621cac293182d8da10e5329f671ea44cd377af2c829854"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit2/e1.bin",
+      "remote_path": "projects/pp45/v12_data/fit2/e1.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "d60c2ae19d3735f1f474fc76057e5644fc9e7cdc9d8281d0fbd6f5ad73804bd1"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit2/e10.bin",
+      "remote_path": "projects/pp45/v12_data/fit2/e10.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "5cb1d8c499f14704270a18f12386b689c6ed13d64b1e130629e9213ff8c1cb0e"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit2/e11.bin",
+      "remote_path": "projects/pp45/v12_data/fit2/e11.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "3c201f6be911cf93c62a2c1074ec927f413518ac4be92ccf50ab438cf81810b5"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit2/e12.bin",
+      "remote_path": "projects/pp45/v12_data/fit2/e12.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "660d99019b0098cf0bcf16bbd4aa091517696d663319ceedd7b7b57c9b26eed6"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit2/e2.bin",
+      "remote_path": "projects/pp45/v12_data/fit2/e2.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "6d2f899ab28cefcef426c1d2340c67f89a4f38cc39446bab86e7a49b8e0401cc"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit2/e3.bin",
+      "remote_path": "projects/pp45/v12_data/fit2/e3.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "459d01155714f159c68f86a97dad984750f9951fe6a1f7ef9ebceef30d6003ad"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit2/e4.bin",
+      "remote_path": "projects/pp45/v12_data/fit2/e4.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "3179edaa7883f66694a72aa8f264e7ab65228c501e6e21fdeffbd44f28011d8f"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit2/e5.bin",
+      "remote_path": "projects/pp45/v12_data/fit2/e5.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "d60d94c146121109c24118fdc20398aae8dcf6a437a20025347a04fabeeffb07"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit2/e6.bin",
+      "remote_path": "projects/pp45/v12_data/fit2/e6.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "bb75a118a963c425ee40b54038f26f6bd0bdadd7a6a25f797e7240f0faa658b2"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit2/e7.bin",
+      "remote_path": "projects/pp45/v12_data/fit2/e7.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "55ec0974b07bc9e21c6654f90a5c3ad552add126688a4d64ad495e7112e47bb4"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit2/e8.bin",
+      "remote_path": "projects/pp45/v12_data/fit2/e8.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "37130fd146c07ce0ee7f16dc61d4681faa06ee0970f61277a57417c7bb77dedc"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/fit2/e9.bin",
+      "remote_path": "projects/pp45/v12_data/fit2/e9.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "c8d061c4b99a6227a30dfdc80675d6fa780cd66ec20dfe8e90f8be87209a0661"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/imit/e1.bin",
+      "remote_path": "projects/pp45/v12_data/imit/e1.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "4a4eb68f944a593dbbf1322d2ded51a811deae9b108c00baef0fa3fe4e6f6a2a"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/imit/e2.bin",
+      "remote_path": "projects/pp45/v12_data/imit/e2.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "88abe9e041b72d74b1ef2974938d5b203f1ab813741eb209b586ad3e94201b43"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/imit/e3.bin",
+      "remote_path": "projects/pp45/v12_data/imit/e3.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "b0cffaf6419c2b1bd7dad132d9d03689d83c53991b68857438c5732e824268b8"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/imit/e4.bin",
+      "remote_path": "projects/pp45/v12_data/imit/e4.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "35e7018c370ca9aba7112bd49cb800d98a15b83543c77c0766f0f5eb76d9b0f7"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/imit/e5.bin",
+      "remote_path": "projects/pp45/v12_data/imit/e5.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "b20d29f3d7f05ac9e4a3cfa3f9b26a3836690ec44123f7d2959b9dca65d92f7d"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/imit/e6.bin",
+      "remote_path": "projects/pp45/v12_data/imit/e6.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "7d8718b9f058d206f7bf2df81b5b5661e4053dfbd6fc792cac1530532accd7df"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/imit/e8.bin",
+      "remote_path": "projects/pp45/v12_data/imit/e8.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "2a8dca39fd94ec4099d5ebe4bdb400a45fc2b1eefe212cc47b6fb2df91e84eee"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r0/e1.bin",
+      "remote_path": "projects/pp45/v12_data/league/r0/e1.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "c7197a62ff4f82588df521d87393ea231fdc90e40bfd6839f7218239d77b27f6"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r0/e2.bin",
+      "remote_path": "projects/pp45/v12_data/league/r0/e2.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "20c68fd790a8683f863ce39dc9be342ffa3861533d220ef084d7617d773fea99"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r0/e3.bin",
+      "remote_path": "projects/pp45/v12_data/league/r0/e3.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "61e7bfac62a60f0aec687a5a2981a68618f6196a866609feb88b24df123a7e3f"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r0/e4.bin",
+      "remote_path": "projects/pp45/v12_data/league/r0/e4.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "257e7e7039859cbee6006e4b28df84e87d8e7e5fbabcfd957438f61a76964897"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r0/e5.bin",
+      "remote_path": "projects/pp45/v12_data/league/r0/e5.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "71905be35557735a9215d5eedbdbf532b17d2d7ba3337cbc02c73a84478baa1c"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r0/e6.bin",
+      "remote_path": "projects/pp45/v12_data/league/r0/e6.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "c2b983f39167b942117e707e9b53f0ea0eb5523e6d62ab6b249327e96c01e7dc"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r1/e1.bin",
+      "remote_path": "projects/pp45/v12_data/league/r1/e1.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "71c6b3c384df94d0a94214cc7863991f1655e9b48f4065da4cc9c90867650212"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r1/e2.bin",
+      "remote_path": "projects/pp45/v12_data/league/r1/e2.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "56c779e2898dac5085c6104ecafbdb19f70d3da0270036a6ade0d805f3e7fb9f"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r1/e3.bin",
+      "remote_path": "projects/pp45/v12_data/league/r1/e3.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "f7ae1948d7a270f66a6a6eafceb802e416afd38620b5fb7613eeac6297279a8b"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r1/e4.bin",
+      "remote_path": "projects/pp45/v12_data/league/r1/e4.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "c391328b2709d5efa9ae6ec750add0c50555487eef0b1d8174c8e31c007b4f49"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r1/e5.bin",
+      "remote_path": "projects/pp45/v12_data/league/r1/e5.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "a472a440e8b3562e4b405f6d59d5a394bd72e998987e4f3a80d6fb3772e8e2c8"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r1/e6.bin",
+      "remote_path": "projects/pp45/v12_data/league/r1/e6.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "a4d2d4b1a3aaeaaed3e7a7730757b85c7baa8cb1763152a0fde57ec0cba468c4"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r2/e1.bin",
+      "remote_path": "projects/pp45/v12_data/league/r2/e1.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "feb96d324ac3bdf793e43005af0f1feff0d144c15feb7762278deed8e60aa682"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r2/e2.bin",
+      "remote_path": "projects/pp45/v12_data/league/r2/e2.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "e373669aaa0a597cdcbe0d19501b4a57d16d6da54a14ae0f69627713d153b1af"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r2/e3.bin",
+      "remote_path": "projects/pp45/v12_data/league/r2/e3.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "76cd71af4e44b46fec3caa76eaa6ef431cc2cc9b3aaaa4d4e7bc39733437f087"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r2/e4.bin",
+      "remote_path": "projects/pp45/v12_data/league/r2/e4.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "caf7ff95d2a4292bb056f61abed4380f1096014d30209d067fae4ea4c757ffe8"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r2/e5.bin",
+      "remote_path": "projects/pp45/v12_data/league/r2/e5.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "b6ead5134ae6e3d6ac91f5b9cebff41b4369691b9dedee0082458bf0c5c27f1a"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r2/e6.bin",
+      "remote_path": "projects/pp45/v12_data/league/r2/e6.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "6d6533cefee8d4cb3ea8c505dc17db8d827d8a94d57ec205225ac7d41937a1a8"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r3/e1.bin",
+      "remote_path": "projects/pp45/v12_data/league/r3/e1.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "7869160f14f6464da15c31523fd728f7fd4320f72f0a53b22ffeb2298529ed58"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r3/e2.bin",
+      "remote_path": "projects/pp45/v12_data/league/r3/e2.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "97385c633aae0bab4f2add9e529d80334c101d72c2458f7d9b048c2526bb2afa"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r3/e3.bin",
+      "remote_path": "projects/pp45/v12_data/league/r3/e3.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "b40734d0050313b0dc9841f89fcadb17b6e40f04b8ce13bae570f181049f16d4"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r3/e4.bin",
+      "remote_path": "projects/pp45/v12_data/league/r3/e4.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "ca451a29489258330b35851f0f002be0c09c5e4e7378be3a7845e814adacd295"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r3/e5.bin",
+      "remote_path": "projects/pp45/v12_data/league/r3/e5.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "d35bd2561c188905de2a4296c9c4efaf531b7a6b132c7d80bd404ca6e049d203"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/league/r3/e6.bin",
+      "remote_path": "projects/pp45/v12_data/league/r3/e6.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 238596,
+      "file_count": 1,
+      "sha256": "e2d46d22ca05a896e1a7524e4c262443ca37357af756bfdc3e62f50e6a7b3f00"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/roller/e1.bin",
+      "remote_path": "projects/pp45/v12_data/roller/e1.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "86caf511f7e64a0468216e0a0b80da04d1b6145234bd68dd3491f48659d4183c"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/roller/e10.bin",
+      "remote_path": "projects/pp45/v12_data/roller/e10.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "9cb94dbc8cf60fb21b9f45bd9da0fbc223e5a3d0809d7fcfd069bdb50d819096"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/roller/e12.bin",
+      "remote_path": "projects/pp45/v12_data/roller/e12.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "fa17928f4a070532d47bc00ce8744c29111cff37438f1b04d426764b37e0673d"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/roller/e2.bin",
+      "remote_path": "projects/pp45/v12_data/roller/e2.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "f0ff708a5e9868bfba786e4ec450a2c0c92d5de5b21fb949204a90e42d4f1569"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/roller/e3.bin",
+      "remote_path": "projects/pp45/v12_data/roller/e3.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "481307dec5e9b7b696e25e3526ad164aa8c23337ff9e7c5e877ac4a7e3801d52"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/roller/e4.bin",
+      "remote_path": "projects/pp45/v12_data/roller/e4.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "a4652d819733f6a0a31f5ee6621ba5bbdbfdf0fc819bbf8705262c30e52a7606"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/roller/e5.bin",
+      "remote_path": "projects/pp45/v12_data/roller/e5.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "677fbfed49ac1eb3c51665a02707feb9c71a31f92b2f08a8bd73aaa52efa43ff"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/roller/e6.bin",
+      "remote_path": "projects/pp45/v12_data/roller/e6.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "543000da9fcbeded8d11ad4782d71dd91f7376edc9f27220f002eb06deccba4c"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/roller/e7.bin",
+      "remote_path": "projects/pp45/v12_data/roller/e7.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "d2f531baaffdbc199339c7c98a5294b6022a380aa7f6afa3b89a4931591d3996"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/roller/e8.bin",
+      "remote_path": "projects/pp45/v12_data/roller/e8.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "5df8905932a30d197c1e4adeab25d3e0e96b5b9c9eef46727064cb3f78b6126b"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v12_data/roller/e9.bin",
+      "remote_path": "projects/pp45/v12_data/roller/e9.bin",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 109060,
+      "file_count": 1,
+      "sha256": "7c65effde669af82ad796750a61eedb48c47d3fb4bd72a8bfc8237a4967ba96f"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v13_data/fast/best.npz",
+      "remote_path": "projects/pp45/v13_data/fast/best.npz",
+      "repo": "models",
+      "group": "pp45-models",
+      "bytes": 44476,
+      "file_count": 1,
+      "sha256": "3ce184f32fe6a9c7c6b2b4ea7870172766216dada7f7352e9611d07315046075"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v14_data/learn/net0.npz",
+      "remote_path": "projects/pp45/v14_data/learn/net0.npz",
+      "repo": "models",
+      "group": "pp45-v14",
+      "bytes": 57148,
+      "file_count": 1,
+      "sha256": "91a4f99d1db835e4ec21d88fb615771ead613142a0ec03f3706db5cfe5e15315"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v14_data/learn/net1.npz",
+      "remote_path": "projects/pp45/v14_data/learn/net1.npz",
+      "repo": "models",
+      "group": "pp45-v14",
+      "bytes": 127292,
+      "file_count": 1,
+      "sha256": "8c9d02a0082915408e73057073d7948d462524d399c31307ff6e6e47223c2444"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v14_data/learn/net2.npz",
+      "remote_path": "projects/pp45/v14_data/learn/net2.npz",
+      "repo": "models",
+      "group": "pp45-v14",
+      "bytes": 316732,
+      "file_count": 1,
+      "sha256": "3757cabdb5097f1608de33f1db7e30dd631070c136bdafd4daecfbc3d316fe79"
+    },
+    {
+      "kind": "file",
+      "path": "projects/pp45/v14_data/learn/net3.npz",
+      "remote_path": "projects/pp45/v14_data/learn/net3.npz",
+      "repo": "models",
+      "group": "pp45-v14",
+      "bytes": 127292,
+      "file_count": 1,
+      "sha256": "8f7743797b353f02fb2c3a17f461fc3de818dea8da362ed53935125bf820cd80"
+    },
+    {
+      "kind": "tar.gz",
+      "remote_path": "bundles/doudizhu-benchmarks.tar.gz",
+      "repo": "benchmarks",
+      "group": "doudizhu-benchmarks",
+      "bytes": 2124490,
+      "unpacked_bytes": 5720051,
+      "file_count": 66,
+      "sha256": "3fbb24bd4804823e17c4d4049f2b2ccc2c909198cd596444de5bdcb6b30f653d",
+      "verify_files": {
+        "benchmarks/doudizhu/acceptance.jsonl": "00846421e9aae9ffb740fa1432404dc63b15d1097ed2194d0b7849f8aa5296a8",
+        "benchmarks/doudizhu/v8/evidence/primary-03072.games.jsonl.gz": "da6af7ad3a14a5d6302afff256a37c642f8df70dcd9ba8f54345323e59df35c7",
+        "benchmarks/doudizhu/v8/v8pilot.jsonl.gz": "c668dcd9b9935d42b12b6f8c75e0961b8ad5742f3cbe65719dad77fe46b9c104"
+      }
+    },
+    {
+      "kind": "tar.gz",
+      "remote_path": "bundles/guandan-benchmarks.tar.gz",
+      "repo": "benchmarks",
+      "group": "guandan-benchmarks",
+      "bytes": 4996072,
+      "unpacked_bytes": 24568712,
+      "file_count": 88,
+      "sha256": "cd0c17725012d7d99541f085995f147336392a6565d6f74c7b22063b89a5a629",
+      "verify_files": {
+        "benchmarks/guandan/belief/V6-DanLM.jsonl": "37a6432865f363eee6596d4fe2d253659ee2df909f9fa8b38836d2d4abb5fd8f",
+        "benchmarks/guandan/proposals/compute/pilot/monitor.jsonl": "804212928d3edd852541d0e859c919e0da7e7b6d082486ea81ecd9610b9eed4a",
+        "benchmarks/guandan/v9/s2/log.jsonl": "7cb120ffed45c03893dbd32f757e7e05b1234f4434785d6362f079084b8bf632"
+      }
+    },
+    {
+      "kind": "tar.gz",
+      "remote_path": "bundles/pp45-archive.tar.gz",
+      "repo": "benchmarks",
+      "group": "pp45-archive",
+      "bytes": 104622324,
+      "unpacked_bytes": 311628366,
+      "file_count": 1747,
+      "sha256": "9f6985d7d7cdbd68c37c39a017eb3bf043c8de2b2fb1554b95030b6c24b2df80",
+      "verify_files": {
+        "projects/pp45/challenge_data/A/games.jsonl": "5eec81d66161e4eaf764471a47ed8b90683fbbf373406403ed7409ac30d39bcb",
+        "projects/pp45/phase2_data/live-sol/calls/89cf97b7ee679a67a5c8a03cc3bbfa52f3ce5bc5c695132ad6946a30b01793fb.json": "008a90430d3e2b638b05199f0e263d41e7119ca2d09bd05faeea82a7dbbc1371",
+        "projects/pp45/v13_data/weights.json": "e44538500fef16246fe40d548e346eea0e0d91fe7c3badf93e00d7774446655f"
+      }
+    },
+    {
+      "kind": "tar.gz",
+      "remote_path": "bundles/pp45-league.tar.gz",
+      "repo": "benchmarks",
+      "group": "pp45-league",
+      "bytes": 2687562,
+      "unpacked_bytes": 20193405,
+      "file_count": 60,
+      "sha256": "749c72c4e431bb3733c023b8c47fa62983ecfff585cafdf3b23e92dbe5556361",
+      "verify_files": {
+        "benchmarks/pp45_league/audit-pilot/paths.jsonl": "9da0155cf42920ebc144cba86bd3f72029b0287751f3a965ec4088b3c36b4c12",
+        "benchmarks/pp45_league/round3/b/games.jsonl": "f4c7da05ca196eb8ab132712bf4879c54cfab6586c5bb82d9841413469ed684a",
+        "benchmarks/pp45_league/var-pilot/delta.jsonl": "709f1960d5981111d27b3ea8381786d088599f02b625215e81d85d3868f9c162"
+      }
+    },
+    {
+      "kind": "tar.gz",
+      "remote_path": "bundles/pp45-v14.tar.gz",
+      "repo": "benchmarks",
+      "group": "pp45-v14",
+      "bytes": 13585073,
+      "unpacked_bytes": 49174525,
+      "file_count": 6231,
+      "sha256": "97a7082db12a9157eada543940b7d5c3537bc49009b2fa8567a57634a587d432",
+      "verify_files": {
+        "projects/pp45/v14_data/cleanup.json": "1f47939f1c81f2c728fa59aa8e2792a7dae57ca84e85320252560ac947056d54",
+        "projects/pp45/v14_data/fleet/cn1-dev4/out/829002017.jsonl": "7882558fda5b04b714b60e94c00e28f2f640947c3ec1ded1d1a99836e1fd6349",
+        "projects/pp45/v14_data/verification.json": "92d15e9ed56fe28b11eca4ed291e2273971e7f92e1f33d90522ee7d646b0702f"
+      }
+    }
+  ]
+}
