@@ -61,7 +61,7 @@ def hook(original, observer):
 
 
 @contextmanager
-def instrument(observer):
+def instrument(observer, extra_modules=()):
     from v11 import fast11
     from v11 import policy as earlier
     from v12 import accelerator
@@ -69,15 +69,16 @@ def instrument(observer):
 
     # Module-local lookups only. Restore both factories even on a failed check.
     with ExitStack() as stack:
-        for module in (earlier, later):
+        for module in (earlier, later, *extra_modules):
             stack.enter_context(patch.object(module, "sum", observer.reduce, create=True))
         for cls in (fast11.Fast, accelerator.Fast):
             stack.enter_context(patch.object(cls, "evaluate", hook(cls.evaluate, observer)))
         yield
 
 
-def compare(name, cpu):
-    actor = player(name)
+def compare(name, cpu, *, actor=None, extra_modules=()):
+    if actor is None:
+        actor = player(name)
     observer = Observer(cpu)
     times = {"original": [], "candidate": []}
     games = []
@@ -99,7 +100,7 @@ def compare(name, cpu):
                     return index, after
 
                 if side == "candidate":
-                    with instrument(observer):
+                    with instrument(observer, extra_modules):
                         decision = step()
                     observer.verify()
                 else:
@@ -130,7 +131,8 @@ if __name__ == "__main__":
     backend = NativeCPU(args.library)
     players = [compare(name, backend) for name in PLAYERS if name not in GOALS]
     if not all(
-        any(p["player"] == name and p["native_batches"] for p in players) for name in ("v11", "deep")
+        any(p["player"] == name and p["native_batches"] for p in players)
+        for name in ("v11", "deep")
     ):
         raise ValueError("no real V11 or deep backend coverage")
     print(

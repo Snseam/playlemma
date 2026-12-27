@@ -51,6 +51,24 @@ def policy(game, version, config, entry, names="", assets=(), external=(), revie
     }
 
 
+# Explicit calls in v12/screen.py and v12/dev.py. Reusing fit1/e6 against
+# different opponents does not create another model.
+DEVELOPMENT = {
+    **{f"fit1-e{i}-pure": (f"fit1/e{i}.bin", "pure") for i in (1, 3, 6, 10)},
+    **{f"r0-e5-{mode}": ("league/r0/e5.bin", mode) for mode in ("pure", "strict", "time")},
+}
+
+# Individual member hashes independently read from the locked release bundle.
+V14_BUNDLE = "97a7082db12a9157eada543940b7d5c3537bc49009b2fa8567a57634a587d432"
+V14_MEMBERS = {
+    "learn/report.json": "153f60a5b33804cd3f6fb27bec58256a4774a143acc7aaec56c03cfa85d52a20",
+    "heldtime.json": "35a3d0ba47920113b8272a40e72cd6a5e725e74df41776dad4e17834a275084a",
+    "clock6.json": "56e70c8f25af7167d2a6549c1c90c40f1ea7c6d7daf1edfa07fbd959756d43db",
+    "packedtime.json": "a651ff36a8a15ce0f83b36d860c87d3e2cb3f3bbf08ea733a3069ab3453bb925",
+    "packed-check.json": "c9372d8e6c6ae5705fd5f9978a4d07b95f550b472f2abe3f09b07660cd714356",
+}
+
+
 def pp45():
     def add(version, config, entry, names="", files=(), external=(), review=None):
         return policy(
@@ -81,7 +99,9 @@ def pp45():
     ):
         files = []
         if name not in ("style0", "style1", "v2max"):
-            files.append("phase2_data/value_1.json" if name == "net1" else "phase2_data/value_2.json")
+            files.append(
+                "phase2_data/value_1.json" if name == "net1" else "phase2_data/value_2.json"
+            )
             if name not in ("net1", "net2", "v3uniform"):
                 files.append("phase2_data/opponent_model.json")
         yield add("phase2", name, "phase2/strategy.py:choose", name, files)
@@ -113,7 +133,11 @@ def pp45():
     yield add("v11", "strict-8", "v11/policy.py:make", files=compact)
     for mode in ("pure", "strict", "time"):
         yield add(
-            "v11", f"v12-{mode}", "v12/policy.py:make", "V11" + mode, base if mode == "pure" else v11
+            "v11",
+            f"v12-{mode}",
+            "v12/policy.py:make",
+            "V11" + mode,
+            base if mode == "pure" else v11,
         )
         files = (base if mode == "pure" else v11) + [
             "v12_data/imit/e7.bin",
@@ -128,6 +152,14 @@ def pp45():
             mode + " V12" + mode,
             files,
             review="Confirm root and continuation against the restored formal protocol.",
+        )
+    for name, (file, mode) in DEVELOPMENT.items():
+        yield add(
+            "v12",
+            name,
+            "v12/policy.py:make",
+            files=(base if mode == "pure" else v11) + ["v12_data/" + file],
+            review="Development factory calls only. No historical match result inferred.",
         )
     deep = v11 + [
         "v12_data/imit/e7.bin",
@@ -168,7 +200,9 @@ def pp45():
             kind,
             "v14/" + entry,
             kind,
-            response + net + ["v14_data/heldtime.json"],
+            response
+            + net
+            + ["v14_data/" + file for file in V14_MEMBERS if file != "learn/report.json"],
             review="Check heldtime.cfg against clock6.cfg and the selected net before replay.",
         )
     for name in ("Race", "Paired", "Conditional"):
@@ -194,14 +228,18 @@ def guandan():
     yield add("v3", "net", engine + "structure.py:prior", "V3", v3)
     yield add("v5", "tempo", engine + "tempo.py:choose", "V5")
     for name, requirement in (("AI7", "AI7 code"), ("DanZero", "DanZero DMC"), ("DanLM", "DanLM")):
-        yield add(name, "default", GD + "frontier/external.py:" + name, name, external=[requirement])
+        yield add(
+            name, "default", GD + "frontier/external.py:" + name, name, external=[requirement]
+        )
         yield add(name, "safe", lab + "guard.py:Guard", name + "safe", external=[requirement])
     for name in ("V2", "V3"):
         yield add(
             name.lower(), "safe", lab + "guard.py:Guard", name + "safe", v3 if name == "V3" else []
         )
     yield add("DanLM", "plus", GD + "frontier/plus.py:Plus", "Plus", external=["DanLM"])
-    yield add("v6", "belief", lab + "belief.py:Player", "V6", [GD + "belief/ranker.json"], ["DanLM"])
+    yield add(
+        "v6", "belief", lab + "belief.py:Player", "V6", [GD + "belief/ranker.json"], ["DanLM"]
+    )
     v7 = [GD + "initiative/model.json"]
     yield add("v7", "initiative", lab + "initiative.py:Player", "V7", v7)
     for name, entry in (
@@ -226,7 +264,9 @@ def guandan():
         # Negative samples request breadth. Only the frozen +48 uses a critic.
         files = actor + [a1 + "belief.bin"] + ([a1 + "return.bin"] if n == 48 else [])
         mode = {48: "broad-48-critic", -48: "broad-48"}.get(n, f"search-{n}")
-        yield add("v8", "a1-2000-" + mode, lab + "v8/search.py:Search", "V8" if n == 48 else "", files)
+        yield add(
+            "v8", "a1-2000-" + mode, lab + "v8/search.py:Search", "V8" if n == 48 else "", files
+        )
     yield add("v9", "base-0", GD + "v9/dev.py:player", files=actor + [a1 + "return.bin"])
     for run in ("s1", "s2"):
         yield add(
@@ -255,7 +295,9 @@ def doudizhu():
 
     engine = "engines/doudizhu/"
     for name in ("v0", "v1", "v2", "v2-pass", "guard"):
-        yield add(name, "native", engine + "player.py:choose", name + (" fast" if name == "v1" else ""))
+        yield add(
+            name, "native", engine + "player.py:choose", name + (" fast" if name == "v1" else "")
+        )
     yield add(
         "v3", "learned-bid-v2-play", engine + "bid_model.py:choose", "v3", [DD + "bid_model.json"]
     )
@@ -339,6 +381,7 @@ REGISTRIES = {
         (GD + "firstkeep/arena.py", "PAIRS"),
         (GD + "continuation/match.py", "NAMES"),
         (GD + "v8/match.py", "SCHEDULE"),
+        (GD + "v8/match.py", "run.PLAYERS"),
         *(
             (GD + name + "/match.py", "run.PLAYERS")
             for name in ("belief", "initiative", "lead", "continuation", "v9")
@@ -348,6 +391,7 @@ REGISTRIES = {
         ("adapters/doudizhu.py", "profiles"),
         ("engines/doudizhu/player.py", "PROFILES"),
         (DD + "arena.py", "DESIGN"),
+        (DD + "train_bid.py", "TEST"),
         (DD + "paired.py", "SERIES"),
         (DD + "followup.py", "SERIES"),
         (DD + "short_games.py", "OPPONENTS"),
@@ -388,6 +432,13 @@ def registry_names(root, path, field):
                 and isinstance(n.ctx, ast.Store)
                 and ast.unparse(n.value) == "run.PLAYERS"
             ):
+                if (
+                    isinstance(n.slice, ast.Name)
+                    and path == GD + "v8/match.py"
+                    and n.slice.id == "name"
+                ):
+                    # actual(name) also constructs the separately scanned SCHEDULE opponents.
+                    continue
                 registered.append(ast.literal_eval(n.slice))
         return registered
     if field == "profiles":
@@ -405,6 +456,14 @@ def registry_names(root, path, field):
     node = assignments[field]
     if field == "PROFILES":
         return ast.literal_eval(node)
+    if field == "TEST":
+        if ast.unparse(node.func) != "arena.Block":
+            raise ValueError("unknown bid test registry")
+        return [
+            ast.literal_eval(node.args[0]),
+            ast.literal_eval(node.args[1]),
+            *names(node.args[2]),
+        ]
     if field == "DESIGN":
         blocks = [call for call in ast.walk(node) if isinstance(call, ast.Call)]
         return [
@@ -484,7 +543,9 @@ def inspect_asset(root, path, pins):
     except OSError:
         return dict(data, integrity="unreadable")
     actual = h.hexdigest()
-    status = "unpinned" if not pins else "verified" if set(pins.values()) == {actual} else "mismatch"
+    status = (
+        "unpinned" if not pins else "verified" if set(pins.values()) == {actual} else "mismatch"
+    )
     return dict(data, sha256=actual, integrity=status)
 
 
@@ -512,6 +573,9 @@ def asset_inventory(root, rows):
                     "integrity": "not_checked",
                 }
             )
+            if item["group"] == "pp45-v14" and item["sha256"] == V14_BUNDLE:
+                for file, digest in V14_MEMBERS.items():
+                    pins[PP + "v14_data/" + file][item["remote_path"]] = digest
             for path, digest in item.get("verify_files", {}).items():
                 if path in required:
                     pins[path][manifest] = digest

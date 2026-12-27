@@ -10,6 +10,7 @@ from adapters import doudizhu, guandan
 from benchmarks.backend.doudizhu import require, timing
 from engines.doudizhu import player
 from engines.guandan import policy
+from research.guandan.guard import Guard, correct
 
 # Leave search and heuristic scoring in their original engines.
 TRIALS = (
@@ -19,6 +20,15 @@ TRIALS = (
     ("doudizhu", "v2"),
     ("doudizhu", "v2-pass"),
 )
+
+
+ADDITIONAL = {
+    "guandan/v1/win": ("fast", "win"),
+    "guandan/v2/win": ("standard", "win"),
+    "guandan/v2/safe": ("standard", "net"),
+    "doudizhu/v0/native": ("v0", None),
+    "doudizhu/guard/native": ("guard", None),
+}
 
 
 def evaluate(name, profile, state):
@@ -32,7 +42,9 @@ def evaluate(name, profile, state):
         return None
     return [
         r[0]
-        for r in player.evaluate(view, advanced=profile != "fast", always_yield=profile == "v2-pass")
+        for r in player.evaluate(
+            view, advanced=profile != "fast", always_yield=profile == "v2-pass"
+        )
     ]
 
 
@@ -92,10 +104,70 @@ def compare(cpu, name, profile, *, first=92004001, count=8):
     }
 
 
+def additional(cpu, policy_id, *, first=92010001, count=8):
+    profile, goal = ADDITIONAL[policy_id]
+    api = guandan if goal else doudizhu
+    guarded = policy_id.endswith("/safe")
+    hits = scores = 0
+    samples = {"original": [], "candidate": []}
+    for i in range(count):
+        state = api.new_game(first + i)
+        while api.turn(state) is not None:
+            results = []
+            for path in samples if i % 2 else reversed(samples):
+                begin = perf_counter_ns()
+                values = None
+                if goal:
+                    view = state.observe()
+                    if path == "original":
+                        index = (
+                            Guard(policy.choose)(view)
+                            if guarded
+                            else policy.choose(view, profile, goal)
+                        )
+                    else:
+                        if len(view.moves) > 1:
+                            values = [
+                                s.value
+                                for s in policy._evaluate(view, profile == "standard", goal, False)
+                            ]
+                        index = select(cpu, values) if values else 0
+                        if guarded:
+                            index = correct(view, index)
+                else:
+                    view = state.actor()
+                    if path == "candidate" and view.landlord is None:
+                        values = [r[0] for r in player._bid(view, independent=profile == "guard")]
+                        index = select(cpu, values)
+                    else:
+                        index = player.choose(view, profile)
+                if values:
+                    hits += 1
+                    scores += len(values)
+                after = api.play(state, index)
+                samples[path].append(perf_counter_ns() - begin)
+                results.append((index, after))
+            require(results[0] == results[1], f"decision mismatch at {policy_id}/{first + i}")
+            state = results[0][1]
+    require(hits > 0, "no choices")
+    return {
+        "policy_id": policy_id,
+        "scope": "integer_choice_only" if goal else "bid_choice_only",
+        "steps": len(samples["candidate"]),
+        "native_calls": hits,
+        "scores": scores,
+        "first_seed": first,
+        "deals": count,
+        "decision": "retain_original",
+        "timing": {k: timing(v) for k, v in samples.items()},
+    }
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--library", required=True, type=Path)
     parser.add_argument("--uniform", action="store_true")
+    parser.add_argument("--additional", action="store_true")
     args = parser.parse_args()
     from chalkstub.cpu import NativeCPU
 
@@ -111,7 +183,11 @@ if __name__ == "__main__":
                 "uniform": args.uniform,
                 "scope": "one world, choice only",
                 "library_sha256": sha256(args.library.read_bytes()).hexdigest(),
-                "trials": [compare(backend, *item) for item in TRIALS],
+                "trials": (
+                    [additional(backend, key) for key in ADDITIONAL]
+                    if args.additional
+                    else [compare(backend, *item) for item in TRIALS]
+                ),
                 "equivalence": "pass",
             },
             allow_nan=False,

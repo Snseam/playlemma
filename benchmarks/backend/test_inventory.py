@@ -31,7 +31,9 @@ class InventoryTests(unittest.TestCase):
                 tree = ast.parse((census.ROOT / path).read_text(encoding="utf-8"))
                 self.assertIn(symbol, {getattr(n, "name", None) for n in tree.body})
                 self.assertEqual(row["backend"], "untested")
-                self.assertLessEqual(set(row["external"]), self.data["external_declarations"].keys())
+                self.assertLessEqual(
+                    set(row["external"]), self.data["external_declarations"].keys()
+                )
                 self.assertLessEqual(set(row["assets"]), self.data["assets"].keys())
 
     def test_registry_aliases_are_scoped(self):
@@ -43,7 +45,24 @@ class InventoryTests(unittest.TestCase):
         self.assertEqual(refs["evolution/policies.py:BUILTINS"]["specialist"], arena["specialist"])
         self.assertEqual(refs["adapters/guandan.py:profiles"]["standard"], "guandan/v2/net")
         self.assertEqual(refs["adapters/doudizhu.py:profiles"]["standard"], "doudizhu/v4.1/v2-bid")
-        self.assertEqual(refs["engines/doudizhu/player.py:PROFILES"]["standard"], "doudizhu/v2/native")
+        self.assertEqual(
+            refs["engines/doudizhu/player.py:PROFILES"]["standard"], "doudizhu/v2/native"
+        )
+
+    def test_historical_bindings_and_archive_members(self):
+        refs = self.data["registries"]
+        self.assertEqual(
+            refs["benchmarks/guandan/v8/match.py:run.PLAYERS"]["V8"],
+            "guandan/v8/a1-2000-broad-48-critic",
+        )
+        self.assertEqual(
+            refs["benchmarks/doudizhu/train_bid.py:TEST"]["v3"], "doudizhu/v3/learned-bid-v2-play"
+        )
+        for config, (file, _) in census.DEVELOPMENT.items():
+            self.assertIn(census.PP + "v12_data/" + file, self.rows["pp45/v12/" + config]["assets"])
+        for file, digest in census.V14_MEMBERS.items():
+            asset = self.data["assets"][census.PP + "v14_data/" + file]
+            self.assertEqual(asset["pins"]["bundles/pp45-v14.tar.gz"], digest)
 
     def test_configurations_and_dependencies(self):
         for mode in ("pure", "strict", "time", "deep"):
@@ -69,7 +88,9 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("doudizhu/v8.3/fixed", self.rows)
         self.assertIn("doudizhu/v8.3/bid123", self.rows)
         self.assertNotIn("doudizhu/v8.6/fixed", self.rows)
-        self.assertEqual(self.rows["doudizhu/v8.6/bid123"]["external"], ["HyperDou-Net v1.0", "FPDou"])
+        self.assertEqual(
+            self.rows["doudizhu/v8.6/bid123"]["external"], ["HyperDou-Net v1.0", "FPDou"]
+        )
         self.assertFalse(self.rows["doudizhu/RLCard/rule-v1"]["external"])
 
     def test_assets_are_separate_from_players(self):

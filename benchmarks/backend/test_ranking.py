@@ -1,7 +1,7 @@
 import unittest
 from dataclasses import dataclass
 
-from benchmarks.backend.ranking import TRIALS, compare, select
+from benchmarks.backend.ranking import ADDITIONAL, TRIALS, additional, compare, select
 from benchmarks.backend.uniform import Uniform
 
 
@@ -24,7 +24,9 @@ class Control:
         n = len(self.names) * self.width
         results = []
         for i in range(self.channels):
-            sums = tuple(sum(data[j : j + self.width]) for j in range(i * n, (i + 1) * n, self.width))
+            sums = tuple(
+                sum(data[j : j + self.width]) for j in range(i * n, (i + 1) * n, self.width)
+            )
             index = sums.index(max(sums))
             results.append(Result(index, self.names[index], sums, self.width))
         return results
@@ -42,6 +44,18 @@ class TestRanking(unittest.TestCase):
                 self.assertGreater(
                     compare(Uniform(Factory()), name, profile, count=1)["native_calls"], 0
                 )
+
+    def test_goal_guard_and_auction_only(self):
+        class Factory:
+            def uniform(self, *args, **kwargs):
+                return Control().uniform(*args, **kwargs)
+
+        for key in ADDITIONAL:
+            data = additional(Uniform(Factory()), key, count=1)
+            self.assertGreater(data["native_calls"], 0)
+            if key.startswith("doudizhu/"):
+                self.assertLessEqual(data["native_calls"], 3)
+                self.assertEqual(data["scope"], "bid_choice_only")
 
     def test_first_tie_and_rebinding(self):
         cpu = Uniform(Control())
