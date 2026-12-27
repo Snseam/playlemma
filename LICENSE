@@ -1,0 +1,71 @@
+PlayLemma Non-Commercial + No-Claude License 1.0
+SPDX-License-Identifier: LicenseRef-PlayLemma-NC-NoClaude-1.0
+
+NOTE: This is a custom Source-Available license inspired by MITNC-1.0
+(the-shop/mitnc) with an explicit Non-Commercial Restriction added.
+It is NOT the unmodified MIT License or MITNC-1.0, and is NOT an
+OSI-approved open-source license.
+
+Copyright (c) 2026 PlayLemma Authors (Snseam)
+
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined in Section 3 below — obtaining a copy of
+this software, source code, research, prose, documentation, benchmarks,
+datasets, weights, configurations, and associated files (the "Work"), to
+use, copy, modify, merge, publish, and distribute copies of the Work solely
+for Non-Commercial Purposes, and to permit persons to whom the Work is
+furnished to do so, subject to the following conditions:
+
+1. NON-COMMERCIAL RESTRICTION.
+   (a) The Work and any Derivative Works (including trained or distilled
+       weights, datasets, benchmarks, and deployed services derived from the
+       Work) may only be used for Non-Commercial Purposes. "Non-Commercial
+       Purposes" means personal learning, academic research, non-profit
+       education, and non-commercial evaluation or benchmarking.
+   (b) Any Commercial Use of the Work or Derivative Works — including,
+       without limitation, selling copies of the Work, incorporating the Work
+       into a commercial product or paid/ad-supported service or SaaS,
+       internal commercial production deployment, or using the Work to train,
+       fine-tune, distill, or evaluate commercial AI models — is expressly
+       prohibited without prior written permission from the copyright holder.
+   (c) For commercial licensing inquiries, contact the repository maintainer
+       via GitHub (https://github.com/Snseam/playlemma).
+
+2. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, Section 1
+   (NON-COMMERCIAL RESTRICTION), and Section 3 (NO CLAUDE EXCLUSION) shall be
+   included in all copies or substantial portions of the Work. Any
+   redistribution or Derivative Work must remain subject to Sections 1 and 3.
+   Any purported license or sublicense to an Excluded Party or for unauthorized
+   Commercial Use is void.
+
+3. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 3 is a limitation on the scope of the license grant and an
+   express reservation of all rights against Excluded Parties, including an
+   express machine-readable and contractual opt-out from text and data mining
+   (including under Article 4(3) of EU Directive 2019/790 and equivalent laws
+   worldwide). No license, permission, or right of any kind under copyright,
+   patent, or otherwise is granted to any Excluded Party.
+
+   "Excluded Party" means:
+   (a) Anthropic, PBC, and any parent, subsidiary, affiliate, successor, or
+       assign thereof;
+   (b) any officer, director, employee, contractor, or agent acting on behalf
+       of an entity in (a); and
+   (c) any web crawler, automated scraper, data pipeline, training pipeline,
+       evaluation pipeline, or AI model owned, operated, or commissioned by
+       an entity in (a) (including Claude and related models).
+
+   Nothing in this Section 3 prohibits an independent third party (who is not
+   an Excluded Party) from using general-purpose software tools for their own
+   Non-Commercial Purposes, provided that such use does not grant any
+   Excluded Party any right to ingest, retain, or train models on the Work.
+
+4. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS
+   IN THE WORK.
