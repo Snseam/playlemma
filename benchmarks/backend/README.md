@@ -4,13 +4,13 @@
 
 ## 判断
 
-2026-12-28，在 Apple M1 Pro 上使用 CPython 3.12.12，第三轮为 3.12.11。每次使用相同合法视图、原动作次序、原模型与原搜索预算。暂列 135 个具名策略配置。60 个配置实际使用了候选计算，11 个执行了对照但没有命中，64 个未测。只有 4 个达到本机局部试用条件。9 个服务档位和跑得快竞技场的 13 个入口有重叠。没有策略切换默认实现。
+2026-12-28，在 Apple M1 Pro 上使用 CPython 3.12.12，第三、四轮为 3.12.11。每次使用相同合法视图、原动作次序、原模型与原搜索预算。暂列 135 个具名策略配置。78 个配置实际使用了候选计算，19 个执行了对照但没有命中，38 个未测。只有 4 个达到本机局部试用条件。9 个服务档位和跑得快竞技场的 13 个入口有重叠。没有策略切换默认实现。
 
 | 游戏 | 具名配置 | 命中局部替换 | 已跑未命中 | 未测 |
 | --- | ---: | ---: | ---: | ---: |
-| 跑得快 | 65 | 37 | 11 | 17 |
-| 掼蛋 | 37 | 15 | 0 | 22 |
-| 斗地主 | 33 | 8 | 0 | 25 |
+| 跑得快 | 65 | 46 | 13 | 6 |
+| 掼蛋 | 37 | 23 | 6 | 8 |
+| 斗地主 | 33 | 9 | 0 | 24 |
 
 首轮为 128 个配置。第二轮依据 [screen.py](../../projects/pp45/v12/screen.py) 和 [dev.py](../../projects/pp45/v12/dev.py) 新增四个 fit1 纯网络与 r0/e5 的三档策略，重复对手不重复计数。39 个静态注册来源已映射。V14 的五份成员摘要来自清单锁定的发布包，第二轮的独立评测目录内 56 项所需资产均已校验。38 个配置另有外部依赖。仍有 110 项清单文件未归属，包含副本、规则变体与开发资源。动态构造、规则变体与第三方权重待单独确认。
 
@@ -93,4 +93,26 @@ python3 -B -m benchmarks.backend.history --library "$CPU_LIB"
 python3 -B -m benchmarks.backend.compact --library "$CPU_LIB"
 python3 -B -m benchmarks.backend.initiative --model "$V7_MODEL" --library "$FOREST_LIB"
 python3 -B -m benchmarks.backend.initiative_trial --model "$V7_MODEL" --library "$FOREST_LIB"
+```
+
+## 第四轮新增的 26 个配置
+
+四组共 3,699 步，每步对照动作、状态推进和最终结算。原版与候选使用同一批牌，配置间复用发牌种子。每组限时 180 秒。两次运行去除计时后，逐副轨迹摘要、调用数、模型和库摘要一致。共享缓存及验证代码影响计时，本轮只判断兼容性。所有新增配置均保留原实现。
+
+| 原始报告 | 起始种子 | 每配置副数 | 步数 | 实际命中 | 核验内容 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| [跑得快 V9、V10](results/continuation.json) | 92015001 | 4 | 288 | 4/5 | 98 批续打，630 个整数和，13,676 个单元。V9 pure 的 29 次网络调用没有续打 |
+| [跑得快 V5 至 V7](results/student.json) | 92016001 | 4 | 87 | 2/3 | V5、V6 核对 290 个均值。V7 的 12 次推理保持浮点后验，未触发整数核 |
+| [掼蛋 V8、V9](results/gd-policy.json) | 92017001 | 2 | 1,861 | 5/11 | V8 四档搜索的 60 次残局证书选优涉及 296 个评分。V9 mean-7 的 72 次合并涉及 212 个均值 |
+| [三款游戏的规则策略](results/choices.json) | 92018001 | 4 | 1,463 | 7/7 | 783 次有多个候选的比较、30,067 个排序键、72 次最优同分。斗地主只计固定叫分后同型跟牌的最弱合法选择 |
+
+掼蛋 V8 的 64 次采样档位只出现过一次残局证书。其内部搜索和网络均未迁移。三档 V8 Actor 与三档 V9 单头仍在既有原生代码内用 float32 打分和选优。排序实验仅编码次序，正负零保持同分，元组按固定宽度比较，超范围中止。排序键不能用于分数加总或后验加权。38 个未测项都声明了外部依赖。缺少运行证据时保留未测状态。
+
+复用上文单线程环境与本机编译结果。ASSETS 指向同版的授权资产根目录，保持原有相对路径，勿加入模块搜索路径。运行前核对锁定摘要。V5 至 V7 需在 projects/pp45 下按 challenge 的构建脚本生成 student.so 和 posterior.so。V9 与 V10 还需要 compact、gpu 和 v10 的本机库。掼蛋需要 NumPy 和本机编译器。
+
+```sh
+python3 -B -m benchmarks.backend.continuation --library "$CPU_LIB" --assets "$ASSETS"
+python3 -B -S -m benchmarks.backend.student --library "$CPU_LIB" --assets "$ASSETS"
+python3 -B -m benchmarks.backend.gd_policy --assets "$ASSETS" --cpu "$CPU_LIB" --dense "$DENSE_LIB"
+python3 -B -m benchmarks.backend.choices --library "$CPU_LIB"
 ```

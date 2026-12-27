@@ -68,3 +68,25 @@ class EvidenceTests(unittest.TestCase):
             path.write_text(json.dumps(data))
             with self.assertRaisesRegex(ValueError, "trace_sha256"):
                 summary(folder)
+
+    def test_fourth_round_rejects_incomplete_or_inflated_evidence(self):
+        cases = (
+            ("student", "pp45/v7", lambda d: d["players"][2].update(coverage="partial")),
+            ("student", "pp45/v5", lambda d: d["players"][0].update(assets={})),
+            ("continuation", "pp45/v9", lambda d: d["players"][1]["games"].pop()),
+            ("continuation", "pp45/v10", lambda d: d["players"][3]["images_sha256"].pop("sampler")),
+            ("choices", "pp45/phase2", lambda d: d["trials"][0].update(native_calls=0)),
+            ("choices", "guandan", lambda d: d["trials"][4]["candidate"].update(p99_ns=0)),
+            ("gd-policy", "guandan/v8", lambda d: d["trials"][3]["native_ns"].pop()),
+            ("gd-policy", "guandan/v9", lambda d: d["trials"][-1]["timing_ns"]["original"].pop()),
+            ("gd-policy", "gd-policy", lambda d: d["trials"].pop()),
+        )
+        for group, key, change in cases:
+            with self.subTest(group=group, key=key), TemporaryDirectory() as tmp:
+                folder = copytree(RESULTS, Path(tmp) / "results")
+                path = folder / (group + ".json")
+                data = json.loads(path.read_bytes())
+                change(data)
+                path.write_text(json.dumps(data))
+                with self.assertRaisesRegex(ValueError, key):
+                    summary(folder)

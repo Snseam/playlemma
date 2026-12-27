@@ -6,13 +6,17 @@ from hashlib import sha256
 from pathlib import Path
 
 from benchmarks.backend import (
+    choices,
     compact,
+    continuation,
+    gd_policy,
     history,
     initiative,
     initiative_trial,
     linear,
     phase2,
     ranking,
+    student,
     value_trial,
 )
 from benchmarks.backend.doudizhu import timing
@@ -35,7 +39,10 @@ def summary(folder=RESULTS):
     policies = {r["id"]: r for r in census["policies"]}
 
     def verify_asset(path, digest):
-        check(set(census["assets"][path]["pins"].values()) == {digest}, f"wrong model {path}")
+        check(
+            set(census["assets"][path]["pins"].values()) == {digest},
+            f"wrong model {path}",
+        )
 
     def load(name):
         data = (folder / name).read_bytes()
@@ -116,7 +123,7 @@ def summary(folder=RESULTS):
         check(
             [g["seed"] for g in games] == list(range(first, first + count))
             and all(g["steps"] > 0 for g in games),
-            "wrong deal block",
+            f"wrong deal block for {trial.get('id', trial.get('player'))}",
         )
 
     for name in ("arena.json", "history.json"):
@@ -125,7 +132,8 @@ def summary(folder=RESULTS):
         if extra:
             check(data["equivalence"] == "pass", name)
             check(
-                [p["player"] for p in data["players"]] == ["pp45/" + k for k in history.CASES], name
+                [p["player"] for p in data["players"]] == ["pp45/" + k for k in history.CASES],
+                name,
             )
         for trial in data["players"]:
             key = trial["player"] if extra else players[trial["player"]]
@@ -142,7 +150,10 @@ def summary(folder=RESULTS):
             )
             record(key, name, "shared_reduction" if hit else "unchanged")
 
-    for name, expected in (("extra.json", ranking.ADDITIONAL), ("linear.json", linear.TRIALS)):
+    for name, expected in (
+        ("extra.json", ranking.ADDITIONAL),
+        ("linear.json", linear.TRIALS),
+    ):
         data = load(name)
         check(
             data["equivalence"] == "pass"
@@ -285,7 +296,8 @@ def summary(folder=RESULTS):
             and rows[key]["status"] == "tree_scores"
             and initiative_trial.evaluate_pair(
                 pair["original"], pair["candidate"], confirm["library_sha256"]
-            ) == pair,
+            )
+            == pair,
             key,
         )
         if seed == initiative_trial.SEEDS[0]:
@@ -293,6 +305,174 @@ def summary(folder=RESULTS):
             rows[key]["timing_gate"] = "pass"
         if pair["verdict"] != "pass":
             rows[key]["timing_gate"] = "hold"
+
+    def digest_ok(value):
+        return isinstance(value, str) and len(value) == 64 and set(value) <= set("0123456789abcdef")
+
+    def verify_replay(trial, key, module):
+        verify_games(trial, module.FIRST, module.COUNT)
+        check(not policies[key]["external"], key)
+        check(set(trial.get("assets", {})) == set(policies[key]["assets"]), key)
+        for path, digest in trial.get("assets", {}).items():
+            verify_asset(path, digest)
+        seats = {"pp45": 2, "guandan": 4, "doudizhu": 3}[key.split("/")[0]]
+        for g in trial["games"]:
+            check(
+                type(g["steps"]) is int
+                and len(g["scores"]) == seats
+                and sum(g["scores"]) == 0
+                and digest_ok(g["trace_sha256"]),
+                key,
+            )
+            if seats == 2 and module is not choices:
+                check(g["winner"] in (0, 1) and g["scores"][g["winner"]] > 0, key)
+        steps = sum(g["steps"] for g in trial["games"])
+        for side in ("original", "candidate"):
+            values = trial[side]["samples_ns"] if module is choices else trial["timing_ns"][side]
+            check(
+                len(values) == steps and all(type(t) is int and t > 0 for t in values),
+                key,
+            )
+            if module is choices:
+                check(timing(values) == trial[side], key)
+            if module is continuation:
+                stats = timing(values)
+                stats.pop("samples_ns")
+                check(stats == trial["summary_ns"][side], key)
+        return steps
+
+    name = "choices.json"
+    data = load(name)
+    cpu_digest = data["library_sha256"]
+    check(
+        data["schema"] == "playlemma.choices/v1"
+        and data["equivalence"] == "pass"
+        and [t["id"] for t in data["trials"]] == list(choices.CASES)
+        and 0 < data["elapsed_ns"] <= 180_000_000_000,
+        name,
+    )
+    for trial in data["trials"]:
+        key = trial["id"]
+        steps = verify_replay(trial, key, choices)
+        check(
+            all(type(trial[k]) is int for k in ("native_calls", "keys", "ties"))
+            and 0 < trial["native_calls"] <= steps
+            and trial["keys"] >= 2 * trial["native_calls"]
+            and 0 <= trial["ties"] <= trial["native_calls"],
+            key,
+        )
+        record(key, name, "order_only")
+
+    for group, module in (("student", student), ("continuation", continuation)):
+        name = group + ".json"
+        data = load(name)
+        check(
+            data["schema"] == f"playlemma.pp45-{group}/v1"
+            and data["equivalence"] == "pass"
+            and data["library_sha256"] == cpu_digest
+            and 0 < data["elapsed_ns"] <= 180_000_000_000
+            and [t["player"] for t in data["players"]] == ["pp45/" + x for x in module.CASES],
+            name,
+        )
+        fields = ("student_sha256", "posterior_sha256") if module is student else ("quick_sha256",)
+        for trial in data["players"]:
+            key = trial["player"]
+            steps = verify_replay(trial, key, module)
+            for field in ("library_sha256", *fields):
+                check(trial[field] == data[field] and digest_ok(data[field]), key)
+            batches = trial["native_batches"]
+            if module is student:
+                reductions, calls = trial["verified_means"], trial["infer_calls"]
+                posterior = trial["posterior_calls"]
+                check(
+                    type(posterior) is int
+                    and 0 <= posterior <= calls - batches
+                    and 0 < trial["verified_scores"] <= trial["network_scores"]
+                    and trial["raw_cells"] >= trial["verified_scores"] * 2
+                    and (
+                        posterior == calls and batches == 0
+                        if key == "pp45/" + student.V7
+                        else posterior == 0
+                        and batches > 0
+                        and trial["cells"] == trial["raw_cells"]
+                        and reductions == 2 * trial["verified_scores"]
+                    ),
+                    key,
+                )
+            else:
+                reductions, calls = trial["integer_sums"], trial["network_calls"]
+                images = trial["images_sha256"]
+                expected = (
+                    {"player"} if key.startswith("pp45/v9/") else {"native", "features", "sampler"}
+                )
+                check(
+                    set(images) == expected
+                    and all(map(digest_ok, images.values()))
+                    and bool(batches) == (key != "pp45/v9/pure"),
+                    key,
+                )
+            check(
+                all(type(v) is int for v in (calls, batches, reductions, trial["cells"]))
+                and 0 <= batches <= calls <= steps
+                and calls > 0
+                and reductions % 2 == 0
+                and (
+                    2 * batches <= reductions <= trial["cells"]
+                    if batches
+                    else reductions == trial["cells"] == 0
+                )
+                and trial["coverage"] == ("partial" if batches else "unchanged"),
+                key,
+            )
+            record(key, name, group + "_reduction" if batches else "unchanged")
+
+    name = "gd-policy.json"
+    data = load(name)
+    check(
+        data["schema"] == "playlemma.gd-policy/v1"
+        and data["equivalence"] == "pass"
+        and data["library_sha256"] == cpu_digest
+        and digest_ok(data["dense_library_sha256"])
+        and data["protocol_sha256"] == gd_policy.LOCKS
+        and 0 < data["elapsed_ns"] <= gd_policy.BUDGET_NS
+        and [t["id"] for t in data["trials"]] == list(gd_policy.CASES),
+        name,
+    )
+    for trial in data["trials"]:
+        key = trial["id"]
+        verify_replay(trial, key, gd_policy)
+        config = policies[key]["config"]
+        calls = trial["native_calls"]
+        check(
+            trial["decision"] == "retain_original"
+            and type(calls) is int
+            and calls == len(trial["native_ns"]) == sum(g["calls"] for g in trial["games"])
+            and all(type(t) is int and t > 0 for t in trial["native_ns"])
+            and trial["coverage"] == ("partial" if calls else "unchanged"),
+            key,
+        )
+        for i, g in enumerate(trial["games"]):
+            count, scores = g["calls"], g["verified_scores"]
+            check(
+                g["level"] == i + 2
+                and sorted(g["order"]) == list(range(4))
+                and type(count) is type(scores) is int
+                and 0 <= count <= g["steps"]
+                and (2 * count <= scores if count else scores == 0),
+                key,
+            )
+            if config == "mean-7":
+                check(scores <= 8 * count, key)
+        if calls:
+            scope = "ensemble_mean" if config == "mean-7" else "certificate_choice"
+            check(
+                (config in gd_policy.SEARCH or config == "mean-7") and trial["scope"] == scope,
+                key,
+            )
+        else:
+            scope = "unchanged"
+            check(trial["scope"] not in ("certificate_choice", "ensemble_mean"), key)
+        record(key, name, scope)
 
     name = "phase2.json"
     data = load(name)
@@ -340,10 +520,16 @@ def summary(folder=RESULTS):
                     key,
                 )
                 verify_asset(policies[key]["assets"][0], trial["model_sha256"])
-            check(value_trial.evaluate_pair(pair["original"], pair["candidate"]) == pair, key)
+            check(
+                value_trial.evaluate_pair(pair["original"], pair["candidate"]) == pair,
+                key,
+            )
         record(key, name, "phase2_scores")
         rows[key]["timing_gate"] = "pass" if all(p["verdict"] == "pass" for p in pairs) else "hold"
-    check(len(confirm["trials"]) == len(value_trial.NETWORKS) * len(value_trial.SEEDS), name)
+    check(
+        len(confirm["trials"]) == len(value_trial.NETWORKS) * len(value_trial.SEEDS),
+        name,
+    )
     services = {
         key
         for registry, values in census["registries"].items()
@@ -355,7 +541,10 @@ def summary(folder=RESULTS):
         "incomplete service or arena coverage",
     )
     for key, row in rows.items():
-        check(len(row["evidence"]) == len(set(row["evidence"])), f"duplicate evidence for {key}")
+        check(
+            len(row["evidence"]) == len(set(row["evidence"])),
+            f"duplicate evidence for {key}",
+        )
     counts = Counter(r["status"] for r in rows.values())
     return {
         "counts": dict(counts),
