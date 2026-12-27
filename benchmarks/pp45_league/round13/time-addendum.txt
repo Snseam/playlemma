@@ -1,0 +1,1 @@
+Pre-scan administrative adjustment: compute cutoff 06:21:10 Beijing, 48 s before the lane deadline. Triggered by elapsed time during implementation. No formal deal screened or evaluated yet. The trial itself and all statistical choices stay as registered. The script writes checkpoints and summary automatically. Any timeout leaves pilot and partial artifacts only.

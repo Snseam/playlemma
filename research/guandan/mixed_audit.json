@@ -1,0 +1,2143 @@
+{
+  "start": 84570001,
+  "deals": 130,
+  "summary": {
+    "eligible": 40,
+    "both_solved": 40,
+    "randomization_gain": 0,
+    "prior_above_guarantee": 6,
+    "root_randomizes": 2,
+    "robust_certified": 40,
+    "average_certified": 40
+  },
+  "positions": [
+    {
+      "seed": 84570001,
+      "level": 2,
+      "step": 82,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 285,
+        "variables": 48,
+        "rows": 68,
+        "pivots": 6
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 285,
+        "variables": 47,
+        "rows": 62,
+        "pivots": 16
+      }
+    },
+    {
+      "seed": 84570003,
+      "level": 4,
+      "step": 81,
+      "pure": 2,
+      "robust": {
+        "value": "2",
+        "mix": [
+          "2/3",
+          "1/3",
+          "0"
+        ],
+        "payoffs": [
+          "8/3",
+          "8/3",
+          "7/3",
+          "2"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 693,
+        "variables": 143,
+        "rows": 162,
+        "pivots": 54
+      },
+      "average": {
+        "value": "11/4",
+        "mix": [
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "2"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 693,
+        "variables": 142,
+        "rows": 158,
+        "pivots": 71
+      }
+    },
+    {
+      "seed": 84570003,
+      "level": 4,
+      "step": 84,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 228,
+        "variables": 41,
+        "rows": 29,
+        "pivots": 19
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 228,
+        "variables": 40,
+        "rows": 26,
+        "pivots": 25
+      }
+    },
+    {
+      "seed": 84570003,
+      "level": 4,
+      "step": 87,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 7,
+        "variables": 4,
+        "rows": 5,
+        "pivots": 3
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 7,
+        "variables": 3,
+        "rows": 2,
+        "pivots": 2
+      }
+    },
+    {
+      "seed": 84570010,
+      "level": 11,
+      "step": 78,
+      "pure": 2,
+      "robust": {
+        "value": "2",
+        "mix": [
+          "2/3",
+          "1/3",
+          "0"
+        ],
+        "payoffs": [
+          "8/3",
+          "8/3",
+          "2"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 187,
+        "variables": 29,
+        "rows": 38,
+        "pivots": 19
+      },
+      "average": {
+        "value": "8/3",
+        "mix": [
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "2"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 187,
+        "variables": 28,
+        "rows": 35,
+        "pivots": 27
+      }
+    },
+    {
+      "seed": 84570012,
+      "level": 13,
+      "step": 76,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 1002,
+        "variables": 228,
+        "rows": 257,
+        "pivots": 54
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 1002,
+        "variables": 227,
+        "rows": 254,
+        "pivots": 111
+      }
+    },
+    {
+      "seed": 84570012,
+      "level": 13,
+      "step": 78,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 766,
+        "variables": 134,
+        "rows": 151,
+        "pivots": 32
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 766,
+        "variables": 133,
+        "rows": 148,
+        "pivots": 65
+      }
+    },
+    {
+      "seed": 84570030,
+      "level": 5,
+      "step": 85,
+      "pure": 1,
+      "robust": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 2289,
+        "variables": 324,
+        "rows": 646,
+        "pivots": 140
+      },
+      "average": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 2289,
+        "variables": 323,
+        "rows": 641,
+        "pivots": 207
+      }
+    },
+    {
+      "seed": 84570035,
+      "level": 10,
+      "step": 74,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 2,
+        "rows": 11,
+        "pivots": 2
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 1,
+        "rows": 1,
+        "pivots": 1
+      }
+    },
+    {
+      "seed": 84570037,
+      "level": 12,
+      "step": 86,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 2,
+        "rows": 3,
+        "pivots": 2
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 1,
+        "rows": 1,
+        "pivots": 1
+      }
+    },
+    {
+      "seed": 84570044,
+      "level": 6,
+      "step": 89,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 2,
+        "rows": 6,
+        "pivots": 2
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 1,
+        "rows": 1,
+        "pivots": 1
+      }
+    },
+    {
+      "seed": 84570045,
+      "level": 7,
+      "step": 81,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          2
+        ],
+        "nodes": 42,
+        "variables": 4,
+        "rows": 4,
+        "pivots": 4
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          2
+        ],
+        "nodes": 42,
+        "variables": 3,
+        "rows": 2,
+        "pivots": 3
+      }
+    },
+    {
+      "seed": 84570047,
+      "level": 9,
+      "step": 77,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 2,
+        "rows": 16,
+        "pivots": 2
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 1,
+        "rows": 1,
+        "pivots": 1
+      }
+    },
+    {
+      "seed": 84570049,
+      "level": 11,
+      "step": 72,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 61,
+        "variables": 4,
+        "rows": 5,
+        "pivots": 4
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 61,
+        "variables": 3,
+        "rows": 2,
+        "pivots": 3
+      }
+    },
+    {
+      "seed": 84570057,
+      "level": 6,
+      "step": 64,
+      "pure": 2,
+      "robust": {
+        "value": "2",
+        "mix": [
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "2",
+          "2",
+          "2",
+          "2"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 181,
+        "variables": 24,
+        "rows": 49,
+        "pivots": 14
+      },
+      "average": {
+        "value": "2",
+        "mix": [
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "2",
+          "2",
+          "2",
+          "2"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 181,
+        "variables": 23,
+        "rows": 45,
+        "pivots": 27
+      }
+    },
+    {
+      "seed": 84570057,
+      "level": 6,
+      "step": 70,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 2,
+        "rows": 3,
+        "pivots": 2
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 1,
+        "rows": 1,
+        "pivots": 1
+      }
+    },
+    {
+      "seed": 84570058,
+      "level": 7,
+      "step": 74,
+      "pure": 2,
+      "robust": {
+        "value": "2",
+        "mix": [
+          "0",
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "2",
+          "2",
+          "2"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 483,
+        "variables": 87,
+        "rows": 144,
+        "pivots": 58
+      },
+      "average": {
+        "value": "2",
+        "mix": [
+          "0",
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "2",
+          "2",
+          "2"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 483,
+        "variables": 86,
+        "rows": 141,
+        "pivots": 68
+      }
+    },
+    {
+      "seed": 84570058,
+      "level": 7,
+      "step": 77,
+      "pure": 1,
+      "robust": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1",
+          "1"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 139,
+        "variables": 16,
+        "rows": 29,
+        "pivots": 13
+      },
+      "average": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1",
+          "1"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 139,
+        "variables": 15,
+        "rows": 26,
+        "pivots": 20
+      }
+    },
+    {
+      "seed": 84570060,
+      "level": 9,
+      "step": 90,
+      "pure": 1,
+      "robust": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 496,
+        "variables": 63,
+        "rows": 122,
+        "pivots": 64
+      },
+      "average": {
+        "value": "7/6",
+        "mix": [
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 496,
+        "variables": 62,
+        "rows": 116,
+        "pivots": 75
+      }
+    },
+    {
+      "seed": 84570069,
+      "level": 5,
+      "step": 83,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 2,
+        "rows": 6,
+        "pivots": 2
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 1,
+        "rows": 1,
+        "pivots": 1
+      }
+    },
+    {
+      "seed": 84570070,
+      "level": 6,
+      "step": 76,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 28,
+        "variables": 5,
+        "rows": 6,
+        "pivots": 4
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 28,
+        "variables": 4,
+        "rows": 4,
+        "pivots": 4
+      }
+    },
+    {
+      "seed": 84570082,
+      "level": 5,
+      "step": 79,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 2,
+        "rows": 11,
+        "pivots": 2
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 1,
+        "rows": 1,
+        "pivots": 1
+      }
+    },
+    {
+      "seed": 84570083,
+      "level": 6,
+      "step": 72,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 196,
+        "variables": 7,
+        "rows": 7,
+        "pivots": 5
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 196,
+        "variables": 6,
+        "rows": 4,
+        "pivots": 4
+      }
+    },
+    {
+      "seed": 84570083,
+      "level": 6,
+      "step": 75,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 2,
+        "rows": 4,
+        "pivots": 2
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 1,
+        "rows": 1,
+        "pivots": 1
+      }
+    },
+    {
+      "seed": 84570087,
+      "level": 10,
+      "step": 78,
+      "pure": 1,
+      "robust": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1",
+          "2"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 558,
+        "variables": 66,
+        "rows": 107,
+        "pivots": 12
+      },
+      "average": {
+        "value": "5/3",
+        "mix": [
+          "0",
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "2",
+          "1",
+          "2"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 558,
+        "variables": 65,
+        "rows": 104,
+        "pivots": 111
+      }
+    },
+    {
+      "seed": 84570092,
+      "level": 2,
+      "step": 81,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 2,
+        "rows": 3,
+        "pivots": 2
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 1,
+        "rows": 1,
+        "pivots": 1
+      }
+    },
+    {
+      "seed": 84570096,
+      "level": 6,
+      "step": 81,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 20,
+        "variables": 6,
+        "rows": 6,
+        "pivots": 4
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 20,
+        "variables": 5,
+        "rows": 4,
+        "pivots": 4
+      }
+    },
+    {
+      "seed": 84570098,
+      "level": 8,
+      "step": 90,
+      "pure": 2,
+      "robust": {
+        "value": "2",
+        "mix": [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "2",
+          "2"
+        ],
+        "multiplicities": [
+          2,
+          1
+        ],
+        "nodes": 328,
+        "variables": 48,
+        "rows": 69,
+        "pivots": 33
+      },
+      "average": {
+        "value": "7/3",
+        "mix": [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "2",
+          "3"
+        ],
+        "multiplicities": [
+          2,
+          1
+        ],
+        "nodes": 328,
+        "variables": 47,
+        "rows": 67,
+        "pivots": 42
+      }
+    },
+    {
+      "seed": 84570098,
+      "level": 8,
+      "step": 93,
+      "pure": 1,
+      "robust": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1"
+        ],
+        "multiplicities": [
+          2,
+          1
+        ],
+        "nodes": 67,
+        "variables": 11,
+        "rows": 18,
+        "pivots": 11
+      },
+      "average": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1"
+        ],
+        "multiplicities": [
+          2,
+          1
+        ],
+        "nodes": 67,
+        "variables": 10,
+        "rows": 16,
+        "pivots": 13
+      }
+    },
+    {
+      "seed": 84570099,
+      "level": 9,
+      "step": 91,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 50,
+        "variables": 12,
+        "rows": 23,
+        "pivots": 5
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 50,
+        "variables": 11,
+        "rows": 20,
+        "pivots": 8
+      }
+    },
+    {
+      "seed": 84570099,
+      "level": 9,
+      "step": 94,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 2,
+        "rows": 3,
+        "pivots": 2
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 1,
+        "rows": 1,
+        "pivots": 1
+      }
+    },
+    {
+      "seed": 84570100,
+      "level": 10,
+      "step": 86,
+      "pure": 1,
+      "robust": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1",
+          "1"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 1288,
+        "variables": 328,
+        "rows": 558,
+        "pivots": 290
+      },
+      "average": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1",
+          "1"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 1288,
+        "variables": 327,
+        "rows": 555,
+        "pivots": 375
+      }
+    },
+    {
+      "seed": 84570102,
+      "level": 12,
+      "step": 73,
+      "pure": 1,
+      "robust": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1329,
+        "variables": 231,
+        "rows": 407,
+        "pivots": 86
+      },
+      "average": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1329,
+        "variables": 230,
+        "rows": 403,
+        "pivots": 158
+      }
+    },
+    {
+      "seed": 84570102,
+      "level": 12,
+      "step": 79,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 21,
+        "variables": 4,
+        "rows": 4,
+        "pivots": 4
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 21,
+        "variables": 3,
+        "rows": 2,
+        "pivots": 3
+      }
+    },
+    {
+      "seed": 84570110,
+      "level": 7,
+      "step": 86,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 2,
+        "rows": 6,
+        "pivots": 2
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 1,
+        "rows": 1,
+        "pivots": 1
+      }
+    },
+    {
+      "seed": 84570117,
+      "level": 14,
+      "step": 74,
+      "pure": 2,
+      "robust": {
+        "value": "2",
+        "mix": [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "2",
+          "2",
+          "2",
+          "5/2"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1833,
+        "variables": 493,
+        "rows": 778,
+        "pivots": 355
+      },
+      "average": {
+        "value": "9/4",
+        "mix": [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "2",
+          "2",
+          "2",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 1833,
+        "variables": 492,
+        "rows": 774,
+        "pivots": 625
+      }
+    },
+    {
+      "seed": 84570118,
+      "level": 2,
+      "step": 77,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 104,
+        "variables": 4,
+        "rows": 6,
+        "pivots": 4
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1"
+        ],
+        "payoffs": [
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "nodes": 104,
+        "variables": 3,
+        "rows": 2,
+        "pivots": 3
+      }
+    },
+    {
+      "seed": 84570124,
+      "level": 8,
+      "step": 90,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 215,
+        "variables": 5,
+        "rows": 4,
+        "pivots": 4
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "1",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 215,
+        "variables": 4,
+        "rows": 2,
+        "pivots": 3
+      }
+    },
+    {
+      "seed": 84570124,
+      "level": 8,
+      "step": 93,
+      "pure": 3,
+      "robust": {
+        "value": "3",
+        "mix": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 2,
+        "rows": 3,
+        "pivots": 2
+      },
+      "average": {
+        "value": "3",
+        "mix": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "3",
+          "3"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 1,
+        "variables": 1,
+        "rows": 1,
+        "pivots": 1
+      }
+    },
+    {
+      "seed": 84570127,
+      "level": 11,
+      "step": 80,
+      "pure": 1,
+      "robust": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 132,
+        "variables": 35,
+        "rows": 55,
+        "pivots": 27
+      },
+      "average": {
+        "value": "1",
+        "mix": [
+          "1",
+          "0",
+          "0"
+        ],
+        "payoffs": [
+          "1",
+          "1"
+        ],
+        "multiplicities": [
+          1,
+          1
+        ],
+        "nodes": 132,
+        "variables": 34,
+        "rows": 53,
+        "pivots": 42
+      }
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "result": {
+    "deals": 3120,
+    "games": 18720,
+    "distinct_paths": 3570,
+    "shared_nodes": 311595,
+    "schedule": "local",
+    "standalone_deals": 34,
+    "every": 97,
+    "stats": {
+      "Take-V5": {
+        "net": {
+          "mean": 0.02403846153846154,
+          "ci95": [
+            0.015865384615384615,
+            0.032532051282051284
+          ]
+        },
+        "win": {
+          "mean": 0.5057692307692307,
+          "ci95": [
+            0.5036858974358974,
+            0.5078525641025641
+          ]
+        },
+        "counts": {
+          "both_loss_split_both_win_1": 3076,
+          "wins": 3156,
+          "net": 150,
+          "moves": 586499,
+          "Take_eligible": 59381,
+          "Take_changes": 108,
+          "Take_changed_games": 105,
+          "V5_eligible": 59498,
+          "V5_changes": 0,
+          "V5_changed_games": 0,
+          "Take_opponent_take": 108,
+          "both_loss_split_both_win_0": 4,
+          "both_loss_split_both_win_2": 40
+        },
+        "both_positive": true
+      },
+      "V7-V5": {
+        "net": {
+          "mean": 0.030608974358974358,
+          "ci95": [
+            0.016987179487179486,
+            0.04487179487179487
+          ]
+        },
+        "win": {
+          "mean": 0.5067307692307692,
+          "ci95": [
+            0.5033653846153846,
+            0.5100961538461538
+          ]
+        },
+        "counts": {
+          "both_loss_split_both_win_1": 3006,
+          "wins": 3162,
+          "net": 191,
+          "moves": 586684,
+          "V7_eligible": 59807,
+          "V7_changes": 486,
+          "V7_changed_games": 432,
+          "V5_eligible": 59452,
+          "V5_changes": 0,
+          "V5_changed_games": 0,
+          "V7_opponent_pass": 359,
+          "V7_opponent_take": 108,
+          "both_loss_split_both_win_0": 36,
+          "both_loss_split_both_win_2": 78,
+          "V7_mate_take": 13,
+          "V7_mate_pass": 6
+        },
+        "both_positive": true
+      },
+      "Take-V7": {
+        "net": {
+          "mean": -0.006891025641025641,
+          "ci95": [
+            -0.01810897435897436,
+            0.004807692307692308
+          ]
+        },
+        "win": {
+          "mean": 0.49887820512820513,
+          "ci95": [
+            0.49615384615384617,
+            0.5016025641025641
+          ]
+        },
+        "counts": {
+          "both_loss_split_both_win_1": 3045,
+          "wins": 3113,
+          "net": -43,
+          "moves": 587029,
+          "Take_eligible": 59419,
+          "Take_changes": 111,
+          "Take_changed_games": 106,
+          "V7_eligible": 59889,
+          "V7_changes": 493,
+          "V7_changed_games": 436,
+          "V7_opponent_pass": 360,
+          "V7_opponent_take": 114,
+          "Take_opponent_take": 111,
+          "both_loss_split_both_win_0": 41,
+          "V7_mate_take": 13,
+          "both_loss_split_both_win_2": 34,
+          "V7_mate_pass": 6
+        },
+        "both_positive": false
+      },
+      "Take_minus_V7_vs_V5": {
+        "net": {
+          "mean": -0.006570512820512821,
+          "ci95": [
+            -0.017948717948717947,
+            0.005128205128205128
+          ]
+        },
+        "win": {
+          "mean": -0.0009615384615384616,
+          "ci95": [
+            -0.003685897435897436,
+            0.0017628205128205128
+          ]
+        },
+        "counts": {}
+      }
+    }
+  },
+  "standalone_wall_s": {
+    "Take-V5": 1.3542533735744655,
+    "V7-V5": 1.2957058290485293,
+    "Take-V7": 1.3877450430300087
+  },
+  "verification_s": 47.205
+}

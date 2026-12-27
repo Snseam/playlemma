@@ -1,0 +1,27 @@
+{
+  "budget": "Mac nice 19, one process, one numerical thread. Abort on CI or load>24. At most 600 seconds per job, latest gate cap, stop 105 s before cutoff.",
+  "criterion": "Primary: positive win and nonnegative team net change, both lower 95% limits respectively >0 and >=0. Normal 1.96 SE on whole-deal means of both legs, draws half wins and zero net. Zero events or zero sample variance do not demonstrate equivalence. Report flips and cost. Separately evaluate each vs HyperDou with previous 50% and 0 gates.",
+  "deadline": 1798318781,
+  "design": "Two opposite assignments per deal. Shared bid123 first, then fixed one only if at least 270 seconds remain before dispatch cutoff. No extension, pooling or retuning. Old cases 86000670 and 86010752 excluded.",
+  "full_pairs_from_start": 8,
+  "method": "V8.2 full inference. Reconstruct every candidate public View. Repeat V8.3 from scratch on every certified game and first eight pairs. All other paths are identical by induction. Retain all certificate witnesses.",
+  "parent": "9869d8b097510edc68fc0cb95a99ca5cb6f6b92be2958ba75e6676bcfa73a0f2",
+  "schedule": {
+    "bid123": [
+      87000001,
+      1024
+    ],
+    "fixed": [
+      87010001,
+      512
+    ]
+  },
+  "source_sha256": {
+    "certified.py": "4207a461b1a3389067d2ccd3ab1c1ed714bd9bb4ce501976c951b16ac1d31571",
+    "certified_audit.py": "e97ed1339312824adcff43aac6a774e12fa693ecae388a514a47565ae646a479",
+    "trial.py": "a48396c8565a20c5f91ba75907596c6a983c77d9214d9077bb6665ddb7ecf1d2",
+    "trump_witness.py": "3fd972298e04d320c2b7557af67e89b0e576dcda784bc5e7164bfc98eb337566",
+    "worlds.py": "21297ba9fac15ba159b76974bcee99afe69ef8eab386be59cbd4b6e970d43e38"
+  },
+  "strategy": "V8.3 frozen certified vs V8.2, each vs original HyperDou-Net v1.0"
+}

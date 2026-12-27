@@ -1,0 +1,26 @@
+{
+  "state": "incomplete; schedule and score checks only",
+  "deals": 2080,
+  "expected": 3120,
+  "games": 12480,
+  "next_seed": 85512081,
+  "source_sha256": "58242ae6ed0bf69439b42422c605a3bb594d4676f6f945cac55a81d4ac4af861",
+  "digest": "7b58f82594cdb53042c039913ad657dcb71f23b76ef4b38db5aaa5fbc1adea9c",
+  "counts": {
+    "Take-V5": {
+      "games": 4160,
+      "head": 2102,
+      "net": 90
+    },
+    "V7-V5": {
+      "games": 4160,
+      "head": 2109,
+      "net": 133
+    },
+    "Take-V7": {
+      "games": 4160,
+      "head": 2072,
+      "net": -45
+    }
+  }
+}

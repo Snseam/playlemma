@@ -1,0 +1,3734 @@
+{
+  "wall_s": 5.146,
+  "results": {
+    "pilot": {
+      "total": {
+        "games": 17,
+        "gain": 18,
+        "won_back": 6,
+        "lost": 1,
+        "more_than_one": 1
+      },
+      "categories": {
+        "opponent_pass": {
+          "games": 12,
+          "gain": 4,
+          "won_back": 2,
+          "lost": 1,
+          "more_than_one": 1
+        },
+        "opponent_take": {
+          "games": 4,
+          "gain": 14,
+          "won_back": 4,
+          "lost": 0,
+          "more_than_one": 0
+        },
+        "partner_take": {
+          "games": 1,
+          "gain": 0,
+          "won_back": 0,
+          "lost": 0,
+          "more_than_one": 0
+        }
+      },
+      "games": [
+        {
+          "seed": 85430011,
+          "side": 0,
+          "step": 64,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": -2,
+          "target": "单张K",
+          "counts": [
+            4,
+            4,
+            10,
+            12
+          ],
+          "before": "5张3炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85430019,
+          "side": 0,
+          "step": 68,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -1,
+          "target": "4张3炸弹",
+          "counts": [
+            10,
+            14,
+            1,
+            3
+          ],
+          "before": "4张7炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85430024,
+          "side": 0,
+          "step": 63,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": 3,
+          "target": "单张Q",
+          "counts": [
+            6,
+            6,
+            1,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张大王"
+        },
+        {
+          "seed": 85430029,
+          "side": 0,
+          "step": 20,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": -2,
+          "target": "单张大王",
+          "counts": [
+            25,
+            25,
+            11,
+            21
+          ],
+          "before": "4张4炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85430032,
+          "side": 1,
+          "step": 50,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 3,
+          "target": "单张小王",
+          "counts": [
+            16,
+            11,
+            4,
+            20
+          ],
+          "before": "5张A炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85430046,
+          "side": 0,
+          "step": 69,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": 1,
+          "target": "对子Q",
+          "counts": [
+            2,
+            1,
+            5,
+            8
+          ],
+          "before": "过牌",
+          "after": "对子K"
+        },
+        {
+          "seed": 85430055,
+          "side": 1,
+          "step": 88,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": 1,
+          "target": "单张A",
+          "counts": [
+            3,
+            1,
+            5,
+            4
+          ],
+          "before": "过牌",
+          "after": "单张4"
+        },
+        {
+          "seed": 85430061,
+          "side": 0,
+          "step": 74,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": 3,
+          "target": "对子Q",
+          "counts": [
+            2,
+            7,
+            7,
+            2
+          ],
+          "before": "过牌",
+          "after": "对子10"
+        },
+        {
+          "seed": 85430069,
+          "side": 0,
+          "step": 75,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": 1,
+          "target": "单张大王",
+          "counts": [
+            17,
+            4,
+            3,
+            8
+          ],
+          "before": "同花顺（到10）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85430085,
+          "side": 0,
+          "step": 46,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "5张Q炸弹",
+          "counts": [
+            4,
+            3,
+            12,
+            12
+          ],
+          "before": "同花顺（到5）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85430086,
+          "side": 0,
+          "step": 27,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张大王",
+          "counts": [
+            10,
+            21,
+            11,
+            16
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85430094,
+          "side": 1,
+          "step": 49,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -1,
+          "target": "单张大王",
+          "counts": [
+            13,
+            9,
+            4,
+            12
+          ],
+          "before": "5张8炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85430095,
+          "side": 1,
+          "step": 25,
+          "changes": 1,
+          "group": "partner_take",
+          "old": 1,
+          "new": 1,
+          "target": "三张6带一对2",
+          "counts": [
+            16,
+            16,
+            16,
+            21
+          ],
+          "before": "过牌",
+          "after": "三张8带一对9"
+        },
+        {
+          "seed": 85430097,
+          "side": 0,
+          "step": 49,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": 1,
+          "target": "4张7炸弹",
+          "counts": [
+            8,
+            7,
+            7,
+            4
+          ],
+          "before": "5张J炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85430124,
+          "side": 1,
+          "step": 50,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": 1,
+          "target": "对子小王",
+          "counts": [
+            3,
+            1,
+            11,
+            15
+          ],
+          "before": "5张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85430126,
+          "side": 1,
+          "step": 43,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -1,
+          "target": "4张K炸弹",
+          "counts": [
+            4,
+            16,
+            17,
+            5
+          ],
+          "before": "5张A炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85430130,
+          "side": 1,
+          "step": 45,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "三张K带一对5",
+          "counts": [
+            11,
+            12,
+            4,
+            5
+          ],
+          "before": "5张2炸弹",
+          "after": "过牌"
+        }
+      ]
+    },
+    "development": {
+      "total": {
+        "games": 186,
+        "gain": 68,
+        "won_back": 40,
+        "lost": 15,
+        "more_than_one": 28
+      },
+      "categories": {
+        "partner_take": {
+          "games": 5,
+          "gain": 0,
+          "won_back": 1,
+          "lost": 1,
+          "more_than_one": 0
+        },
+        "opponent_pass": {
+          "games": 134,
+          "gain": 7,
+          "won_back": 21,
+          "lost": 13,
+          "more_than_one": 26
+        },
+        "opponent_take": {
+          "games": 46,
+          "gain": 61,
+          "won_back": 18,
+          "lost": 1,
+          "more_than_one": 2
+        },
+        "partner_pass": {
+          "games": 1,
+          "gain": 0,
+          "won_back": 0,
+          "lost": 0,
+          "more_than_one": 0
+        }
+      },
+      "games": [
+        {
+          "seed": 85440002,
+          "side": 0,
+          "step": 31,
+          "changes": 1,
+          "group": "partner_take",
+          "old": 3,
+          "new": -1,
+          "target": "三张6带一对9",
+          "counts": [
+            16,
+            21,
+            12,
+            15
+          ],
+          "before": "过牌",
+          "after": "三张K带一对A"
+        },
+        {
+          "seed": 85440010,
+          "side": 0,
+          "step": 22,
+          "changes": 4,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张大王",
+          "counts": [
+            12,
+            21,
+            16,
+            16
+          ],
+          "before": "6张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440011,
+          "side": 1,
+          "step": 57,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": 3,
+          "target": "对子Q",
+          "counts": [
+            14,
+            19,
+            3,
+            10
+          ],
+          "before": "4张K炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440023,
+          "side": 1,
+          "step": 67,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": 1,
+          "target": "4张Q炸弹",
+          "counts": [
+            4,
+            7,
+            3,
+            11
+          ],
+          "before": "同花顺（到6）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440028,
+          "side": 0,
+          "step": 49,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -1,
+          "target": "4张J炸弹",
+          "counts": [
+            15,
+            18,
+            3,
+            3
+          ],
+          "before": "同花顺（到6）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440082,
+          "side": 1,
+          "step": 57,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 3,
+          "target": "单张小王",
+          "counts": [
+            4,
+            12,
+            6,
+            3
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440087,
+          "side": 1,
+          "step": 60,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 2,
+          "new": 1,
+          "target": "单张10",
+          "counts": [
+            15,
+            12,
+            4,
+            1
+          ],
+          "before": "同花顺（到J）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440091,
+          "side": 1,
+          "step": 72,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": 1,
+          "target": "单张Q",
+          "counts": [
+            5,
+            5,
+            3,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85440093,
+          "side": 0,
+          "step": 66,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "对子A",
+          "counts": [
+            1,
+            15,
+            15,
+            4
+          ],
+          "before": "同花顺（到8）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440097,
+          "side": 0,
+          "step": 80,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": -1,
+          "target": "单张A",
+          "counts": [
+            7,
+            6,
+            1,
+            2
+          ],
+          "before": "过牌",
+          "after": "单张7"
+        },
+        {
+          "seed": 85440105,
+          "side": 0,
+          "step": 65,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 3,
+          "target": "单张小王",
+          "counts": [
+            7,
+            13,
+            5,
+            4
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440109,
+          "side": 1,
+          "step": 58,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": 3,
+          "target": "单张Q",
+          "counts": [
+            1,
+            1,
+            7,
+            6
+          ],
+          "before": "过牌",
+          "after": "单张6"
+        },
+        {
+          "seed": 85440131,
+          "side": 0,
+          "step": 100,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -2,
+          "new": 1,
+          "target": "单张Q",
+          "counts": [
+            1,
+            5,
+            4,
+            3
+          ],
+          "before": "过牌",
+          "after": "单张K"
+        },
+        {
+          "seed": 85440136,
+          "side": 1,
+          "step": 59,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": -3,
+          "target": "对子7",
+          "counts": [
+            3,
+            7,
+            13,
+            12
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440138,
+          "side": 1,
+          "step": 79,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": 1,
+          "target": "单张K",
+          "counts": [
+            4,
+            5,
+            1,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85440146,
+          "side": 1,
+          "step": 57,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 3,
+          "target": "4张Q炸弹",
+          "counts": [
+            4,
+            4,
+            11,
+            11
+          ],
+          "before": "同花顺（到5）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440170,
+          "side": 1,
+          "step": 61,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": 1,
+          "target": "对子10",
+          "counts": [
+            14,
+            10,
+            4,
+            13
+          ],
+          "before": "同花顺（到9）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440178,
+          "side": 0,
+          "step": 42,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "4张6炸弹",
+          "counts": [
+            12,
+            4,
+            7,
+            6
+          ],
+          "before": "同花顺（到J）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440191,
+          "side": 1,
+          "step": 59,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": 2,
+          "target": "单张10",
+          "counts": [
+            4,
+            5,
+            9,
+            12
+          ],
+          "before": "同花顺（到J）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440194,
+          "side": 1,
+          "step": 63,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": 1,
+          "target": "单张大王",
+          "counts": [
+            4,
+            12,
+            4,
+            1
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440199,
+          "side": 1,
+          "step": 59,
+          "changes": 2,
+          "group": "opponent_take",
+          "old": 3,
+          "new": 1,
+          "target": "单张10",
+          "counts": [
+            7,
+            1,
+            1,
+            21
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85440204,
+          "side": 1,
+          "step": 47,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -3,
+          "target": "4张10炸弹",
+          "counts": [
+            14,
+            13,
+            4,
+            14
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440227,
+          "side": 0,
+          "step": 71,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": -3,
+          "target": "单张7",
+          "counts": [
+            5,
+            14,
+            12,
+            4
+          ],
+          "before": "4张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440250,
+          "side": 0,
+          "step": 88,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": 3,
+          "target": "单张K",
+          "counts": [
+            1,
+            7,
+            3,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张4"
+        },
+        {
+          "seed": 85440264,
+          "side": 0,
+          "step": 56,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "同花顺（到Q）",
+          "counts": [
+            11,
+            10,
+            3,
+            3
+          ],
+          "before": "6张7炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440275,
+          "side": 1,
+          "step": 51,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": 1,
+          "new": 2,
+          "target": "三连对（到7）",
+          "counts": [
+            7,
+            1,
+            6,
+            14
+          ],
+          "before": "过牌",
+          "after": "同花顺（到10）"
+        },
+        {
+          "seed": 85440301,
+          "side": 0,
+          "step": 42,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": 3,
+          "target": "4张5炸弹",
+          "counts": [
+            14,
+            15,
+            11,
+            4
+          ],
+          "before": "5张A炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440310,
+          "side": 1,
+          "step": 58,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 1,
+          "target": "同花顺（到J）",
+          "counts": [
+            12,
+            17,
+            4,
+            4
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440314,
+          "side": 0,
+          "step": 95,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": 1,
+          "target": "单张K",
+          "counts": [
+            7,
+            2,
+            1,
+            5
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85440318,
+          "side": 1,
+          "step": 46,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "4张8炸弹",
+          "counts": [
+            13,
+            17,
+            3,
+            4
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440323,
+          "side": 0,
+          "step": 55,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 3,
+          "target": "单张大王",
+          "counts": [
+            21,
+            12,
+            8,
+            3
+          ],
+          "before": "4张3炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440327,
+          "side": 0,
+          "step": 61,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -1,
+          "target": "单张大王",
+          "counts": [
+            17,
+            16,
+            14,
+            4
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440328,
+          "side": 0,
+          "step": 61,
+          "changes": 3,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": 1,
+          "target": "对子4",
+          "counts": [
+            5,
+            13,
+            12,
+            13
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440332,
+          "side": 1,
+          "step": 41,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -2,
+          "new": -2,
+          "target": "三连对（到J）",
+          "counts": [
+            17,
+            12,
+            6,
+            17
+          ],
+          "before": "过牌",
+          "after": "4张Q炸弹"
+        },
+        {
+          "seed": 85440334,
+          "side": 0,
+          "step": 63,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": -1,
+          "target": "对子10",
+          "counts": [
+            12,
+            4,
+            5,
+            18
+          ],
+          "before": "同花顺（到5）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440338,
+          "side": 1,
+          "step": 56,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": 1,
+          "target": "对子K",
+          "counts": [
+            13,
+            10,
+            4,
+            11
+          ],
+          "before": "4张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440352,
+          "side": 0,
+          "step": 59,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -3,
+          "target": "单张A",
+          "counts": [
+            3,
+            4,
+            8,
+            7
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440361,
+          "side": 0,
+          "step": 62,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": -3,
+          "target": "单张Q",
+          "counts": [
+            1,
+            4,
+            13,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85440362,
+          "side": 1,
+          "step": 61,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": -3,
+          "target": "单张Q",
+          "counts": [
+            1,
+            1,
+            1,
+            6
+          ],
+          "before": "过牌",
+          "after": "单张小王"
+        },
+        {
+          "seed": 85440372,
+          "side": 1,
+          "step": 41,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张9",
+          "counts": [
+            4,
+            20,
+            15,
+            10
+          ],
+          "before": "5张Q炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440373,
+          "side": 1,
+          "step": 42,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 2,
+          "new": 2,
+          "target": "同花顺（到K）",
+          "counts": [
+            4,
+            17,
+            12,
+            3
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440377,
+          "side": 0,
+          "step": 70,
+          "changes": 1,
+          "group": "partner_pass",
+          "old": 2,
+          "new": 2,
+          "target": "对子10",
+          "counts": [
+            7,
+            1,
+            8,
+            18
+          ],
+          "before": "对子Q",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440398,
+          "side": 1,
+          "step": 86,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": 3,
+          "new": 3,
+          "target": "单张K",
+          "counts": [
+            1,
+            1,
+            3,
+            4
+          ],
+          "before": "过牌",
+          "after": "单张9"
+        },
+        {
+          "seed": 85440406,
+          "side": 0,
+          "step": 63,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 2,
+          "new": -2,
+          "target": "对子A",
+          "counts": [
+            2,
+            4,
+            11,
+            14
+          ],
+          "before": "5张10炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440409,
+          "side": 0,
+          "step": 49,
+          "changes": 3,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -2,
+          "target": "4张K炸弹",
+          "counts": [
+            15,
+            11,
+            4,
+            4
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440416,
+          "side": 1,
+          "step": 37,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "单张A",
+          "counts": [
+            16,
+            11,
+            4,
+            17
+          ],
+          "before": "同花顺（到7）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440417,
+          "side": 0,
+          "step": 89,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": -3,
+          "target": "单张9",
+          "counts": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "before": "过牌",
+          "after": "单张2"
+        },
+        {
+          "seed": 85440455,
+          "side": 1,
+          "step": 83,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": -1,
+          "target": "单张7",
+          "counts": [
+            1,
+            1,
+            3,
+            14
+          ],
+          "before": "过牌",
+          "after": "单张8"
+        },
+        {
+          "seed": 85440458,
+          "side": 0,
+          "step": 47,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -1,
+          "target": "单张A",
+          "counts": [
+            13,
+            19,
+            11,
+            14
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440467,
+          "side": 0,
+          "step": 50,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": 3,
+          "target": "单张K",
+          "counts": [
+            10,
+            13,
+            5,
+            4
+          ],
+          "before": "5张A炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440481,
+          "side": 0,
+          "step": 69,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 3,
+          "target": "4张8炸弹",
+          "counts": [
+            5,
+            4,
+            9,
+            11
+          ],
+          "before": "同花顺（到5）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440483,
+          "side": 1,
+          "step": 65,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -1,
+          "target": "4张10炸弹",
+          "counts": [
+            6,
+            7,
+            4,
+            14
+          ],
+          "before": "同花顺（到6）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440488,
+          "side": 1,
+          "step": 75,
+          "changes": 1,
+          "group": "partner_take",
+          "old": -3,
+          "new": 1,
+          "target": "对子Q",
+          "counts": [
+            1,
+            6,
+            1,
+            5
+          ],
+          "before": "过牌",
+          "after": "对子大王"
+        },
+        {
+          "seed": 85440493,
+          "side": 0,
+          "step": 47,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": -1,
+          "target": "对子A",
+          "counts": [
+            5,
+            14,
+            14,
+            3
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440497,
+          "side": 0,
+          "step": 62,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "对子A",
+          "counts": [
+            11,
+            3,
+            5,
+            15
+          ],
+          "before": "4张6炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440504,
+          "side": 0,
+          "step": 24,
+          "changes": 3,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": -1,
+          "target": "单张小王",
+          "counts": [
+            23,
+            19,
+            12,
+            23
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440504,
+          "side": 1,
+          "step": 57,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张K",
+          "counts": [
+            12,
+            2,
+            4,
+            15
+          ],
+          "before": "5张A炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440507,
+          "side": 1,
+          "step": 57,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "同花顺（到10）",
+          "counts": [
+            7,
+            7,
+            3,
+            15
+          ],
+          "before": "同花顺（到J）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440510,
+          "side": 1,
+          "step": 55,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "同花顺（到5）",
+          "counts": [
+            4,
+            16,
+            9,
+            11
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440527,
+          "side": 1,
+          "step": 43,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 2,
+          "new": 2,
+          "target": "5张Q炸弹",
+          "counts": [
+            6,
+            9,
+            4,
+            13
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440536,
+          "side": 1,
+          "step": 43,
+          "changes": 3,
+          "group": "opponent_pass",
+          "old": 2,
+          "new": 3,
+          "target": "4张A炸弹",
+          "counts": [
+            4,
+            14,
+            9,
+            12
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440540,
+          "side": 1,
+          "step": 63,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": -3,
+          "target": "5张10炸弹",
+          "counts": [
+            11,
+            2,
+            4,
+            12
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440541,
+          "side": 1,
+          "step": 44,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": 2,
+          "new": 1,
+          "target": "单张Q",
+          "counts": [
+            15,
+            12,
+            15,
+            14
+          ],
+          "before": "5张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440579,
+          "side": 0,
+          "step": 42,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": -3,
+          "target": "4张Q炸弹",
+          "counts": [
+            13,
+            12,
+            6,
+            4
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440590,
+          "side": 0,
+          "step": 49,
+          "changes": 1,
+          "group": "partner_take",
+          "old": 3,
+          "new": 3,
+          "target": "对子A",
+          "counts": [
+            14,
+            4,
+            9,
+            13
+          ],
+          "before": "过牌",
+          "after": "对子小王"
+        },
+        {
+          "seed": 85440598,
+          "side": 1,
+          "step": 12,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "4张8炸弹",
+          "counts": [
+            23,
+            12,
+            23,
+            22
+          ],
+          "before": "同花顺（到10）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440616,
+          "side": 0,
+          "step": 84,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": -3,
+          "target": "单张5",
+          "counts": [
+            1,
+            2,
+            6,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张Q"
+        },
+        {
+          "seed": 85440629,
+          "side": 1,
+          "step": 55,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "单张小王",
+          "counts": [
+            3,
+            11,
+            11,
+            6
+          ],
+          "before": "4张8炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440632,
+          "side": 0,
+          "step": 59,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -2,
+          "target": "同花顺（到10）",
+          "counts": [
+            14,
+            9,
+            5,
+            5
+          ],
+          "before": "6张J炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440639,
+          "side": 1,
+          "step": 61,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张A",
+          "counts": [
+            4,
+            14,
+            9,
+            18
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440643,
+          "side": 0,
+          "step": 32,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 1,
+          "target": "同花顺（到J）",
+          "counts": [
+            17,
+            13,
+            13,
+            4
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440655,
+          "side": 0,
+          "step": 33,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": -3,
+          "target": "同花顺（到J）",
+          "counts": [
+            15,
+            4,
+            17,
+            14
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440658,
+          "side": 0,
+          "step": 44,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 2,
+          "target": "单张小王",
+          "counts": [
+            11,
+            4,
+            7,
+            18
+          ],
+          "before": "同花顺（到10）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440688,
+          "side": 0,
+          "step": 49,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": -2,
+          "target": "4张3炸弹",
+          "counts": [
+            16,
+            17,
+            8,
+            3
+          ],
+          "before": "5张4炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440689,
+          "side": 1,
+          "step": 49,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": -2,
+          "target": "4张3炸弹",
+          "counts": [
+            10,
+            5,
+            4,
+            12
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440698,
+          "side": 1,
+          "step": 40,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -1,
+          "target": "单张大王",
+          "counts": [
+            4,
+            15,
+            15,
+            14
+          ],
+          "before": "同花顺（到9）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440707,
+          "side": 1,
+          "step": 70,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": 3,
+          "new": 3,
+          "target": "单张K",
+          "counts": [
+            2,
+            1,
+            4,
+            13
+          ],
+          "before": "过牌",
+          "after": "单张6"
+        },
+        {
+          "seed": 85440708,
+          "side": 0,
+          "step": 48,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": -3,
+          "target": "同花顺（到6）",
+          "counts": [
+            15,
+            4,
+            3,
+            6
+          ],
+          "before": "6张3炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440713,
+          "side": 1,
+          "step": 50,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "对子Q",
+          "counts": [
+            6,
+            19,
+            4,
+            4
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440714,
+          "side": 1,
+          "step": 75,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": 3,
+          "target": "单张J",
+          "counts": [
+            3,
+            11,
+            1,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张小王"
+        },
+        {
+          "seed": 85440721,
+          "side": 1,
+          "step": 41,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "三张7带一对2",
+          "counts": [
+            3,
+            15,
+            17,
+            11
+          ],
+          "before": "4张6炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440723,
+          "side": 0,
+          "step": 69,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 1,
+          "target": "单张小王",
+          "counts": [
+            10,
+            4,
+            12,
+            5
+          ],
+          "before": "同花顺（到10）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440724,
+          "side": 0,
+          "step": 36,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张小王",
+          "counts": [
+            14,
+            4,
+            13,
+            25
+          ],
+          "before": "同花顺（到J）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440735,
+          "side": 1,
+          "step": 67,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": -1,
+          "target": "对子J",
+          "counts": [
+            1,
+            2,
+            7,
+            6
+          ],
+          "before": "过牌",
+          "after": "对子8"
+        },
+        {
+          "seed": 85440757,
+          "side": 1,
+          "step": 59,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "对子4",
+          "counts": [
+            3,
+            18,
+            11,
+            2
+          ],
+          "before": "5张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440769,
+          "side": 0,
+          "step": 58,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": -2,
+          "target": "单张小王",
+          "counts": [
+            1,
+            4,
+            20,
+            16
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440793,
+          "side": 0,
+          "step": 51,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 2,
+          "new": 3,
+          "target": "对子8",
+          "counts": [
+            15,
+            13,
+            11,
+            1
+          ],
+          "before": "对子K",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440803,
+          "side": 1,
+          "step": 52,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 1,
+          "target": "单张J",
+          "counts": [
+            7,
+            10,
+            4,
+            13
+          ],
+          "before": "同花顺（到9）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440812,
+          "side": 1,
+          "step": 83,
+          "changes": 1,
+          "group": "partner_take",
+          "old": 2,
+          "new": 2,
+          "target": "单张A",
+          "counts": [
+            1,
+            8,
+            4,
+            4
+          ],
+          "before": "过牌",
+          "after": "单张7"
+        },
+        {
+          "seed": 85440821,
+          "side": 0,
+          "step": 42,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "4张K炸弹",
+          "counts": [
+            15,
+            6,
+            9,
+            3
+          ],
+          "before": "5张4炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440825,
+          "side": 0,
+          "step": 58,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -1,
+          "target": "对子小王",
+          "counts": [
+            14,
+            6,
+            3,
+            4
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440826,
+          "side": 1,
+          "step": 27,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": 2,
+          "new": 3,
+          "target": "钢板（到A）",
+          "counts": [
+            15,
+            14,
+            26,
+            12
+          ],
+          "before": "过牌",
+          "after": "4张10炸弹"
+        },
+        {
+          "seed": 85440830,
+          "side": 1,
+          "step": 68,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -2,
+          "target": "同花顺（到J）",
+          "counts": [
+            3,
+            10,
+            7,
+            8
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440836,
+          "side": 0,
+          "step": 63,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": 1,
+          "target": "三张J",
+          "counts": [
+            14,
+            13,
+            1,
+            4
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440845,
+          "side": 0,
+          "step": 78,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": 3,
+          "target": "单张K",
+          "counts": [
+            1,
+            1,
+            8,
+            7
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85440854,
+          "side": 1,
+          "step": 46,
+          "changes": 4,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": 1,
+          "target": "单张A",
+          "counts": [
+            4,
+            13,
+            19,
+            5
+          ],
+          "before": "5张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440867,
+          "side": 1,
+          "step": 57,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": -2,
+          "target": "单张J",
+          "counts": [
+            6,
+            9,
+            4,
+            2
+          ],
+          "before": "同花顺（到J）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440870,
+          "side": 0,
+          "step": 53,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": -3,
+          "target": "4张J炸弹",
+          "counts": [
+            4,
+            3,
+            15,
+            7
+          ],
+          "before": "同花顺（到8）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440870,
+          "side": 1,
+          "step": 50,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 1,
+          "target": "三张2带一对Q",
+          "counts": [
+            4,
+            3,
+            15,
+            11
+          ],
+          "before": "4张J炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440877,
+          "side": 0,
+          "step": 45,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": 1,
+          "target": "单张7",
+          "counts": [
+            20,
+            14,
+            9,
+            4
+          ],
+          "before": "4张8炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440880,
+          "side": 1,
+          "step": 60,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张小王",
+          "counts": [
+            11,
+            11,
+            4,
+            3
+          ],
+          "before": "同花顺（到J）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440883,
+          "side": 1,
+          "step": 53,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": -2,
+          "target": "单张小王",
+          "counts": [
+            4,
+            13,
+            18,
+            7
+          ],
+          "before": "同花顺（到6）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440884,
+          "side": 0,
+          "step": 54,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 3,
+          "target": "单张小王",
+          "counts": [
+            14,
+            4,
+            3,
+            8
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440889,
+          "side": 1,
+          "step": 27,
+          "changes": 1,
+          "group": "partner_take",
+          "old": 1,
+          "new": 1,
+          "target": "三张J带一对4",
+          "counts": [
+            21,
+            13,
+            14,
+            21
+          ],
+          "before": "过牌",
+          "after": "三张A带一对J"
+        },
+        {
+          "seed": 85440890,
+          "side": 0,
+          "step": 79,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": 3,
+          "new": 3,
+          "target": "单张K",
+          "counts": [
+            1,
+            6,
+            15,
+            2
+          ],
+          "before": "过牌",
+          "after": "单张7"
+        },
+        {
+          "seed": 85440896,
+          "side": 0,
+          "step": 54,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 2,
+          "new": -3,
+          "target": "4张A炸弹",
+          "counts": [
+            14,
+            4,
+            12,
+            6
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440901,
+          "side": 0,
+          "step": 52,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -2,
+          "target": "三张4",
+          "counts": [
+            6,
+            4,
+            11,
+            15
+          ],
+          "before": "4张5炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440909,
+          "side": 1,
+          "step": 69,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -2,
+          "new": 2,
+          "target": "单张7",
+          "counts": [
+            1,
+            1,
+            6,
+            7
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85440913,
+          "side": 0,
+          "step": 55,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张4",
+          "counts": [
+            13,
+            4,
+            10,
+            5
+          ],
+          "before": "5张10炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440930,
+          "side": 0,
+          "step": 73,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "单张A",
+          "counts": [
+            11,
+            4,
+            1,
+            7
+          ],
+          "before": "6张9炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440930,
+          "side": 1,
+          "step": 54,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -2,
+          "target": "对子8",
+          "counts": [
+            14,
+            18,
+            3,
+            9
+          ],
+          "before": "同花顺（到7）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440936,
+          "side": 1,
+          "step": 53,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": -3,
+          "target": "三张7",
+          "counts": [
+            12,
+            5,
+            4,
+            18
+          ],
+          "before": "5张J炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440946,
+          "side": 1,
+          "step": 82,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": 3,
+          "new": 3,
+          "target": "单张Q",
+          "counts": [
+            6,
+            1,
+            2,
+            5
+          ],
+          "before": "过牌",
+          "after": "单张J"
+        },
+        {
+          "seed": 85440958,
+          "side": 0,
+          "step": 56,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张10",
+          "counts": [
+            4,
+            4,
+            13,
+            13
+          ],
+          "before": "同花顺（到10）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440967,
+          "side": 1,
+          "step": 61,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": -3,
+          "target": "单张J",
+          "counts": [
+            22,
+            1,
+            1,
+            3
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85440981,
+          "side": 1,
+          "step": 52,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -1,
+          "target": "单张A",
+          "counts": [
+            17,
+            8,
+            4,
+            15
+          ],
+          "before": "同花顺（到10）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440982,
+          "side": 0,
+          "step": 58,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": -2,
+          "target": "对子7",
+          "counts": [
+            6,
+            1,
+            2,
+            11
+          ],
+          "before": "过牌",
+          "after": "对子J"
+        },
+        {
+          "seed": 85440983,
+          "side": 1,
+          "step": 69,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": -3,
+          "target": "单张K",
+          "counts": [
+            4,
+            1,
+            2,
+            9
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85440990,
+          "side": 0,
+          "step": 59,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -1,
+          "target": "单张Q",
+          "counts": [
+            12,
+            4,
+            3,
+            4
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440995,
+          "side": 1,
+          "step": 74,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 2,
+          "new": 2,
+          "target": "对子K",
+          "counts": [
+            4,
+            2,
+            5,
+            12
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85440998,
+          "side": 1,
+          "step": 45,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "4张5炸弹",
+          "counts": [
+            11,
+            4,
+            4,
+            14
+          ],
+          "before": "4张Q炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441000,
+          "side": 1,
+          "step": 47,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张K",
+          "counts": [
+            22,
+            12,
+            4,
+            11
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441003,
+          "side": 1,
+          "step": 53,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "单张大王",
+          "counts": [
+            3,
+            14,
+            6,
+            6
+          ],
+          "before": "5张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441023,
+          "side": 0,
+          "step": 78,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": 3,
+          "target": "单张Q",
+          "counts": [
+            1,
+            12,
+            8,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张10"
+        },
+        {
+          "seed": 85441027,
+          "side": 0,
+          "step": 59,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": -1,
+          "target": "三张Q",
+          "counts": [
+            2,
+            4,
+            14,
+            17
+          ],
+          "before": "6张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441034,
+          "side": 0,
+          "step": 45,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -1,
+          "target": "单张8",
+          "counts": [
+            13,
+            4,
+            10,
+            9
+          ],
+          "before": "5张Q炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441044,
+          "side": 0,
+          "step": 52,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": 3,
+          "new": -2,
+          "target": "单张5",
+          "counts": [
+            12,
+            14,
+            1,
+            6
+          ],
+          "before": "过牌",
+          "after": "单张大王"
+        },
+        {
+          "seed": 85441048,
+          "side": 1,
+          "step": 38,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": 1,
+          "target": "单张小王",
+          "counts": [
+            19,
+            20,
+            11,
+            2
+          ],
+          "before": "4张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441056,
+          "side": 1,
+          "step": 81,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": -3,
+          "target": "单张6",
+          "counts": [
+            5,
+            9,
+            2,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85441067,
+          "side": 1,
+          "step": 54,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "对子小王",
+          "counts": [
+            19,
+            11,
+            23,
+            5
+          ],
+          "before": "4张9炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441076,
+          "side": 1,
+          "step": 68,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "对子K",
+          "counts": [
+            9,
+            8,
+            13,
+            2
+          ],
+          "before": "4张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441106,
+          "side": 1,
+          "step": 68,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 2,
+          "new": 3,
+          "target": "对子Q",
+          "counts": [
+            4,
+            8,
+            4,
+            4
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441108,
+          "side": 1,
+          "step": 48,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 2,
+          "new": 1,
+          "target": "单张4",
+          "counts": [
+            16,
+            5,
+            4,
+            8
+          ],
+          "before": "同花顺（到J）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441120,
+          "side": 1,
+          "step": 67,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": -3,
+          "target": "对子K",
+          "counts": [
+            7,
+            11,
+            2,
+            2
+          ],
+          "before": "过牌",
+          "after": "对子3"
+        },
+        {
+          "seed": 85441136,
+          "side": 0,
+          "step": 54,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "对子小王",
+          "counts": [
+            12,
+            3,
+            7,
+            12
+          ],
+          "before": "同花顺（到J）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441153,
+          "side": 1,
+          "step": 67,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": 3,
+          "target": "单张10",
+          "counts": [
+            8,
+            10,
+            2,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张大王"
+        },
+        {
+          "seed": 85441158,
+          "side": 1,
+          "step": 65,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "同花顺（到J）",
+          "counts": [
+            4,
+            14,
+            5,
+            20
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441165,
+          "side": 1,
+          "step": 52,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": -1,
+          "target": "单张6",
+          "counts": [
+            4,
+            8,
+            14,
+            8
+          ],
+          "before": "单张A",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441168,
+          "side": 1,
+          "step": 24,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张大王",
+          "counts": [
+            24,
+            13,
+            19,
+            24
+          ],
+          "before": "4张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441170,
+          "side": 0,
+          "step": 50,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 2,
+          "target": "单张大王",
+          "counts": [
+            8,
+            3,
+            16,
+            17
+          ],
+          "before": "同花顺（到5）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441171,
+          "side": 0,
+          "step": 55,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": -1,
+          "target": "单张大王",
+          "counts": [
+            11,
+            4,
+            13,
+            14
+          ],
+          "before": "同花顺（到8）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441193,
+          "side": 0,
+          "step": 55,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张小王",
+          "counts": [
+            10,
+            5,
+            13,
+            4
+          ],
+          "before": "同花顺（到5）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441198,
+          "side": 1,
+          "step": 44,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -3,
+          "target": "单张3",
+          "counts": [
+            4,
+            9,
+            18,
+            7
+          ],
+          "before": "4张10炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441202,
+          "side": 1,
+          "step": 70,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 2,
+          "target": "对子K",
+          "counts": [
+            3,
+            6,
+            3,
+            19
+          ],
+          "before": "5张A炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441203,
+          "side": 0,
+          "step": 49,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -3,
+          "target": "同花顺（到10）",
+          "counts": [
+            12,
+            14,
+            7,
+            4
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441215,
+          "side": 1,
+          "step": 45,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "4张10炸弹",
+          "counts": [
+            16,
+            6,
+            3,
+            14
+          ],
+          "before": "同花顺（到7）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441219,
+          "side": 0,
+          "step": 25,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张小王",
+          "counts": [
+            15,
+            20,
+            24,
+            15
+          ],
+          "before": "4张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441234,
+          "side": 1,
+          "step": 93,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": 3,
+          "target": "单张Q",
+          "counts": [
+            1,
+            4,
+            1,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85441236,
+          "side": 1,
+          "step": 66,
+          "changes": 2,
+          "group": "opponent_take",
+          "old": -2,
+          "new": 1,
+          "target": "单张Q",
+          "counts": [
+            2,
+            7,
+            3,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85441255,
+          "side": 1,
+          "step": 61,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张大王",
+          "counts": [
+            2,
+            8,
+            13,
+            11
+          ],
+          "before": "同花顺（到K）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441273,
+          "side": 0,
+          "step": 50,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": 3,
+          "target": "单张大王",
+          "counts": [
+            22,
+            12,
+            8,
+            4
+          ],
+          "before": "4张8炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441276,
+          "side": 0,
+          "step": 50,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 2,
+          "new": 2,
+          "target": "4张Q炸弹",
+          "counts": [
+            14,
+            12,
+            2,
+            3
+          ],
+          "before": "6张6炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441281,
+          "side": 1,
+          "step": 57,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "单张8",
+          "counts": [
+            14,
+            14,
+            9,
+            1
+          ],
+          "before": "4张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441302,
+          "side": 1,
+          "step": 24,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": 3,
+          "new": 3,
+          "target": "钢板（到8）",
+          "counts": [
+            16,
+            25,
+            14,
+            12
+          ],
+          "before": "过牌",
+          "after": "4张6炸弹"
+        },
+        {
+          "seed": 85441307,
+          "side": 0,
+          "step": 86,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": 3,
+          "target": "单张Q",
+          "counts": [
+            5,
+            2,
+            1,
+            4
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85441317,
+          "side": 0,
+          "step": 66,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "4张7炸弹",
+          "counts": [
+            14,
+            18,
+            2,
+            4
+          ],
+          "before": "同花顺（到J）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441326,
+          "side": 1,
+          "step": 81,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": 3,
+          "target": "单张Q",
+          "counts": [
+            6,
+            1,
+            1,
+            6
+          ],
+          "before": "过牌",
+          "after": "单张大王"
+        },
+        {
+          "seed": 85441339,
+          "side": 0,
+          "step": 66,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "对子K",
+          "counts": [
+            2,
+            8,
+            14,
+            4
+          ],
+          "before": "同花顺（到6）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441343,
+          "side": 0,
+          "step": 28,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "对子大王",
+          "counts": [
+            13,
+            16,
+            13,
+            22
+          ],
+          "before": "7张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441346,
+          "side": 1,
+          "step": 35,
+          "changes": 3,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "三张10",
+          "counts": [
+            14,
+            2,
+            17,
+            14
+          ],
+          "before": "4张2炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441354,
+          "side": 0,
+          "step": 53,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 2,
+          "new": 3,
+          "target": "单张大王",
+          "counts": [
+            12,
+            4,
+            7,
+            13
+          ],
+          "before": "同花顺（到10）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441357,
+          "side": 0,
+          "step": 80,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": -3,
+          "target": "单张Q",
+          "counts": [
+            1,
+            2,
+            6,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张K"
+        },
+        {
+          "seed": 85441364,
+          "side": 1,
+          "step": 66,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": 3,
+          "new": 3,
+          "target": "单张Q",
+          "counts": [
+            4,
+            1,
+            3,
+            7
+          ],
+          "before": "过牌",
+          "after": "单张大王"
+        },
+        {
+          "seed": 85441366,
+          "side": 1,
+          "step": 94,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": 3,
+          "new": 3,
+          "target": "对子8",
+          "counts": [
+            2,
+            2,
+            4,
+            5
+          ],
+          "before": "过牌",
+          "after": "对子K"
+        },
+        {
+          "seed": 85441381,
+          "side": 0,
+          "step": 43,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "4张A炸弹",
+          "counts": [
+            13,
+            4,
+            5,
+            11
+          ],
+          "before": "同花顺（到10）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441402,
+          "side": 1,
+          "step": 46,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -1,
+          "target": "单张Q",
+          "counts": [
+            4,
+            23,
+            20,
+            4
+          ],
+          "before": "5张J炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441410,
+          "side": 0,
+          "step": 82,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -2,
+          "new": 1,
+          "target": "单张10",
+          "counts": [
+            4,
+            1,
+            1,
+            5
+          ],
+          "before": "过牌",
+          "after": "单张K"
+        },
+        {
+          "seed": 85441415,
+          "side": 1,
+          "step": 63,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": 1,
+          "target": "对子10",
+          "counts": [
+            4,
+            1,
+            4,
+            19
+          ],
+          "before": "5张A炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441419,
+          "side": 0,
+          "step": 44,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "单张小王",
+          "counts": [
+            13,
+            17,
+            9,
+            4
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441443,
+          "side": 1,
+          "step": 70,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": 1,
+          "target": "单张Q",
+          "counts": [
+            5,
+            2,
+            3,
+            11
+          ],
+          "before": "4张A炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441445,
+          "side": 0,
+          "step": 53,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -1,
+          "target": "单张A",
+          "counts": [
+            7,
+            3,
+            9,
+            18
+          ],
+          "before": "同花顺（到5）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441449,
+          "side": 0,
+          "step": 55,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 1,
+          "target": "单张A",
+          "counts": [
+            12,
+            4,
+            10,
+            14
+          ],
+          "before": "同花顺（到J）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441449,
+          "side": 1,
+          "step": 64,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "对子小王",
+          "counts": [
+            10,
+            4,
+            3,
+            12
+          ],
+          "before": "5张J炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441450,
+          "side": 0,
+          "step": 54,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": -1,
+          "new": -1,
+          "target": "对子8",
+          "counts": [
+            1,
+            4,
+            21,
+            15
+          ],
+          "before": "同花顺（到5）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441474,
+          "side": 0,
+          "step": 62,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": -3,
+          "target": "单张A",
+          "counts": [
+            18,
+            7,
+            1,
+            2
+          ],
+          "before": "过牌",
+          "after": "单张6"
+        },
+        {
+          "seed": 85441479,
+          "side": 1,
+          "step": 76,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": -3,
+          "target": "单张K",
+          "counts": [
+            1,
+            1,
+            6,
+            7
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85441480,
+          "side": 0,
+          "step": 51,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": -3,
+          "target": "对子A",
+          "counts": [
+            15,
+            12,
+            5,
+            4
+          ],
+          "before": "同花顺（到Q）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441487,
+          "side": 1,
+          "step": 49,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "单张小王",
+          "counts": [
+            23,
+            7,
+            3,
+            13
+          ],
+          "before": "4张3炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441510,
+          "side": 0,
+          "step": 42,
+          "changes": 8,
+          "group": "opponent_pass",
+          "old": -2,
+          "new": 2,
+          "target": "单张小王",
+          "counts": [
+            12,
+            4,
+            12,
+            12
+          ],
+          "before": "同花顺（到A）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441516,
+          "side": 0,
+          "step": 37,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": -3,
+          "new": -3,
+          "target": "同花顺（到Q）",
+          "counts": [
+            17,
+            9,
+            14,
+            4
+          ],
+          "before": "6张Q炸弹",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441522,
+          "side": 0,
+          "step": 40,
+          "changes": 1,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "对子2",
+          "counts": [
+            14,
+            4,
+            11,
+            22
+          ],
+          "before": "同花顺（到6）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441530,
+          "side": 0,
+          "step": 75,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -2,
+          "new": -2,
+          "target": "单张8",
+          "counts": [
+            1,
+            10,
+            11,
+            2
+          ],
+          "before": "过牌",
+          "after": "单张10"
+        },
+        {
+          "seed": 85441537,
+          "side": 1,
+          "step": 49,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": 1,
+          "new": 1,
+          "target": "单张大王",
+          "counts": [
+            14,
+            10,
+            3,
+            12
+          ],
+          "before": "同花顺（到J）",
+          "after": "过牌"
+        },
+        {
+          "seed": 85441538,
+          "side": 1,
+          "step": 74,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -1,
+          "new": 1,
+          "target": "单张K",
+          "counts": [
+            3,
+            5,
+            2,
+            1
+          ],
+          "before": "过牌",
+          "after": "单张A"
+        },
+        {
+          "seed": 85441549,
+          "side": 1,
+          "step": 49,
+          "changes": 1,
+          "group": "opponent_take",
+          "old": -3,
+          "new": 1,
+          "target": "单张小王",
+          "counts": [
+            12,
+            16,
+            6,
+            7
+          ],
+          "before": "过牌",
+          "after": "单张大王"
+        },
+        {
+          "seed": 85441557,
+          "side": 0,
+          "step": 30,
+          "changes": 2,
+          "group": "opponent_pass",
+          "old": 3,
+          "new": 3,
+          "target": "单张大王",
+          "counts": [
+            5,
+            23,
+            24,
+            20
+          ],
+          "before": "4张2炸弹",
+          "after": "过牌"
+        }
+      ]
+    }
+  }
+}

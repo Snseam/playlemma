@@ -1,0 +1,29 @@
+{
+  "sha256": "e85a3edcbd41dd374acc7372bb16ee07e7e52a2db7c9ad3e6da4b1919e416597",
+  "results": {
+    "auction": 157,
+    "auction_diff": 0,
+    "play": 1763,
+    "play_diff": 0,
+    "games": 96,
+    "draws": 0
+  },
+  "reference_run": {
+    "plan": {
+      "script": "e74a0d1ef5da9b096019d05b7e9e34522d4a1a83a9c3667f5dc139032a6b43f7",
+      "other": "6761a79ee2e3501b3ca1c0471b2e134b590b884afd30a8524a073a596ee5b1e3",
+      "versions": [
+        "v4.1",
+        "v6"
+      ],
+      "first": 79843001,
+      "deals": 192,
+      "reference": "HyperDou-Net v1.0, ysyms/HyperDou@3fb4eb91e401f375e9550fdd7de6428371aa7f7e, bid123",
+      "weight": "1d83b2e712c660ac5bacb5602fb879327f90e38f343d007ed433382817e7a672",
+      "metric": "signed DDZ54-call-v1 net score of one seat rotated over all three seats, mean over deals, two-sided 95% normal interval"
+    },
+    "shard": 0,
+    "candidate": "v6",
+    "utc": "2026-12-26T16:18:57.226387+00:00"
+  }
+}

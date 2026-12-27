@@ -1,0 +1,157 @@
+{
+  "role": "post-test description only; all differences are alternative minus V7",
+  "source": "8cb83b3656580a6b20e0f51f3cff0f82a4bfb3eb273f44fc10a9aa79083548ac",
+  "script": "f9d1a4b3ff487803a2776a971bd3833ed520ea153a8f1b82752cfce04fb2b0a3",
+  "totals": {
+    "base": {
+      "head": 59,
+      "net": -183,
+      "games": 182
+    },
+    "selected": {
+      "head": 57,
+      "net": -182,
+      "games": 182
+    }
+  },
+  "predicted_rows_actual_columns": {
+    "better": {
+      "worse": 9,
+      "n": 34,
+      "predicted_sum_six": 167,
+      "actual_sum": 1,
+      "head_sum": -2,
+      "better": 9,
+      "tie": 16
+    },
+    "tie": {
+      "better": 7,
+      "n": 10,
+      "predicted_sum_six": 0,
+      "actual_sum": 13,
+      "head_sum": 3,
+      "tie": 3
+    },
+    "worse": {
+      "worse": 8,
+      "n": 40,
+      "predicted_sum_six": -206,
+      "actual_sum": 23,
+      "head_sum": 7,
+      "tie": 20,
+      "better": 12
+    }
+  },
+  "agreement": {
+    "all": {
+      "same_direction": 17,
+      "opposite_direction": 21,
+      "actual_only_tie": 36,
+      "simulation_only_tie": 7,
+      "both_tie": 3
+    },
+    "selected_alternative": {
+      "opposite_direction": 9,
+      "same_direction": 9,
+      "actual_only_tie": 16
+    },
+    "shadow": {
+      "same_direction": 8,
+      "actual_only_tie": 20,
+      "opposite_direction": 12,
+      "simulation_only_tie": 7,
+      "both_tie": 3
+    }
+  },
+  "next_lead": {
+    "base": {
+      "self": 27,
+      "partner": 29,
+      "opponents": 28
+    },
+    "selected": {
+      "self": 27,
+      "opponents": 32,
+      "partner": 25
+    },
+    "alternative": {
+      "self": 21,
+      "opponents": 36,
+      "partner": 27
+    }
+  },
+  "examples": {
+    "worse_worse": {
+      "seed": 86110001,
+      "side": 1,
+      "step": 26,
+      "seat": 1,
+      "predicted": -1.8333333333333333,
+      "v7": 3,
+      "alternative": 2
+    },
+    "better_worse": {
+      "seed": 86110002,
+      "side": 1,
+      "step": 26,
+      "seat": 3,
+      "predicted": 0.3333333333333333,
+      "v7": 1,
+      "alternative": -3
+    },
+    "better_better": {
+      "seed": 86110003,
+      "side": 1,
+      "step": 39,
+      "seat": 1,
+      "predicted": 0.3333333333333333,
+      "v7": 2,
+      "alternative": 3
+    },
+    "worse_tie": {
+      "seed": 86110008,
+      "side": 0,
+      "step": 17,
+      "seat": 0,
+      "predicted": -1.1666666666666667,
+      "v7": -3,
+      "alternative": -3
+    },
+    "worse_better": {
+      "seed": 86110008,
+      "side": 1,
+      "step": 0,
+      "seat": 3,
+      "predicted": -2.1666666666666665,
+      "v7": -1,
+      "alternative": 1
+    },
+    "tie_better": {
+      "seed": 86110015,
+      "side": 0,
+      "step": 0,
+      "seat": 0,
+      "predicted": 0.0,
+      "v7": 2,
+      "alternative": 3
+    },
+    "better_tie": {
+      "seed": 86110022,
+      "side": 0,
+      "step": 61,
+      "seat": 2,
+      "predicted": 1.8333333333333333,
+      "v7": -3,
+      "alternative": -3
+    },
+    "tie_tie": {
+      "seed": 86110030,
+      "side": 0,
+      "step": 71,
+      "seat": 0,
+      "predicted": 0.0,
+      "v7": -3,
+      "alternative": -3
+    }
+  }
+}

@@ -1,5 +1,0 @@
-{
-  "identical_deals": 14000,
-  "identical_games": 28000,
-  "check": "preload V9, require distinct handles in each worker, compare entire games including action indices"
-}

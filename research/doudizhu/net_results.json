@@ -1,0 +1,17 @@
+{
+  "cases": 29,
+  "decisions_both_teams": 20,
+  "group_counts": {
+    "past_multiplier": 24,
+    "live_pool": 5
+  },
+  "variable_multiplier": 4,
+  "worlds": 876,
+  "physical_deals": 1300,
+  "leaves": 9714,
+  "mixed": 3,
+  "solved": 29,
+  "primary_sha256": "f4ddbf25ba1e2f18a6ce7ee8687f96949958ace591b37a79604d884fb6727453",
+  "archive_sha256": "16dcda3461235e5317f325497812adc140ea9af48319f0c1d128e2433dab8af0",
+  "seconds": 26.342
+}

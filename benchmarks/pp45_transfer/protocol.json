@@ -1,0 +1,64 @@
+{
+  "plan": {
+    "train": {
+      "first": 928100001,
+      "deals": 32768,
+      "endings": 1000,
+      "bonuses": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    "dev": {
+      "first": 928200001,
+      "deals": 2048,
+      "endings": 160,
+      "bonuses": [
+        4,
+        8
+      ]
+    },
+    "test": {
+      "first": 928300001,
+      "deals": 16384,
+      "endings": 400,
+      "bonuses": [
+        1,
+        2,
+        6,
+        9
+      ]
+    }
+  },
+  "arms": [
+    "e7",
+    "locked",
+    "direct",
+    "hyper"
+  ],
+  "opponent": "v8-6 pure",
+  "objective": "net",
+  "primary": "Mean net over test bonuses and both seats by deal. Hyper must beat all three controls with Bonferroni two-sided 95% familywise intervals.",
+  "method": "Paired normal intervals. Treat the four test bonuses as fixed strata. Locked uses the trained hyper head materialized at 10 on all rules.",
+  "auxiliary": "Win rate, individual bonuses and exact endings are descriptive.",
+  "sha256": {
+    "benchmarks/pp45_transfer/data.py": "80b0854b850c9fac075281cf1eeb0dc538d6da8bc20f4387cdb08f92bfb3f43f",
+    "benchmarks/pp45_transfer/train.py": "57d5c76d1fce7a05187ffc1cafb8116072a34b6d651ba717273676c5f093a16d",
+    "benchmarks/pp45_transfer/trial.py": "81e997ba32ce798390ef8cc3968636c4a6478af4ff64e9f4cf6268ae47e59cab",
+    "benchmarks/pp45_transfer/models.json": "03133aaec4beaa6a498e2e222add9a6c3322ded0870150e8d5bcc0e186da8174",
+    "research/pp45/bonus.py": "26184d24021ad775884c640610016275a767b802258d33cd142f41dde0a4ed1b",
+    "research/pp45/transfer.py": "38b0b8b9a4eb4433d25f943a4f6d5b992b83ca6fabd5218bffa27bf79700f4ec",
+    "projects/pp45/pp45/engine.py": "364b660c5373469aa642756b72e13eaea057afd7182427708d08ef57777e19db",
+    "projects/pp45/pp45/player.py": "6b52e46eb20d848ee26cff25b44e96bd1cdc32e6fa1ed3c619a9a20028e0bb6d",
+    "projects/pp45/pp45/belief.py": "754b81adc7424a69f96227b0c2e9f5ea45ace61dd26aff0d7a91c766e3dd02c3",
+    "projects/pp45/compact/policy.py": "97a390fc26b087e095f7866603a67cb6813c5232cb873878eb96b3223723ee60",
+    "projects/pp45/challenge/student.py": "af3a74d98a9222343cc003a91b5082ad87f4eae8ac84163fa03c142e80f8e59d",
+    "projects/pp45/challenge/student.cpp": "eb4ab6bfc684f8e7d171fa291448a037686965d13a530c76ae9f0381a6af7cfa",
+    "projects/pp45/challenge/encode.hpp": "cacafddf6743f36449125c9a0198410744425ac68aea33e526695eca2e638db0",
+    "projects/pp45/challenge/rules.hpp": "bdafa82ff92ad34807bdd25c95100d4ec595bf36185fd4a65740a63b0252214e",
+    "projects/pp45/v12_data/imit/e7.bin": "d0b48569860a6edaf0aec18b3af3a30d9c0adf02a837457f2eae5970fb4e7a9f",
+    "projects/pp45/compact_data/v8-6.bin": "cf2234283c513bd4fa18b71ee6df2d83fd9f82f330846a2127ce89d1da9f63a1"
+  }
+}

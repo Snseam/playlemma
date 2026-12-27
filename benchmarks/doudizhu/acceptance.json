@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "deals": 512,
+      "opponents": "guard",
+      "reference": "v1",
+      "results": {
+        "v0": {
+          "decisions": 19030,
+          "draws": 21,
+          "games": 1536,
+          "mean_us": 2.806,
+          "net": -0.120443,
+          "net_change": {
+            "ci95": [
+              -0.25289,
+              0.208619
+            ],
+            "mean": -0.022135
+          },
+          "p95_us": 7.875,
+          "win_change": {
+            "ci95": [
+              -0.039409,
+              0.009461
+            ],
+            "mean": -0.014974
+          },
+          "win_credit": 0.406576,
+          "wins": 614
+        },
+        "v1": {
+          "decisions": 19373,
+          "draws": 21,
+          "games": 1536,
+          "mean_us": 11.957,
+          "net": -0.098307,
+          "p95_us": 41.291,
+          "win_credit": 0.421549,
+          "wins": 637
+        },
+        "v2": {
+          "decisions": 19628,
+          "draws": 21,
+          "games": 1536,
+          "mean_us": 19.48,
+          "net": 0.349609,
+          "net_change": {
+            "ci95": [
+              0.264914,
+              0.630919
+            ],
+            "mean": 0.447917
+          },
+          "p95_us": 99.916,
+          "win_change": {
+            "ci95": [
+              0.041325,
+              0.077164
+            ],
+            "mean": 0.059245
+          },
+          "win_credit": 0.480794,
+          "wins": 728
+        }
+      }
+    }
+  ],
+  "log_sha256": "00846421e9aae9ffb740fa1432404dc63b15d1097ed2194d0b7849f8aa5296a8",
+  "passed": true
+}

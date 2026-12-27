@@ -1,0 +1,24 @@
+{
+  "budget": "Mac single process and numeric thread, nice 19, CI/load guards every 16 deals. At most 515 seconds and end 110 seconds before deadline.",
+  "deadline": 1798322550,
+  "deals": 1024,
+  "first": 89000001,
+  "full_pairs": 8,
+  "inference": "Primary net difference: 95% lower limit >0. Report win delta. Require win lower limit >=0 as well for a joint improvement. Each vs original requires both lower limits >50% and >0. Use per-deal means of both legs, 1.96 sample SE, draws half and zero. Include unchanged deals. Leave out each whole deal in turn for mean sensitivity. Report role, both-loss, bomb and spring components.",
+  "method": "Run all V8.3 games, log every advisor override. Independently run V8.5 from the start if an opponent-response override occurred or in the first full_pairs deals. Otherwise identical by induction. Replay every game, re-infer both policies on sampled pairs starting at first every stride and cross-check first differences.",
+  "parent": "7866dfc4ba12f838440344d52abea2fd02030dd400280103bae16e8b328e78c4",
+  "previous_dev": "8126f1f03d192f84f2f17fff0ad06909160326f506808eefc0b66a007f536309",
+  "regression_only": [
+    88000286,
+    88000441
+  ],
+  "schedule": "bid123",
+  "scope": "Development. V8.5 suppresses only V8.3 win review when responding to an opponent. Each vs original HyperDou-Net v1.0 on both assignments of the same deal and same bid123. No tuning, pooling or extension.",
+  "sha256": {
+    "base_match.py": "4d03a4e94e05a6378ac52d8ae5cea9fda64fb234eafdecadfb8c0c5e150ba940",
+    "paired.py": "a9326bca6d1c83c50ac94f201ee6064a176194e45a55c37bc159b9788e0aea14",
+    "policy.py": "7237bfa1e6595eb75433b206f31560016392d6a52fff0575a9e8b5d219c81017",
+    "trial.py": "bc9926d0f9677c50637d4aa04c1cbddc9bad048404d44b1f660e753b90447703"
+  },
+  "stride": 128
+}

@@ -1,0 +1,13 @@
+{
+  "actions": 313,
+  "discrepancies": 0,
+  "games": 8,
+  "limit": 4,
+  "offset": 2048,
+  "pairs": {
+    "FPDou-winrate": 4
+  },
+  "seconds": 1.17,
+  "stage": "transfer"
+}
+

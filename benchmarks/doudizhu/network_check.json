@@ -1,0 +1,42 @@
+{
+  "runtime": "1.23.2",
+  "numpy": "2.2.6",
+  "checks": {
+    "WP-landlord": {
+      "positions": 80,
+      "values": 968,
+      "disagreements": 0,
+      "max_error": 4.76837158203125e-06
+    },
+    "ADP-landlord": {
+      "positions": 80,
+      "values": 968,
+      "disagreements": 0,
+      "max_error": 0.000213623046875
+    },
+    "WP-landlord_down": {
+      "positions": 77,
+      "values": 365,
+      "disagreements": 0,
+      "max_error": 7.152557373046875e-07
+    },
+    "ADP-landlord_down": {
+      "positions": 77,
+      "values": 365,
+      "disagreements": 0,
+      "max_error": 1.33514404296875e-05
+    },
+    "WP-landlord_up": {
+      "positions": 75,
+      "values": 414,
+      "disagreements": 0,
+      "max_error": 1.0579824447631836e-06
+    },
+    "ADP-landlord_up": {
+      "positions": 75,
+      "values": 414,
+      "disagreements": 0,
+      "max_error": 3.0517578125e-05
+    }
+  }
+}

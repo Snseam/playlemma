@@ -1,0 +1,172 @@
+{
+  "batches": {
+    "dev-a": {
+      "counts": {
+        "deals": 256,
+        "open_straight": 54,
+        "open_single": 66,
+        "open_triple": 46,
+        "open_pair": 31,
+        "forced_single": 9,
+        "forced": 12,
+        "eligible_single": 9,
+        "eligible": 12,
+        "open_pairs": 45,
+        "open_plane": 13,
+        "forced_pair": 3,
+        "eligible_pair": 3,
+        "open_four": 1
+      },
+      "seeds": [
+        962000010,
+        962000049,
+        962000066,
+        962000071,
+        962000072,
+        962000159,
+        962000165,
+        962000177,
+        962000202,
+        962000231,
+        962000236,
+        962000251
+      ]
+    },
+    "dev-b": {
+      "counts": {
+        "deals": 256,
+        "open_pair": 37,
+        "open_plane": 4,
+        "open_straight": 61,
+        "open_pairs": 28,
+        "open_single": 73,
+        "forced_single": 9,
+        "forced": 12,
+        "eligible_single": 9,
+        "eligible": 12,
+        "open_triple": 53,
+        "forced_pair": 3,
+        "eligible_pair": 3
+      },
+      "seeds": [
+        963000008,
+        963000014,
+        963000038,
+        963000045,
+        963000063,
+        963000082,
+        963000086,
+        963000103,
+        963000109,
+        963000160,
+        963000216,
+        963000239
+      ]
+    },
+    "round2/a": {
+      "counts": {
+        "deals": 1024,
+        "open_single": 257,
+        "open_pair": 137,
+        "open_plane": 44,
+        "open_straight": 238,
+        "open_pairs": 177,
+        "open_triple": 165,
+        "forced_single": 6,
+        "forced": 19,
+        "eligible_single": 6,
+        "eligible": 19,
+        "forced_pair": 13,
+        "eligible_pair": 13,
+        "open_four": 6
+      },
+      "seeds": [
+        972000022,
+        972000030,
+        972000037,
+        972000067,
+        972000201,
+        972000223,
+        972000259,
+        972000313,
+        972000531,
+        972000601,
+        972000655,
+        972000658,
+        972000698,
+        972000706,
+        972000725,
+        972000795,
+        972000944,
+        972000964,
+        972000980
+      ]
+    },
+    "round2/b": {
+      "counts": {
+        "deals": 1024,
+        "open_straight": 231,
+        "open_triple": 145,
+        "open_pairs": 203,
+        "open_single": 262,
+        "open_pair": 136,
+        "open_plane": 46,
+        "forced_single": 13,
+        "forced": 23,
+        "eligible_single": 11,
+        "eligible": 20,
+        "forced_pair": 10,
+        "eligible_pair": 9,
+        "open_four": 1
+      },
+      "seeds": [
+        973000011,
+        973000020,
+        973000081,
+        973000092,
+        973000169,
+        973000171,
+        973000180,
+        973000402,
+        973000495,
+        973000505,
+        973000698,
+        973000748,
+        973000804,
+        973000847,
+        973000875,
+        973000901,
+        973000918,
+        973000933,
+        973000949,
+        973000950
+      ]
+    }
+  },
+  "totals": {
+    "deals": 2560,
+    "open_straight": 584,
+    "open_single": 658,
+    "open_triple": 409,
+    "open_pair": 341,
+    "forced_single": 37,
+    "forced": 66,
+    "eligible_single": 35,
+    "eligible": 63,
+    "open_pairs": 453,
+    "open_plane": 107,
+    "forced_pair": 29,
+    "eligible_pair": 28,
+    "open_four": 8
+  },
+  "rate": 0.024609375,
+  "rare_below": 0.01,
+  "phase": {
+    "bonus": 2.0,
+    "cut": 0.205,
+    "n": 544,
+    "power": 0.8,
+    "prior": 4.5,
+    "top": 6
+  }
+}

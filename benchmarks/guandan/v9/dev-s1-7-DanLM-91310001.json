@@ -1,0 +1,43 @@
+{
+  "phase": "development",
+  "run": "s1",
+  "config": 7,
+  "weights": "5e7109ac81a79208e19432b9853f43f6eaeb89e9547fef52ed75fef3277402dd",
+  "seed": 91310001,
+  "deals": 156,
+  "seconds": 67.90292866621166,
+  "log": "1301d94450ddd646b0384e00e53c8190c3c424c8150cd487d02a4892d271b29c",
+  "native": {
+    "../v8/cards.hpp": "074879a0f5a943ca0055108b30fbbc350918a7a160e4b70247025d084bce533d",
+    "../v8/policy.hpp": "71442e1ef4f4d5f4cc3ab6e73f7f907f41d189bf528084df1a7a4f79499eb0f0",
+    "../v8/belief.hpp": "88294ab37963fc41effcd6345570e3557687210b1b4e3cad037d09151be276fc",
+    "../v8/counter.hpp": "1814abb5a6b650fbbce51437a58f17f5c6c3889b62d80f9dd81086361e3b4525",
+    "../v8/value.hpp": "78a7b9b0085dbca48ffdd003d50c48101f436444cc55a480084c5a536e2329ee",
+    "features.hpp": "7134753fbb603042274d1c07b6caef4d8982cbae1dd40f442d5e13e7085dc141",
+    "records.hpp": "a4c9d4b07c464b56ec5cd42252d95d7c76c29507857dc7f714f23b012f8d1c3f",
+    "student.cpp": "9099bb3dc9ba67d74a6c6f413c62e19ce0f9a7f22b7e1f69aca8f891f83098bd"
+  },
+  "policy": "b12a4878f5b83c1dd27bb58a4ee2ea99867ca34c99e5d1579c50dfbf43d5acb3",
+  "summary": {
+    "net": {
+      "mean": 0.10576923076923077,
+      "ci95": [
+        -0.07692307692307693,
+        0.2916666666666667
+      ]
+    },
+    "win": {
+      "mean": 0.5224358974358975,
+      "ci95": [
+        0.483974358974359,
+        0.5641025641025641
+      ]
+    },
+    "games": 312,
+    "deals": 156,
+    "policy_us_per_action": {
+      "V9": 63.419,
+      "DanLM": 4593.299
+    }
+  }
+}

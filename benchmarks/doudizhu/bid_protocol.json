@@ -1,0 +1,44 @@
+{
+  "calibration": [
+    42000001,
+    42000512
+  ],
+  "ci": "average the three paired differences per seed; mean +/- 1.96 SE across seeds",
+  "epochs": 80,
+  "l2": 0.005,
+  "learning_rate": 0.25,
+  "model": "13 standardized features, binary logistic regression, intercept recalibrated",
+  "net": "focus seat settlement",
+  "primary": "V3 vs V2 with two Guard players; lower paired CI > 0 for both endpoints",
+  "runtime": "experimental only; keep standard V2 regardless of result",
+  "sha256": {
+    "arena.py": "18d7edfcb0c9a126306750cead426a5866509b4e8f9fe981a01bbdda5ac7a9a6",
+    "bid_labels.jsonl": "2251dd6be09d6e00a7df3d37035b85a38380e30fb4f019e9e7b2cd22f9023277",
+    "bid_model.json": "8ea38bb985be44f1c1cee78be4b9e660e14f854b8c5a4a6501e4e0d55cd24bfd",
+    "bid_model.py": "5d652e72ae13fcee232ef0b567ea6f26704c5fc6830ff2b9f52fffc634821b7f",
+    "player.py": "b90e9338cc8cd565d39b0ea3392d53d059f80676fab19f5200cac1c0f78ce7ce",
+    "rules.py": "17abd1452137127764c1420842161322e002203433c8e5084c92d94632f67356",
+    "train_bid.py": "0aea0d07fdbb6f91aa9da6ed8da045f00ad2016e82113a0ea9d02eb3e4d918a6"
+  },
+  "target": "V2 landlord win in forced 1-point contract, before bottom reveal",
+  "test": {
+    "challengers": [
+      "v3"
+    ],
+    "deals": 512,
+    "first_seed": 95000001,
+    "opponent": "guard",
+    "reference": "v2"
+  },
+  "thresholds": [
+    0.46,
+    0.56,
+    0.66
+  ],
+  "timing": "focus policy calls only, legal actions excluded",
+  "training": [
+    41000001,
+    41004096
+  ],
+  "win": "team win credit 1, draw 0.5, loss 0"
+}

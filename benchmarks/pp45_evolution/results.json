@@ -1,0 +1,2927 @@
+{
+  "prior": {
+    "hands": 346395,
+    "omissions": [
+      "V12 local development uses the preflight ranges, without a complete raw dev replay inventory.",
+      "No exhaustive scan of pre-V12 archives, side experiments, tests or unrecorded warmups.",
+      "No pp45_kl, pp45_adapt, pp45_transfer or pp45_dynamic sweep.",
+      "No synthetic hidden worlds, external games or new runs outside the listed sources."
+    ],
+    "scope": "PP45 including reserved windows through round 13. Groups can overlap.",
+    "seeds": 346402
+  },
+  "protocol": {
+    "code": {
+      "cycle": "0a30ce3850feb68e132015fbb2568bab86c4b42f9bda4b6cbdcaa4999ac85f9d",
+      "gate": "76be160ae220b436bfb5a67c94b8cd3b3c81a2e039ba3c69846a80028238dfd1",
+      "history": "1631ee70014fd7328341456ce7f269f1eec30dcfb1e9b7b36054be3dda9bcd53",
+      "league": "18da0e6b0fb4f888888047e0fd4d3e3bb84f5f77d189c7c9dc23fd041c30177f",
+      "policies": "97a0914ee2d77f81a633608d9bb4b4cd554118802f691c3ebac21e14889953bc",
+      "store": "4906fe297cf50bb9028afa7be758871ad6622ab724ea08c673eda1f72db18c06",
+      "train": "f6e8086f41f97138fe83a5dd8ca0f0eedec2e2a44c9454420f508e5d6e5664ec"
+    },
+    "draws": 4000,
+    "engine": "ca644a1f6f34a10d236d3d6b81e7307a458b355048865b4804b4c28998f16cfb",
+    "limits": {
+      "game_ms": 30000,
+      "min_gain": 0.001,
+      "net_margin": 0.02,
+      "p95_ms": 200,
+      "p99_ms": 500,
+      "step_ms": 5000,
+      "win_margin": 0.005
+    },
+    "machine": "arm64",
+    "numpy": "2.3.5",
+    "opponents": "equal",
+    "python": "3.12.12",
+    "rules": "qsai2_pp45_v1",
+    "selection": [
+      "model",
+      "search",
+      "joint",
+      "free"
+    ],
+    "system": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "replication": {
+    "digest": "0ef1a8b60c4012147ad51ae2041a78c9831c6d669bcb9b7617bf01b9c1b020d0",
+    "draws": 4000,
+    "evaluation": {
+      "deals": 1024,
+      "games": 57344,
+      "steps": 779090
+    },
+    "opponents": [
+      "deep",
+      "specialist"
+    ],
+    "parent": "47a75da2dbbe8f82a381c05ba8ea98759b056998eb8c433309eee51b8ad32883",
+    "recipe": {
+      "bonus": 2.0,
+      "card": "5330e77b78d93c762ffde3d2",
+      "decision": "explore",
+      "focus": "search",
+      "guard": 0.0,
+      "pilot": 128,
+      "prior": 1.5,
+      "ridge": 0.012,
+      "teacher": 0.0
+    },
+    "scores": {
+      "free": {
+        "delta_net": {
+          "ci95": [
+            0.009114583333333334,
+            0.039388020833333336
+          ],
+          "groups": [
+            0.02490234375,
+            0.0224609375,
+            0.0185546875,
+            0.021484375,
+            0.0234375,
+            0.0263671875
+          ],
+          "mean": 0.022867838541666668
+        },
+        "delta_win": {
+          "ci95": [
+            0.0,
+            0.004720052083333333
+          ],
+          "groups": [
+            0.00244140625,
+            0.001953125,
+            0.001953125,
+            0.00244140625,
+            0.001953125,
+            0.00244140625
+          ],
+          "mean": 0.002197265625
+        }
+      },
+      "free_minus_model": {
+        "delta_net": {
+          "ci95": [
+            -0.00341796875,
+            0.003745524088541674
+          ],
+          "groups": [
+            0.00341796875,
+            -0.00244140625,
+            -0.0029296875,
+            -0.001953125,
+            0.0009765625,
+            0.00244140625
+          ],
+          "mean": -8.138020833333333e-05
+        },
+        "delta_win": {
+          "ci95": [
+            -0.0008138020833333333,
+            0.000244140625
+          ],
+          "groups": [
+            0.0,
+            -0.00048828125,
+            -0.00048828125,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean": -0.00016276041666666666
+        }
+      },
+      "model": {
+        "delta_net": {
+          "ci95": [
+            0.009114583333333334,
+            0.039227294921875
+          ],
+          "groups": [
+            0.021484375,
+            0.02490234375,
+            0.021484375,
+            0.0234375,
+            0.0224609375,
+            0.02392578125
+          ],
+          "mean": 0.02294921875
+        },
+        "delta_win": {
+          "ci95": [
+            0.0,
+            0.0048828125
+          ],
+          "groups": [
+            0.00244140625,
+            0.00244140625,
+            0.00244140625,
+            0.00244140625,
+            0.001953125,
+            0.00244140625
+          ],
+          "mean": 0.0023600260416666665
+        }
+      },
+      "snapshot": {
+        "delta_net": {
+          "ci95": [
+            0.00439453125,
+            0.03369140625
+          ],
+          "groups": [
+            0.01806640625
+          ],
+          "mean": 0.01806640625
+        },
+        "delta_win": {
+          "ci95": [
+            -0.00048828125,
+            0.00439453125
+          ],
+          "groups": [
+            0.001953125
+          ],
+          "mean": 0.001953125
+        }
+      }
+    },
+    "seed": 170320,
+    "snapshot": "021e9245c8cad72a2b68cb529c912daa9828371c9f8868488a65d12811d02128",
+    "source": "8b748bca8133c7c2c532ac67ad1d2336d98aba2105ddca0763239ff6a4d36479",
+    "training_games": 6144,
+    "training_positions": [
+      606,
+      553,
+      589,
+      605,
+      545,
+      629
+    ],
+    "versions": [
+      {
+        "free": "a18a463c33084794db09e3897dbe09b28b5b29e0e726d44e581b4d83a80685a2",
+        "model": "85b85419a74633c33328f7edc478fbf7706f761da2e57a88e28da2255a59d2d6"
+      },
+      {
+        "free": "6fb6c0e5148fe08e14215ed0fe9b1da1857c37b3f86cc32d7ac3ebe5cf8a1f9d",
+        "model": "8b07e6973c61ecc802b0f640701e78f5accc6e2f42732b28939e9320045429c4"
+      },
+      {
+        "free": "e31a520c5fdb6c7aebe6dc5c2c18ce59cbb30a63392112dc68c37a3945ebb9c4",
+        "model": "8ee7cfdf95e8e8ee56755dd7fa475086d0a536d46a5a8d713a846eb793f5e75b"
+      },
+      {
+        "free": "1ebf9933cad42b50da8f5b8461a686a46fd6535220c9f3ed1bec5413f2326d48",
+        "model": "48785189d1876a62d665aa39f5ea6e0282efe73ce431596327f905f4e1f66169"
+      },
+      {
+        "free": "3943cfbf5372e88738e44a4b0f136c0dce455e8e30491fbe5acfe64aa3571609",
+        "model": "320a7a1be67729fbdb7a5329aea3ac6855f65d629759e7b99c2341a5a901805e"
+      },
+      {
+        "free": "20c194fc41cc78ee30b6af8bf331f05b830b48778071aa87052a45280fa916a4",
+        "model": "492de11b70224b12e735555a271719cd38a92f435dcbf455dfc41c207ce2b29e"
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "arena_inputs": 6,
+      "audit": {
+        "candidate": "47a75da2dbbe8f82a381c05ba8ea98759b056998eb8c433309eee51b8ad32883",
+        "control": "deep",
+        "deals": 2304,
+        "games": 19456,
+        "passed": false,
+        "refit": true,
+        "report": "e99e691a96f52f273d7e2d73232c47a5803e810f4ee53a63d632f917e283a01a",
+        "rerun_per_phase": 2,
+        "round": 1,
+        "steps": 256926
+      },
+      "changes": 45,
+      "confirmation": {
+        "arms": {
+          "47a75da2dbbe8f82a381c05ba8ea98759b056998eb8c433309eee51b8ad32883": {
+            "deep": {
+              "bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "changed_deals": 37,
+              "changed_games": 37,
+              "changed_net_deals": 13,
+              "changed_rate": 0.024088541666666668,
+              "changed_win_deals": 4,
+              "delta_bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_net": {
+                "ci95": [
+                  -0.006510416666666667,
+                  0.014322916666666666
+                ],
+                "mean": 0.00390625
+              },
+              "delta_remaining": {
+                "ci95": [
+                  -0.006510416666666667,
+                  0.014322916666666666
+                ],
+                "mean": 0.00390625
+              },
+              "delta_shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_win": {
+                "ci95": [
+                  -0.0013020833333333333,
+                  0.00390625
+                ],
+                "mean": 0.0013020833333333333
+              },
+              "double_losses": 1,
+              "double_wins": 3,
+              "net": {
+                "ci95": [
+                  -0.006510416666666667,
+                  0.014322916666666666
+                ],
+                "mean": 0.00390625
+              },
+              "remaining": {
+                "ci95": [
+                  -0.006510416666666667,
+                  0.014322916666666666
+                ],
+                "mean": 0.00390625
+              },
+              "shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "splits": 764,
+              "win": {
+                "ci95": [
+                  0.4986979166666667,
+                  0.50390625
+                ],
+                "mean": 0.5013020833333334
+              }
+            },
+            "specialist": {
+              "bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "changed_deals": 37,
+              "changed_games": 38,
+              "changed_net_deals": 13,
+              "changed_rate": 0.024739583333333332,
+              "changed_win_deals": 4,
+              "delta_bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_net": {
+                "ci95": [
+                  -0.006510416666666667,
+                  0.013671875
+                ],
+                "mean": 0.0032552083333333335
+              },
+              "delta_remaining": {
+                "ci95": [
+                  -0.006510416666666667,
+                  0.013671875
+                ],
+                "mean": 0.0032552083333333335
+              },
+              "delta_shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_win": {
+                "ci95": [
+                  -0.0013020833333333333,
+                  0.00390625
+                ],
+                "mean": 0.0013020833333333333
+              },
+              "double_losses": 0,
+              "double_wins": 1,
+              "net": {
+                "ci95": [
+                  -0.0052246093749999944,
+                  0.008463541666666666
+                ],
+                "mean": 0.0013020833333333333
+              },
+              "remaining": {
+                "ci95": [
+                  -0.0052246093749999944,
+                  0.008463541666666666
+                ],
+                "mean": 0.0013020833333333333
+              },
+              "shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "splits": 767,
+              "win": {
+                "ci95": [
+                  0.5,
+                  0.501953125
+                ],
+                "mean": 0.5006510416666666
+              }
+            }
+          },
+          "deep": {
+            "deep": {
+              "bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "changed_deals": 0,
+              "changed_games": 0,
+              "changed_net_deals": 0,
+              "changed_rate": 0.0,
+              "changed_win_deals": 0,
+              "delta_bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_net": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_remaining": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_win": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "double_losses": 0,
+              "double_wins": 0,
+              "net": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "remaining": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "splits": 768,
+              "win": {
+                "ci95": [
+                  0.5,
+                  0.5
+                ],
+                "mean": 0.5
+              }
+            },
+            "specialist": {
+              "bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "changed_deals": 0,
+              "changed_games": 0,
+              "changed_net_deals": 0,
+              "changed_rate": 0.0,
+              "changed_win_deals": 0,
+              "delta_bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_net": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_remaining": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_win": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "double_losses": 3,
+              "double_wins": 2,
+              "net": {
+                "ci95": [
+                  -0.012369791666666666,
+                  0.0078125
+                ],
+                "mean": -0.001953125
+              },
+              "remaining": {
+                "ci95": [
+                  -0.012369791666666666,
+                  0.0078125
+                ],
+                "mean": -0.001953125
+              },
+              "shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "splits": 763,
+              "win": {
+                "ci95": [
+                  0.4967447916666667,
+                  0.501953125
+                ],
+                "mean": 0.4993489583333333
+              }
+            }
+          }
+        },
+        "bootstrap": {
+          "draws": 4000,
+          "seed": 270116,
+          "unit": "deal"
+        },
+        "control": "deep",
+        "deals": 768,
+        "opponents": [
+          "deep",
+          "specialist"
+        ],
+        "weighted": {
+          "47a75da2dbbe8f82a381c05ba8ea98759b056998eb8c433309eee51b8ad32883": {
+            "bombs": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_bombs": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_net": {
+              "ci95": [
+                -0.006510416666666667,
+                0.014322916666666666
+              ],
+              "mean": 0.0035807291666666665
+            },
+            "delta_remaining": {
+              "ci95": [
+                -0.006510416666666667,
+                0.014322916666666666
+              ],
+              "mean": 0.0035807291666666665
+            },
+            "delta_shutout": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_win": {
+              "ci95": [
+                -0.0013020833333333333,
+                0.00390625
+              ],
+              "mean": 0.0013020833333333333
+            },
+            "net": {
+              "ci95": [
+                -0.004557291666666667,
+                0.009765625
+              ],
+              "mean": 0.0026041666666666665
+            },
+            "remaining": {
+              "ci95": [
+                -0.004557291666666667,
+                0.009765625
+              ],
+              "mean": 0.0026041666666666665
+            },
+            "shutout": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "win": {
+              "ci95": [
+                0.4996744791666667,
+                0.5026041666666666
+              ],
+              "mean": 0.5009765625
+            }
+          },
+          "deep": {
+            "bombs": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_bombs": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_net": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_remaining": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_shutout": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_win": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "net": {
+              "ci95": [
+                -0.006184895833333333,
+                0.00390625
+              ],
+              "mean": -0.0009765625
+            },
+            "remaining": {
+              "ci95": [
+                -0.006184895833333333,
+                0.00390625
+              ],
+              "mean": -0.0009765625
+            },
+            "shutout": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "win": {
+              "ci95": [
+                0.4983723958333333,
+                0.5009765625
+              ],
+              "mean": 0.4996744791666667
+            }
+          }
+        }
+      },
+      "dev": {
+        "control": {
+          "delta_net": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "delta_win": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "free": {
+          "delta_net": {
+            "ci95": [
+              -0.01171875,
+              0.0185546875
+            ],
+            "mean": 0.0029296875
+          },
+          "delta_win": {
+            "ci95": [
+              -0.00390625,
+              0.00390625
+            ],
+            "mean": 0.0
+          }
+        },
+        "joint": {
+          "delta_net": {
+            "ci95": [
+              -0.017578125,
+              0.017578125
+            ],
+            "mean": 0.0009765625
+          },
+          "delta_win": {
+            "ci95": [
+              -0.00390625,
+              0.00390625
+            ],
+            "mean": 0.0
+          }
+        },
+        "model": {
+          "delta_net": {
+            "ci95": [
+              -0.0068359375,
+              0.0205078125
+            ],
+            "mean": 0.005859375
+          },
+          "delta_win": {
+            "ci95": [
+              -0.001953125,
+              0.0048828125
+            ],
+            "mean": 0.0009765625
+          }
+        },
+        "parent": {
+          "delta_net": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "delta_win": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "search": {
+          "delta_net": {
+            "ci95": [
+              -0.0283203125,
+              0.009765625
+            ],
+            "mean": -0.00732421875
+          },
+          "delta_win": {
+            "ci95": [
+              -0.0029296875,
+              0.0029296875
+            ],
+            "mean": 0.0
+          }
+        },
+        "shuffle": {
+          "delta_net": {
+            "ci95": [
+              -0.017578125,
+              0.00146484375
+            ],
+            "mean": -0.00537109375
+          },
+          "delta_win": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        }
+      },
+      "end": 1798353030.11437,
+      "fit": {
+        "data_sha": "a23f1bf5470ed9f6e28e9f5a2e25e46f05a4b84ccf55225be2ebe626468df160",
+        "losses": {
+          "anchored": {
+            "train": 0.7654322576256641,
+            "validation": 0.7516588123225182
+          },
+          "free": {
+            "train": 0.7380514614070025,
+            "validation": 0.7748839500836192
+          },
+          "parent": {
+            "train": 1.2603299456023704,
+            "validation": 1.2810891650784995
+          },
+          "shuffle": {
+            "train": 1.2441006254216658,
+            "validation": 1.2837097175006016
+          }
+        },
+        "train": 621,
+        "validation": 141,
+        "versions": {
+          "free": "61913827f2eb54625cb5c28236faf40bc31df625679ca009f348fe32bdbce913",
+          "joint": "f254f2dc538bdbcb34ebe5590ae15438ce6980339ce8cf9a0769690375887b63",
+          "model": "47a75da2dbbe8f82a381c05ba8ea98759b056998eb8c433309eee51b8ad32883",
+          "search": "42b45bdf00c38c404afc730788767746b37aad179144d1c43b3e3a01c3fffdcb",
+          "shuffle": "2c6fab5f08d25fa2a3702ac2cf3e5ae8e1cfb20b58f014ff735630fb37482c69"
+        }
+      },
+      "parent": "deep",
+      "recipe": {
+        "bonus": 2.0,
+        "card": "95226600cb141d3997db7745",
+        "decision": "initial",
+        "focus": "posterior",
+        "guard": 0.0,
+        "pilot": 64,
+        "prior": 2.0,
+        "ridge": 0.012,
+        "teacher": 0.0
+      },
+      "selection": "model",
+      "sizes": {
+        "batch": 384,
+        "dev": 512,
+        "timing": 48,
+        "train": 1024
+      },
+      "source": "https://github.com/esrrhs/PerfectPaoCPP/commit/1154fdd6790be61d50f3c3f8e32443d2faf643eb",
+      "start": 1798352772.22142,
+      "timings": {
+        "47a75da2dbbe8f82a381c05ba8ea98759b056998eb8c433309eee51b8ad32883": {
+          "count": 274,
+          "cpu_ms": 12.860744525547446,
+          "errors": 0,
+          "p95_ms": 51.16082289999997,
+          "p99_ms": 96.27669317999992,
+          "timeouts": 0,
+          "wall_ms": 12.890918178832116
+        },
+        "deep": {
+          "count": 274,
+          "cpu_ms": 9.406602189781022,
+          "errors": 0,
+          "p95_ms": 30.388720499999938,
+          "p99_ms": 94.89025115999978,
+          "timeouts": 0,
+          "wall_ms": 9.43345528832117
+        },
+        "specialist": {
+          "count": 274,
+          "cpu_ms": 14.506930656934307,
+          "errors": 0,
+          "p95_ms": 75.84537224999983,
+          "p99_ms": 112.53754692999999,
+          "timeouts": 0,
+          "wall_ms": 14.53435405109489
+        }
+      },
+      "training": {
+        "deals": 1024,
+        "digest": "94712d3e4da69acd68bb01953ee45a2d896f12b76520f71eac2d82b4758fe6e3",
+        "games": 1024,
+        "seats": {
+          "deep": 564,
+          "pure": 596,
+          "specialist": 304,
+          "strict": 584
+        },
+        "steps": 13854
+      },
+      "trigger": "volume",
+      "verdict": {
+        "alpha": 0.025,
+        "attempt": 1,
+        "checks": {
+          "direct.A.deep.net": {
+            "e": 1.0227405915442798,
+            "floor": -60,
+            "log_e": 0.022485878610557966,
+            "lower": -1.297355561801739,
+            "mean": 0.009114583333333334,
+            "n": 384,
+            "passed": false,
+            "target": 0
+          },
+          "direct.A.deep.win": {
+            "e": 1.1927464175,
+            "floor": 0,
+            "log_e": 0.17625856184637434,
+            "lower": 0.48832127041351536,
+            "mean": 0.5026041666666666,
+            "n": 384,
+            "passed": false,
+            "target": 0.5
+          },
+          "direct.A.specialist.net": {
+            "e": 1.0032132743055555,
+            "floor": -60,
+            "log_e": 0.0032081227722506123,
+            "lower": -1.3047880416748803,
+            "mean": 0.0013020833333333333,
+            "n": 384,
+            "passed": false,
+            "target": 0
+          },
+          "direct.A.specialist.win": {
+            "e": 1.3900000000000001,
+            "floor": 0,
+            "log_e": 0.3293037471426004,
+            "lower": 0.4900232441211473,
+            "mean": 0.5013020833333334,
+            "n": 384,
+            "passed": false,
+            "target": 0.5
+          },
+          "direct.B.deep.net": {
+            "e": 0.9966215850375169,
+            "floor": -60,
+            "log_e": -0.003384134692359885,
+            "lower": -1.3073845848598378,
+            "mean": -0.0013020833333333333,
+            "n": 384,
+            "passed": false,
+            "target": 0
+          },
+          "direct.B.deep.win": {
+            "e": 1.0,
+            "floor": 0,
+            "log_e": 0.0,
+            "lower": 0.48911635199508785,
+            "mean": 0.5,
+            "n": 384,
+            "passed": false,
+            "target": 0.5
+          },
+          "direct.B.specialist.net": {
+            "e": 1.0030469439076894,
+            "floor": -60,
+            "log_e": 0.0030423113817467625,
+            "lower": -1.3048752023781,
+            "mean": 0.0013020833333333333,
+            "n": 384,
+            "passed": false,
+            "target": 0
+          },
+          "direct.B.specialist.win": {
+            "e": 1.0,
+            "floor": 0,
+            "log_e": 0.0,
+            "lower": 0.48911635199508785,
+            "mean": 0.5,
+            "n": 384,
+            "passed": false,
+            "target": 0.5
+          },
+          "paired.deep.delta_net": {
+            "e": 1.0627342014498065,
+            "floor": -120,
+            "log_e": 0.060845022420372805,
+            "lower": -1.3100737187018705,
+            "mean": 0.00390625,
+            "n": 768,
+            "passed": false,
+            "target": -0.02
+          },
+          "paired.deep.delta_win": {
+            "e": 16.22233307292892,
+            "floor": -1,
+            "log_e": 2.786388877611512,
+            "lower": -0.01021646798494432,
+            "mean": 0.0013020833333333333,
+            "n": 768,
+            "passed": false,
+            "target": -0.005
+          },
+          "paired.specialist.delta_net": {
+            "e": 1.060940794430398,
+            "floor": -120,
+            "log_e": 0.059156056407012506,
+            "lower": -1.310714002255815,
+            "mean": 0.0032552083333333335,
+            "n": 768,
+            "passed": false,
+            "target": -0.02
+          },
+          "paired.specialist.delta_win": {
+            "e": 16.22233307292892,
+            "floor": -1,
+            "log_e": 2.786388877611512,
+            "lower": -0.01021646798494432,
+            "mean": 0.0013020833333333333,
+            "n": 768,
+            "passed": false,
+            "target": -0.005
+          },
+          "weighted.delta_net": {
+            "e": 1.0063334158905974,
+            "floor": -120,
+            "log_e": 0.0063134440942808154,
+            "lower": -1.3103935586165192,
+            "mean": 0.0035807291666666665,
+            "n": 768,
+            "passed": false,
+            "target": 0.001
+          }
+        },
+        "critical_e": 520,
+        "fractions": [
+          0.02,
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          0.95
+        ],
+        "passed": false,
+        "q": 0.0019230769230769232,
+        "reasons": [
+          "direct.A.deep.win",
+          "direct.A.deep.net",
+          "direct.A.specialist.win",
+          "direct.A.specialist.net",
+          "direct.B.deep.win",
+          "direct.B.deep.net",
+          "direct.B.specialist.win",
+          "direct.B.specialist.net",
+          "paired.deep.delta_win",
+          "paired.deep.delta_net",
+          "paired.specialist.delta_win",
+          "paired.specialist.delta_net",
+          "weighted.delta_net",
+          "timing.deep.cpu_ms",
+          "timing.deep.wall_ms"
+        ],
+        "tests": 13,
+        "timing_checks": {
+          "47a75da2dbbe8f82a381c05ba8ea98759b056998eb8c433309eee51b8ad32883.errors": true,
+          "47a75da2dbbe8f82a381c05ba8ea98759b056998eb8c433309eee51b8ad32883.timeouts": true,
+          "deep.count": true,
+          "deep.cpu_ms": false,
+          "deep.errors": true,
+          "deep.timeouts": true,
+          "deep.wall_ms": false,
+          "p95_ms": true,
+          "p99_ms": true,
+          "specialist.count": true,
+          "specialist.cpu_ms": true,
+          "specialist.errors": true,
+          "specialist.timeouts": true,
+          "specialist.wall_ms": true
+        }
+      }
+    },
+    {
+      "arena_inputs": 0,
+      "audit": {
+        "candidate": "021e9245c8cad72a2b68cb529c912daa9828371c9f8868488a65d12811d02128",
+        "control": "deep",
+        "deals": 2304,
+        "games": 21504,
+        "passed": false,
+        "refit": true,
+        "report": "8b748bca8133c7c2c532ac67ad1d2336d98aba2105ddca0763239ff6a4d36479",
+        "rerun_per_phase": 2,
+        "round": 2,
+        "steps": 293152
+      },
+      "changes": 36,
+      "confirmation": {
+        "arms": {
+          "021e9245c8cad72a2b68cb529c912daa9828371c9f8868488a65d12811d02128": {
+            "deep": {
+              "bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "changed_deals": 36,
+              "changed_games": 36,
+              "changed_net_deals": 14,
+              "changed_rate": 0.0234375,
+              "changed_win_deals": 11,
+              "delta_bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_net": {
+                "ci95": [
+                  0.017578125,
+                  0.06966145833333333
+                ],
+                "mean": 0.040364583333333336
+              },
+              "delta_remaining": {
+                "ci95": [
+                  0.017578125,
+                  0.06966145833333333
+                ],
+                "mean": 0.040364583333333336
+              },
+              "delta_shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_win": {
+                "ci95": [
+                  0.0032552083333333335,
+                  0.01171875
+                ],
+                "mean": 0.007161458333333333
+              },
+              "double_losses": 0,
+              "double_wins": 11,
+              "net": {
+                "ci95": [
+                  0.017578125,
+                  0.06966145833333333
+                ],
+                "mean": 0.040364583333333336
+              },
+              "remaining": {
+                "ci95": [
+                  0.017578125,
+                  0.06966145833333333
+                ],
+                "mean": 0.040364583333333336
+              },
+              "shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "splits": 757,
+              "win": {
+                "ci95": [
+                  0.5032552083333334,
+                  0.51171875
+                ],
+                "mean": 0.5071614583333334
+              }
+            },
+            "specialist": {
+              "bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "changed_deals": 36,
+              "changed_games": 36,
+              "changed_net_deals": 14,
+              "changed_rate": 0.0234375,
+              "changed_win_deals": 11,
+              "delta_bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_net": {
+                "ci95": [
+                  0.017578125,
+                  0.06966145833333333
+                ],
+                "mean": 0.040364583333333336
+              },
+              "delta_remaining": {
+                "ci95": [
+                  0.017578125,
+                  0.06966145833333333
+                ],
+                "mean": 0.040364583333333336
+              },
+              "delta_shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_win": {
+                "ci95": [
+                  0.0032552083333333335,
+                  0.01171875
+                ],
+                "mean": 0.007161458333333333
+              },
+              "double_losses": 0,
+              "double_wins": 0,
+              "net": {
+                "ci95": [
+                  -0.00390625,
+                  0.001953125
+                ],
+                "mean": -0.0006510416666666666
+              },
+              "remaining": {
+                "ci95": [
+                  -0.00390625,
+                  0.001953125
+                ],
+                "mean": -0.0006510416666666666
+              },
+              "shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "splits": 768,
+              "win": {
+                "ci95": [
+                  0.5,
+                  0.5
+                ],
+                "mean": 0.5
+              }
+            }
+          },
+          "deep": {
+            "deep": {
+              "bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "changed_deals": 0,
+              "changed_games": 0,
+              "changed_net_deals": 0,
+              "changed_rate": 0.0,
+              "changed_win_deals": 0,
+              "delta_bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_net": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_remaining": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_win": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "double_losses": 0,
+              "double_wins": 0,
+              "net": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "remaining": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "splits": 768,
+              "win": {
+                "ci95": [
+                  0.5,
+                  0.5
+                ],
+                "mean": 0.5
+              }
+            },
+            "specialist": {
+              "bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "changed_deals": 0,
+              "changed_games": 0,
+              "changed_net_deals": 0,
+              "changed_rate": 0.0,
+              "changed_win_deals": 0,
+              "delta_bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_net": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_remaining": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_win": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "double_losses": 11,
+              "double_wins": 0,
+              "net": {
+                "ci95": [
+                  -0.0703125,
+                  -0.018229166666666668
+                ],
+                "mean": -0.041015625
+              },
+              "remaining": {
+                "ci95": [
+                  -0.0703125,
+                  -0.018229166666666668
+                ],
+                "mean": -0.041015625
+              },
+              "shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "splits": 757,
+              "win": {
+                "ci95": [
+                  0.48828125,
+                  0.4967447916666667
+                ],
+                "mean": 0.4928385416666667
+              }
+            }
+          }
+        },
+        "bootstrap": {
+          "draws": 4000,
+          "seed": 270116,
+          "unit": "deal"
+        },
+        "control": "deep",
+        "deals": 768,
+        "opponents": [
+          "deep",
+          "specialist"
+        ],
+        "weighted": {
+          "021e9245c8cad72a2b68cb529c912daa9828371c9f8868488a65d12811d02128": {
+            "bombs": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_bombs": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_net": {
+              "ci95": [
+                0.017578125,
+                0.06966145833333333
+              ],
+              "mean": 0.040364583333333336
+            },
+            "delta_remaining": {
+              "ci95": [
+                0.017578125,
+                0.06966145833333333
+              ],
+              "mean": 0.040364583333333336
+            },
+            "delta_shutout": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_win": {
+              "ci95": [
+                0.0032552083333333335,
+                0.01171875
+              ],
+              "mean": 0.007161458333333333
+            },
+            "net": {
+              "ci95": [
+                0.008463541666666666,
+                0.0341796875
+              ],
+              "mean": 0.019856770833333332
+            },
+            "remaining": {
+              "ci95": [
+                0.008463541666666666,
+                0.0341796875
+              ],
+              "mean": 0.019856770833333332
+            },
+            "shutout": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "win": {
+              "ci95": [
+                0.5016276041666666,
+                0.505859375
+              ],
+              "mean": 0.5035807291666666
+            }
+          },
+          "deep": {
+            "bombs": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_bombs": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_net": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_remaining": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_shutout": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_win": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "net": {
+              "ci95": [
+                -0.03515625,
+                -0.009114583333333334
+              ],
+              "mean": -0.0205078125
+            },
+            "remaining": {
+              "ci95": [
+                -0.03515625,
+                -0.009114583333333334
+              ],
+              "mean": -0.0205078125
+            },
+            "shutout": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "win": {
+              "ci95": [
+                0.494140625,
+                0.4983723958333333
+              ],
+              "mean": 0.4964192708333333
+            }
+          }
+        }
+      },
+      "dev": {
+        "control": {
+          "delta_net": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "delta_win": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "free": {
+          "delta_net": {
+            "ci95": [
+              0.0029296875,
+              0.0205078125
+            ],
+            "mean": 0.0107421875
+          },
+          "delta_win": {
+            "ci95": [
+              0.0,
+              0.0029296875
+            ],
+            "mean": 0.0009765625
+          }
+        },
+        "joint": {
+          "delta_net": {
+            "ci95": [
+              -0.017578125,
+              0.0107421875
+            ],
+            "mean": -0.001953125
+          },
+          "delta_win": {
+            "ci95": [
+              -0.0048828125,
+              0.001953125
+            ],
+            "mean": -0.0009765625
+          }
+        },
+        "model": {
+          "delta_net": {
+            "ci95": [
+              0.001953125,
+              0.017578125
+            ],
+            "mean": 0.0087890625
+          },
+          "delta_win": {
+            "ci95": [
+              0.0,
+              0.0029296875
+            ],
+            "mean": 0.0009765625
+          }
+        },
+        "parent": {
+          "delta_net": {
+            "ci95": [
+              0.001953125,
+              0.017578125
+            ],
+            "mean": 0.0087890625
+          },
+          "delta_win": {
+            "ci95": [
+              0.0,
+              0.0029296875
+            ],
+            "mean": 0.0009765625
+          }
+        },
+        "search": {
+          "delta_net": {
+            "ci95": [
+              -0.0166015625,
+              0.01171875
+            ],
+            "mean": -0.0009765625
+          },
+          "delta_win": {
+            "ci95": [
+              -0.0048828125,
+              0.001953125
+            ],
+            "mean": -0.0009765625
+          }
+        },
+        "shuffle": {
+          "delta_net": {
+            "ci95": [
+              -0.0087890625,
+              0.0
+            ],
+            "mean": -0.0029296875
+          },
+          "delta_win": {
+            "ci95": [
+              -0.0029296875,
+              0.0
+            ],
+            "mean": -0.0009765625
+          }
+        }
+      },
+      "end": 1798353326.927101,
+      "fit": {
+        "data_sha": "01b0a82234774c9751761a90556626b25cebf962610a938f739a8d5b9f8ba2b9",
+        "losses": {
+          "anchored": {
+            "train": 0.8542948982081322,
+            "validation": 0.7757712612111406
+          },
+          "free": {
+            "train": 0.8418460142078344,
+            "validation": 0.7496431281545745
+          },
+          "parent": {
+            "train": 0.8875628385083297,
+            "validation": 0.8095661374063898
+          },
+          "shuffle": {
+            "train": 1.3713845185099094,
+            "validation": 1.4613961883576922
+          }
+        },
+        "train": 604,
+        "validation": 154,
+        "versions": {
+          "free": "021e9245c8cad72a2b68cb529c912daa9828371c9f8868488a65d12811d02128",
+          "joint": "8429946064373d4d05514dc2e20e262b120613e04d8f88b5b273c4ed120621ee",
+          "model": "4532ec8e13dc7392706433339499cdb6b246ad108e61e8da88f36dd3e5e80d5c",
+          "search": "9546f30c4f6a14b331f245224a47b15fc18bb70173bdce884f7f85a3b31e48b9",
+          "shuffle": "53ea984fad29d2733177d997c8e29ae5fa9911d6810b0d0d58179f6d41111c9e"
+        }
+      },
+      "parent": "47a75da2dbbe8f82a381c05ba8ea98759b056998eb8c433309eee51b8ad32883",
+      "recipe": {
+        "bonus": 2.0,
+        "card": "5330e77b78d93c762ffde3d2",
+        "decision": "explore",
+        "focus": "search",
+        "guard": 0.0,
+        "pilot": 128,
+        "prior": 1.5,
+        "ridge": 0.012,
+        "teacher": 0.0
+      },
+      "selection": "free",
+      "sizes": {
+        "batch": 384,
+        "dev": 512,
+        "timing": 48,
+        "train": 1024
+      },
+      "source": "https://github.com/esrrhs/PerfectPaoCPP/commit/1154fdd6790be61d50f3c3f8e32443d2faf643eb",
+      "start": 1798353030.1651971,
+      "timings": {
+        "021e9245c8cad72a2b68cb529c912daa9828371c9f8868488a65d12811d02128": {
+          "count": 395,
+          "cpu_ms": 13.270539240506327,
+          "errors": 0,
+          "p95_ms": 56.03847859999994,
+          "p99_ms": 89.05684946000002,
+          "timeouts": 0,
+          "wall_ms": 13.291551506329116
+        },
+        "deep": {
+          "count": 395,
+          "cpu_ms": 10.21474430379747,
+          "errors": 0,
+          "p95_ms": 48.23239209999999,
+          "p99_ms": 92.07312802,
+          "timeouts": 0,
+          "wall_ms": 10.234753498734179
+        },
+        "specialist": {
+          "count": 395,
+          "cpu_ms": 14.165098734177215,
+          "errors": 0,
+          "p95_ms": 56.89932069999993,
+          "p99_ms": 96.52123,
+          "timeouts": 0,
+          "wall_ms": 14.207661506329114
+        }
+      },
+      "training": {
+        "deals": 1024,
+        "digest": "777c778cad862903c16f999adb18615a13d5d7731f043adfb70796883a8137a5",
+        "games": 1024,
+        "seats": {
+          "47a75da2dbbe8f82a381c05ba8ea98759b056998eb8c433309eee51b8ad32883": 300,
+          "deep": 298,
+          "pure": 557,
+          "specialist": 273,
+          "strict": 620
+        },
+        "steps": 13853
+      },
+      "trigger": "active",
+      "verdict": {
+        "alpha": 0.008333333333333333,
+        "attempt": 2,
+        "checks": {
+          "direct.A.deep.net": {
+            "e": 1.1382012735795997,
+            "floor": -60,
+            "log_e": 0.1294491861280981,
+            "lower": -1.443047850173623,
+            "mean": 0.05078125,
+            "n": 384,
+            "passed": false,
+            "target": 0
+          },
+          "direct.A.deep.win": {
+            "e": 15.065393790689257,
+            "floor": 0,
+            "log_e": 2.7124003116823383,
+            "lower": 0.4930134210853521,
+            "mean": 0.5078125,
+            "n": 384,
+            "passed": false,
+            "target": 0.5
+          },
+          "direct.A.specialist.net": {
+            "e": 1.00325,
+            "floor": -60,
+            "log_e": 0.0032447301648890585,
+            "lower": -1.4897744933655463,
+            "mean": 0.0013020833333333333,
+            "n": 384,
+            "passed": false,
+            "target": 0
+          },
+          "direct.A.specialist.win": {
+            "e": 1.0,
+            "floor": 0,
+            "log_e": 0.0,
+            "lower": 0.4875746717435606,
+            "mean": 0.5,
+            "n": 384,
+            "passed": false,
+            "target": 0.5
+          },
+          "direct.B.deep.net": {
+            "e": 1.078929803168742,
+            "floor": -60,
+            "log_e": 0.07596962685545502,
+            "lower": -1.4622521895384342,
+            "mean": 0.029947916666666668,
+            "n": 384,
+            "passed": false,
+            "target": 0
+          },
+          "direct.B.deep.win": {
+            "e": 8.679241819149999,
+            "floor": 0,
+            "log_e": 2.1609341768330044,
+            "lower": 0.4921023252221342,
+            "mean": 0.5065104166666666,
+            "n": 384,
+            "passed": false,
+            "target": 0.5
+          },
+          "direct.B.specialist.net": {
+            "e": 0.9934999999999999,
+            "floor": -60,
+            "log_e": -0.006521216990265561,
+            "lower": -1.4935984562999343,
+            "mean": -0.0026041666666666665,
+            "n": 384,
+            "passed": false,
+            "target": 0
+          },
+          "direct.B.specialist.win": {
+            "e": 1.0,
+            "floor": 0,
+            "log_e": 0.0,
+            "lower": 0.4875746717435606,
+            "mean": 0.5,
+            "n": 384,
+            "passed": false,
+            "target": 0.5
+          },
+          "paired.deep.delta_net": {
+            "e": 1.1712877344539059,
+            "floor": -120,
+            "log_e": 0.15810377130139663,
+            "lower": -1.4618231916164102,
+            "mean": 0.040364583333333336,
+            "n": 768,
+            "passed": false,
+            "target": -0.02
+          },
+          "paired.deep.delta_win": {
+            "e": 487.8889991417618,
+            "floor": -1,
+            "log_e": 6.190087919204943,
+            "lower": -0.006671512786697219,
+            "mean": 0.007161458333333333,
+            "n": 768,
+            "passed": false,
+            "target": -0.005
+          },
+          "paired.specialist.delta_net": {
+            "e": 1.1712877344539059,
+            "floor": -120,
+            "log_e": 0.15810377130139663,
+            "lower": -1.4618231916164102,
+            "mean": 0.040364583333333336,
+            "n": 768,
+            "passed": false,
+            "target": -0.02
+          },
+          "paired.specialist.delta_win": {
+            "e": 487.8889991417618,
+            "floor": -1,
+            "log_e": 6.190087919204943,
+            "lower": -0.006671512786697219,
+            "mean": 0.007161458333333333,
+            "n": 768,
+            "passed": false,
+            "target": -0.005
+          },
+          "weighted.delta_net": {
+            "e": 1.1060663211316961,
+            "floor": -120,
+            "log_e": 0.10080986615919102,
+            "lower": -1.4618231916164102,
+            "mean": 0.040364583333333336,
+            "n": 768,
+            "passed": false,
+            "target": 0.001
+          }
+        },
+        "critical_e": 1560,
+        "fractions": [
+          0.02,
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          0.95
+        ],
+        "passed": false,
+        "q": 0.000641025641025641,
+        "reasons": [
+          "direct.A.deep.win",
+          "direct.A.deep.net",
+          "direct.A.specialist.win",
+          "direct.A.specialist.net",
+          "direct.B.deep.win",
+          "direct.B.deep.net",
+          "direct.B.specialist.win",
+          "direct.B.specialist.net",
+          "paired.deep.delta_win",
+          "paired.deep.delta_net",
+          "paired.specialist.delta_win",
+          "paired.specialist.delta_net",
+          "weighted.delta_net",
+          "timing.deep.cpu_ms",
+          "timing.deep.wall_ms"
+        ],
+        "tests": 13,
+        "timing_checks": {
+          "021e9245c8cad72a2b68cb529c912daa9828371c9f8868488a65d12811d02128.errors": true,
+          "021e9245c8cad72a2b68cb529c912daa9828371c9f8868488a65d12811d02128.timeouts": true,
+          "deep.count": true,
+          "deep.cpu_ms": false,
+          "deep.errors": true,
+          "deep.timeouts": true,
+          "deep.wall_ms": false,
+          "p95_ms": true,
+          "p99_ms": true,
+          "specialist.count": true,
+          "specialist.cpu_ms": true,
+          "specialist.errors": true,
+          "specialist.timeouts": true,
+          "specialist.wall_ms": true
+        }
+      }
+    },
+    {
+      "arena_inputs": 0,
+      "audit": {
+        "candidate": "d72d9a9f5638d05219bb4a002fd8402b8d69cc65d651583cfdd2877a806c3f73",
+        "control": "deep",
+        "deals": 2304,
+        "games": 23552,
+        "passed": false,
+        "refit": true,
+        "report": "58729c0a3d9d9c2ee9bebedee4dd9e20c47d36fb287673fd2f07e12f12b1c88a",
+        "rerun_per_phase": 2,
+        "round": 3,
+        "steps": 323166
+      },
+      "changes": 44,
+      "confirmation": {
+        "arms": {
+          "d72d9a9f5638d05219bb4a002fd8402b8d69cc65d651583cfdd2877a806c3f73": {
+            "deep": {
+              "bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "changed_deals": 33,
+              "changed_games": 33,
+              "changed_net_deals": 8,
+              "changed_rate": 0.021484375,
+              "changed_win_deals": 3,
+              "delta_bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_net": {
+                "ci95": [
+                  -0.006510416666666667,
+                  0.012386067708333393
+                ],
+                "mean": 0.0032552083333333335
+              },
+              "delta_remaining": {
+                "ci95": [
+                  -0.006510416666666667,
+                  0.012386067708333393
+                ],
+                "mean": 0.0032552083333333335
+              },
+              "delta_shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_win": {
+                "ci95": [
+                  -0.0013020833333333333,
+                  0.0026041666666666665
+                ],
+                "mean": 0.0006510416666666666
+              },
+              "double_losses": 1,
+              "double_wins": 2,
+              "net": {
+                "ci95": [
+                  -0.006510416666666667,
+                  0.012386067708333393
+                ],
+                "mean": 0.0032552083333333335
+              },
+              "remaining": {
+                "ci95": [
+                  -0.006510416666666667,
+                  0.012386067708333393
+                ],
+                "mean": 0.0032552083333333335
+              },
+              "shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "splits": 765,
+              "win": {
+                "ci95": [
+                  0.4986979166666667,
+                  0.5026041666666666
+                ],
+                "mean": 0.5006510416666666
+              }
+            },
+            "specialist": {
+              "bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "changed_deals": 31,
+              "changed_games": 32,
+              "changed_net_deals": 8,
+              "changed_rate": 0.020833333333333332,
+              "changed_win_deals": 3,
+              "delta_bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_net": {
+                "ci95": [
+                  -0.006510416666666667,
+                  0.012386067708333393
+                ],
+                "mean": 0.0032552083333333335
+              },
+              "delta_remaining": {
+                "ci95": [
+                  -0.006510416666666667,
+                  0.012386067708333393
+                ],
+                "mean": 0.0032552083333333335
+              },
+              "delta_shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_win": {
+                "ci95": [
+                  -0.0013020833333333333,
+                  0.0026041666666666665
+                ],
+                "mean": 0.0006510416666666666
+              },
+              "double_losses": 1,
+              "double_wins": 0,
+              "net": {
+                "ci95": [
+                  -0.016276041666666668,
+                  0.0026041666666666665
+                ],
+                "mean": -0.005208333333333333
+              },
+              "remaining": {
+                "ci95": [
+                  -0.016276041666666668,
+                  0.0026041666666666665
+                ],
+                "mean": -0.005208333333333333
+              },
+              "shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "splits": 767,
+              "win": {
+                "ci95": [
+                  0.498046875,
+                  0.5
+                ],
+                "mean": 0.4993489583333333
+              }
+            }
+          },
+          "deep": {
+            "deep": {
+              "bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "changed_deals": 0,
+              "changed_games": 0,
+              "changed_net_deals": 0,
+              "changed_rate": 0.0,
+              "changed_win_deals": 0,
+              "delta_bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_net": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_remaining": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_win": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "double_losses": 0,
+              "double_wins": 0,
+              "net": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "remaining": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "splits": 768,
+              "win": {
+                "ci95": [
+                  0.5,
+                  0.5
+                ],
+                "mean": 0.5
+              }
+            },
+            "specialist": {
+              "bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "changed_deals": 0,
+              "changed_games": 0,
+              "changed_net_deals": 0,
+              "changed_rate": 0.0,
+              "changed_win_deals": 0,
+              "delta_bombs": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_net": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_remaining": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "delta_win": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "double_losses": 2,
+              "double_wins": 0,
+              "net": {
+                "ci95": [
+                  -0.018880208333333332,
+                  0.0
+                ],
+                "mean": -0.008463541666666666
+              },
+              "remaining": {
+                "ci95": [
+                  -0.018880208333333332,
+                  0.0
+                ],
+                "mean": -0.008463541666666666
+              },
+              "shutout": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "mean": 0.0
+              },
+              "splits": 766,
+              "win": {
+                "ci95": [
+                  0.4967447916666667,
+                  0.5
+                ],
+                "mean": 0.4986979166666667
+              }
+            }
+          }
+        },
+        "bootstrap": {
+          "draws": 4000,
+          "seed": 270116,
+          "unit": "deal"
+        },
+        "control": "deep",
+        "deals": 768,
+        "opponents": [
+          "deep",
+          "specialist"
+        ],
+        "weighted": {
+          "d72d9a9f5638d05219bb4a002fd8402b8d69cc65d651583cfdd2877a806c3f73": {
+            "bombs": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_bombs": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_net": {
+              "ci95": [
+                -0.006510416666666667,
+                0.012386067708333393
+              ],
+              "mean": 0.0032552083333333335
+            },
+            "delta_remaining": {
+              "ci95": [
+                -0.006510416666666667,
+                0.012386067708333393
+              ],
+              "mean": 0.0032552083333333335
+            },
+            "delta_shutout": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_win": {
+              "ci95": [
+                -0.0013020833333333333,
+                0.0026041666666666665
+              ],
+              "mean": 0.0006510416666666666
+            },
+            "net": {
+              "ci95": [
+                -0.009773763020833331,
+                0.006184895833333333
+              ],
+              "mean": -0.0009765625
+            },
+            "remaining": {
+              "ci95": [
+                -0.009773763020833331,
+                0.006184895833333333
+              ],
+              "mean": -0.0009765625
+            },
+            "shutout": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "win": {
+              "ci95": [
+                0.4983723958333333,
+                0.5013020833333334
+              ],
+              "mean": 0.5
+            }
+          },
+          "deep": {
+            "bombs": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_bombs": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_net": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_remaining": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_shutout": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "delta_win": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "net": {
+              "ci95": [
+                -0.009440104166666666,
+                0.0
+              ],
+              "mean": -0.004231770833333333
+            },
+            "remaining": {
+              "ci95": [
+                -0.009440104166666666,
+                0.0
+              ],
+              "mean": -0.004231770833333333
+            },
+            "shutout": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0
+            },
+            "win": {
+              "ci95": [
+                0.4983723958333333,
+                0.5
+              ],
+              "mean": 0.4993489583333333
+            }
+          }
+        }
+      },
+      "dev": {
+        "control": {
+          "delta_net": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "delta_win": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "free": {
+          "delta_net": {
+            "ci95": [
+              -0.0146484375,
+              0.0087890625
+            ],
+            "mean": -0.0029296875
+          },
+          "delta_win": {
+            "ci95": [
+              -0.005859375,
+              0.001953125
+            ],
+            "mean": -0.001953125
+          }
+        },
+        "joint": {
+          "delta_net": {
+            "ci95": [
+              -0.02734375,
+              0.00390625
+            ],
+            "mean": -0.009765625
+          },
+          "delta_win": {
+            "ci95": [
+              -0.0048828125,
+              0.001953125
+            ],
+            "mean": -0.0009765625
+          }
+        },
+        "model": {
+          "delta_net": {
+            "ci95": [
+              -0.021484375,
+              0.0087890625
+            ],
+            "mean": -0.00390625
+          },
+          "delta_win": {
+            "ci95": [
+              -0.00390625,
+              0.001953125
+            ],
+            "mean": -0.0009765625
+          }
+        },
+        "no_teacher": {
+          "delta_net": {
+            "ci95": [
+              -0.0244140625,
+              0.0078125
+            ],
+            "mean": -0.0068359375
+          },
+          "delta_win": {
+            "ci95": [
+              -0.005859375,
+              0.001953125
+            ],
+            "mean": -0.001953125
+          }
+        },
+        "parent": {
+          "delta_net": {
+            "ci95": [
+              -0.01953125,
+              0.0126953125
+            ],
+            "mean": -0.001953125
+          },
+          "delta_win": {
+            "ci95": [
+              -0.00390625,
+              0.00390625
+            ],
+            "mean": 0.0
+          }
+        },
+        "search": {
+          "delta_net": {
+            "ci95": [
+              -0.021484375,
+              0.0048828125
+            ],
+            "mean": -0.005859375
+          },
+          "delta_win": {
+            "ci95": [
+              -0.0029296875,
+              0.0
+            ],
+            "mean": -0.0009765625
+          }
+        },
+        "shuffle": {
+          "delta_net": {
+            "ci95": [
+              -0.0234375,
+              0.0
+            ],
+            "mean": -0.0087890625
+          },
+          "delta_win": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        }
+      },
+      "end": 1798353572.50016,
+      "fit": {
+        "data_sha": "6b69c29ed393da06590887e684c466582c21f0b680fc6d5d54a39c4f365cb9f3",
+        "losses": {
+          "anchored": {
+            "train": 0.7721494146401965,
+            "validation": 0.9755021212029651
+          },
+          "free": {
+            "train": 0.7564874293250463,
+            "validation": 0.9808038597304496
+          },
+          "parent": {
+            "train": 0.844598755176183,
+            "validation": 1.033881543265817
+          },
+          "shuffle": {
+            "train": 1.1549175701684022,
+            "validation": 1.337500374271742
+          }
+        },
+        "train": 612,
+        "validation": 136,
+        "versions": {
+          "free": "d72d9a9f5638d05219bb4a002fd8402b8d69cc65d651583cfdd2877a806c3f73",
+          "joint": "483e49d03bf84e54f459342234c2bf118a85d42633bbabf3faf8958339967bbb",
+          "model": "8b43ba3f9697f9fe73fae382c7126d7b02dfab9e50adc8d67699ecead8b9b1e3",
+          "no_teacher": "dd486e22af12949c23b2441856e29e9228d62e3be5a43ced606c521bf863d83a",
+          "search": "6267d3edbfef3930031bac01112f040c2c8b903e6988f24531b3eb3f6c2883fd",
+          "shuffle": "e31b405f7a943431fd54987640269296d327b96fc5b7f231f9b63571e91add5d"
+        }
+      },
+      "parent": "021e9245c8cad72a2b68cb529c912daa9828371c9f8868488a65d12811d02128",
+      "recipe": {
+        "bonus": 2.0,
+        "card": "4409b4a9840282a982b754e6",
+        "decision": "explore",
+        "focus": "distill",
+        "guard": 0.0,
+        "pilot": 192,
+        "prior": 2.0,
+        "ridge": 0.012,
+        "teacher": 0.2
+      },
+      "selection": "free",
+      "sizes": {
+        "batch": 384,
+        "dev": 512,
+        "timing": 48,
+        "train": 1024
+      },
+      "source": "https://arxiv.org/abs/1511.06295v1",
+      "start": 1798353326.972727,
+      "timings": {
+        "d72d9a9f5638d05219bb4a002fd8402b8d69cc65d651583cfdd2877a806c3f73": {
+          "count": 321,
+          "cpu_ms": 11.154034267912772,
+          "errors": 0,
+          "p95_ms": 44.16225,
+          "p99_ms": 102.64178340000008,
+          "timeouts": 0,
+          "wall_ms": 11.248196495327102
+        },
+        "deep": {
+          "count": 321,
+          "cpu_ms": 8.251532710280374,
+          "errors": 0,
+          "p95_ms": 29.690125,
+          "p99_ms": 72.89432500000002,
+          "timeouts": 0,
+          "wall_ms": 8.285310869158879
+        },
+        "specialist": {
+          "count": 321,
+          "cpu_ms": 11.37381308411215,
+          "errors": 0,
+          "p95_ms": 44.605708,
+          "p99_ms": 94.70887460000004,
+          "timeouts": 0,
+          "wall_ms": 11.456466881619939
+        }
+      },
+      "training": {
+        "deals": 1024,
+        "digest": "4f2d8a549e2669b97932c008d68339851a2d59ff0fc641a1fd95589ca41f0552",
+        "games": 1024,
+        "seats": {
+          "021e9245c8cad72a2b68cb529c912daa9828371c9f8868488a65d12811d02128": 289,
+          "deep": 292,
+          "pure": 594,
+          "specialist": 286,
+          "strict": 587
+        },
+        "steps": 13818
+      },
+      "trigger": "active",
+      "verdict": {
+        "alpha": 0.004166666666666667,
+        "attempt": 3,
+        "checks": {
+          "direct.A.deep.net": {
+            "e": 1.029710848988542,
+            "floor": -60,
+            "log_e": 0.029278033692406134,
+            "lower": -1.5951919421493805,
+            "mean": 0.01171875,
+            "n": 384,
+            "passed": false,
+            "target": 0
+          },
+          "direct.A.deep.win": {
+            "e": 2.0444250000000004,
+            "floor": 0,
+            "log_e": 0.7151165763639269,
+            "lower": 0.4884126523481498,
+            "mean": 0.5026041666666666,
+            "n": 384,
+            "passed": false,
+            "target": 0.5
+          },
+          "direct.A.specialist.net": {
+            "e": 0.9900663715277778,
+            "floor": -60,
+            "log_e": -0.009983296153462131,
+            "lower": -1.6103952039792775,
+            "mean": -0.00390625,
+            "n": 384,
+            "passed": false,
+            "target": 0
+          },
+          "direct.A.specialist.win": {
+            "e": 1.0,
+            "floor": 0,
+            "log_e": 0.0,
+            "lower": 0.4866129233179651,
+            "mean": 0.5,
+            "n": 384,
+            "passed": false,
+            "target": 0.5
+          },
+          "direct.B.deep.net": {
+            "e": 0.9868726598003472,
+            "floor": -60,
+            "log_e": -0.013214265298312775,
+            "lower": -1.6116672350636807,
+            "mean": -0.005208333333333333,
+            "n": 384,
+            "passed": false,
+            "target": 0
+          },
+          "direct.B.deep.win": {
+            "e": 0.61,
+            "floor": 0,
+            "log_e": -0.4942963218147802,
+            "lower": 0.4829698199594627,
+            "mean": 0.4986979166666667,
+            "n": 384,
+            "passed": false,
+            "target": 0.5
+          },
+          "direct.B.specialist.net": {
+            "e": 0.98375,
+            "floor": -60,
+            "log_e": -0.016383479250524045,
+            "lower": -1.612910132187169,
+            "mean": -0.006510416666666667,
+            "n": 384,
+            "passed": false,
+            "target": 0
+          },
+          "direct.B.specialist.win": {
+            "e": 0.61,
+            "floor": 0,
+            "log_e": -0.4942963218147802,
+            "lower": 0.4829698199594627,
+            "mean": 0.4986979166666667,
+            "n": 384,
+            "passed": false,
+            "target": 0.5
+          },
+          "paired.deep.delta_net": {
+            "e": 1.0609402105911634,
+            "floor": -120,
+            "log_e": 0.059155506103547736,
+            "lower": -1.6150532020168682,
+            "mean": 0.0032552083333333335,
+            "n": 768,
+            "passed": false,
+            "target": -0.02
+          },
+          "paired.deep.delta_win": {
+            "e": 11.682105168895582,
+            "floor": -1,
+            "log_e": 2.458058198222311,
+            "lower": -0.013290373101103058,
+            "mean": 0.0006510416666666666,
+            "n": 768,
+            "passed": false,
+            "target": -0.005
+          },
+          "paired.specialist.delta_net": {
+            "e": 1.0609402105911634,
+            "floor": -120,
+            "log_e": 0.059155506103547736,
+            "lower": -1.6150532020168682,
+            "mean": 0.0032552083333333335,
+            "n": 768,
+            "passed": false,
+            "target": -0.02
+          },
+          "paired.specialist.delta_win": {
+            "e": 11.682105168895582,
+            "floor": -1,
+            "log_e": 2.458058198222311,
+            "lower": -0.013290373101103058,
+            "mean": 0.0006510416666666666,
+            "n": 768,
+            "passed": false,
+            "target": -0.005
+          },
+          "weighted.delta_net": {
+            "e": 1.0055149438134685,
+            "floor": -120,
+            "log_e": 0.005499792192202381,
+            "lower": -1.6150532020168682,
+            "mean": 0.0032552083333333335,
+            "n": 768,
+            "passed": false,
+            "target": 0.001
+          }
+        },
+        "critical_e": 3120,
+        "fractions": [
+          0.02,
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          0.95
+        ],
+        "passed": false,
+        "q": 0.0003205128205128205,
+        "reasons": [
+          "direct.A.deep.win",
+          "direct.A.deep.net",
+          "direct.A.specialist.win",
+          "direct.A.specialist.net",
+          "direct.B.deep.win",
+          "direct.B.deep.net",
+          "direct.B.specialist.win",
+          "direct.B.specialist.net",
+          "paired.deep.delta_win",
+          "paired.deep.delta_net",
+          "paired.specialist.delta_win",
+          "paired.specialist.delta_net",
+          "weighted.delta_net",
+          "timing.deep.cpu_ms",
+          "timing.deep.wall_ms"
+        ],
+        "tests": 13,
+        "timing_checks": {
+          "d72d9a9f5638d05219bb4a002fd8402b8d69cc65d651583cfdd2877a806c3f73.errors": true,
+          "d72d9a9f5638d05219bb4a002fd8402b8d69cc65d651583cfdd2877a806c3f73.timeouts": true,
+          "deep.count": true,
+          "deep.cpu_ms": false,
+          "deep.errors": true,
+          "deep.timeouts": true,
+          "deep.wall_ms": false,
+          "p95_ms": true,
+          "p99_ms": true,
+          "specialist.count": true,
+          "specialist.cpu_ms": true,
+          "specialist.errors": true,
+          "specialist.timeouts": true,
+          "specialist.wall_ms": true
+        }
+      }
+    }
+  ]
+}

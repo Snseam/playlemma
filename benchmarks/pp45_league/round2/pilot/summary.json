@@ -1,0 +1,275 @@
+{
+  "report": {
+    "start": 971000001,
+    "deals": 8,
+    "games_per_arm": 32,
+    "changed": 1,
+    "opening_rollouts_each": 25344,
+    "results": {
+      "deep": {
+        "control": {
+          "win": {
+            "mean": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "ci8": [
+              0.5,
+              0.5
+            ]
+          },
+          "net": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci8": [
+              0.0,
+              0.0
+            ]
+          },
+          "sweeps": [
+            0,
+            8,
+            0
+          ],
+          "sign_p": 1.0,
+          "replay": {
+            "deals": 8,
+            "games": 16,
+            "model_or_policy_choices": 132,
+            "forced": 114,
+            "actions": 246,
+            "verified": true
+          },
+          "shutouts": [
+            0,
+            0
+          ],
+          "bombs": [
+            1,
+            1
+          ]
+        },
+        "delta": {
+          "win": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci8": [
+              0.0,
+              0.0
+            ]
+          },
+          "net": {
+            "mean": -0.1875,
+            "ci95": [
+              -0.5625,
+              0.0
+            ],
+            "ci8": [
+              -0.75,
+              0.0
+            ]
+          },
+          "wins": 0,
+          "points": -3
+        },
+        "paired": {
+          "win": {
+            "mean": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "ci8": [
+              0.5,
+              0.5
+            ]
+          },
+          "net": {
+            "mean": -0.1875,
+            "ci95": [
+              -0.5625,
+              0.0
+            ],
+            "ci8": [
+              -0.75,
+              0.0
+            ]
+          },
+          "sweeps": [
+            0,
+            8,
+            0
+          ],
+          "sign_p": 1.0,
+          "replay": {
+            "deals": 8,
+            "games": 16,
+            "model_or_policy_choices": 133,
+            "forced": 115,
+            "actions": 248,
+            "verified": true
+          },
+          "shutouts": [
+            0,
+            0
+          ],
+          "bombs": [
+            1,
+            1
+          ]
+        }
+      },
+      "specialist": {
+        "control": {
+          "win": {
+            "mean": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "ci8": [
+              0.5,
+              0.5
+            ]
+          },
+          "net": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci8": [
+              0.0,
+              0.0
+            ]
+          },
+          "sweeps": [
+            0,
+            8,
+            0
+          ],
+          "sign_p": 1.0,
+          "replay": {
+            "deals": 8,
+            "games": 16,
+            "model_or_policy_choices": 132,
+            "forced": 114,
+            "actions": 246,
+            "verified": true
+          },
+          "shutouts": [
+            0,
+            0
+          ],
+          "bombs": [
+            1,
+            1
+          ]
+        },
+        "delta": {
+          "win": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci8": [
+              0.0,
+              0.0
+            ]
+          },
+          "net": {
+            "mean": -0.1875,
+            "ci95": [
+              -0.5625,
+              0.0
+            ],
+            "ci8": [
+              -0.75,
+              0.0
+            ]
+          },
+          "wins": 0,
+          "points": -3
+        },
+        "paired": {
+          "win": {
+            "mean": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "ci8": [
+              0.5,
+              0.5
+            ]
+          },
+          "net": {
+            "mean": -0.1875,
+            "ci95": [
+              -0.5625,
+              0.0
+            ],
+            "ci8": [
+              -0.75,
+              0.0
+            ]
+          },
+          "sweeps": [
+            0,
+            8,
+            0
+          ],
+          "sign_p": 1.0,
+          "replay": {
+            "deals": 8,
+            "games": 16,
+            "model_or_policy_choices": 133,
+            "forced": 115,
+            "actions": 248,
+            "verified": true
+          },
+          "shutouts": [
+            0,
+            0
+          ],
+          "bombs": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "searches": 8,
+    "substitutions": 1,
+    "sha256": "04820b3d0b5893af474078b47c074dd720d81e4e63a133ebd9a6fdfc8a4bf04e"
+  },
+  "wall_s": 3.320385833038017,
+  "cpu_s": 3.098029,
+  "peak_rss_bytes": 121733120,
+  "open_spec": {
+    "bonus": 1.8,
+    "cut": 0.205,
+    "n": 576,
+    "power": 0,
+    "prior": 6.0,
+    "top": 6
+  },
+  "sources": {
+    "benchmarks/pp45_league/round2/experiment.py": "c4a515638f956857df56bd291f10f8b2cee3d3289c3c5989531cf14baf380ba6",
+    "benchmarks/pp45_league/round2/preflight.py": "c3d0600eee5205511091f114fee2c31d8c389b43753140503dde9e4b79a8fd13",
+    "benchmarks/pp45_league/run.py": "8790210f43471f0ba9785c55074ad153719896e3e667370b3696304bb2fbd3ea",
+    "research/pp45_league/opening.py": "783618d62168b56359ac3f560eee5ee3b7574cd56fdb00ef8d13e7e228ef678b",
+    "research/pp45_league/paired.py": "b43adc376b2b9ac67a4620df551931d5f3a79d22cf9ca47c4490425cb99a0d5a",
+    "projects/pp45/v14/packed.py": "6d9424b51cb38841367eaaf6a29d40e593353d4d81303e3cee0b83f821240b98",
+    "projects/pp45/v12_data/paired-k48/protocol.json": "e502cc5a5f2a2ef462189f00d54080b42f9e3640a5b23840db5a579277b9490a",
+    "projects/pp45/v13_data/protocol.json": "2ed88376733cbf5ffc53be80d3246aa2195b4226fcb673f297dc511dc9e2d69c"
+  }
+}

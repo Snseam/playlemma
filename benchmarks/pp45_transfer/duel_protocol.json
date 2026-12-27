@@ -1,0 +1,15 @@
+{
+  "primary_sha256": "3baa7222f054028626088517c1e601efbd87e0575dbaa692dd3e6945ab70d1ec",
+  "duel_sha256": "3a930b5c3353b182d6af9ecd15194296d602cd804c7ef9b2b66e14a8a9265f2c",
+  "player_sha256": "c5fa5ee2a1b5a0e67d4edc45ba4453349c85c730a102add7a791ecfd350d6c07",
+  "first": 928400001,
+  "deals": 32768,
+  "bonuses": [
+    1,
+    2,
+    6,
+    9
+  ],
+  "comparison": "hyper vs direct, same exact ending solver on both sides",
+  "primary": "Hyper net per game, averaged over seats and bonuses per deal. Paired 95% normal interval, lower bound > 0. Win rate descriptive."
+}

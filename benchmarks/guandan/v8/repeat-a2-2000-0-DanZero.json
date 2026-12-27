@@ -1,0 +1,47 @@
+{
+  "phase": "development",
+  "definition": {
+    "run": "a2",
+    "checkpoint": 2000,
+    "samples": 0,
+    "broad": false,
+    "critic": false,
+    "count": 130,
+    "seed": 88200001,
+    "opponents": [
+      "DanZero"
+    ],
+    "label": "repeat"
+  },
+  "source": {
+    "cards.hpp": "074879a0f5a943ca0055108b30fbbc350918a7a160e4b70247025d084bce533d",
+    "policy.hpp": "71442e1ef4f4d5f4cc3ab6e73f7f907f41d189bf528084df1a7a4f79499eb0f0",
+    "selfplay.cpp": "d5c66a2e542178cdf0291aaefd037b84fb948a3c7806745fd93cdacdffa23fd9"
+  },
+  "actor_sha256": "58dd8715f529cbccb21fedf82e89662282b593f69d641aca7253ca07c615e879",
+  "elapsed": 6.61960024992004,
+  "summary": {
+    "V8-DanZero": {
+      "net": {
+        "mean": 0.55,
+        "ci95": [
+          0.3192307692307692,
+          0.7769230769230769
+        ]
+      },
+      "win": {
+        "mean": 0.5923076923076923,
+        "ci95": [
+          0.5423076923076923,
+          0.6423076923076924
+        ]
+      },
+      "games": 260,
+      "deals": 130,
+      "policy_us_per_action": {
+        "V8": 16.921,
+        "DanZero": 325.263
+      }
+    }
+  }
+}

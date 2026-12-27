@@ -1,0 +1,18 @@
+{
+  "budget": "Mac nice 19, single process/thread. 320s or gate cap or deadline minus 80s. No remote jobs.",
+  "deadline": 1798319711,
+  "deals": 512,
+  "design": "Development only. V8.3 and V8.4 each vs original HyperDou-Net v1.0. Mirror each deal, shared bid123. No tuning, pooling or extension. Sole change: require an immediate finish on a verified hostile split at a deferred lead with more than twelve unseen cards.",
+  "endpoints": "Means of paired legs per deal with 1.96 SE, draws half and zero. Report flip and net deltas, recovered wins, forfeited doubles, proof coverage. Lower win bound >0 and net >=0 required for improvement. Zero events or zero variance do not imply equivalence.",
+  "files": {
+    "pilot.json": "a70cdad9259ea38f805d0a6ea594ca001c013acee209b0effbf9c1dad2895fde",
+    "pilot.py": "3413600167ae50cd682d09df7c932fee095c2be0872d432d1b342ea180f5d152",
+    "search.py": "91fe8bfea5c39e3c39fc15b7a156a53b7852c2333545bbe8490b1883fa940daa",
+    "trial.py": "a0030b944139e632080eeb65fc7a9aadbe1b764eed66c5f21696c3b574a5dab3"
+  },
+  "first": 88000001,
+  "full_pairs_at_start": 4,
+  "method": "Full V8.3 inference, log each deferrable finish until first proof. Full V8.4 inference on every proof and first four pairs. Other paths identical by induction. Log extra search time and all affected actions.",
+  "mode": "bid123",
+  "parent": "7866dfc4ba12f838440344d52abea2fd02030dd400280103bae16e8b328e78c4"
+}

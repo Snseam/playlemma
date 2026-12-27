@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-26T18:53:16.907595+00:00",
+  "wall_s": 30.698,
+  "workers": 1,
+  "first": [
+    85512081,
+    2
+  ],
+  "last": [
+    85513120,
+    14
+  ],
+  "deals": 1040,
+  "protocol": "4df810af9e5639b32aac85fd5415530d8bae562b2557933fb19b47980277de2b",
+  "data": "2ea4bee59a422c1b6ecff58b91f55aba2d8d31d3045196fc8b7672da7bd4e5c3",
+  "python": "3.12.12",
+  "machine": "arm64"
+}

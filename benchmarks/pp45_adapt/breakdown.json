@@ -1,0 +1,61 @@
+{
+  "main": "4300bf907fd3ecc10c75c101ed014ae5f18d28434b621e9392120f12c035a36f",
+  "source": "aecdbbce458ed28e1316a9ca98f5b0d27af8cd9a3693ce1aaf1eec7750829fce",
+  "overall": {
+    "net": -0.00349522,
+    "win_change": -0.00019328,
+    "remaining": -0.00415134,
+    "shutout_extra": -0.00094414,
+    "bombs": 0.00160027,
+    "gains": 8279,
+    "losses": 11343,
+    "total_positive": 49181,
+    "total_negative": -60176
+  },
+  "by_bonus": {
+    "1": {
+      "net": 8.265e-05,
+      "win_change": -6.36e-06,
+      "remaining": -0.00069427,
+      "shutout_extra": -0.00375748,
+      "bombs": 0.0045344,
+      "gains": 2981,
+      "losses": 3778,
+      "total_positive": 18259,
+      "total_negative": -18194
+    },
+    "2": {
+      "net": -0.00185776,
+      "win_change": -0.0001386,
+      "remaining": -0.00419744,
+      "shutout_extra": -0.00228882,
+      "bombs": 0.0046285,
+      "gains": 2376,
+      "losses": 2530,
+      "total_positive": 13163,
+      "total_negative": -14624
+    },
+    "6": {
+      "net": -0.0059611,
+      "win_change": -0.0001742,
+      "remaining": -0.00364558,
+      "shutout_extra": 0.00120163,
+      "bombs": -0.00351715,
+      "gains": 1529,
+      "losses": 2419,
+      "total_positive": 8990,
+      "total_negative": -13678
+    },
+    "9": {
+      "net": -0.00624466,
+      "win_change": -0.00045395,
+      "remaining": -0.00806808,
+      "shutout_extra": 0.00106812,
+      "bombs": 0.00075531,
+      "gains": 1393,
+      "losses": 2616,
+      "total_positive": 8769,
+      "total_negative": -13680
+    }
+  }
+}

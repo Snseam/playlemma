@@ -1,0 +1,9 @@
+{
+  "profile": "classroom",
+  "games": ["pp45", "guandan", "doudizhu"],
+  "mode": "full",
+  "backend": "local",
+  "port": 8765,
+  "timeout": 60,
+  "offline": false
+}

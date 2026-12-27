@@ -1,0 +1,64 @@
+{
+  "referee": {
+    "kinds": {
+      "single": 18,
+      "straight": 7,
+      "pairs": 5,
+      "pair": 7,
+      "triple": 9,
+      "bomb": 1,
+      "four": 1,
+      "plane": 2
+    },
+    "routes": 30,
+    "first_checks": 1168,
+    "forced_bomb": 35,
+    "second_checks": 349,
+    "report_single": 44,
+    "report_rules": 13
+  },
+  "matched": {
+    "totals": {
+      "steps": 12645,
+      "actions_checked": 424
+    },
+    "groups": {
+      "same_winners": {
+        "deals": 172,
+        "nonzero": 72,
+        "sum_error": 4,
+        "absolute_error": 220,
+        "squared_error": 1198
+      },
+      "a": {
+        "deals": 105,
+        "nonzero": 49,
+        "sum_error": 39,
+        "absolute_error": 243,
+        "squared_error": 2439
+      },
+      "all": {
+        "deals": 212,
+        "nonzero": 108,
+        "sum_error": 95,
+        "absolute_error": 557,
+        "squared_error": 5535
+      },
+      "winner_changed": {
+        "deals": 40,
+        "nonzero": 36,
+        "sum_error": 91,
+        "absolute_error": 337,
+        "squared_error": 4337
+      },
+      "b": {
+        "deals": 107,
+        "nonzero": 59,
+        "sum_error": 56,
+        "absolute_error": 314,
+        "squared_error": 3096
+      }
+    }
+  },
+  "seconds": 0.5222076249774545
+}

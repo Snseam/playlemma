@@ -1,0 +1,10 @@
+{
+  "protocol": "b22e3f66c3b80ec426fff45a804bc7c7235513fed00be9f6697fd87c44649102",
+  "pilot": "2010a5dee6978073cc706ceb38cba703e8d180787438c5eeaacbe88238e8513b",
+  "split": "test",
+  "n_deals": 91,
+  "started": "2026-12-26T21:36:30.697449+00:00",
+  "forecast_s": 20.87,
+  "forecasts": "1e275e13e58afa0645b0cea48d80e22f55b348d6771f41a64b74e8e20dfc8b4f",
+  "sealed": "2026-12-26T21:36:51.568610+00:00"
+}

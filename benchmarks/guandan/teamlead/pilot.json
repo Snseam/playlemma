@@ -1,0 +1,157 @@
+{
+  "protocol": "b22e3f66c3b80ec426fff45a804bc7c7235513fed00be9f6697fd87c44649102",
+  "seal": "55e92f47367f57f28f10ed0c6a3eb54e63b67ffbd05c73ad346d6ab81a760d74",
+  "outcomes": "47820d432d126b1f37e42442230c83d14444908c9bea2a18c72ac93bc4ce44cd",
+  "checks": {
+    "swaps": 8,
+    "simulations_recomputed": 96,
+    "world_histories": 48,
+    "paired_games": 52,
+    "paired_actions": 4614,
+    "shadow_games": 5,
+    "shadow_actions": 450
+  },
+  "results": {
+    "deals": 13,
+    "games": 52,
+    "shadow_games": 5,
+    "scores": {
+      "V7": {
+        "net": {
+          "mean": -0.8461538461538461,
+          "ci95": [
+            -1.4615384615384615,
+            -0.23076923076923078
+          ]
+        },
+        "head": {
+          "mean": 0.34615384615384615,
+          "ci95": [
+            0.23076923076923078,
+            0.46153846153846156
+          ]
+        }
+      },
+      "Team": {
+        "net": {
+          "mean": -0.6538461538461539,
+          "ci95": [
+            -1.3076923076923077,
+            -0.07692307692307693
+          ]
+        },
+        "head": {
+          "mean": 0.38461538461538464,
+          "ci95": [
+            0.2692307692307692,
+            0.5
+          ]
+        }
+      },
+      "Team_minus_V7": {
+        "net": {
+          "mean": 0.19230769230769232,
+          "ci95": [
+            0.0,
+            0.5384615384615384
+          ]
+        },
+        "head": {
+          "mean": 0.038461538461538464,
+          "ci95": [
+            0.0,
+            0.11538461538461539
+          ]
+        }
+      }
+    },
+    "primary_pass": false,
+    "changes": {
+      "offers": 8,
+      "tied": 1,
+      "alternative_net_minus_base": 16,
+      "rejected": 5,
+      "rejected_net_minus_base": 11,
+      "changed": 3,
+      "net_gain": 5,
+      "head_gained": 1,
+      "head_lost": 0,
+      "gain": 2,
+      "same": 1
+    },
+    "next_lead": {
+      "base": {
+        "partner": 4,
+        "opponents": 3,
+        "self": 1
+      },
+      "alternative": {
+        "partner": 3,
+        "self": 2,
+        "opponents": 3
+      },
+      "selected": {
+        "partner": 3,
+        "self": 2,
+        "opponents": 3
+      }
+    },
+    "simulated": {
+      "base_net": 16,
+      "games": 96,
+      "actions": 8114,
+      "base_opponents": 22,
+      "alternative_net": 18,
+      "alternative_opponents": 20,
+      "base_self": 13,
+      "alternative_self": 16,
+      "base_partner": 13,
+      "alternative_partner": 12
+    },
+    "cost": {
+      "search_ms": 1653.669581,
+      "screen_ms": 92.542581,
+      "mean_ms_per_offer": 206.708697625,
+      "p95_ms_per_offer": 322.1769807999999,
+      "total_search_ms_per_change": 551.2231936666667,
+      "total_extra_ms_per_change": 582.0707206666667,
+      "net_per_change": 1.6666666666666667,
+      "policy_us_without_search": {
+        "base": 204.58258823529414,
+        "selected": 185.47106853839801,
+        "DMC": 348.13146764570905
+      }
+    },
+    "examples": {
+      "gain": {
+        "seed": 86100004,
+        "side": 1,
+        "step": 8,
+        "base": -3,
+        "selected": 1,
+        "base_next": 1,
+        "selected_next": 3,
+        "simulated_margin": 0.5,
+        "seat": 3
+      },
+      "same": {
+        "seed": 86100006,
+        "side": 1,
+        "step": 23,
+        "base": 1,
+        "selected": 1,
+        "base_next": 1,
+        "selected_next": 1,
+        "simulated_margin": 1.1666666666666667,
+        "seat": 3
+      }
+    }
+  },
+  "python": "3.12.11",
+  "numpy": "2.3.0",
+  "label_start": "2026-12-26T21:28:30.401070+00:00",
+  "forecast_s": 2.466,
+  "outcome_s": 1.74,
+  "replay_and_stats_s": 3.781,
+  "finished": "2026-12-26T21:28:35.922454+00:00"
+}

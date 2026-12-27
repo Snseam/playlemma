@@ -1,0 +1,9 @@
+{
+ "batches":{"a":994010001,"b":994020001},"target":40,"cap":800,
+ "base":160,"mix":32,"reference":8,"ratio":[0.90,1.10],
+ "population":"first 40 frozen deep/paired opening disagreements per ascending disjoint window, 576 worlds per searched candidate, no dropping results or adjusting counts",
+ "methods":"Fixed leads. Mix uses e7 at only the first nonforced decision across both seats after the lead, then e11. Base e11 only. 32 mix hands exactly prefix of 160 base, common across leads. A separate domain of 8 full deep hands per deal is shared only as ground truth. No true hidden hand, seed or label supplied to either estimator.",
+ "clock":"Pilot 16 old openings warm then AB/BA rotation calibrated by timing alone. Prewarm again before each cohort. Alternate order by registration index, invert between A and B. Reset native move memo before each arm outside clock. Clock independent sample construction, rollout, extraction and mean gap. Per batch total mix/base wall time must be in [0.90,1.10]; record CPU too; otherwise a budget miss, do not claim equal time.",
+ "primary":"Gap equals score second lead minus first, mean over respective draws. Per-deal difference of squared error vs common independent deep mean, mix minus base. Whole-deal bootstrap 20000 draws seed 271010, percentile 95%. Both complete batches must pass timing and have upper bound <0.",
+ "secondary":"Sign accuracy incl exact zero as third class, mean error change omitting each individual deal. No strength claim."
+}

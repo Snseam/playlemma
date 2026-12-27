@@ -1,0 +1,269 @@
+{
+  "batches": [
+    {
+      "games_sha256": "58398cb9eafe159fe63576706f959a7f885ad09e086f7b8d0aed30674bcafad6",
+      "monitor_sha256": "5ce7cb2c84dd91469b6fda770934dc559b0735d32f3ced25b9e338f6d34ee76d",
+      "offset": 0,
+      "pairs": 1024,
+      "protocol": "adb4f7caeb05fd83434f1ff74a24eb18ccfe4a4eccb81d1942e64df1133d57dd",
+      "resources": {
+        "cpu_s": 189.92,
+        "elapsed_s": 265.7,
+        "peak_load": 14.35,
+        "platform": "macOS",
+        "priority": 19,
+        "python": "3.12.12",
+        "rss_peak_mib": 231.0,
+        "samples": 66
+      }
+    },
+    {
+      "games_sha256": "5e1c0efe3c50a6f08bf45a199498f8762719fc6a7a8bdd6a14680ad1dafeccf1",
+      "monitor_sha256": "b298ac805359ccc2840816f0a78d5f0b7c3b1abd3e5df27653a247b09b9c6778",
+      "offset": 1024,
+      "pairs": 1536,
+      "protocol": "adb4f7caeb05fd83434f1ff74a24eb18ccfe4a4eccb81d1942e64df1133d57dd",
+      "resources": {
+        "cpu_s": 396.27,
+        "elapsed_s": 401.38,
+        "peak_load": 11.92,
+        "platform": "macOS",
+        "priority": 19,
+        "python": "3.12.12",
+        "rss_peak_mib": 225.2,
+        "samples": 98
+      }
+    },
+    {
+      "games_sha256": "f1c21b413f53d75d7cfe2da5ab1d12b578679fa8a5166ffcb2349564145b672a",
+      "monitor_sha256": "b101841d7b57339719e8b6e82f021afca7c46584fd2e6c09782a7fd492cc5b7c",
+      "offset": 2560,
+      "pairs": 1536,
+      "protocol": "adb4f7caeb05fd83434f1ff74a24eb18ccfe4a4eccb81d1942e64df1133d57dd",
+      "resources": {
+        "cpu_s": 368.1,
+        "elapsed_s": 372.62,
+        "peak_load": 17.83,
+        "platform": "macOS",
+        "priority": 19,
+        "python": "3.12.12",
+        "rss_peak_mib": 235.1,
+        "samples": 98
+      }
+    }
+  ],
+  "elapsed_s": 1039.7,
+  "games": 8192,
+  "passed": true,
+  "protocol": "adb4f7caeb05fd83434f1ff74a24eb18ccfe4a4eccb81d1942e64df1133d57dd",
+  "results": {
+    "FPDou-score": {
+      "bomb_only_signed_points": {
+        "ci95": [
+          0.0661391,
+          0.154564
+        ],
+        "mean": 0.1103516
+      },
+      "deals": 1024,
+      "decisions_candidate_opponent": [
+        31104,
+        31517
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 660,
+      "games": 2048,
+      "games_with_override": 391,
+      "landlord_wins": 439,
+      "mean_us_candidate_opponent": [
+        5107.843,
+        3492.539
+      ],
+      "net_by_role": {
+        "farmers": {
+          "ci95": [
+            0.5709226,
+            0.9915774
+          ],
+          "mean": 0.78125
+        },
+        "landlord": {
+          "ci95": [
+            -0.5135288,
+            -0.0685025
+          ],
+          "mean": -0.2910156
+        }
+      },
+      "overrides": {
+        "finish": 42,
+        "locked_multiplier": 58,
+        "proof": 3,
+        "win_advisor": 353
+      },
+      "passed": true,
+      "removed_actions_candidate_opponent": [
+        0,
+        0
+      ],
+      "team_net": {
+        "ci95": [
+          0.1542511,
+          0.3359833
+        ],
+        "mean": 0.2451172
+      },
+      "win_credit": {
+        "ci95": [
+          0.5235799,
+          0.5496623
+        ],
+        "mean": 0.5366211
+      },
+      "wins_per_pair": {
+        "0": 58,
+        "1": 833,
+        "2": 133
+      }
+    },
+    "FPDou-winrate": {
+      "bomb_only_signed_points": {
+        "ci95": [
+          0.1753974,
+          0.2425713
+        ],
+        "mean": 0.2089844
+      },
+      "deals": 2048,
+      "decisions_candidate_opponent": [
+        61744,
+        62220
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 1296,
+      "games": 4096,
+      "games_with_override": 815,
+      "landlord_wins": 847,
+      "mean_us_candidate_opponent": [
+        4773.681,
+        3242.665
+      ],
+      "net_by_role": {
+        "farmers": {
+          "ci95": [
+            0.8503785,
+            1.1535278
+          ],
+          "mean": 1.0019531
+        },
+        "landlord": {
+          "ci95": [
+            -0.2843148,
+            0.0304085
+          ],
+          "mean": -0.1269531
+        }
+      },
+      "overrides": {
+        "finish": 89,
+        "locked_multiplier": 151,
+        "proof": 6,
+        "win_advisor": 718
+      },
+      "passed": true,
+      "removed_actions_candidate_opponent": [
+        0,
+        0
+      ],
+      "team_net": {
+        "ci95": [
+          0.3693524,
+          0.5056476
+        ],
+        "mean": 0.4375
+      },
+      "win_credit": {
+        "ci95": [
+          0.514155,
+          0.5322317
+        ],
+        "mean": 0.5231934
+      },
+      "wins_per_pair": {
+        "0": 133,
+        "1": 1687,
+        "2": 228
+      }
+    },
+    "PerfectDou": {
+      "bomb_only_signed_points": {
+        "ci95": [
+          0.1651985,
+          0.2723015
+        ],
+        "mean": 0.21875
+      },
+      "deals": 1024,
+      "decisions_candidate_opponent": [
+        31514,
+        31645
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 697,
+      "games": 2048,
+      "games_with_override": 427,
+      "landlord_wins": 468,
+      "mean_us_candidate_opponent": [
+        5081.019,
+        3145.069
+      ],
+      "net_by_role": {
+        "farmers": {
+          "ci95": [
+            0.7671834,
+            1.1703166
+          ],
+          "mean": 0.96875
+        },
+        "landlord": {
+          "ci95": [
+            -0.3161218,
+            0.1403406
+          ],
+          "mean": -0.0878906
+        }
+      },
+      "overrides": {
+        "finish": 56,
+        "locked_multiplier": 61,
+        "proof": 8,
+        "win_advisor": 374
+      },
+      "passed": true,
+      "removed_actions_candidate_opponent": [
+        113,
+        120
+      ],
+      "team_net": {
+        "ci95": [
+          0.332061,
+          0.5487984
+        ],
+        "mean": 0.4404297
+      },
+      "win_credit": {
+        "ci95": [
+          0.5545946,
+          0.5831007
+        ],
+        "mean": 0.5688477
+      },
+      "wins_per_pair": {
+        "0": 50,
+        "1": 783,
+        "2": 191
+      }
+    }
+  },
+  "stage": "transfer"
+}

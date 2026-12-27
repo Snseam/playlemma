@@ -1,0 +1,18 @@
+{
+  "budget": "Mac single process and numeric thread, nice 19. Check CI and load every 16 deals. Cap 510s or gate cap or deadline minus 100s, whichever is first.",
+  "deadline": 1798323899,
+  "deals": 1024,
+  "design": "V8.6 vs V8.3, each vs original HyperDou-Net v1.0, shared bid123 and two team assignments per deal. Only skip the win advisor when responding to the opponent with four of one rank or both jokers still held. Keep V8.3 on leads, partner replies and all tactical overrides. Fresh development deals only. No tuning, pooling or extension.",
+  "first": 90000001,
+  "full_pairs": 8,
+  "measures": "Primary net difference lower 95% limit >0. Joint improvement also needs win credit difference lower limit >=0. Compare each to original with lower limits >50% and >0. Average both legs then use 1.96 sample SE. Draws half wins and zero points. All deals including no change. Report leave-one mean range, roles, double wins/losses, bombs and springs, eligible calls, actual overrides and breaks at first change. A break uses cards from an intact bomb/rocket in a non-trump play.",
+  "parent": "65fce518c7f08c47fae194cf8132da6da2cc77c4f231297fd8fb18b7f3f1c738",
+  "replay": "Full V8.3 plus full V8.6 on all exposed games and first full_pairs. Unaffected histories identical by induction. Replay all, independently re-infer first and every stride-th pair thereafter and verify first changes, including a different legal hidden split where possible.",
+  "sha256": {
+    "base_match.py": "4d03a4e94e05a6378ac52d8ae5cea9fda64fb234eafdecadfb8c0c5e150ba940",
+    "paired.py": "a9326bca6d1c83c50ac94f201ee6064a176194e45a55c37bc159b9788e0aea14",
+    "policy.py": "ac2e6f152f728d4d0822926b86a565d3867ff0ebc40889c6922bfdd463b734e8",
+    "trial.py": "fd81a8af43cb6febcd9a9c3f2ae55ff34ce162fe89d2f3ef3de1e12617570e11"
+  },
+  "stride": 128
+}

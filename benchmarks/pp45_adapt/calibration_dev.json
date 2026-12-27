@@ -1,0 +1,257 @@
+{
+  "config": {
+    "primary_protocol": "654450238facf23ebf7d746bdfa56f431f6133f3782a646f0e08de4d3ad0619f",
+    "corrections": "66fd64aa1bcda9427e4d3b8ae11b9d225878a35fed835553c2599960346dd4cc",
+    "code": "2708088242ddb7bdbb20cf2f999c2c00063a396114091e0966029d077173ac50",
+    "dev": [
+      935000001,
+      16384
+    ],
+    "fresh": [
+      937000001,
+      131072
+    ],
+    "bootstrap": 10000,
+    "random_seed": 250175,
+    "selection": "Maximize mean direct duel net on dev across three penalties. Break ties by larger penalty.",
+    "primary": "On new deals, direct duel vs zero. Average both seats, four bonuses and three replicates per deal. 95% percentile bootstrap lower bound > 0. V8 descriptive."
+  },
+  "deals": 16384,
+  "paired_sha256": "3da084007c164cb6275cd12ceae55da1ed4dba6c0804aa6482e7b8b1b936237a",
+  "trials": {
+    "100": {
+      "zero": {
+        "net": {
+          "mean": 0.00051626,
+          "low": -0.00229807,
+          "high": 0.00333058,
+          "nonzero": 630
+        },
+        "win": {
+          "mean": 2.289e-05,
+          "low": -0.00013901,
+          "high": 0.00018479,
+          "nonzero": 159
+        },
+        "changed": 0.00712331
+      },
+      "v8": {
+        "net": {
+          "mean": 0.00069682,
+          "low": -0.00206708,
+          "high": 0.00346071,
+          "nonzero": 642
+        },
+        "win": {
+          "mean": 3.56e-05,
+          "low": -0.00012805,
+          "high": 0.00019926,
+          "nonzero": 171
+        },
+        "changed": 0.00715637
+      },
+      "duel_by_bonus": {
+        "1": {
+          "mean": 0.00446574,
+          "low": -0.00154102,
+          "high": 0.0104725,
+          "nonzero": 386
+        },
+        "2": {
+          "mean": -0.00364176,
+          "low": -0.00872242,
+          "high": 0.0014389,
+          "nonzero": 316
+        },
+        "6": {
+          "mean": 0.00141398,
+          "low": -0.00338342,
+          "high": 0.00621138,
+          "nonzero": 155
+        },
+        "9": {
+          "mean": -0.00017293,
+          "low": -0.0032798,
+          "high": 0.00293394,
+          "nonzero": 127
+        }
+      },
+      "duel_by_seed": {
+        "931000001": {
+          "mean": -0.00192261,
+          "low": -0.00550223,
+          "high": 0.00165701,
+          "nonzero": 440
+        },
+        "932000001": {
+          "mean": 0.00205994,
+          "low": -0.00097607,
+          "high": 0.00509595,
+          "nonzero": 393
+        },
+        "933000001": {
+          "mean": 0.00141144,
+          "low": -0.00231776,
+          "high": 0.00514063,
+          "nonzero": 412
+        }
+      }
+    },
+    "500": {
+      "zero": {
+        "net": {
+          "mean": 0.00204213,
+          "low": -0.00026242,
+          "high": 0.00434669,
+          "nonzero": 485
+        },
+        "win": {
+          "mean": 9.41e-05,
+          "low": -3.881e-05,
+          "high": 0.000227,
+          "nonzero": 118
+        },
+        "changed": 0.00513458
+      },
+      "v8": {
+        "net": {
+          "mean": 0.00205739,
+          "low": -0.00022778,
+          "high": 0.00434256,
+          "nonzero": 486
+        },
+        "win": {
+          "mean": 8.647e-05,
+          "low": -5.148e-05,
+          "high": 0.00022442,
+          "nonzero": 121
+        },
+        "changed": 0.00514476
+      },
+      "duel_by_bonus": {
+        "1": {
+          "mean": 0.00708008,
+          "low": 0.00187755,
+          "high": 0.0122826,
+          "nonzero": 282
+        },
+        "2": {
+          "mean": -0.00068156,
+          "low": -0.00500882,
+          "high": 0.0036457,
+          "nonzero": 221
+        },
+        "6": {
+          "mean": 0.00154622,
+          "low": -0.00256208,
+          "high": 0.00565453,
+          "nonzero": 100
+        },
+        "9": {
+          "mean": 0.0002238,
+          "low": -0.00199053,
+          "high": 0.00243812,
+          "nonzero": 90
+        }
+      },
+      "duel_by_seed": {
+        "931000001": {
+          "mean": 0.00024414,
+          "low": -0.00262371,
+          "high": 0.00311199,
+          "nonzero": 354
+        },
+        "932000001": {
+          "mean": 0.00270844,
+          "low": 0.0003563,
+          "high": 0.00506057,
+          "nonzero": 254
+        },
+        "933000001": {
+          "mean": 0.00317383,
+          "low": 5.76e-06,
+          "high": 0.0063419,
+          "nonzero": 348
+        }
+      }
+    },
+    "2000": {
+      "zero": {
+        "net": {
+          "mean": 0.00207774,
+          "low": 0.00045668,
+          "high": 0.0036988,
+          "nonzero": 345
+        },
+        "win": {
+          "mean": 0.00013733,
+          "low": 3.279e-05,
+          "high": 0.00024187,
+          "nonzero": 90
+        },
+        "changed": 0.00313568
+      },
+      "v8": {
+        "net": {
+          "mean": 0.00202433,
+          "low": 0.000439,
+          "high": 0.00360966,
+          "nonzero": 349
+        },
+        "win": {
+          "mean": 0.00013224,
+          "low": 2.305e-05,
+          "high": 0.00024143,
+          "nonzero": 89
+        },
+        "changed": 0.0031484
+      },
+      "duel_by_bonus": {
+        "1": {
+          "mean": 0.0071818,
+          "low": 0.0036493,
+          "high": 0.01071431,
+          "nonzero": 173
+        },
+        "2": {
+          "mean": 0.00042725,
+          "low": -0.00292833,
+          "high": 0.00378282,
+          "nonzero": 144
+        },
+        "6": {
+          "mean": 0.00084432,
+          "low": -0.00192637,
+          "high": 0.00361501,
+          "nonzero": 62
+        },
+        "9": {
+          "mean": -0.00014242,
+          "low": -0.00202952,
+          "high": 0.00174469,
+          "nonzero": 53
+        }
+      },
+      "duel_by_seed": {
+        "931000001": {
+          "mean": 0.00086975,
+          "low": -0.00122107,
+          "high": 0.00296057,
+          "nonzero": 225
+        },
+        "932000001": {
+          "mean": 0.00183105,
+          "low": 0.00025824,
+          "high": 0.00340387,
+          "nonzero": 133
+        },
+        "933000001": {
+          "mean": 0.00353241,
+          "low": 0.00116385,
+          "high": 0.00590097,
+          "nonzero": 265
+        }
+      }
+    }
+  }
+}

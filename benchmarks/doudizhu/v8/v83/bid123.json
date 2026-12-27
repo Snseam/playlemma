@@ -1,0 +1,15 @@
+{
+  "changed_games": 1,
+  "evidence_sha256": "063514c6b1e84b9f7a8eacc8df18621499f06e775726852db00989ef93293281",
+  "games_sha256": "935364bf91034aa71a70ed6e47761490c6a995e9f3b8c701ad600f984fc838df",
+  "mode": "bid123",
+  "seconds": 0.74,
+  "stats": {
+    "certified": 1,
+    "games": 1536,
+    "higher_score": 1,
+    "lower_score": 0,
+    "team_net_change": 18,
+    "wins_change": 1
+  }
+}

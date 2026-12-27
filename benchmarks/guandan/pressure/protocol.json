@@ -1,0 +1,77 @@
+{
+  "utc": "2026-12-26T20:56:37.356085+00:00",
+  "definition": {
+    "rules": "GD108-v1",
+    "role": "prediction study only",
+    "jobs": {
+      "pilot": [
+        86000001,
+        13
+      ],
+      "fit": [
+        86010001,
+        260
+      ],
+      "holdout": [
+        86020001,
+        260
+      ]
+    },
+    "level": "2+offset%13",
+    "players": [
+      "V7",
+      "Keep"
+    ],
+    "opponent": "DanZero DMC",
+    "sides": [
+      0,
+      1
+    ],
+    "plan": {
+      "kinds": [
+        "single",
+        "pair",
+        "triple",
+        "house",
+        "pairs",
+        "triples",
+        "straight"
+      ],
+      "extra": [
+        "blocking_groups",
+        "lower_responses",
+        "quad_groups",
+        "own_leads_left"
+      ],
+      "ridge": 12.0,
+      "iterations": 25,
+      "model": "ridge logistic failure, unpenalized intercept; continuous predictors standardized on fit",
+      "expectation": "uniform split of unseen physical cards given public sizes; log1p expected opponent same-kind replies at/above strongest certificate and below it, rank quads, and raw free leads after proposed play plus reserved bomb count",
+      "unsupported": "use type-only model outside singles, pairs and triples",
+      "denominator": "all Keep changes including uncontested and terminal; secondary first per game",
+      "success": "same seat played a certified reply and leads the next trick",
+      "reasons": [
+        "terminal",
+        "retaken",
+        "unopposed",
+        "rebeaten",
+        "partner",
+        "other_reply",
+        "declined",
+        "forced",
+        "only_other",
+        "no_turn"
+      ],
+      "primary": "holdout mean squared failure error: public minus type-only, paired deal CI upper < 0"
+    },
+    "bootstrap": {
+      "seed": 12341,
+      "replicates": 4000,
+      "unit": "whole deal, all four games",
+      "method": "percentiles, sum errors / sum triggers, fit model fixed"
+    },
+    "parent_protocol": "6853dc1ee707507f121f5dcb45330573c20d14f6798263a65e0397d2677ca4ee",
+    "study": "20702d8ee0aac0291055a90b412d42c3804d8c013b80f814f416181d58e87efa",
+    "features": "fa2d61aac7d0441be526c7d02449b2bb3f23f6cb0662460b3b46a772b1c3d04d"
+  }
+}

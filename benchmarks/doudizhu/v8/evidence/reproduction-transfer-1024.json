@@ -1,0 +1,13 @@
+{
+  "actions": 329,
+  "discrepancies": 0,
+  "games": 8,
+  "limit": 4,
+  "offset": 1024,
+  "pairs": {
+    "FPDou-score": 4
+  },
+  "seconds": 1.151,
+  "stage": "transfer"
+}
+

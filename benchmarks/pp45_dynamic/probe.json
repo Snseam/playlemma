@@ -1,0 +1,360 @@
+{
+  "protocol": "aca0571e934514bdda46933976ec1e6b7200379a32835cc21c8b98028e2a1260",
+  "by_bonus": {
+    "1": {
+      "all": {
+        "states": 3996,
+        "mean_tv": 0.25873248,
+        "mean_gap": 0.72583868,
+        "measures": {
+          "fixed": {
+            "kl": 0.01932237,
+            "changed": 0.04802719
+          },
+          "dynamic": {
+            "kl": 0.03164666,
+            "changed": 0.06189523
+          },
+          "shuffled": {
+            "kl": 0.01979412,
+            "changed": 0.04909076
+          },
+          "reverse": {
+            "kl": 0.0148333,
+            "changed": 0.04127044
+          }
+        }
+      },
+      "low": {
+        "states": 999,
+        "mean_tv": 0.69918516,
+        "mean_gap": 0.46509295,
+        "measures": {
+          "fixed": {
+            "kl": 0.03072372,
+            "changed": 0.16758425
+          },
+          "dynamic": {
+            "kl": 0.05983439,
+            "changed": 0.21004338
+          },
+          "shuffled": {
+            "kl": 0.03140748,
+            "changed": 0.16958625
+          },
+          "reverse": {
+            "kl": 0.02160896,
+            "changed": 0.14681348
+          }
+        }
+      },
+      "high": {
+        "states": 999,
+        "mean_tv": 0.00281956,
+        "mean_gap": 0.99302641,
+        "measures": {
+          "fixed": {
+            "kl": 0.00098257,
+            "changed": 0.0
+          },
+          "dynamic": {
+            "kl": 0.00111612,
+            "changed": 0.0
+          },
+          "shuffled": {
+            "kl": 0.00101121,
+            "changed": 0.0
+          },
+          "reverse": {
+            "kl": 0.00093349,
+            "changed": 0.0
+          }
+        }
+      }
+    },
+    "2": {
+      "all": {
+        "states": 4358,
+        "mean_tv": 0.19502966,
+        "mean_gap": 0.75211627,
+        "measures": {
+          "fixed": {
+            "kl": 0.01976662,
+            "changed": 0.03889399
+          },
+          "dynamic": {
+            "kl": 0.03283162,
+            "changed": 0.0537326
+          },
+          "shuffled": {
+            "kl": 0.01933054,
+            "changed": 0.03818648
+          },
+          "reverse": {
+            "kl": 0.01480122,
+            "changed": 0.03225868
+          }
+        }
+      },
+      "low": {
+        "states": 1089,
+        "mean_tv": 0.58911355,
+        "mean_gap": 0.40606361,
+        "measures": {
+          "fixed": {
+            "kl": 0.03886969,
+            "changed": 0.14906642
+          },
+          "dynamic": {
+            "kl": 0.07416848,
+            "changed": 0.20194368
+          },
+          "shuffled": {
+            "kl": 0.03799318,
+            "changed": 0.1456229
+          },
+          "reverse": {
+            "kl": 0.02711299,
+            "changed": 0.12572697
+          }
+        }
+      },
+      "high": {
+        "states": 1089,
+        "mean_tv": 0.00200171,
+        "mean_gap": 0.99439057,
+        "measures": {
+          "fixed": {
+            "kl": 0.00084039,
+            "changed": 0.0
+          },
+          "dynamic": {
+            "kl": 0.0009644,
+            "changed": 0.0
+          },
+          "shuffled": {
+            "kl": 0.00081533,
+            "changed": 0.0
+          },
+          "reverse": {
+            "kl": 0.00076636,
+            "changed": 0.0
+          }
+        }
+      }
+    },
+    "6": {
+      "all": {
+        "states": 5143,
+        "mean_tv": 0.04870275,
+        "mean_gap": 0.86344502,
+        "measures": {
+          "fixed": {
+            "kl": 0.01597938,
+            "changed": 0.01631668
+          },
+          "dynamic": {
+            "kl": 0.03080881,
+            "changed": 0.02505023
+          },
+          "shuffled": {
+            "kl": 0.01617966,
+            "changed": 0.01608983
+          },
+          "reverse": {
+            "kl": 0.01042646,
+            "changed": 0.01234688
+          }
+        }
+      },
+      "low": {
+        "states": 1285,
+        "mean_tv": 0.16567526,
+        "mean_gap": 0.55602638,
+        "measures": {
+          "fixed": {
+            "kl": 0.04739974,
+            "changed": 0.0653048
+          },
+          "dynamic": {
+            "kl": 0.09551393,
+            "changed": 0.10006485
+          },
+          "shuffled": {
+            "kl": 0.04759987,
+            "changed": 0.06439689
+          },
+          "reverse": {
+            "kl": 0.02996573,
+            "changed": 0.04941634
+          }
+        }
+      },
+      "high": {
+        "states": 1285,
+        "mean_tv": 0.00054376,
+        "mean_gap": 0.99797119,
+        "measures": {
+          "fixed": {
+            "kl": 0.00038194,
+            "changed": 0.0
+          },
+          "dynamic": {
+            "kl": 0.00057884,
+            "changed": 0.0
+          },
+          "shuffled": {
+            "kl": 0.00039687,
+            "changed": 0.0
+          },
+          "reverse": {
+            "kl": 0.00029255,
+            "changed": 0.0
+          }
+        }
+      }
+    },
+    "9": {
+      "all": {
+        "states": 5257,
+        "mean_tv": 0.00895159,
+        "mean_gap": 0.88918651,
+        "measures": {
+          "fixed": {
+            "kl": 0.0122623,
+            "changed": 0.01551899
+          },
+          "dynamic": {
+            "kl": 0.02506578,
+            "changed": 0.02349249
+          },
+          "shuffled": {
+            "kl": 0.01270223,
+            "changed": 0.01607381
+          },
+          "reverse": {
+            "kl": 0.00771402,
+            "changed": 0.01206328
+          }
+        }
+      },
+      "low": {
+        "states": 1314,
+        "mean_tv": 0.03063643,
+        "mean_gap": 0.61324271,
+        "measures": {
+          "fixed": {
+            "kl": 0.03955873,
+            "changed": 0.06208777
+          },
+          "dynamic": {
+            "kl": 0.08261541,
+            "changed": 0.09398782
+          },
+          "shuffled": {
+            "kl": 0.04107152,
+            "changed": 0.06430746
+          },
+          "reverse": {
+            "kl": 0.02435965,
+            "changed": 0.0482623
+          }
+        }
+      },
+      "high": {
+        "states": 1314,
+        "mean_tv": 0.00010413,
+        "mean_gap": 0.99911143,
+        "measures": {
+          "fixed": {
+            "kl": 0.00018075,
+            "changed": 0.0
+          },
+          "dynamic": {
+            "kl": 0.000301,
+            "changed": 0.0
+          },
+          "shuffled": {
+            "kl": 0.00018491,
+            "changed": 0.0
+          },
+          "reverse": {
+            "kl": 0.00013668,
+            "changed": 0.0
+          }
+        }
+      }
+    }
+  },
+  "pooled": {
+    "all": {
+      "states": 18754,
+      "mean_tv": 0.11631498,
+      "mean_gap": 0.81547005,
+      "measures": {
+        "fixed": {
+          "kl": 0.0165298,
+          "changed": 0.02809623
+        },
+        "dynamic": {
+          "kl": 0.02984754,
+          "changed": 0.03912943
+        },
+        "shuffled": {
+          "kl": 0.01670723,
+          "changed": 0.02825175
+        },
+        "reverse": {
+          "kl": 0.0116217,
+          "changed": 0.0230573
+        }
+      }
+    },
+    "low": {
+      "states": 4688,
+      "mean_tv": 0.4088334,
+      "mean_gap": 0.4444812,
+      "measures": {
+        "fixed": {
+          "kl": 0.04200254,
+          "changed": 0.11202361
+        },
+        "dynamic": {
+          "kl": 0.07888298,
+          "changed": 0.15402801
+        },
+        "shuffled": {
+          "kl": 0.04225812,
+          "changed": 0.11269909
+        },
+        "reverse": {
+          "kl": 0.02884038,
+          "changed": 0.09216795
+        }
+      }
+    },
+    "high": {
+      "states": 4688,
+      "mean_tv": 0.00053189,
+      "mean_gap": 0.99766096,
+      "measures": {
+        "fixed": {
+          "kl": 0.00042688,
+          "changed": 0.0
+        },
+        "dynamic": {
+          "kl": 0.00064979,
+          "changed": 0.0
+        },
+        "shuffled": {
+          "kl": 0.00043625,
+          "changed": 0.0
+        },
+        "reverse": {
+          "kl": 0.00033481,
+          "changed": 0.0
+        }
+      }
+    }
+  }
+}

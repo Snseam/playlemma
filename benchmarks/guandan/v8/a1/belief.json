@@ -1,0 +1,21 @@
+{
+  "algorithm": "joint ranker, 1 true + 7 shuffled allocations",
+  "actor": "5b08395362b75a8821e13a72eb7eebc0163c095834c0b98be5063c96da5f930c",
+  "checkpoint": 2000,
+  "seed": 88150001,
+  "validation_seed": 88150002,
+  "deals": 10400,
+  "train": 102881,
+  "validation_deals": 1300,
+  "validation": 12720,
+  "validation_nll": 0.1368006020784378,
+  "validation_acc": 0.9448379005690325,
+  "elapsed": 7.37197700003162,
+  "belief": "2e7bfe108cdc735c0bde194da8ce08db52c75e1f06eb93672d13530c12ef4670",
+  "sources": {
+    "belief.hpp": "88294ab37963fc41effcd6345570e3557687210b1b4e3cad037d09151be276fc",
+    "posterior.cpp": "b43ba92f07a3980da4473e9fc9d1b3b3236cc4942d0848a6d2179ea182c42e69",
+    "fit.py": "df8d3fc86b4963c25c926ad4145a3a95fe6ead447ac2c47e82ad2336633c75bf",
+    "inference.py": "208568608a28345181c68367f180877593c048c2df5a5f854d2a790495349c8b"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "params": {
+    "seed": 851223,
+    "width": 32,
+    "epochs": 12,
+    "batch": 128,
+    "lr": 0.003,
+    "decay": 0.0005
+  },
+  "torch": "2.7.1",
+  "numpy": "2.3.0",
+  "negatives": 15,
+  "uniform_nll": 2.772588722239781,
+  "train": {
+    "groups": 4496,
+    "nll": 1.133849859237671,
+    "pairwise": 0.9176971912384033,
+    "top1_split_ties": 0.5963186025619507
+  },
+  "validation": {
+    "groups": 1232,
+    "nll": 1.4810959100723267,
+    "pairwise": 0.8738906979560852,
+    "top1_split_ties": 0.5130935907363892
+  },
+  "elapsed_s": 2.856,
+  "sha256": {
+    "train.jsonl": "a23288ff9da1ac28ec17c3742009f9a677d990d071c7e4c94a4d4d06ee362d89",
+    "validation.jsonl": "e33a7b9030b3139dd861b559de04d9ebe11e89250aba7cb1fbbc84455caa7092"
+  }
+}

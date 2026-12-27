@@ -1,0 +1,195 @@
+{
+  "started": "2026-12-26T17:54:31.523648+00:00",
+  "data": {
+    "params": {
+      "trees": 66,
+      "depth": 4,
+      "shrinkage": 0.08,
+      "ridge": 50.0,
+      "min_leaf": 95,
+      "bonus_head": 2.0,
+      "margins": [
+        0.0,
+        0.08,
+        0.15,
+        0.25,
+        0.4,
+        0.65
+      ]
+    },
+    "train": {
+      "deals": 3900,
+      "labels": 23137,
+      "mse": 7.635004681993955,
+      "zero_mse": 8.114102951981675,
+      "margins": [
+        {
+          "margin": 0.0,
+          "changes": 5945,
+          "take": 1542,
+          "pass_count": 4403,
+          "net_gain": 1584,
+          "head_gain": 339,
+          "helpful": 1653,
+          "harmful": 1168,
+          "utility_per_sampled_deal": 0.58,
+          "selection_score": 0.5257745304365355
+        },
+        {
+          "margin": 0.08,
+          "changes": 3079,
+          "take": 728,
+          "pass_count": 2351,
+          "net_gain": 1215,
+          "head_gain": 278,
+          "helpful": 902,
+          "harmful": 554,
+          "utility_per_sampled_deal": 0.4541025641025641,
+          "selection_score": 0.41262627836294097
+        },
+        {
+          "margin": 0.15,
+          "changes": 1652,
+          "take": 312,
+          "pass_count": 1340,
+          "net_gain": 822,
+          "head_gain": 191,
+          "helpful": 498,
+          "harmful": 281,
+          "utility_per_sampled_deal": 0.3087179487179487,
+          "selection_score": 0.2776572923053857
+        },
+        {
+          "margin": 0.25,
+          "changes": 687,
+          "take": 110,
+          "pass_count": 577,
+          "net_gain": 497,
+          "head_gain": 117,
+          "helpful": 244,
+          "harmful": 101,
+          "utility_per_sampled_deal": 0.18743589743589745,
+          "selection_score": 0.16631085908529702
+        },
+        {
+          "margin": 0.4,
+          "changes": 165,
+          "take": 46,
+          "pass_count": 119,
+          "net_gain": 180,
+          "head_gain": 45,
+          "helpful": 68,
+          "harmful": 20,
+          "utility_per_sampled_deal": 0.06923076923076923,
+          "selection_score": 0.05769565113337794
+        },
+        {
+          "margin": 0.65,
+          "changes": 29,
+          "take": 27,
+          "pass_count": 2,
+          "net_gain": 58,
+          "head_gain": 13,
+          "helpful": 16,
+          "harmful": 3,
+          "utility_per_sampled_deal": 0.021538461538461538,
+          "selection_score": 0.015436457774133185
+        }
+      ]
+    },
+    "validation": {
+      "deals": 260,
+      "labels": 1538,
+      "mse": 8.310847613399236,
+      "zero_mse": 8.493498049414825,
+      "margins": [
+        {
+          "margin": 0.0,
+          "changes": 395,
+          "take": 111,
+          "pass_count": 284,
+          "net_gain": -40,
+          "head_gain": -6,
+          "helpful": 91,
+          "harmful": 112,
+          "utility_per_sampled_deal": -0.2,
+          "selection_score": -0.41681606723028397
+        },
+        {
+          "margin": 0.08,
+          "changes": 201,
+          "take": 41,
+          "pass_count": 160,
+          "net_gain": -33,
+          "head_gain": -11,
+          "helpful": 43,
+          "harmful": 55,
+          "utility_per_sampled_deal": -0.21153846153846154,
+          "selection_score": -0.3596563129286176
+        },
+        {
+          "margin": 0.15,
+          "changes": 108,
+          "take": 18,
+          "pass_count": 90,
+          "net_gain": -39,
+          "head_gain": -11,
+          "helpful": 21,
+          "harmful": 30,
+          "utility_per_sampled_deal": -0.23461538461538461,
+          "selection_score": -0.3432484157568455
+        },
+        {
+          "margin": 0.25,
+          "changes": 51,
+          "take": 8,
+          "pass_count": 43,
+          "net_gain": -31,
+          "head_gain": -8,
+          "helpful": 7,
+          "harmful": 16,
+          "utility_per_sampled_deal": -0.18076923076923077,
+          "selection_score": -0.25922551331417987
+        },
+        {
+          "margin": 0.4,
+          "changes": 13,
+          "take": 2,
+          "pass_count": 11,
+          "net_gain": 5,
+          "head_gain": 1,
+          "helpful": 2,
+          "harmful": 1,
+          "utility_per_sampled_deal": 0.026923076923076925,
+          "selection_score": 0.002304954488459812
+        },
+        {
+          "margin": 0.65,
+          "changes": 2,
+          "take": 2,
+          "pass_count": 0,
+          "net_gain": 3,
+          "head_gain": 1,
+          "helpful": 1,
+          "harmful": 1,
+          "utility_per_sampled_deal": 0.019230769230769232,
+          "selection_score": -0.004179114652054252
+        }
+      ]
+    },
+    "selected": {
+      "margin": 0.4,
+      "changes": 13,
+      "take": 2,
+      "pass_count": 11,
+      "net_gain": 5,
+      "head_gain": 1,
+      "helpful": 2,
+      "harmful": 1,
+      "utility_per_sampled_deal": 0.026923076923076925,
+      "selection_score": 0.002304954488459812
+    }
+  },
+  "wall_s": 19.452,
+  "model_sha256": "4f739f92e1cf96490a7409153f8a15f74a9b467596ab651377ee32cbcaf3c558"
+}

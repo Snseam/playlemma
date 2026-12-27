@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-26T22:08:17.151386+00:00",
+  "definition": {
+    "first": "d1573f6a765ee930de81b090f674a5c13493174db49f71b27b155d77782f6f13",
+    "team": "b22e3f66c3b80ec426fff45a804bc7c7235513fed00be9f6697fd87c44649102",
+    "runner": "40b9329fc5cc9192f4aaa7f5faabd800ac934f4052b6b4bd536eac270dbc07d3",
+    "paired": "b832989fd23b93a8ef5e7c6558bccd22ba8500a9824d6524251e7bad9dad07dd",
+    "opponent": {
+      "dz/client0.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/client0.py",
+        "sha256": "0832e5fc1e886a4d70aaf4269674f7a1568ade11e807177d55fc538a384dd09b"
+      },
+      "dz/util.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/util.py",
+        "sha256": "689243c288d4622ee61d608b6ca363fed21c617020eca5df4fb27003de99c115"
+      },
+      "dz/q_network.ckpt": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/q_network.ckpt",
+        "sha256": "a6f132e50e205709c0efdb1b550d935c5bfc313b21726b0e70e300b6cd7ea1a3"
+      }
+    },
+    "pilot": [
+      86300001,
+      13
+    ],
+    "test_first": 86310001,
+    "size": "156 if pilot forecast + labels + replay <= 21s, 104 otherwise",
+    "hard_limits_s": {
+      "pilot": 70,
+      "test": 375,
+      "reserve_before_062158_CST": 140
+    },
+    "rules": "GD108-v1 independent deals, 2 + offset % 13, sides 0 and 1",
+    "root": "first pre-head V7 vs Keep lead disagreement, compare alternative minus V7 once",
+    "simulation": "same six public allocations, V7 team, V7 or DMC opponents to full score",
+    "action": "mean predicted difference > 0 takes alternative, ties retain V7",
+    "primary": "on triggers: upper 95% bound of known_dmc minus all_v7 MSE < 0",
+    "secondary": "direction, ties, costs, all assignments incl unchanged team score and head",
+    "bootstrap": "whole deals with both assignments, multinomial 4000 draws, seed 12341, percentiles, MSE weighted per trigger, discard empty MSE draws only"
+  }
+}

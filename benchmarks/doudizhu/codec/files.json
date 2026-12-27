@@ -1,0 +1,14 @@
+{
+  "specific_map.json": "2e5094448a3b1b5f17b8206a29bff40f646eea8cdb71f01b53c180bb0ab394a7",
+  "action_values.json": "2135becc321d0ff041749badd5d095c95ad56dc5ef167a81020661b3b08517fc",
+  "action_space.json": "c4c98d0dc5d0cb9240ffd6487b4b0b87753b5e4c8bd614d20f24a2f87b622d59",
+  "card_type.json": "84a7527941f390ee116136bb3ea755b13aa991ef38a4bd7faea8eaf4c32599e4",
+  "libCalculateLeftHands.so": "f445c8547d0bb21d5b83b918afd8276a8d6376c55c2f6dfa6da7dad699e10c57",
+  "fpdou/env/encode.cpython-37m-x86_64-linux-gnu.so": "b5ebcd6ff697c5ff463b8f5df80693d3c7720d544582ebd6d6bcd082e2006901",
+  "checkpoints/final/landlord_weights.ckpt": "2ed2466cd7828b173090c8135a211612f85b790c34fb86875e9b1baa5e8e827f",
+  "checkpoints/final/landlord_down_weights.ckpt": "1e92c06ca9e97e678e8d14a5f45f71cb9a232ca8fc08b7605b700f9e1f772c8d",
+  "checkpoints/final/landlord_up_weights.ckpt": "e8e30f8f5c3603939932aca29ba281884b939251d59bd07c2304c3103c96fba1",
+  "baselines/perfectdou/landlord.onnx": "f0b7d00830416be5d99972199efc196261e1e7bb8337601ae5e4b0fbf937991c",
+  "baselines/perfectdou/landlord_down.onnx": "c7c19f44961dc2c9614b6f9261bc803fbc9e4fc7131f6df2d7b00bbc380562e2",
+  "baselines/perfectdou/landlord_up.onnx": "74a8e25e01916272e3473161226cb6d4ef7b83fdd0a7305dccc73d0d66ae0b42"
+}

@@ -1,0 +1,3454 @@
+{
+  "ci_workers": 0,
+  "delta_net": {
+    "ci95": [
+      -0.0712215,
+      -0.0108097
+    ],
+    "mean": -0.0410156
+  },
+  "delta_wp": {
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "mean": 0.0
+  },
+  "flip_deal_upper95_if_none": 0.005833955600556273,
+  "games_sha256": "ff8b0bdc1c6c1c66cd52a122283e07ff91f57d9d384fb986ad9951ca7e905d02",
+  "improved": false,
+  "monitor_sha256": "e145f2db1a77977c216c7df6ebef9adb7baa35d1fb6bae41e0ad58974bba7b31",
+  "proofs": [
+    {
+      "action_before": [
+        "8",
+        "8"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "8",
+        "8"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 28,
+      "seat": 2,
+      "seed": 88000002,
+      "side": 1,
+      "step": 29,
+      "tail": [
+        "3",
+        "3",
+        "4",
+        "4",
+        "5",
+        "5",
+        "6",
+        "6",
+        "7",
+        "7"
+      ],
+      "trump": [
+        "9",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "action_before": [
+        "8",
+        "10",
+        "Q",
+        "Q",
+        "Q",
+        "K",
+        "K",
+        "K"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "8",
+        "10",
+        "Q",
+        "Q",
+        "Q",
+        "K",
+        "K",
+        "K"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 28,
+      "seat": 0,
+      "seed": 88000005,
+      "side": 0,
+      "step": 21,
+      "tail": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "trump": [
+        "A",
+        "A",
+        "A",
+        "A"
+      ]
+    },
+    {
+      "action_before": [
+        "6",
+        "6",
+        "6",
+        "7",
+        "7"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "6",
+        "6",
+        "6",
+        "7",
+        "7"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 31,
+      "seat": 1,
+      "seed": 88000010,
+      "side": 0,
+      "step": 15,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "4",
+        "4",
+        "4",
+        "5",
+        "5",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "trump": [
+        "9",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "action_before": [
+        "10",
+        "10"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "10",
+        "10"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 19,
+      "seat": 0,
+      "seed": 88000012,
+      "side": 0,
+      "step": 33,
+      "tail": [
+        "6",
+        "6",
+        "6"
+      ],
+      "trump": [
+        "8",
+        "8",
+        "8",
+        "8"
+      ]
+    },
+    {
+      "action_before": [
+        "9",
+        "9"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "9",
+        "9"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 31,
+      "seat": 1,
+      "seed": 88000017,
+      "side": 0,
+      "step": 15,
+      "tail": [
+        "3",
+        "3",
+        "4",
+        "10",
+        "10",
+        "10",
+        "J",
+        "J",
+        "J",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "trump": [
+        "8",
+        "8",
+        "8",
+        "8"
+      ]
+    },
+    {
+      "action_before": [
+        "3",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "3",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 29,
+      "seat": 1,
+      "seed": 88000024,
+      "side": 1,
+      "step": 28,
+      "tail": [
+        "3",
+        "3",
+        "4",
+        "4",
+        "8",
+        "8",
+        "8",
+        "9",
+        "9",
+        "9"
+      ],
+      "trump": [
+        "A",
+        "A",
+        "A",
+        "A"
+      ]
+    },
+    {
+      "action_before": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "J",
+        "Q"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "J",
+        "Q"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 23,
+      "seat": 2,
+      "seed": 88000025,
+      "side": 0,
+      "step": 18,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "5",
+        "5"
+      ],
+      "trump": [
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "action_before": [
+        "9",
+        "K",
+        "K",
+        "K"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "9",
+        "K",
+        "K",
+        "K"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 21,
+      "seat": 1,
+      "seed": 88000034,
+      "side": 0,
+      "step": 24,
+      "tail": [
+        "3",
+        "3",
+        "5",
+        "5",
+        "5"
+      ],
+      "trump": [
+        "7",
+        "7",
+        "7",
+        "7"
+      ]
+    },
+    {
+      "action_before": [
+        "K",
+        "A",
+        "A",
+        "A"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "K",
+        "A",
+        "A",
+        "A"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 36,
+      "seat": 2,
+      "seed": 88000044,
+      "side": 1,
+      "step": 10,
+      "tail": [
+        "3",
+        "3",
+        "4",
+        "4",
+        "7",
+        "7",
+        "7",
+        "8",
+        "8",
+        "8",
+        "9",
+        "9",
+        "9",
+        "10",
+        "10"
+      ],
+      "trump": [
+        "2",
+        "2",
+        "2",
+        "2"
+      ]
+    },
+    {
+      "action_before": [
+        "8",
+        "9",
+        "10",
+        "J",
+        "Q",
+        "K"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "8",
+        "9",
+        "10",
+        "J",
+        "Q",
+        "K"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 33,
+      "seat": 0,
+      "seed": 88000050,
+      "side": 0,
+      "step": 12,
+      "tail": [
+        "3",
+        "3",
+        "4",
+        "4",
+        "5",
+        "5",
+        "6",
+        "6",
+        "7",
+        "7",
+        "8",
+        "8"
+      ],
+      "trump": [
+        "A",
+        "A",
+        "A",
+        "A"
+      ]
+    },
+    {
+      "action_before": [
+        "4",
+        "2",
+        "2",
+        "2"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "4",
+        "2",
+        "2",
+        "2"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 32,
+      "seat": 2,
+      "seed": 88000051,
+      "side": 0,
+      "step": 15,
+      "tail": [
+        "3",
+        "3",
+        "4",
+        "4",
+        "5",
+        "5",
+        "6",
+        "6",
+        "7",
+        "7",
+        "8",
+        "8"
+      ],
+      "trump": [
+        "10",
+        "10",
+        "10",
+        "10"
+      ]
+    },
+    {
+      "action_before": [
+        "2",
+        "2"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "2",
+        "2"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 30,
+      "seat": 1,
+      "seed": 88000063,
+      "side": 1,
+      "step": 28,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "4",
+        "4",
+        "4",
+        "5",
+        "5",
+        "5",
+        "6",
+        "6",
+        "9"
+      ],
+      "trump": [
+        "10",
+        "10",
+        "10",
+        "10"
+      ]
+    },
+    {
+      "action_before": [
+        "3",
+        "3",
+        "3",
+        "J",
+        "J"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "3",
+        "3",
+        "3",
+        "J",
+        "J"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 22,
+      "seat": 0,
+      "seed": 88000077,
+      "side": 0,
+      "step": 30,
+      "tail": [
+        "5",
+        "5",
+        "5"
+      ],
+      "trump": [
+        "9",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "action_before": [
+        "8",
+        "8",
+        "8",
+        "Q"
+      ],
+      "bombs_after": 2,
+      "bombs_before": 2,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "8",
+        "8",
+        "8",
+        "Q"
+      ],
+      "net_after": 24,
+      "net_before": 24,
+      "pool": 26,
+      "seat": 0,
+      "seed": 88000084,
+      "side": 0,
+      "step": 27,
+      "tail": [
+        "3",
+        "4",
+        "4",
+        "4",
+        "5",
+        "5",
+        "5",
+        "7"
+      ],
+      "trump": [
+        "9",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "action_before": [
+        "4",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "4",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 25,
+      "seat": 2,
+      "seed": 88000093,
+      "side": 0,
+      "step": 27,
+      "tail": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "J",
+        "Q",
+        "K"
+      ],
+      "trump": [
+        "5",
+        "5",
+        "5",
+        "5"
+      ]
+    },
+    {
+      "action_before": [
+        "7",
+        "7",
+        "7",
+        "J"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "7",
+        "7",
+        "7",
+        "J"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 23,
+      "seat": 0,
+      "seed": 88000100,
+      "side": 1,
+      "step": 25,
+      "tail": [
+        "4",
+        "4",
+        "8",
+        "8",
+        "8",
+        "8",
+        "Q",
+        "Q"
+      ],
+      "trump": [
+        "K",
+        "K",
+        "K",
+        "K"
+      ]
+    },
+    {
+      "action_before": [
+        "J",
+        "J"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 1,
+      "changed": true,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "J",
+        "J"
+      ],
+      "net_after": 6,
+      "net_before": 12,
+      "pool": 21,
+      "seat": 0,
+      "seed": 88000111,
+      "side": 0,
+      "step": 36,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "4",
+        "4",
+        "4",
+        "6",
+        "6"
+      ],
+      "trump": [
+        "小王",
+        "大王"
+      ]
+    },
+    {
+      "action_before": [
+        "9",
+        "9",
+        "2",
+        "2",
+        "2"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "9",
+        "9",
+        "2",
+        "2",
+        "2"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 28,
+      "seat": 0,
+      "seed": 88000116,
+      "side": 0,
+      "step": 18,
+      "tail": [
+        "3",
+        "3",
+        "4",
+        "6",
+        "6",
+        "6",
+        "7",
+        "7",
+        "7",
+        "8",
+        "8",
+        "8"
+      ],
+      "trump": [
+        "5",
+        "5",
+        "5",
+        "5"
+      ]
+    },
+    {
+      "action_before": [
+        "7",
+        "7",
+        "7"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "7",
+        "7",
+        "7"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 28,
+      "seat": 0,
+      "seed": 88000117,
+      "side": 0,
+      "step": 15,
+      "tail": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "J",
+        "Q"
+      ],
+      "trump": [
+        "5",
+        "5",
+        "5",
+        "5"
+      ]
+    },
+    {
+      "action_before": [
+        "5",
+        "5",
+        "K",
+        "K",
+        "K"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "5",
+        "5",
+        "K",
+        "K",
+        "K"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 25,
+      "seat": 1,
+      "seed": 88000122,
+      "side": 1,
+      "step": 26,
+      "tail": [
+        "3",
+        "3",
+        "6",
+        "6",
+        "6",
+        "6",
+        "2",
+        "2"
+      ],
+      "trump": [
+        "Q",
+        "Q",
+        "Q",
+        "Q"
+      ]
+    },
+    {
+      "action_before": [
+        "K",
+        "K"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "K",
+        "K"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 17,
+      "seat": 2,
+      "seed": 88000123,
+      "side": 1,
+      "step": 37,
+      "tail": [
+        "3",
+        "3",
+        "4",
+        "4",
+        "4"
+      ],
+      "trump": [
+        "小王",
+        "大王"
+      ]
+    },
+    {
+      "action_before": [
+        "9",
+        "J",
+        "J",
+        "J"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "9",
+        "J",
+        "J",
+        "J"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 23,
+      "seat": 2,
+      "seed": 88000129,
+      "side": 0,
+      "step": 30,
+      "tail": [
+        "4",
+        "6",
+        "6",
+        "6"
+      ],
+      "trump": [
+        "7",
+        "7",
+        "7",
+        "7"
+      ]
+    },
+    {
+      "action_before": [
+        "7",
+        "8",
+        "8",
+        "8"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "7",
+        "8",
+        "8",
+        "8"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 26,
+      "seat": 0,
+      "seed": 88000151,
+      "side": 0,
+      "step": 33,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "4",
+        "4",
+        "5",
+        "5"
+      ],
+      "trump": [
+        "6",
+        "6",
+        "6",
+        "6"
+      ]
+    },
+    {
+      "action_before": [
+        "6",
+        "6"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "6",
+        "6"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 20,
+      "seat": 1,
+      "seed": 88000153,
+      "side": 0,
+      "step": 27,
+      "tail": [
+        "4",
+        "4",
+        "4",
+        "5",
+        "5"
+      ],
+      "trump": [
+        "3",
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "action_before": [
+        "A",
+        "A"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 1,
+      "changed": true,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "9",
+        "9",
+        "9",
+        "9",
+        "A",
+        "A",
+        "2",
+        "2"
+      ],
+      "net_after": 6,
+      "net_before": 12,
+      "pool": 25,
+      "seat": 1,
+      "seed": 88000162,
+      "side": 0,
+      "step": 24,
+      "tail": [
+        "3",
+        "3",
+        "4",
+        "4",
+        "5",
+        "5",
+        "5",
+        "5"
+      ],
+      "trump": [
+        "K",
+        "K",
+        "K",
+        "K"
+      ]
+    },
+    {
+      "action_before": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 23,
+      "seat": 0,
+      "seed": 88000164,
+      "side": 0,
+      "step": 36,
+      "tail": [
+        "4",
+        "4",
+        "5",
+        "5",
+        "5",
+        "6",
+        "6",
+        "6"
+      ],
+      "trump": [
+        "3",
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "action_before": [
+        "5",
+        "5",
+        "5",
+        "Q",
+        "Q"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "5",
+        "5",
+        "5",
+        "Q",
+        "Q"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 28,
+      "seat": 0,
+      "seed": 88000189,
+      "side": 0,
+      "step": 18,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "4",
+        "4",
+        "8",
+        "8"
+      ],
+      "trump": [
+        "6",
+        "6",
+        "6",
+        "6"
+      ]
+    },
+    {
+      "action_before": [
+        "J",
+        "J"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "J",
+        "J"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 23,
+      "seat": 0,
+      "seed": 88000196,
+      "side": 0,
+      "step": 36,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "4",
+        "4",
+        "5",
+        "5"
+      ],
+      "trump": [
+        "10",
+        "10",
+        "10",
+        "10"
+      ]
+    },
+    {
+      "action_before": [
+        "5",
+        "5",
+        "5",
+        "9",
+        "9"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "5",
+        "5",
+        "5",
+        "9",
+        "9"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 23,
+      "seat": 2,
+      "seed": 88000200,
+      "side": 0,
+      "step": 24,
+      "tail": [
+        "5",
+        "6",
+        "6",
+        "6"
+      ],
+      "trump": [
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "action_before": [
+        "3",
+        "3"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "3",
+        "3"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 18,
+      "seat": 2,
+      "seed": 88000202,
+      "side": 1,
+      "step": 29,
+      "tail": [
+        "3"
+      ],
+      "trump": [
+        "K",
+        "K",
+        "K",
+        "K"
+      ]
+    },
+    {
+      "action_before": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 31,
+      "seat": 0,
+      "seed": 88000212,
+      "side": 1,
+      "step": 13,
+      "tail": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "J",
+        "Q",
+        "K",
+        "A"
+      ],
+      "trump": [
+        "小王",
+        "大王"
+      ]
+    },
+    {
+      "action_before": [
+        "K",
+        "K"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 1,
+      "changed": true,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "K",
+        "K",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "net_after": 6,
+      "net_before": 12,
+      "pool": 27,
+      "seat": 1,
+      "seed": 88000221,
+      "side": 0,
+      "step": 12,
+      "tail": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "J"
+      ],
+      "trump": [
+        "小王",
+        "大王"
+      ]
+    },
+    {
+      "action_before": [
+        "J",
+        "J"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "J",
+        "J"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 19,
+      "seat": 2,
+      "seed": 88000224,
+      "side": 0,
+      "step": 39,
+      "tail": [
+        "4"
+      ],
+      "trump": [
+        "3",
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "action_before": [
+        "10",
+        "10"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "10",
+        "10"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 19,
+      "seat": 2,
+      "seed": 88000226,
+      "side": 0,
+      "step": 51,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "4",
+        "4"
+      ],
+      "trump": [
+        "5",
+        "5",
+        "5",
+        "5"
+      ]
+    },
+    {
+      "action_before": [
+        "5",
+        "5"
+      ],
+      "bombs_after": 2,
+      "bombs_before": 2,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "5",
+        "5"
+      ],
+      "net_after": 24,
+      "net_before": 24,
+      "pool": 20,
+      "seat": 2,
+      "seed": 88000227,
+      "side": 0,
+      "step": 39,
+      "tail": [
+        "4",
+        "4",
+        "10",
+        "10",
+        "10"
+      ],
+      "trump": [
+        "7",
+        "7",
+        "7",
+        "7"
+      ]
+    },
+    {
+      "action_before": [
+        "3",
+        "K",
+        "K",
+        "K"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "3",
+        "K",
+        "K",
+        "K"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 20,
+      "seat": 2,
+      "seed": 88000232,
+      "side": 1,
+      "step": 28,
+      "tail": [
+        "3",
+        "3",
+        "9",
+        "9",
+        "9"
+      ],
+      "trump": [
+        "小王",
+        "大王"
+      ]
+    },
+    {
+      "action_before": [
+        "8",
+        "8"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "8",
+        "8"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 23,
+      "seat": 1,
+      "seed": 88000237,
+      "side": 0,
+      "step": 27,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "4",
+        "4"
+      ],
+      "trump": [
+        "5",
+        "5",
+        "5",
+        "5"
+      ]
+    },
+    {
+      "action_before": [
+        "7",
+        "7"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 1,
+      "changed": true,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "7",
+        "7",
+        "J",
+        "J",
+        "J",
+        "J",
+        "K",
+        "K"
+      ],
+      "net_after": 6,
+      "net_before": 12,
+      "pool": 25,
+      "seat": 1,
+      "seed": 88000240,
+      "side": 0,
+      "step": 18,
+      "tail": [
+        "3",
+        "8",
+        "8",
+        "8"
+      ],
+      "trump": [
+        "Q",
+        "Q",
+        "Q",
+        "Q"
+      ]
+    },
+    {
+      "action_before": [
+        "9",
+        "9",
+        "9"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "9",
+        "9",
+        "9"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 21,
+      "seat": 2,
+      "seed": 88000251,
+      "side": 0,
+      "step": 30,
+      "tail": [
+        "7",
+        "7",
+        "7",
+        "8",
+        "8",
+        "8"
+      ],
+      "trump": [
+        "K",
+        "K",
+        "K",
+        "K"
+      ]
+    },
+    {
+      "action_before": [
+        "8",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "8",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "net_after": 8,
+      "net_before": 8,
+      "pool": 18,
+      "seat": 1,
+      "seed": 88000252,
+      "side": 0,
+      "step": 30,
+      "tail": [],
+      "trump": [
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "action_before": [
+        "9",
+        "K",
+        "K",
+        "K"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "9",
+        "K",
+        "K",
+        "K"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 24,
+      "seat": 1,
+      "seed": 88000259,
+      "side": 0,
+      "step": 27,
+      "tail": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "trump": [
+        "A",
+        "A",
+        "A",
+        "A"
+      ]
+    },
+    {
+      "action_before": [
+        "9",
+        "9",
+        "9",
+        "A"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "9",
+        "9",
+        "9",
+        "A"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 21,
+      "seat": 0,
+      "seed": 88000267,
+      "side": 0,
+      "step": 27,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "4",
+        "4"
+      ],
+      "trump": [
+        "Q",
+        "Q",
+        "Q",
+        "Q"
+      ]
+    },
+    {
+      "action_before": [
+        "5",
+        "5",
+        "5",
+        "2",
+        "2"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "5",
+        "5",
+        "5",
+        "2",
+        "2"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 27,
+      "seat": 2,
+      "seed": 88000273,
+      "side": 0,
+      "step": 12,
+      "tail": [
+        "3",
+        "3",
+        "6",
+        "6",
+        "6",
+        "7",
+        "7",
+        "7",
+        "8",
+        "8",
+        "8",
+        "9"
+      ],
+      "trump": [
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "action_before": [
+        "Q",
+        "Q"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "Q",
+        "Q"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 29,
+      "seat": 0,
+      "seed": 88000280,
+      "side": 0,
+      "step": 21,
+      "tail": [
+        "4",
+        "4",
+        "5",
+        "5",
+        "6",
+        "6",
+        "7",
+        "7",
+        "8",
+        "8",
+        "9",
+        "9"
+      ],
+      "trump": [
+        "3",
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "action_before": [
+        "3",
+        "3",
+        "3"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "3",
+        "3",
+        "3"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 25,
+      "seat": 1,
+      "seed": 88000285,
+      "side": 0,
+      "step": 27,
+      "tail": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "5",
+        "5",
+        "7",
+        "7"
+      ],
+      "trump": [
+        "6",
+        "6",
+        "6",
+        "6"
+      ]
+    },
+    {
+      "action_before": [
+        "Q",
+        "Q"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "Q",
+        "Q"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 26,
+      "seat": 0,
+      "seed": 88000298,
+      "side": 1,
+      "step": 16,
+      "tail": [
+        "4",
+        "4",
+        "8",
+        "8",
+        "8",
+        "9",
+        "9",
+        "9"
+      ],
+      "trump": [
+        "小王",
+        "大王"
+      ]
+    },
+    {
+      "action_before": [
+        "4",
+        "4",
+        "4",
+        "A"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "4",
+        "4",
+        "4",
+        "A"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 30,
+      "seat": 2,
+      "seed": 88000300,
+      "side": 0,
+      "step": 15,
+      "tail": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "J"
+      ],
+      "trump": [
+        "K",
+        "K",
+        "K",
+        "K"
+      ]
+    },
+    {
+      "action_before": [
+        "4",
+        "4",
+        "4",
+        "9"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "4",
+        "4",
+        "4",
+        "9"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 28,
+      "seat": 0,
+      "seed": 88000303,
+      "side": 0,
+      "step": 12,
+      "tail": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "J"
+      ],
+      "trump": [
+        "2",
+        "2",
+        "2",
+        "2"
+      ]
+    },
+    {
+      "action_before": [
+        "7",
+        "7"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "7",
+        "7"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 32,
+      "seat": 2,
+      "seed": 88000305,
+      "side": 1,
+      "step": 19,
+      "tail": [
+        "8",
+        "8",
+        "9",
+        "9",
+        "10",
+        "10",
+        "J",
+        "J",
+        "Q",
+        "Q",
+        "K",
+        "K"
+      ],
+      "trump": [
+        "3",
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "action_before": [
+        "3",
+        "3",
+        "3",
+        "大王"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "3",
+        "3",
+        "3",
+        "大王"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 30,
+      "seat": 1,
+      "seed": 88000310,
+      "side": 0,
+      "step": 12,
+      "tail": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "J",
+        "Q",
+        "K",
+        "A"
+      ],
+      "trump": [
+        "5",
+        "5",
+        "5",
+        "5"
+      ]
+    },
+    {
+      "action_before": [
+        "7",
+        "7",
+        "7",
+        "J"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "7",
+        "7",
+        "7",
+        "J"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 18,
+      "seat": 0,
+      "seed": 88000311,
+      "side": 0,
+      "step": 36,
+      "tail": [
+        "3",
+        "3",
+        "4",
+        "4",
+        "5",
+        "5"
+      ],
+      "trump": [
+        "9",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "action_before": [
+        "K",
+        "K"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "K",
+        "K"
+      ],
+      "net_after": 4,
+      "net_before": 4,
+      "pool": 31,
+      "seat": 2,
+      "seed": 88000339,
+      "side": 1,
+      "step": 17,
+      "tail": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "J",
+        "Q",
+        "K",
+        "A"
+      ],
+      "trump": [
+        "小王",
+        "大王"
+      ]
+    },
+    {
+      "action_before": [
+        "7",
+        "7"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 1,
+      "changed": true,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "7",
+        "7"
+      ],
+      "net_after": 6,
+      "net_before": 12,
+      "pool": 27,
+      "seat": 2,
+      "seed": 88000344,
+      "side": 0,
+      "step": 24,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "4",
+        "4",
+        "7",
+        "7"
+      ],
+      "trump": [
+        "6",
+        "6",
+        "6",
+        "6"
+      ]
+    },
+    {
+      "action_before": [
+        "8",
+        "8"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "8",
+        "8"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 23,
+      "seat": 1,
+      "seed": 88000350,
+      "side": 0,
+      "step": 30,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "4"
+      ],
+      "trump": [
+        "7",
+        "7",
+        "7",
+        "7"
+      ]
+    },
+    {
+      "action_before": [
+        "Q",
+        "Q"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "Q",
+        "Q"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 22,
+      "seat": 0,
+      "seed": 88000374,
+      "side": 0,
+      "step": 30,
+      "tail": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "trump": [
+        "10",
+        "10",
+        "10",
+        "10"
+      ]
+    },
+    {
+      "action_before": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 27,
+      "seat": 1,
+      "seed": 88000377,
+      "side": 0,
+      "step": 21,
+      "tail": [
+        "5",
+        "5",
+        "6",
+        "6",
+        "7",
+        "7",
+        "8",
+        "8"
+      ],
+      "trump": [
+        "Q",
+        "Q",
+        "Q",
+        "Q"
+      ]
+    },
+    {
+      "action_before": [
+        "3",
+        "3",
+        "3",
+        "5"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "3",
+        "3",
+        "3",
+        "5"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 23,
+      "seat": 0,
+      "seed": 88000380,
+      "side": 0,
+      "step": 39,
+      "tail": [
+        "3",
+        "4",
+        "4",
+        "4",
+        "5",
+        "5",
+        "5",
+        "6"
+      ],
+      "trump": [
+        "8",
+        "8",
+        "8",
+        "8"
+      ]
+    },
+    {
+      "action_before": [
+        "K",
+        "K"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 1,
+      "changed": true,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "K",
+        "K"
+      ],
+      "net_after": 6,
+      "net_before": 12,
+      "pool": 27,
+      "seat": 1,
+      "seed": 88000384,
+      "side": 0,
+      "step": 12,
+      "tail": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "6",
+        "6",
+        "7",
+        "7"
+      ],
+      "trump": [
+        "小王",
+        "大王"
+      ]
+    },
+    {
+      "action_before": [
+        "Q",
+        "Q",
+        "Q",
+        "2"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "Q",
+        "Q",
+        "Q",
+        "2"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 28,
+      "seat": 2,
+      "seed": 88000385,
+      "side": 0,
+      "step": 24,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "4",
+        "4",
+        "4",
+        "5",
+        "5",
+        "7",
+        "7"
+      ],
+      "trump": [
+        "6",
+        "6",
+        "6",
+        "6"
+      ]
+    },
+    {
+      "action_before": [
+        "10",
+        "10",
+        "10"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "10",
+        "10",
+        "10"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 20,
+      "seat": 0,
+      "seed": 88000389,
+      "side": 0,
+      "step": 27,
+      "tail": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "trump": [
+        "J",
+        "J",
+        "J",
+        "J"
+      ]
+    },
+    {
+      "action_before": [
+        "4",
+        "4"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "4",
+        "4"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 19,
+      "seat": 2,
+      "seed": 88000394,
+      "side": 0,
+      "step": 30,
+      "tail": [
+        "3",
+        "3"
+      ],
+      "trump": [
+        "6",
+        "6",
+        "6",
+        "6"
+      ]
+    },
+    {
+      "action_before": [
+        "7",
+        "7",
+        "7",
+        "A"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "7",
+        "7",
+        "7",
+        "A"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 28,
+      "seat": 2,
+      "seed": 88000399,
+      "side": 0,
+      "step": 21,
+      "tail": [
+        "4",
+        "4",
+        "4",
+        "5",
+        "5",
+        "5",
+        "6",
+        "6",
+        "6"
+      ],
+      "trump": [
+        "3",
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "action_before": [
+        "4",
+        "4"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "4",
+        "4"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 30,
+      "seat": 2,
+      "seed": 88000402,
+      "side": 0,
+      "step": 15,
+      "tail": [
+        "J",
+        "J",
+        "J",
+        "Q",
+        "Q",
+        "Q",
+        "K",
+        "K",
+        "K"
+      ],
+      "trump": [
+        "3",
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "action_before": [
+        "10",
+        "10"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "10",
+        "10"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 24,
+      "seat": 2,
+      "seed": 88000403,
+      "side": 0,
+      "step": 30,
+      "tail": [
+        "3",
+        "3",
+        "5",
+        "5",
+        "5"
+      ],
+      "trump": [
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "action_before": [
+        "K",
+        "K"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "K",
+        "K"
+      ],
+      "net_after": 8,
+      "net_before": 8,
+      "pool": 31,
+      "seat": 0,
+      "seed": 88000421,
+      "side": 0,
+      "step": 18,
+      "tail": [
+        "3",
+        "3",
+        "4",
+        "6",
+        "6",
+        "6",
+        "7",
+        "7",
+        "7",
+        "8",
+        "8",
+        "8"
+      ],
+      "trump": [
+        "Q",
+        "Q",
+        "Q",
+        "Q"
+      ]
+    },
+    {
+      "action_before": [
+        "J",
+        "2",
+        "2",
+        "2"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "J",
+        "2",
+        "2",
+        "2"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 29,
+      "seat": 0,
+      "seed": 88000423,
+      "side": 0,
+      "step": 21,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "4",
+        "4",
+        "5",
+        "5"
+      ],
+      "trump": [
+        "6",
+        "6",
+        "6",
+        "6"
+      ]
+    },
+    {
+      "action_before": [
+        "4",
+        "4",
+        "4",
+        "小王"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "4",
+        "4",
+        "4",
+        "小王"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 27,
+      "seat": 1,
+      "seed": 88000432,
+      "side": 1,
+      "step": 16,
+      "tail": [
+        "5",
+        "5",
+        "6",
+        "6",
+        "10",
+        "10",
+        "10",
+        "J",
+        "J",
+        "J"
+      ],
+      "trump": [
+        "9",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "action_before": [
+        "J",
+        "J"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "J",
+        "J"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 31,
+      "seat": 0,
+      "seed": 88000448,
+      "side": 0,
+      "step": 15,
+      "tail": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "J",
+        "Q",
+        "K",
+        "A"
+      ],
+      "trump": [
+        "3",
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "action_before": [
+        "4",
+        "4",
+        "2",
+        "2",
+        "2"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "4",
+        "4",
+        "2",
+        "2",
+        "2"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 17,
+      "seat": 1,
+      "seed": 88000455,
+      "side": 1,
+      "step": 31,
+      "tail": [
+        "9",
+        "9",
+        "9",
+        "Q",
+        "Q"
+      ],
+      "trump": [
+        "A",
+        "A",
+        "A",
+        "A"
+      ]
+    },
+    {
+      "action_before": [
+        "J",
+        "J",
+        "Q",
+        "Q",
+        "K",
+        "K",
+        "A",
+        "A"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "J",
+        "J",
+        "Q",
+        "Q",
+        "K",
+        "K",
+        "A",
+        "A"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 25,
+      "seat": 2,
+      "seed": 88000456,
+      "side": 0,
+      "step": 18,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "4",
+        "6"
+      ],
+      "trump": [
+        "10",
+        "10",
+        "10",
+        "10"
+      ]
+    },
+    {
+      "action_before": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 26,
+      "seat": 1,
+      "seed": 88000459,
+      "side": 0,
+      "step": 30,
+      "tail": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "trump": [
+        "J",
+        "J",
+        "J",
+        "J"
+      ]
+    },
+    {
+      "action_before": [
+        "4",
+        "4"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "4",
+        "4"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 25,
+      "seat": 2,
+      "seed": 88000460,
+      "side": 0,
+      "step": 27,
+      "tail": [
+        "3",
+        "3",
+        "5",
+        "5",
+        "5",
+        "6",
+        "6",
+        "6",
+        "7",
+        "7"
+      ],
+      "trump": [
+        "8",
+        "8",
+        "8",
+        "8"
+      ]
+    },
+    {
+      "action_before": [
+        "Q",
+        "Q"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "Q",
+        "Q"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 23,
+      "seat": 2,
+      "seed": 88000471,
+      "side": 0,
+      "step": 30,
+      "tail": [
+        "4",
+        "4",
+        "5",
+        "5",
+        "6",
+        "6",
+        "7",
+        "7"
+      ],
+      "trump": [
+        "3",
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "action_before": [
+        "10",
+        "10",
+        "10",
+        "J"
+      ],
+      "bombs_after": 2,
+      "bombs_before": 2,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "10",
+        "10",
+        "10",
+        "J"
+      ],
+      "net_after": 24,
+      "net_before": 24,
+      "pool": 23,
+      "seat": 2,
+      "seed": 88000477,
+      "side": 0,
+      "step": 24,
+      "tail": [
+        "3",
+        "3"
+      ],
+      "trump": [
+        "6",
+        "6",
+        "6",
+        "6"
+      ]
+    },
+    {
+      "action_before": [
+        "2"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 1,
+      "changed": true,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "7",
+        "2"
+      ],
+      "net_after": 6,
+      "net_before": 12,
+      "pool": 26,
+      "seat": 2,
+      "seed": 88000482,
+      "side": 0,
+      "step": 18,
+      "tail": [
+        "4",
+        "4",
+        "7",
+        "7",
+        "8",
+        "8",
+        "8",
+        "9",
+        "9",
+        "9"
+      ],
+      "trump": [
+        "小王",
+        "大王"
+      ]
+    },
+    {
+      "action_before": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 28,
+      "seat": 0,
+      "seed": 88000483,
+      "side": 1,
+      "step": 28,
+      "tail": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "J",
+        "Q",
+        "K",
+        "A"
+      ],
+      "trump": [
+        "小王",
+        "大王"
+      ]
+    },
+    {
+      "action_before": [
+        "6",
+        "6",
+        "6",
+        "8"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "6",
+        "6",
+        "6",
+        "8"
+      ],
+      "net_after": 4,
+      "net_before": 4,
+      "pool": 20,
+      "seat": 0,
+      "seed": 88000489,
+      "side": 0,
+      "step": 36,
+      "tail": [
+        "3",
+        "3",
+        "5",
+        "5",
+        "5"
+      ],
+      "trump": [
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "action_before": [
+        "4",
+        "4",
+        "4",
+        "7"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 0,
+      "hand": [
+        "4",
+        "4",
+        "4",
+        "7"
+      ],
+      "net_after": 4,
+      "net_before": 4,
+      "pool": 23,
+      "seat": 1,
+      "seed": 88000489,
+      "side": 1,
+      "step": 28,
+      "tail": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "J",
+        "Q",
+        "K",
+        "A"
+      ],
+      "trump": [
+        "6",
+        "6",
+        "6",
+        "6"
+      ]
+    },
+    {
+      "action_before": [
+        "7",
+        "7"
+      ],
+      "bombs_after": 1,
+      "bombs_before": 1,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "7",
+        "7"
+      ],
+      "net_after": 12,
+      "net_before": 12,
+      "pool": 25,
+      "seat": 0,
+      "seed": 88000501,
+      "side": 0,
+      "step": 27,
+      "tail": [
+        "8",
+        "9",
+        "10",
+        "J",
+        "Q",
+        "K"
+      ],
+      "trump": [
+        "3",
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "action_before": [
+        "5",
+        "5"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "5",
+        "5"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 19,
+      "seat": 0,
+      "seed": 88000504,
+      "side": 1,
+      "step": 34,
+      "tail": [
+        "6",
+        "6",
+        "6",
+        "9",
+        "9"
+      ],
+      "trump": [
+        "小王",
+        "大王"
+      ]
+    },
+    {
+      "action_before": [
+        "Q",
+        "Q"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 2,
+      "hand": [
+        "Q",
+        "Q"
+      ],
+      "net_after": 6,
+      "net_before": 6,
+      "pool": 29,
+      "seat": 1,
+      "seed": 88000507,
+      "side": 1,
+      "step": 14,
+      "tail": [
+        "4",
+        "6",
+        "6",
+        "6",
+        "7",
+        "7",
+        "7",
+        "8",
+        "8",
+        "8",
+        "9",
+        "9"
+      ],
+      "trump": [
+        "小王",
+        "大王"
+      ]
+    },
+    {
+      "action_before": [
+        "6",
+        "6"
+      ],
+      "bombs_after": 0,
+      "bombs_before": 0,
+      "changed": false,
+      "different_split": true,
+      "enemy": 1,
+      "hand": [
+        "6",
+        "6"
+      ],
+      "net_after": 4,
+      "net_before": 4,
+      "pool": 28,
+      "seat": 0,
+      "seed": 88000512,
+      "side": 0,
+      "step": 15,
+      "tail": [
+        "3",
+        "3",
+        "3",
+        "4",
+        "4",
+        "4",
+        "5",
+        "5"
+      ],
+      "trump": [
+        "2",
+        "2",
+        "2",
+        "2"
+      ]
+    }
+  ],
+  "protocol": "8126f1f03d192f84f2f17fff0ad06909160326f506808eefc0b66a007f536309",
+  "resources": {
+    "cpu_s": 147.45,
+    "elapsed_s": 149.16,
+    "peak_load": 15.38,
+    "platform": "macOS",
+    "priority": 19,
+    "python": "3.12.12",
+    "rss_peak_mib": 159.7,
+    "samples": 33
+  },
+  "search_cost_us": {
+    "maximum": 12713.042,
+    "median": 521.792,
+    "total": 107224.91
+  },
+  "stats": {
+    "after_divergence": 1,
+    "changed": 7,
+    "control_actions": 31831,
+    "control_games": 1024,
+    "cost": 42,
+    "counter_lines": 467,
+    "deferrable": 172,
+    "deferrable_games": 171,
+    "delayed": 13,
+    "delayed_games": 12,
+    "finish_available": 316,
+    "gain": 0,
+    "hidden_replacements": 120,
+    "lost": 0,
+    "lost_after_delay": 0,
+    "lower_multiplier": 7,
+    "proofs": 82,
+    "rerun_actions": 2465,
+    "reruns": 89,
+    "response": 49,
+    "searched": 120,
+    "searched_delayed": 12,
+    "searched_games": 120,
+    "small_lead": 2,
+    "won_back": 0
+  },
+  "v83": {
+    "bomb_only_signed_points": {
+      "ci95": [
+        -0.0661606,
+        0.0114731
+      ],
+      "mean": -0.0273438
+    },
+    "deals": 512,
+    "decisions_candidate_opponent": [
+      14820,
+      14885
+    ],
+    "draw_deals": 2,
+    "farmer_wins": 161,
+    "games": 1024,
+    "landlord_wins": 345,
+    "passed": false,
+    "team_net": {
+      "ci95": [
+        -0.3761596,
+        0.0753783
+      ],
+      "mean": -0.1503906
+    },
+    "win_credit": {
+      "ci95": [
+        0.4867137,
+        0.5054738
+      ],
+      "mean": 0.4960938
+    }
+  },
+  "v84": {
+    "bomb_only_signed_points": {
+      "ci95": [
+        -0.0732858,
+        0.0049264
+      ],
+      "mean": -0.0341797
+    },
+    "deals": 512,
+    "decisions_candidate_opponent": [
+      14808,
+      14861
+    ],
+    "draw_deals": 2,
+    "farmer_wins": 161,
+    "games": 1024,
+    "landlord_wins": 345,
+    "passed": false,
+    "team_net": {
+      "ci95": [
+        -0.4189832,
+        0.0361707
+      ],
+      "mean": -0.1914062
+    },
+    "win_credit": {
+      "ci95": [
+        0.4867137,
+        0.5054738
+      ],
+      "mean": 0.4960938
+    }
+  },
+  "zero_variance": {
+    "net": false,
+    "win": true
+  }
+}

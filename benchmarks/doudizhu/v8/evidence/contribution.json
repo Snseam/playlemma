@@ -1,0 +1,54 @@
+{
+  "comparison": {
+    "changes": {
+      "farmers_points_change": 62,
+      "farmers_wins_change": 2,
+      "landlord_points_change": -68,
+      "landlord_wins_change": -3,
+      "loss_to_win": 84,
+      "win_to_loss": 85
+    },
+    "deals": 4096,
+    "delta_net": {
+      "ci95": [
+        -0.0183749,
+        0.01691
+      ],
+      "mean": -0.0007324
+    },
+    "delta_wp": {
+      "ci95": [
+        -0.0032328,
+        0.0029887
+      ],
+      "mean": -0.0001221
+    },
+    "replay_sha256": "5b668e7c265ce3b2993bcc0723059d1dfd2bda277ff196685f2ca8ecd5292de6",
+    "replayed": 1139,
+    "unchanged": 7053,
+    "v7_net": {
+      "ci95": [
+        0.1290829,
+        0.2200382
+      ],
+      "mean": 0.1745605
+    },
+    "v7_wp": {
+      "ci95": [
+        0.5120879,
+        0.5250215
+      ],
+      "mean": 0.5185547
+    }
+  },
+  "resources": {
+    "cpu_s": 128.87,
+    "elapsed_s": 129.09,
+    "peak_load": 11.69,
+    "platform": "macOS",
+    "priority": 19,
+    "python": "3.12.12",
+    "rss_peak_mib": 236.7,
+    "samples": 73
+  }
+}

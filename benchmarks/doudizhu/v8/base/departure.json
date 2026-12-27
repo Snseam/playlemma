@@ -1,0 +1,269 @@
+{
+  "fixed": {
+    "first_difference": {
+      "win_advisor": {
+        "pairs": 192,
+        "net_sum": 14,
+        "landlord_first": 52,
+        "farmers_first": 140,
+        "double_win": 15,
+        "double_loss": 8
+      },
+      "unchanged": {
+        "pairs": 490
+      },
+      "finish": {
+        "pairs": 30,
+        "net_sum": -44,
+        "landlord_first": 11,
+        "farmers_first": 19,
+        "double_win": 1,
+        "double_loss": 0
+      },
+      "locked_multiplier": {
+        "pairs": 53,
+        "net_sum": -36,
+        "landlord_first": 7,
+        "farmers_first": 46,
+        "double_win": 0,
+        "double_loss": 0
+      },
+      "proof": {
+        "pairs": 3,
+        "net_sum": -2,
+        "landlord_first": 0,
+        "farmers_first": 3,
+        "double_win": 0,
+        "double_loss": 0
+      }
+    },
+    "low": [
+      {
+        "seed": 85000750,
+        "step": 20,
+        "side": 1,
+        "reason": "locked_multiplier",
+        "combined_net": -16,
+        "candidate": [
+          "王炸",
+          "小王",
+          "大王"
+        ],
+        "original": [
+          "过牌"
+        ]
+      },
+      {
+        "seed": 85000014,
+        "step": 19,
+        "side": 1,
+        "reason": "win_advisor",
+        "combined_net": -12,
+        "candidate": [
+          "单张",
+          "Q"
+        ],
+        "original": [
+          "过牌"
+        ]
+      },
+      {
+        "seed": 85000619,
+        "step": 29,
+        "side": 1,
+        "reason": "win_advisor",
+        "combined_net": -12,
+        "candidate": [
+          "对子",
+          "7",
+          "7"
+        ],
+        "original": [
+          "单张",
+          "8"
+        ]
+      }
+    ],
+    "high": [
+      {
+        "seed": 85000711,
+        "step": 6,
+        "side": 0,
+        "reason": "win_advisor",
+        "combined_net": 4,
+        "candidate": [
+          "单张",
+          "2"
+        ],
+        "original": [
+          "过牌"
+        ]
+      },
+      {
+        "seed": 85000525,
+        "step": 29,
+        "side": 1,
+        "reason": "win_advisor",
+        "combined_net": 6,
+        "candidate": [
+          "单张",
+          "7"
+        ],
+        "original": [
+          "单张",
+          "2"
+        ]
+      },
+      {
+        "seed": 85000033,
+        "step": 37,
+        "side": 1,
+        "reason": "win_advisor",
+        "combined_net": 8,
+        "candidate": [
+          "单张",
+          "5"
+        ],
+        "original": [
+          "对子",
+          "3",
+          "3"
+        ]
+      }
+    ]
+  },
+  "bid123": {
+    "first_difference": {
+      "unchanged": {
+        "pairs": 523
+      },
+      "win_advisor": {
+        "pairs": 193,
+        "net_sum": 28,
+        "landlord_first": 65,
+        "farmers_first": 128,
+        "double_win": 18,
+        "double_loss": 11
+      },
+      "finish": {
+        "pairs": 28,
+        "net_sum": -98,
+        "landlord_first": 21,
+        "farmers_first": 7,
+        "double_win": 1,
+        "double_loss": 0
+      },
+      "locked_multiplier": {
+        "pairs": 23,
+        "net_sum": -132,
+        "landlord_first": 20,
+        "farmers_first": 3,
+        "double_win": 0,
+        "double_loss": 0
+      },
+      "proof": {
+        "pairs": 1,
+        "net_sum": 0,
+        "landlord_first": 1,
+        "farmers_first": 0,
+        "double_win": 0,
+        "double_loss": 0
+      }
+    },
+    "low": [
+      {
+        "seed": 85010198,
+        "step": 7,
+        "side": 1,
+        "reason": "win_advisor",
+        "combined_net": -48,
+        "candidate": [
+          "对子",
+          "5",
+          "5"
+        ],
+        "original": [
+          "过牌"
+        ]
+      },
+      {
+        "seed": 85010145,
+        "step": 17,
+        "side": 1,
+        "reason": "win_advisor",
+        "combined_net": -24,
+        "candidate": [
+          "对子",
+          "7",
+          "7"
+        ],
+        "original": [
+          "单张",
+          "2"
+        ]
+      },
+      {
+        "seed": 85010406,
+        "step": 3,
+        "side": 0,
+        "reason": "locked_multiplier",
+        "combined_net": -24,
+        "candidate": [
+          "王炸",
+          "小王",
+          "大王"
+        ],
+        "original": [
+          "单张",
+          "2"
+        ]
+      }
+    ],
+    "high": [
+      {
+        "seed": 85010552,
+        "step": 7,
+        "side": 1,
+        "reason": "win_advisor",
+        "combined_net": 18,
+        "candidate": [
+          "单张",
+          "2"
+        ],
+        "original": [
+          "过牌"
+        ]
+      },
+      {
+        "seed": 85010093,
+        "step": 37,
+        "side": 1,
+        "reason": "win_advisor",
+        "combined_net": 24,
+        "candidate": [
+          "过牌"
+        ],
+        "original": [
+          "单张",
+          "J"
+        ]
+      },
+      {
+        "seed": 85010159,
+        "step": 16,
+        "side": 1,
+        "reason": "win_advisor",
+        "combined_net": 24,
+        "candidate": [
+          "单张",
+          "4"
+        ],
+        "original": [
+          "对子",
+          "6",
+          "6"
+        ]
+      }
+    ]
+  }
+}

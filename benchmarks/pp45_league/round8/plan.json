@@ -1,0 +1,9 @@
+{
+ "target":64,"cap":1200,"worlds":64,"batches":{"a":992810001,"b":992820001},
+ "population":"First 64 deep vs paired opening choices disagreeing in each ascending range, shared shortlist, 576 per candidate. Keep every eligible deal.",
+ "pilot":"Old 16 selections, 8 paired simulations each. No outcome labels.",
+ "feature":"Fixed V12 imit/e7 root vs e11. Both choose immediate win or first argmax on simulated responder public view, no search, one root inference on each nonforced nonterminal reply. Same e11 forced continuations. Use max of two per-lead winner flip counts divided by all 64 shared simulated hands; identical replies retained twice. Fixed 256 rollouts per deal per method.",
+ "control":"Round7 flip.feature on identical public opening, same v1 draws, fixed top 3 and .205. Recompute only as matched reference. Both rankings break ties by screen order.",
+ "label":"Any of the two openings disagrees in winner e11 vs complete deep, both batches locked before real held-out labels.",
+ "test":"Top 16 coverage in each batch. Resample entire deals with common indices and rerank each method 20000 times seed 270707. Need 64 and >=10 positives per batch. Require new coverage bootstrap and Wilson 95% lower limits >25% and paired new minus old bootstrap lower limit >0 in BOTH batches; else fail, insufficient counts pilot only."
+}

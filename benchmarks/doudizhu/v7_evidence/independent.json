@@ -1,0 +1,26 @@
+{
+  "ResNet": {
+    "double_win": 93,
+    "split": 857,
+    "double_loss": 74,
+    "exact_two_sided_sign_p": 0.16345866995913233
+  },
+  "PerfectDou": {
+    "double_win": 170,
+    "split": 809,
+    "double_loss": 45,
+    "exact_two_sided_sign_p": 2.7450329693018593e-18
+  },
+  "FPDou-score": {
+    "double_win": 104,
+    "split": 858,
+    "double_loss": 62,
+    "exact_two_sided_sign_p": 0.0013880533620918968
+  },
+  "FPDou-winrate": {
+    "double_win": 213,
+    "split": 1681,
+    "double_loss": 154,
+    "exact_two_sided_sign_p": 0.002419433873135958
+  }
+}

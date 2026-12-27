@@ -1,0 +1,31 @@
+{
+  "main": "0e0fce72a53c9b5477e979fa44b4bfd11b521dbc1eb1153fc5b2828148637384",
+  "algorithm": "a2f87bb65a74239d7227da3d0099c53c231063dc6ad2b4f9c5ed62e809245022",
+  "first": 954000001,
+  "deals": 1048576,
+  "bonuses": [
+    1,
+    2,
+    6,
+    9
+  ],
+  "training_seeds": [
+    947000001,
+    948000001,
+    949000001,
+    950000001,
+    951000001,
+    952000001
+  ],
+  "penalties": [
+    2,
+    0
+  ],
+  "comparisons": [
+    "anchored_vs_free",
+    "anchored_vs_reference",
+    "free_vs_reference"
+  ],
+  "primary": "Only beta=2 vs beta=0 head-to-head, matched fresh training, greedy both seats. Mean per deal across two seats, four bonuses and six training repeats. 95% percentile interval with 10000 whole-deal bootstrap draws, lower bound > 0.",
+  "descriptive": "Each arm vs original, components, bonuses, individual training runs and wins. Separate replication. Do not pool with main."
+}

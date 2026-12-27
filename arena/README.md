@@ -1,5 +1,9 @@
 # Arena · 同牌换座
 
+[进入三款游戏的牌桌](../services/)对弈、逐手复盘。多方实验请看[掼蛋同牌换队](../benchmarks/guandan/)和[斗地主三座轮换](../benchmarks/doudizhu/)。
+
+## 跑得快双人对照
+
 在仓库根目录执行。每次固定同一副手牌和起始座位，两名玩家交换座位各打一次。A 的分数始终按 A 的视角记录。
 
 ```sh
@@ -13,7 +17,7 @@ make demo ARGS="--a balanced --b deep --seed 873000002"
 
 ## 在第十手暂停
 
-默认种子 `743000617` 取自 [V13 正式赛 A 批](../projects/pp45/v13_data/formal/deep-A.jsonl)。A 使用 deep，B 使用 specialist。两局开头从出牌座位观察，依次为
+默认种子 `743000617` 取自 V13 正式赛 A 批（`projects/pp45/v13_data/formal/deep-A.jsonl`，可通过 `scripts/fetch_assets.py fetch --group pp45-archive` 拉取）。A 使用 deep，B 使用 specialist。两局开头从出牌座位观察，依次为
 
 ```text
 顺 34567 → 顺 56789 → 顺 89TJQ → 过 → 单 3 → 单 Q → 过 → 单 6 → 单 T

@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "deals": 128,
+    "open_pair": 15,
+    "forced": 3,
+    "forced_pair": 2,
+    "eligible": 2,
+    "eligible_pair": 1,
+    "open_single": 39,
+    "forced_single": 1,
+    "eligible_single": 1,
+    "open_pairs": 29,
+    "open_triple": 17,
+    "open_straight": 27,
+    "open_plane": 1
+  },
+  "input_sha": "96031a5b1e9d736ad501547f3524cfab7a3726c60d11f976f79ec2f9abe6c433",
+  "sha": "f1f3693233a6edef29708b6fa86263962be21bb027289fd0ce8e7ef36c99469b",
+  "wall_s": 7.838035041932017,
+  "cpu_s": 7.63959
+}

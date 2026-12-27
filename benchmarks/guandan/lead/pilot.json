@@ -1,0 +1,310 @@
+{
+  "started": "2026-12-26T19:58:31.674888+00:00",
+  "wall_s": 1.619,
+  "replay_s": 1.982,
+  "sha256": "a1a3677a3937f6a6b9463e3546492c9d23481fc107991f1c47211d92f58f0b03",
+  "definition": {
+    "rules": "GD108-v1",
+    "jobs": {
+      "pilot": [
+        85700001,
+        13
+      ],
+      "dev": [
+        85710001,
+        260
+      ]
+    },
+    "pairs": [
+      "V7-DanZero",
+      "Lead-DanZero"
+    ],
+    "sides": [
+      0,
+      1
+    ],
+    "level": "2 + offset % 13",
+    "params": {
+      "max_states": 6000,
+      "min_hand": 7,
+      "turn_cost": 32,
+      "high_cost": 5,
+      "regain": 10,
+      "length": 2,
+      "quiet_single": 7,
+      "joker_cost": 10
+    },
+    "role": "development only",
+    "endpoints": "Lead minus frozen V7 against common DMC: signed levels and head rate",
+    "resampling": {
+      "seed": 12341,
+      "replicates": 4000,
+      "unit": "one deal, both assignments"
+    },
+    "sources": {
+      "benchmarks/guandan/dmc/match.py": "f31aa2c9a45bcef4358c500e30837af77aabe96c7ec4ee8119f7a087704e969c",
+      "benchmarks/guandan/frontier/external.py": "6320639b457d336e790a7bc9bf04aa387921798eb783df101c7deee52825c0e8",
+      "research/guandan/danzero_check.py": "c270ea4ccc1ed751a72fd081919ddf4c4873a58aa2316a882321c7b176d18386",
+      "benchmarks/guandan/initiative/protocol.json": "99aefa8bfc0b038094b803264d2a339f6ecb8701f7ac9ee39b15e9ee0c5a5526",
+      "benchmarks/guandan/initiative/model.json": "4f739f92e1cf96490a7409153f8a15f74a9b467596ab651377ee32cbcaf3c558",
+      "benchmarks/guandan/lead/match.py": "5cf4beb18199c5f13e0494cc2d6269a11ddf66fc338c91503e3d94404c7abf93",
+      "research/guandan/lead.py": "d40ed9db4a2d362feabfa026afaf74db66f585b166e72b8aab45067752175f8f",
+      "benchmarks/guandan/takeover/report.py": "7b9d60216d0b5ef0512370b3fe297f2e3a9aa64f8cd9e81a0fc6f80b98702936",
+      "benchmarks/guandan/takeover/arena.py": "30c39162517a172f86e8d51e611ce6dce0600bcd92d187fecf79c8feaf43d671"
+    },
+    "danzero": {
+      "dz/client0.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/client0.py",
+        "sha256": "0832e5fc1e886a4d70aaf4269674f7a1568ade11e807177d55fc538a384dd09b"
+      },
+      "dz/util.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/util.py",
+        "sha256": "689243c288d4622ee61d608b6ca363fed21c617020eca5df4fb27003de99c115"
+      },
+      "dz/q_network.ckpt": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/q_network.ckpt",
+        "sha256": "a6f132e50e205709c0efdb1b550d935c5bfc313b21726b0e70e300b6cd7ea1a3"
+      }
+    }
+  },
+  "result": {
+    "deals": 13,
+    "checks": {
+      "games": 52,
+      "actions": 4695,
+      "pre_head_leads": 130,
+      "private_swaps": 130,
+      "evaluated": 100,
+      "changes": 51,
+      "exact_checks": 594
+    },
+    "coverage": {
+      "changed_games": 21,
+      "flat": 9,
+      "loss_to_win": 4,
+      "win_to_loss": 2,
+      "base_losses_touched": 15,
+      "negative": 5,
+      "positive": 7
+    },
+    "samples": {
+      "negative": {
+        "seed": 85700001,
+        "level": 2,
+        "side": 1,
+        "event": {
+          "step": 11,
+          "seat": 3,
+          "base": 420,
+          "choice": 10,
+          "bombs": 2,
+          "free": 16,
+          "after": 3,
+          "base_after": 4,
+          "candidates": 32
+        },
+        "hand": [
+          "♠3",
+          "♠3",
+          "♠6",
+          "♥6",
+          "♣6",
+          "♥7",
+          "♦7",
+          "♦7",
+          "♠8",
+          "♥8",
+          "♣8",
+          "♣8",
+          "♦8",
+          "♥9",
+          "♣10",
+          "♣10",
+          "♠J",
+          "♣J",
+          "♣J",
+          "♦J",
+          "♦J",
+          "♥K",
+          "♣K",
+          "♦K",
+          "♥A",
+          "♦A"
+        ],
+        "counts": [
+          22,
+          22,
+          26,
+          26
+        ],
+        "baseline": {
+          "label": "钢板（到7）",
+          "cards": [
+            "♠6",
+            "♥6",
+            "♣6",
+            "♥7",
+            "♦7",
+            "♦7"
+          ]
+        },
+        "candidate": {
+          "label": "单张9",
+          "cards": [
+            "♥9"
+          ]
+        },
+        "net": [
+          2,
+          1
+        ]
+      },
+      "positive": {
+        "seed": 85700002,
+        "level": 3,
+        "side": 0,
+        "event": {
+          "step": 0,
+          "seat": 0,
+          "base": 1068,
+          "choice": 0,
+          "bombs": 3,
+          "free": 15,
+          "after": 3,
+          "base_after": 3,
+          "candidates": 60
+        },
+        "hand": [
+          "♠2",
+          "♥3",
+          "♣3",
+          "♦3",
+          "♥4",
+          "♣4",
+          "♠5",
+          "♦5",
+          "♣6",
+          "♣6",
+          "♠7",
+          "♥7",
+          "♣7",
+          "♣7",
+          "♥8",
+          "♣8",
+          "♦8",
+          "♦8",
+          "♠J",
+          "♠Q",
+          "♦Q",
+          "♥K",
+          "♣K",
+          "♠A",
+          "♥A",
+          "♦A",
+          "♦A"
+        ],
+        "counts": [
+          27,
+          27,
+          27,
+          27
+        ],
+        "baseline": {
+          "label": "三连对（到6）",
+          "cards": [
+            "♥4",
+            "♣4",
+            "♠5",
+            "♦5",
+            "♣6",
+            "♣6"
+          ]
+        },
+        "candidate": {
+          "label": "单张2",
+          "cards": [
+            "♠2"
+          ]
+        },
+        "net": [
+          -3,
+          2
+        ]
+      }
+    },
+    "stats": {
+      "V7-DanZero": {
+        "net": {
+          "mean": -1.1923076923076923,
+          "ci95": [
+            -1.8461538461538463,
+            -0.5769230769230769
+          ]
+        },
+        "win": {
+          "mean": 0.3076923076923077,
+          "ci95": [
+            0.15384615384615385,
+            0.4230769230769231
+          ]
+        },
+        "total_net": -31,
+        "wins": 8
+      },
+      "Lead-DanZero": {
+        "net": {
+          "mean": -0.6923076923076923,
+          "ci95": [
+            -1.2692307692307692,
+            -0.15384615384615385
+          ]
+        },
+        "win": {
+          "mean": 0.38461538461538464,
+          "ci95": [
+            0.2692307692307692,
+            0.5
+          ]
+        },
+        "total_net": -18,
+        "wins": 10
+      },
+      "Lead_minus_V7": {
+        "net": {
+          "mean": 0.5,
+          "ci95": [
+            -0.2692307692307692,
+            1.3461538461538463
+          ]
+        },
+        "win": {
+          "mean": 0.07692307692307693,
+          "ci95": [
+            -0.11538461538461539,
+            0.2692307692307692
+          ]
+        },
+        "total_net": 13,
+        "wins": 2
+      }
+    },
+    "usec": {
+      "V7": 155.393,
+      "DanZero": 285.654,
+      "Lead": 236.298
+    }
+  },
+  "checks": {
+    "games": 52,
+    "actions": 4695,
+    "pre_head_leads": 130,
+    "private_swaps": 130,
+    "evaluated": 100,
+    "changes": 51,
+    "exact_checks": 594
+  },
+  "python": "3.12.11",
+  "numpy": "2.3.0",
+  "machine": "arm64",
+  "protocol": null
+}

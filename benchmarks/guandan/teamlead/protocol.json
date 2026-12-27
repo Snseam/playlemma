@@ -1,0 +1,60 @@
+{
+  "utc": "2026-12-26T21:28:27.243373+00:00",
+  "definition": {
+    "jobs": {
+      "pilot": [
+        86100001,
+        13
+      ],
+      "test": [
+        86110001,
+        91
+      ]
+    },
+    "rules": "GD108-v1 single deals, 2 + offset % 13",
+    "sides": [
+      0,
+      1
+    ],
+    "parent_protocol": "6853dc1ee707507f121f5dcb45330573c20d14f6798263a65e0397d2677ca4ee",
+    "upstream": {
+      "dz/client0.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/client0.py",
+        "sha256": "0832e5fc1e886a4d70aaf4269674f7a1568ade11e807177d55fc538a384dd09b"
+      },
+      "dz/util.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/util.py",
+        "sha256": "689243c288d4622ee61d608b6ca363fed21c617020eca5df4fb27003de99c115"
+      },
+      "dz/q_network.ckpt": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/q_network.ckpt",
+        "sha256": "a6f132e50e205709c0efdb1b550d935c5bfc313b21726b0e70e300b6cd7ea1a3"
+      }
+    },
+    "code": {
+      "benchmarks/guandan/teamlead/match.py": "3624de73f31d8079a31edf42e2546ad1e0fc4b3c785862093cdcbf05fc0eff44",
+      "benchmarks/guandan/teamlead/arena.py": "9d0d1908012f2eba9e58f274b8ba6cfe2acba1e3ae2f65bc30f40989c2bb06bb",
+      "benchmarks/guandan/teamlead/stats.py": "6569f996f24860e5fe149b8065b09fba5a712437dd8005b62132c067db085c40",
+      "research/guandan/teamlead.py": "dea043534e7440484424b826477d731ca15a9b97a80a6b32cf2db2b1cf8e0f42"
+    },
+    "intervention": "first pre-head lead disagreement per game, only one, then V7",
+    "simulation": {
+      "worlds": 6,
+      "players": "V7 on all four seats until final score",
+      "pool": "remaining physical cards uniformly shuffled into public capacities",
+      "randomness": "SHA256 of acting hand, seat, level, sizes, public history and teamlead-1",
+      "choice": "take Keep iff summed paired team signed level improvement strictly positive"
+    },
+    "labels": "all forecasts sealed before outcomes; V7 and selected against same DanZero DMC",
+    "shadow": "also record one forced alternative when declined, diagnostics only",
+    "pilot": "must replay, swap hidden cards and reconstruct all sampled histories; no tuning",
+    "primary": "test only, Team minus V7 signed levels per game, lower 95% bound above 0",
+    "secondary": "head difference, actual next leader, level change per changed game and timing",
+    "bootstrap": {
+      "seed": 12341,
+      "replicates": 4000,
+      "unit": "deal incl both sides and both policies",
+      "method": "multinomial percentile, include unchanged games"
+    }
+  }
+}

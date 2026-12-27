@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-26T20:35:37.610274+00:00",
+  "definition": {
+    "pilot": "b8c84399b415b52857c5ebc8a805b83a3a05a332f92159cf26d80fb6feaea81a",
+    "source": "c4303839094b7e1d1bb7498bc929640430958eddaa0fdb781564a841dee19b74",
+    "rules": "GD108-v1",
+    "role": "development",
+    "first": 85910001,
+    "deals": 260,
+    "levels": "2 + offset % 13",
+    "players": [
+      "V7",
+      "Regain",
+      "Keep"
+    ],
+    "opponent": "DanZero DMC",
+    "sides": [
+      0,
+      1
+    ],
+    "bootstrap": {
+      "seed": 12341,
+      "replicates": 4000,
+      "unit": "one deal, both assignments"
+    },
+    "primary": "Keep minus V7, net and head",
+    "secondary": "Keep minus Regain",
+    "retake": "same seat played a qualifying high reply, then led the next trick"
+  }
+}

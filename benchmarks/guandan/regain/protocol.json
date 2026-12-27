@@ -1,0 +1,78 @@
+{
+  "utc": "2026-12-26T20:17:59.149943+00:00",
+  "lock": {
+    "definition": {
+      "rules": "GD108-v1",
+      "jobs": {
+        "pilot": [
+          85800001,
+          13
+        ],
+        "dev": [
+          85810001,
+          520
+        ]
+      },
+      "pairs": [
+        "V7-DanZero",
+        "Regain-DanZero"
+      ],
+      "sides": [
+        0,
+        1
+      ],
+      "level": "2 + offset % 13",
+      "params": {
+        "max_states": 6000,
+        "min_hand": 7,
+        "turn_cost": 32,
+        "high_cost": 5,
+        "regain": 10,
+        "length": 2,
+        "quiet_single": 7,
+        "joker_cost": 10
+      },
+      "role": "development only",
+      "endpoints": "Regain minus V7 against same DMC. Require lower 95% net > 0 and lower 95% head >= 0. Development only.",
+      "resampling": {
+        "seed": 12341,
+        "replicates": 4000,
+        "unit": "one deal, both assignments"
+      },
+      "sources": {
+        "benchmarks/guandan/dmc/match.py": "f31aa2c9a45bcef4358c500e30837af77aabe96c7ec4ee8119f7a087704e969c",
+        "benchmarks/guandan/frontier/external.py": "6320639b457d336e790a7bc9bf04aa387921798eb783df101c7deee52825c0e8",
+        "research/guandan/danzero_check.py": "c270ea4ccc1ed751a72fd081919ddf4c4873a58aa2316a882321c7b176d18386",
+        "benchmarks/guandan/initiative/protocol.json": "99aefa8bfc0b038094b803264d2a339f6ecb8701f7ac9ee39b15e9ee0c5a5526",
+        "benchmarks/guandan/initiative/model.json": "4f739f92e1cf96490a7409153f8a15f74a9b467596ab651377ee32cbcaf3c558",
+        "benchmarks/guandan/lead/match.py": "5cf4beb18199c5f13e0494cc2d6269a11ddf66fc338c91503e3d94404c7abf93",
+        "research/guandan/lead.py": "d40ed9db4a2d362feabfa026afaf74db66f585b166e72b8aab45067752175f8f",
+        "benchmarks/guandan/takeover/report.py": "7b9d60216d0b5ef0512370b3fe297f2e3a9aa64f8cd9e81a0fc6f80b98702936",
+        "benchmarks/guandan/takeover/arena.py": "30c39162517a172f86e8d51e611ce6dce0600bcd92d187fecf79c8feaf43d671",
+        "benchmarks/guandan/regain/match.py": "858a2ffa96a2cd5e94f43a5ce0745f220c979f0e98366fab17f848e8322d245d",
+        "research/guandan/regain.py": "27a94e2ca1ac052378e0f7b59075217e0866b24bf4c52a363088759da8c5cbff",
+        "benchmarks/guandan/lead/protocol.json": "257f7f520c6ba705e8bbfcf435f716472e97cf654e809dcf15aeae1072a4b947"
+      },
+      "danzero": {
+        "dz/client0.py": {
+          "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/client0.py",
+          "sha256": "0832e5fc1e886a4d70aaf4269674f7a1568ade11e807177d55fc538a384dd09b"
+        },
+        "dz/util.py": {
+          "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/util.py",
+          "sha256": "689243c288d4622ee61d608b6ca363fed21c617020eca5df4fb27003de99c115"
+        },
+        "dz/q_network.ckpt": {
+          "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/q_network.ckpt",
+          "sha256": "a6f132e50e205709c0efdb1b550d935c5bfc313b21726b0e70e300b6cd7ea1a3"
+        }
+      },
+      "reply": {
+        "min_power": 14,
+        "min_gap": 2
+      },
+      "rule": "Only accept frozen Lead proposal at equal matched free-hand cost if a legal same-kind high reply becomes available, without spending reserves."
+    },
+    "pilot": "f7631c014177afda53a9d3f682ea24f4c41d051ec434051338b4ea9a62922f5b"
+  }
+}

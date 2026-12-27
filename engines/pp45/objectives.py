@@ -155,7 +155,7 @@ def _models():
     return cfg, model, previous, roller, params, post
 
 
-def _estimated(v, objective):
+def _estimated(v, objective, include):
     from gpu.sample_fast import sample_hands
     cfg, model, previous, roller, params, post = _models()
     blend = cfg.get("blend", 1.) if v.opp_n <= cfg.get("threshold", 14) else cfg.get("opening_blend", 0.)
@@ -169,6 +169,8 @@ def _estimated(v, objective):
     # finishing moves and bombs so neither objective bypasses their evaluation.
     selected = set(sorted(range(len(q)), key=lambda i: (-q[i], i))[:8])
     selected.update(i for i, a in enumerate(v.actions) if a.cards == v.hand or a.kind == "bomb")
+    if include is not None:
+        selected.add(include)
     ids = sorted(selected)
     hands = sample_hands(v.hand, v.opp_n, v.history, v.seat, settings.get("n", 576))
     if not hands:
@@ -192,23 +194,28 @@ def _estimated(v, objective):
         net = sum(w*x for w, x in zip(weights, points)) / mass
         win = sum(w*(s+1)/2 for w, s in zip(weights, signs)) / mass
         rows.append((i, net, win))
+    coverage = ("Top eight V12 proposals plus all finishing moves and bombs" +
+                (" and the requested action" if include is not None else ""))
     return _report(v, objective, rows, False, "v12-common-world-rollout", len(hands),
-                   "Top eight V12 proposals plus all finishing moves and bombs; shared sampled worlds; "
+                   coverage + "; shared sampled worlds; "
                    "V12 continuation weights and behavior posterior. Utility uses the declared objective, "
                    "with no network score added. The continuation policy remains frozen and is not globally optimal. "
                    "Candidate coverage, timing parity and full-game strength are unverified.")
 
 
-def solve(view, objective="net"):
+def solve(view, objective="net", *, include=None):
     """Evaluate a public View and return a Report with all objective ties.
 
     Against one card with at most eight cards in hand, enumerate every legal
     action exactly under the legal-history physical prior. Else estimate a
     candidate set with frozen V12 root/continuation models. Win is P(first out),
     net is expected unsettled score, balanced is net + 3*(2*win - 1).
+    Include a student's action in the same sample as the usual proposals.
     """
     _objective(objective)
     _validate(view)
+    if include is not None and (type(include) is not int or not 0 <= include < len(view.actions)):
+        raise ValueError("Expected a legal action index")
     with _LOCK:
         if view.opp_n == 1 and len(view.hand) <= 8:
             return _one_card(view, objective)
@@ -216,7 +223,7 @@ def solve(view, objective="net"):
             return Report(objective, False, "forced", 0, 1,
                           (ActionValue(0, view.actions[0], None, None, None),), (0,), 0,
                           "Only one legal action. No value estimate was computed.")
-        return _estimated(view, objective)
+        return _estimated(view, objective, include)
 
 
 class _Player:

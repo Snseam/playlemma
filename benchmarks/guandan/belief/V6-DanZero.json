@@ -1,0 +1,38 @@
+{
+  "utc": "2026-12-26T17:17:26.570116+00:00",
+  "python": "3.12.11",
+  "machine": "arm64",
+  "last_segment_s": 163.237,
+  "digest": "f6bb43d613db645e80eb314d16f1345d085d9dec400f626dd1866b3ea0326752",
+  "stats": {
+    "net": {
+      "mean": 0.8846153846153846,
+      "ci95": [
+        0.6923076923076923,
+        1.0737179487179487
+      ]
+    },
+    "win": {
+      "mean": 0.6378205128205128,
+      "ci95": [
+        0.5897435897435898,
+        0.6858974358974359
+      ]
+    },
+    "games": 312,
+    "deals": 156,
+    "policy_us_per_action": {
+      "V6": 11498.977,
+      "DanZero": 619.954
+    },
+    "search_calls": 316,
+    "search_changes": 50,
+    "duel_changes": 2,
+    "loss_both_split_win_both": [
+      13,
+      87,
+      56
+    ],
+    "pass": true
+  }
+}

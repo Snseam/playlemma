@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-26T15:52:47.418464+00:00",
+  "definition": {
+    "plan": {
+      "development": [
+        84400001,
+        84400213
+      ],
+      "first_seed": 84660001,
+      "level": "2 + offset % 13",
+      "games_per_deal": 2,
+      "deals": {
+        "V5-V4": 390,
+        "V5-AI7": 520,
+        "V5-DanZero": 260,
+        "V5-DanLM": 104
+      },
+      "primary": "V5-AI7: points > 0 AND wins > 0.5 for both marginal 95% lower bounds",
+      "external_success": "same as primary for each other opponent, exploratory",
+      "bootstrap": {
+        "seed": 12341,
+        "replicates": 4000,
+        "unit": "one deal, both assignments"
+      }
+    },
+    "sha256": {
+      "benchmarks/guandan/frontier/protocol.json": "16ac9dba97b8f8ba911b3ee0e61bfe1f7e834bb2bf97fb321285506006978d8a",
+      "engines/guandan/tempo.py": "1498ff35280bd6e462ee51b4690999507cc20794b054535900b04bbce4d5397c",
+      "benchmarks/guandan/tempo/match.py": "b46b20d47bf399a349fdda7910497ae970d156546bc2c9e244c7ce487192efd8"
+    }
+  }
+}

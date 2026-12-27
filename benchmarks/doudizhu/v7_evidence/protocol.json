@@ -1,0 +1,42 @@
+{
+  "candidate": "V7 (HyperDou-Net v1.0 BF16 + public DDZ54 tactical constraints)",
+  "first": 82000001,
+  "consecutive_deal_counts": {
+    "ResNet": 1024,
+    "PerfectDou": 1024,
+    "FPDou-score": 1024,
+    "FPDou-winrate": 2048
+  },
+  "games_per_deal": 2,
+  "development_range": [
+    81000000,
+    81999999
+  ],
+  "contract": "DDZ54-call-v1, seat seed%3 bids one, others pass. Exchange sides.",
+  "action_space": "Full DDZ54, except both sides against PerfectDou use the intersection with the official specific_map. No substitution or omitted games.",
+  "metric": "Mean of team win indicators and mean of signed DDZ54 team points per deal.",
+  "inference": "Per comparison 1.96 x sample SD of deal means / sqrt(deals). Lower bounds must exceed 50% AND zero. No interim decisions, no extension, no adjustment for multiple groups. Require all four tests for overall pass.",
+  "compute": "No equal time constraint. 1 thread per process, <=16 processes, 1200 s per batch. Policy latency includes cold start and IPC.",
+  "sha256": {
+    "projects/doudizhu/rules.py": "17abd1452137127764c1420842161322e002203433c8e5084c92d94632f67356",
+    "engines/doudizhu/player.py": "b90e9338cc8cd565d39b0ea3392d53d059f80676fab19f5200cac1c0f78ce7ce",
+    "engines/doudizhu/proof.py": "37664099b78b55f01a80a53cc592527bca34854be341a5d5803af7fd8927143d",
+    "deploy/experiments/guard.py": "af6d1626632fe31fde485f1fbe925234dbe3d4c9a1ee09a190eb3fd40333e8ed",
+    "benchmarks/doudizhu/weights.py": "c6b3ee07dabba0dd36d1a68e8ac6be700a498e9e9a4937930683f374290473bd",
+    "benchmarks/doudizhu/douzero_files.json": "c75006aeff2d6765c4b969eae11355a053bc29ad0842ee9792db136e900d75f4",
+    "benchmarks/doudizhu/douzero.py": "9380167138ee95f2d0f42cadf8864eb63f1f7867b4c8a361a40195a7be321383",
+    "benchmarks/doudizhu/residual.py": "868ba482c4bd68edddf834163d39a2dfaf64c00fd6d6901592253f24ab321437",
+    "benchmarks/doudizhu/open_weights.py": "0342f18d2eb118f3fd6621f40fcb17564c737916916fe304e724b91702771a16",
+    "benchmarks/doudizhu/hyper.py": "2d2da02f99b3424d483ed5359c8030d86b06de767f3897978c0756ab64b833df",
+    "benchmarks/doudizhu/fpdou.py": "ce40ddfcdd4ae6d5aeb8956f076efb216521c707fa2b54e0aaf10f22e87849a8",
+    "benchmarks/doudizhu/perfect.py": "e5341a616691375bca23455db34d8e3b1238e220d62c9f4a60f34d30473b401c",
+    "benchmarks/doudizhu/v7.py": "1129d2281e1f6f0c685f52ef887291467780350b2d15dfe400839ca2cd8ce44c",
+    "benchmarks/doudizhu/v7_lock.py": "23850c8bde1219bceab7e80f1500c02ec51565a7a374b8621b082b6d8916dd61",
+    "benchmarks/doudizhu/championship.py": "f603117f3960ac0cecd5513c1997a5d72e3f65de0a1ad9b31e17de30df1173fb",
+    "benchmarks/doudizhu/codec/prepare.py": "1de54aee050165cbcf165ea235848d225666d1f91743748f7c29c96d2a79ed01",
+    "benchmarks/doudizhu/codec/worker.py": "b34f15bbd4a2507b2c54c9ce014568eea1c9e2a6c95e295cd59d6f994a4964e3",
+    "benchmarks/doudizhu/codec/files.json": "5b351040f10ab9b57b50e7e7b13f3348e1758706176ff40421f71617b7b1f075",
+    "benchmarks/doudizhu/codec/debian.json": "2011a4814f4908a05c9ad25b56b57894eca9735656c9a3717a75645410eeb33b",
+    "benchmarks/doudizhu/paired.py": "a9326bca6d1c83c50ac94f201ee6064a176194e45a55c37bc159b9788e0aea14"
+  }
+}

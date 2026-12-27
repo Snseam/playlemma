@@ -1,0 +1,64 @@
+{
+  "utc": "2026-12-27T05:46:07.051926+00:00",
+  "protocol": "3b88eb7c8ae3ab9761ce9fec1ff15d5b78a333437bac6d36641b56d1723365eb",
+  "files": 60,
+  "recount": {
+    "DanZero": {
+      "report": "1cf87ab9a65714ff96c1361bf29e454ddc581369f4f5dd5f16ee47ee6cdac397",
+      "traces": "5f8a49219b9b312a2f787e31e8aa6e4d10e877d2b172a06f1ad7ff06c9d01c06",
+      "decisions": 44764,
+      "wins": 355,
+      "games": 520,
+      "net": 556,
+      "sign_p": 1.1625691644538385e-20,
+      "level_games": {
+        "2": 40,
+        "3": 40,
+        "4": 40,
+        "5": 40,
+        "6": 40,
+        "7": 40,
+        "8": 40,
+        "9": 40,
+        "10": 40,
+        "11": 40,
+        "12": 40,
+        "13": 40,
+        "14": 40
+      },
+      "sweeps": 106,
+      "splits": 143,
+      "swept": 11
+    },
+    "DanLM": {
+      "report": "80e1c6ca790d1c0d344c3f65f63a0c39809ce6fb5a9a2423c849d2c01c2f54e3",
+      "traces": "2c805df181b7fc15bf272bafa386df2a7cb16e42aca3ff3568b02e8a95461d35",
+      "decisions": 182376,
+      "wins": 1204,
+      "games": 2080,
+      "net": 685,
+      "sign_p": 1.8336612802550047e-19,
+      "level_games": {
+        "2": 160,
+        "3": 160,
+        "4": 160,
+        "5": 160,
+        "6": 160,
+        "7": 160,
+        "8": 160,
+        "9": 160,
+        "10": 160,
+        "11": 160,
+        "12": 160,
+        "13": 160,
+        "14": 160
+      },
+      "sweeps": 252,
+      "splits": 700,
+      "swept": 88
+    }
+  },
+  "edge": "net from finishing order and starting side; wins, pair outcomes, sign test, level balance, histogram and action counts recomputed without match module",
+  "verification_sha256": "1220a4c479b6bea7c60c63afae42013c5394325daa18eea63938b5321f17205c",
+  "distinct_seeds": 1300
+}

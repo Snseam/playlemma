@@ -1,0 +1,16 @@
+{
+  "seed": 88100124,
+  "steps": 2000,
+  "batch": 192,
+  "lr": 0.009,
+  "temp": 0.88,
+  "source": {
+    "cards.hpp": "074879a0f5a943ca0055108b30fbbc350918a7a160e4b70247025d084bce533d",
+    "policy.hpp": "71442e1ef4f4d5f4cc3ab6e73f7f907f41d189bf528084df1a7a4f79499eb0f0",
+    "selfplay.cpp": "d5c66a2e542178cdf0291aaefd037b84fb948a3c7806745fd93cdacdffa23fd9"
+  },
+  "trainer": "fce1c1381eec34f22340e53c34d34323de412d752a187bd411af36b117d889ea",
+  "bridge": "54b6131a73b18253031e4e86568f8cc61c3934a0c83d9f4f0dacd42e8ef11720",
+  "numpy": "2.3.0",
+  "utc": "2026-12-27T05:18:20.800985+00:00"
+}

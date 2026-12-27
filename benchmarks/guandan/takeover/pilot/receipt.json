@@ -1,0 +1,13 @@
+{
+  "job": "pilot",
+  "deals": 13,
+  "games_or_labels": 78,
+  "shared_nodes": 1273,
+  "started": "2026-12-26T18:27:57.636449+00:00",
+  "wall_s": 0.8,
+  "workers": 1,
+  "python": "3.12.12",
+  "machine": "arm64",
+  "protocol": "4df810af9e5639b32aac85fd5415530d8bae562b2557933fb19b47980277de2b",
+  "data": "5da56ddfc87ae8eed010661849ddd846e4139fd53c78f7bab0147490375d3e7f"
+}

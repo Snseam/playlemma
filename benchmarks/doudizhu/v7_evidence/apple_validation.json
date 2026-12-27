@@ -1,0 +1,12 @@
+{
+  "seconds": 31.181,
+  "pairs": {
+    "ResNet": 32,
+    "PerfectDou": 32,
+    "FPDou-score": 31,
+    "FPDou-winrate": 31
+  },
+  "games": 252,
+  "actions": 8689,
+  "differences_excluding_time": []
+}

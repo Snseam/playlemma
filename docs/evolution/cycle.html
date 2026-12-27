@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlayLemma · 持续进化流程与 PP45 历史复算</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --ink:var(--foreground,light-dark(#192624,#e6edeb));
+  --sub:color-mix(in srgb,var(--ink) 77%,var(--background,light-dark(white,black)));
+  --rule:var(--border,light-dark(#dce4e2,#384643));
+  --cold:var(--ring,light-dark(#185b97,#87bbfa));
+  --blue:var(--chart-1,light-dark(#5a8fd4,#719fe3));
+  --gold:var(--chart-3,light-dark(#c38116,#e8ac4b));
+  --jade:color-mix(in srgb,var(--chart-2,light-dark(#007969,#55ceac)) 77%,var(--ink));
+  --pale:color-mix(in srgb,var(--jade) 8%,transparent);
+  --rest:color-mix(in srgb,var(--ink) 11%,transparent);
+  --corners:var(--radius,12px);
+}
+* {box-sizing:border-box}
+body {margin:0;color:var(--ink);font-family:var(--font-sans,system-ui,"PingFang SC","Microsoft YaHei",sans-serif);font-size:14px;line-height:1.58}
+main {max-width:860px;margin:auto}
+h2,h3,p,figure {margin:0}
+h2 {font-size:18px;letter-spacing:.01em;line-height:1.5}
+h3 {font-size:14px;line-height:1.6}
+.row {display:flex;justify-content:space-between;align-items:center;gap:9px;flex-wrap:wrap}
+small,.desc,figcaption {font-size:12px;color:var(--sub)}
+.tag {font-size:12px;color:var(--jade);font-weight:600;letter-spacing:.05em}
+button {font:inherit;color:inherit;cursor:pointer;outline-offset:3px}
+.triggers {display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:13px}
+.triggers button {padding:7px 0;border:1px solid var(--rule);background:transparent;border-radius:8px;font-size:13px}
+.triggers [aria-pressed=true] {background:var(--pale);border-color:var(--jade);color:var(--jade);font-weight:650}
+button:focus-visible {outline:2px solid var(--cold)}
+.intake {padding:12px 0 15px;min-height:66px}
+.intake b {color:var(--jade);margin-right:8px}
+.flow {list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.flow li {position:relative;border-top:2px solid var(--rule);padding-top:8px}
+.flow li:not(:last-child):after {position:absolute;content:"→";top:4px;right:-15px;color:var(--sub);font-size:16px}
+.flow b {font:600 12px var(--font-mono,monospace);color:var(--jade);padding-right:5px}
+.flow p {font-size:12px;color:var(--sub);margin-top:4px}
+.loop {padding:11px 14px;border-radius:var(--corners);margin:14px 0 0;background:var(--pale);font-size:13px}
+.loop strong {color:var(--jade);margin-right:5px}
+.rule {font-size:12px;color:var(--sub);margin-top:8px}
+figure {margin-top:23px;padding-top:19px;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
+figure>.desc {margin:4px 0 13px}
+.graphs {display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.cap {display:flex;align-items:baseline;gap:9px;justify-content:space-between;font-weight:600;font-size:13px}
+.cap small {font-weight:400}
+.plot {height:96px;display:grid;grid-template-columns:repeat(32,1fr);grid-template-rows:repeat(8,1fr);gap:2px;margin-top:7px}
+.plot i,.legend i {display:block;background:var(--rest);border-radius:2px}
+.plot .s1,.legend .s1 {background:var(--blue)}
+.plot .s2,.legend .s2 {background:var(--gold)}
+.plot .s3,.legend .s3 {background:var(--jade)}
+.legend {display:flex;gap:7px 18px;flex-wrap:wrap;margin:11px 0 16px;font-size:12px}
+.legend span {display:inline-flex;align-items:center;gap:5px}
+.legend i {height:9px;width:9px}
+.compare {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 12px;padding:11px 0;border-block:1px solid var(--rule)}
+.compare label {font-size:13px;cursor:pointer;display:flex;align-items:center;gap:4px}
+input {accent-color:var(--jade);width:15px;height:15px;margin:0 3px 0 0}
+.metric {font-size:13px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.metric strong {font-size:17px}
+figcaption {margin-top:9px;line-height:1.65}
+@media(max-width:560px) {
+ h2{font-size:16px}
+ .flow {grid-template-columns:1fr 1fr;gap:13px 20px}
+ .flow li:nth-child(2):after{display:none}
+ .graphs {grid-template-columns:1fr;gap:12px}
+ .plot {height:80px}
+ .legend {display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}
+ .triggers button {font-size:12px}
+ .intake {min-height:91px;font-size:13px}
+}
+</style>
+</head>
+<body>
+<main>
+  <section aria-labelledby="flow-title">
+    <div class="row"><h2 id="flow-title">一轮改进怎么开始，何时换主力</h2><span class="tag">一期设计 · 选择触发方式</span></div>
+    <div class="triggers" role="group" aria-label="任务来源">
+      <button type="button" aria-pressed="true">败率或局数</button>
+      <button type="button" aria-pressed="false">定时研究</button>
+      <button type="button" aria-pressed="false">主动探索</button>
+      <button type="button" aria-pressed="false">手动指定</button>
+    </div>
+    <div class="intake" aria-live="polite"><b id="lead">公开赛出现连败</b><span id="example">先排查掉线、座位和对手变化。用新牌复现反复丢分的局面，安排专项复赛。</span></div>
+    <ol class="flow">
+      <li><h3><b>01</b>复现弱点</h3><p>按当时可见信息重演，找出有代价的决策。</p></li>
+      <li><h3><b>02</b>试验改动</h3><p>保留原版，分组改模型、改算法，再试组合。</p></li>
+      <li><h3><b>03</b>独立验收</h3><p>冻结候选，用新牌换座，对标多种打法和耗时。</p></li>
+      <li><h3><b>04</b>小流量上线</h3><p>只分配新局。通过后扩量，异常自动回滚。</p></li>
+    </ol>
+    <div class="loop"><strong>↺ 进入下一轮</strong>保留历史主力、克制它的对手和验证过的反例。证据不足时沿用当前版本。</div>
+    <p class="rule">固定边界　裁判与计分 · 信息权限 · 算力与费用上限 · 验收和发布规则</p>
+  </section>
+  <figure aria-labelledby="chart-title">
+    <div class="row"><h2 id="chart-title">4,096 局里，有多少副牌真的改变了胜负？</h2><small>PP45 · 历史开发赛</small></div>
+    <p class="desc">每格代表一副独立牌。每副打 2 个对手 × 2 个版本 × 2 个座位，共 8 局。</p>
+    <div class="graphs">
+      <div><div class="cap">A 批 · 256 副<small>12 副改选，2 副多赢</small></div><div class="plot" id="batch-a" role="img" aria-label="A 批 244 副原样，7 副改选同分，3 副只变净分，2 副改变胜局数"></div></div>
+      <div><div class="cap">B 批 · 256 副<small>6 副改选，1 副多赢、1 副少赢</small></div><div class="plot" id="batch-b" role="img" aria-label="B 批 250 副原样，2 副改选同分，2 副只变净分，2 副改变胜局数"></div></div>
+    </div>
+    <div class="legend">
+      <span><i></i>首手相同 494</span><span><i class="s1"></i>改选但同分 9</span>
+      <span><i class="s2"></i>只改变净分 5</span><span><i class="s3"></i>改变胜局数 4</span>
+    </div>
+    <div class="compare">
+      <label><input id="subset" type="checkbox">只算改选的 18 副</label>
+      <div class="metric" aria-live="polite"><span id="n">全部 512 副</span><span>对 deep 场均净分增量</span><strong id="net">+0.00391</strong></div>
+    </div>
+    <figcaption id="note">对两位对手的逐副增量完全相同。这批开发牌只有 4 副改变了胜局数，适合定位问题，不能据此换掉主力。</figcaption>
+  </figure>
+</main>
+<script>
+const examples=[
+  ["公开赛出现连败","先排查掉线、座位和对手变化。用新牌复现反复丢分的局面，安排专项复赛。"],
+  ["每天补赛和查新","夜间安排历史主力和反制者交手。新论文或新版本先核规则与许可，再提取一个可用小实验验证的改动。"],
+  ["主动寻找克星","选择交手少或曾克制主力的对手，在约定时段发起邀请。没有可用外部服务时，内部训练一个专攻弱点的对手。"],
+  ["指定研究任务","例如固定跑得快标准档的规则与时限，只改变对手剩两三张时的暗牌估计。手动任务也必须通过相同验收。"]
+];
+const byId=id=>document.getElementById(id);
+const buttons=document.querySelectorAll('.triggers button');
+buttons.forEach((button,i)=>button.addEventListener('click',()=>{
+  buttons.forEach((el,j)=>el.setAttribute('aria-pressed',i===j?'true':'false'));
+  byId('lead').textContent=examples[i][0];
+  byId('example').textContent=examples[i][1];
+}));
+// 批内序号、该副两局的平均净分差、胜局数差。仅记录首手改变的牌。
+const changed=[
+ [[25,0,0],[36,0,0],[37,0,0],[49,-8.5,0],[52,-2,0],[61,-1,0],[75,0,0],[142,7,1],[168,0,0],[172,0,0],[184,7.5,1],[203,0,0]],
+ [[58,0,0],[73,0,0],[93,-7.5,-1],[105,0.5,0],[157,2,0],[178,4,1]]
+];
+changed.forEach((list,k)=>{
+  const plot=byId(k?'batch-b':'batch-a');
+  const indexed=new Map(list.map(row=>[row[0],row]));
+  for(let n=1;n<=256;n++){
+    const row=indexed.get(n), cell=document.createElement('i');
+    const kind=!row?0:row[2]?3:row[1]?2:1;
+    cell.className='s'+kind;
+    cell.title=(k?'B':'A')+' 批第 '+n+' 副 · '+(row?'净分差 '+row[1]+'，胜局数差 '+row[2]:'首手未改变');
+    plot.appendChild(cell);
+  }
+});
+const sum=changed.flat().reduce((acc,r)=>acc+r[1],0);
+const allNote=byId('note').textContent;
+byId('subset').addEventListener('change',e=>{
+  const short=e.target.checked, n=short?changed.flat().length:512;
+  byId('n').textContent=(short?'改选 ':'全部 ')+n+' 副';
+  byId('net').textContent='+'+(sum/n).toFixed(5);
+  byId('note').textContent=short?'只看改选牌，平均增量看起来约为全量的 28 倍。另 494 副的零增量同样属于自然比赛，验收必须保留。':allNote;
+  document.querySelectorAll('.plot .s0').forEach(el=>el.style.opacity=short?'.26':'1');
+});
+</script>
+</body>
+</html>

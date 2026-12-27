@@ -1,0 +1,22 @@
+{
+  "source": {
+    "collect.py": "844163a02b82739d9bcc9b182bdc14125c9a407bd49906b95473cdee29775c69",
+    "counter.cpp": "9a30c171e744155f32cee1aad5a21beddaa325231b26a5c19a9e46a053b33328",
+    "counter.hpp": "1814abb5a6b650fbbce51437a58f17f5c6c3889b62d80f9dd81086361e3b4525"
+  },
+  "seed": 88500123,
+  "actor": "5b08395362b75a8821e13a72eb7eebc0163c095834c0b98be5063c96da5f930c",
+  "counts": [
+    41600,
+    4160
+  ],
+  "train.f32": {
+    "samples": 641414,
+    "hash": "927fcbdfc87d76c6d0912a145a9b68f295f2f266b289458c015842f1f3fe8b96"
+  },
+  "valid.f32": {
+    "samples": 64164,
+    "hash": "90482e87f5b82751f1304280ea2523b880b6601dffed2bf785465d44acbf8654"
+  },
+  "elapsed": 110.04381408402696
+}

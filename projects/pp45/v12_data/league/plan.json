@@ -1,9 +1,0 @@
-{
-  "start": 701000001,
-  "rounds": 4,
-  "deals": 4096,
-  "valid": 512,
-  "worlds": 48,
-  "base": "cf2234283c513bd4fa18b71ee6df2d83fd9f82f330846a2127ce89d1da9f63a1",
-  "source": "fbf25ab671a69e8c6bdadff6d69f623196bbc6a82ffb2b5cde27769133829504"
-}

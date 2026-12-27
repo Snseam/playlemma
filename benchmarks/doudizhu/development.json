@@ -1,0 +1,111 @@
+{
+  "blocks": [
+    {
+      "deals": 96,
+      "opponents": "v0",
+      "reference": "v0",
+      "results": {
+        "v0": {
+          "decisions": 3729,
+          "draws": 0,
+          "games": 288,
+          "mean_us": 2.364,
+          "net": 0.0,
+          "p95_us": 6.708,
+          "win_credit": 0.461806,
+          "wins": 133
+        },
+        "v1": {
+          "decisions": 3724,
+          "draws": 0,
+          "games": 288,
+          "mean_us": 10.876,
+          "net": 0.149306,
+          "net_change": {
+            "ci95": [
+              -0.37866,
+              0.677271
+            ],
+            "mean": 0.149306
+          },
+          "p95_us": 37.0,
+          "win_change": {
+            "ci95": [
+              -0.035072,
+              0.069794
+            ],
+            "mean": 0.017361
+          },
+          "win_credit": 0.479167,
+          "wins": 138
+        }
+      }
+    },
+    {
+      "deals": 96,
+      "opponents": "v1",
+      "reference": "v1",
+      "results": {
+        "v1": {
+          "decisions": 3718,
+          "draws": 0,
+          "games": 288,
+          "mean_us": 10.246,
+          "net": 0.0,
+          "p95_us": 38.25,
+          "win_credit": 0.527778,
+          "wins": 152
+        },
+        "v2": {
+          "decisions": 3690,
+          "draws": 0,
+          "games": 288,
+          "mean_us": 14.106,
+          "net": 0.555556,
+          "net_change": {
+            "ci95": [
+              0.159155,
+              0.951956
+            ],
+            "mean": 0.555556
+          },
+          "p95_us": 63.167,
+          "win_change": {
+            "ci95": [
+              0.021098,
+              0.103902
+            ],
+            "mean": 0.0625
+          },
+          "win_credit": 0.590278,
+          "wins": 170
+        },
+        "v2-pass": {
+          "decisions": 3593,
+          "draws": 0,
+          "games": 288,
+          "mean_us": 16.092,
+          "net": 0.107639,
+          "net_change": {
+            "ci95": [
+              -0.279059,
+              0.494337
+            ],
+            "mean": 0.107639
+          },
+          "p95_us": 83.042,
+          "win_change": {
+            "ci95": [
+              -0.07387,
+              0.025259
+            ],
+            "mean": -0.024306
+          },
+          "win_credit": 0.503472,
+          "wins": 145
+        }
+      }
+    }
+  ],
+  "log_sha256": "89768c4ad944a56f622b8d9d0e16e6528caac715ce79efa3089ee99368c3a57d"
+}

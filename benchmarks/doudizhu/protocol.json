@@ -1,0 +1,47 @@
+{
+  "ci": "average 3 paired seat differences per seed, then mean +/- 1.96 * SE across seeds",
+  "design": {
+    "acceptance": [
+      {
+        "challengers": [
+          "v0",
+          "v2"
+        ],
+        "deals": 512,
+        "first_seed": 93000001,
+        "opponent": "guard",
+        "reference": "v1"
+      }
+    ],
+    "development": [
+      {
+        "challengers": [
+          "v1"
+        ],
+        "deals": 96,
+        "first_seed": 340001,
+        "opponent": "v0",
+        "reference": "v0"
+      },
+      {
+        "challengers": [
+          "v2-pass",
+          "v2"
+        ],
+        "deals": 96,
+        "first_seed": 340001,
+        "opponent": "v1",
+        "reference": "v1"
+      }
+    ]
+  },
+  "endpoints": "focus-seat team win credit (draw=0.5) and settlement points per game",
+  "primary": "acceptance v2 - v1; both paired 95% CI lower limits must exceed zero",
+  "rules": "DDZ54-call-v1",
+  "sha256": {
+    "arena.py": "18d7edfcb0c9a126306750cead426a5866509b4e8f9fe981a01bbdda5ac7a9a6",
+    "player.py": "b90e9338cc8cd565d39b0ea3392d53d059f80676fab19f5200cac1c0f78ce7ce",
+    "rules.py": "17abd1452137127764c1420842161322e002203433c8e5084c92d94632f67356"
+  },
+  "timer": "perf_counter_ns around focus policy only, excludes legal moves and JSON"
+}

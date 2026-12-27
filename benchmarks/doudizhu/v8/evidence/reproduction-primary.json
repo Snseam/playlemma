@@ -1,0 +1,13 @@
+{
+  "actions": 919,
+  "discrepancies": 0,
+  "games": 32,
+  "limit": 16,
+  "offset": 0,
+  "pairs": {
+    "ResNet": 16
+  },
+  "seconds": 3.934,
+  "stage": "primary"
+}
+

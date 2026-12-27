@@ -1,0 +1,9 @@
+{
+  "first": 82000001,
+  "games_sha256": "1aeaa25e8db73a6caa6f28d7057e45aae4fa7b0752edaf885d0c748ec6222d8d",
+  "last": 82000184,
+  "monitor_sha256": "33c7ea5ebbe3e4abc49aec6c8d4d5df5f88e1800b44e99f360ead12cff73faf6",
+  "pairs": 736,
+  "protocol": "0d8f1a073d1b764b1de71d129bbab5aeda4b26d1911faee52a16beaf4d53b07b",
+  "workers": 1
+}

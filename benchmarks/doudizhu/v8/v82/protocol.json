@@ -1,0 +1,22 @@
+{
+  "candidate": "V8.2",
+  "criterion": "Same two per-mode gates, draws, swap, bids and budget as base/protocol.json. Never extend or pool. Report even if negative.",
+  "deals_per_mode": 768,
+  "dev_sha256": {
+    "bid123": "9053a36209a6ec16b11b4c31104f8ce55bf6ca42386b2cd29a18ee0432d65002",
+    "fixed": "1545669851f05cbd3c09b9d970cd4456c50959011bd0f8ce5bce8547b3e2597f"
+  },
+  "first": {
+    "bid123": 86010001,
+    "fixed": 86000001
+  },
+  "opponent": "HyperDou-Net v1.0",
+  "paired_legs": 2,
+  "paired_secondary": "V8.2 minus V8.1 on these exact deals vs same opponent. Replay old policy only if mandatory action differs along new trajectory. Whole-deal two-game mean changes with 1.96-SE intervals. No earlier claims change.",
+  "parent": "524ecf1dec59e691c7b2d31c71b1109f66ffb61901306ee8edeb06ee00680aa0",
+  "source_sha256": {
+    "ceiling.py": "67e97ee1da70a1de581c389b355394c74622c900f1a840763175e582c4da3675",
+    "ceiling_dev.py": "1eeabcaa6bca045fd32d5e155c6830a34b440ed7440450d048791803fd54f06b",
+    "ceiling_eval.py": "fc8b301abe248f50e6b8b234a32b6cd24dea3fe249f9210bc30031a0f793cbd9"
+  }
+}

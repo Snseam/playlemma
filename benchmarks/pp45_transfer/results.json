@@ -1,0 +1,416 @@
+{
+  "protocol": "3baa7222f054028626088517c1e601efbd87e0575dbaa692dd3e6945ab70d1ec",
+  "exact": {
+    "hands": 400,
+    "overall": {
+      "e7": {
+        "regret": 1.5496094,
+        "optimal": 0.54375
+      },
+      "locked": {
+        "regret": 0.0469531,
+        "optimal": 0.910625
+      },
+      "direct": {
+        "regret": 0.0828516,
+        "optimal": 0.850625
+      },
+      "hyper": {
+        "regret": 0.0645703,
+        "optimal": 0.87625
+      },
+      "best_in_shortlist": {
+        "regret": 0.0,
+        "optimal": 1.0
+      }
+    },
+    "by_bonus": {
+      "1": {
+        "e7": {
+          "regret": 0.073125,
+          "optimal": 0.775
+        },
+        "locked": {
+          "regret": 0.1520313,
+          "optimal": 0.705
+        },
+        "direct": {
+          "regret": 0.1865625,
+          "optimal": 0.6175
+        },
+        "hyper": {
+          "regret": 0.1332812,
+          "optimal": 0.7025
+        },
+        "best_in_shortlist": {
+          "regret": 0.0,
+          "optimal": 1.0
+        }
+      },
+      "2": {
+        "e7": {
+          "regret": 0.3835938,
+          "optimal": 0.485
+        },
+        "locked": {
+          "regret": 0.010625,
+          "optimal": 0.9675
+        },
+        "direct": {
+          "regret": 0.108125,
+          "optimal": 0.8275
+        },
+        "hyper": {
+          "regret": 0.0904688,
+          "optimal": 0.845
+        },
+        "best_in_shortlist": {
+          "regret": 0.0,
+          "optimal": 1.0
+        }
+      },
+      "6": {
+        "e7": {
+          "regret": 2.1914062,
+          "optimal": 0.4575
+        },
+        "locked": {
+          "regret": 0.0109375,
+          "optimal": 0.985
+        },
+        "direct": {
+          "regret": 0.0265625,
+          "optimal": 0.97
+        },
+        "hyper": {
+          "regret": 0.0203125,
+          "optimal": 0.9725
+        },
+        "best_in_shortlist": {
+          "regret": 0.0,
+          "optimal": 1.0
+        }
+      },
+      "9": {
+        "e7": {
+          "regret": 3.5503125,
+          "optimal": 0.4575
+        },
+        "locked": {
+          "regret": 0.0142188,
+          "optimal": 0.985
+        },
+        "direct": {
+          "regret": 0.0101563,
+          "optimal": 0.9875
+        },
+        "hyper": {
+          "regret": 0.0142188,
+          "optimal": 0.985
+        },
+        "best_in_shortlist": {
+          "regret": 0.0,
+          "optimal": 1.0
+        }
+      }
+    }
+  },
+  "arena": {
+    "deals": 16384,
+    "games_per_arm_rule": 32768,
+    "passed": false,
+    "history_sha256": "2c33b9a7bea03444ad6b11bbd3eeb774ca81a86b8e8798b17eade5548df78603",
+    "overall": {
+      "e7": {
+        "net": 0.1510315,
+        "win": 0.5086975,
+        "changed": 0.0,
+        "hyper_net_gain": {
+          "mean": 0.0231247,
+          "low": 0.0132241,
+          "high": 0.0330253,
+          "nonzero": 788
+        },
+        "hyper_win_gain": {
+          "mean": 0.0012665,
+          "low": 0.0007633,
+          "high": 0.0017697,
+          "nonzero": 240
+        }
+      },
+      "locked": {
+        "net": 0.1471252,
+        "win": 0.5080872,
+        "changed": 0.0087585,
+        "hyper_net_gain": {
+          "mean": 0.0270309,
+          "low": 0.0167985,
+          "high": 0.0372634,
+          "nonzero": 762
+        },
+        "hyper_win_gain": {
+          "mean": 0.0018768,
+          "low": 0.0014072,
+          "high": 0.0023465,
+          "nonzero": 224
+        }
+      },
+      "direct": {
+        "net": 0.1717682,
+        "win": 0.5100403,
+        "changed": 0.0181808,
+        "hyper_net_gain": {
+          "mean": 0.002388,
+          "low": -0.0007112,
+          "high": 0.0054872,
+          "nonzero": 331
+        },
+        "hyper_win_gain": {
+          "mean": -7.63e-05,
+          "low": -0.0002455,
+          "high": 9.29e-05,
+          "nonzero": 90
+        }
+      },
+      "hyper": {
+        "net": 0.1741562,
+        "win": 0.509964,
+        "changed": 0.017334
+      }
+    },
+    "by_bonus": {
+      "1": {
+        "e7": {
+          "net": 0.151886,
+          "win": 0.5086975,
+          "changed": 0.0,
+          "hyper_net_gain": {
+            "mean": 0.0428162,
+            "low": 0.0282971,
+            "high": 0.0573352,
+            "nonzero": 686
+          },
+          "hyper_win_gain": {
+            "mean": 0.002533,
+            "low": 0.0016608,
+            "high": 0.0034051,
+            "nonzero": 210
+          }
+        },
+        "locked": {
+          "net": 0.1407166,
+          "win": 0.5080872,
+          "changed": 0.0087585,
+          "hyper_net_gain": {
+            "mean": 0.0539856,
+            "low": 0.0387364,
+            "high": 0.0692348,
+            "nonzero": 699
+          },
+          "hyper_win_gain": {
+            "mean": 0.0031433,
+            "low": 0.0022554,
+            "high": 0.0040312,
+            "nonzero": 221
+          }
+        },
+        "direct": {
+          "net": 0.1910706,
+          "win": 0.511322,
+          "changed": 0.0308838,
+          "hyper_net_gain": {
+            "mean": 0.0036316,
+            "low": -0.0025413,
+            "high": 0.0098045,
+            "nonzero": 153
+          },
+          "hyper_win_gain": {
+            "mean": -9.16e-05,
+            "low": -0.0004838,
+            "high": 0.0003007,
+            "nonzero": 43
+          }
+        },
+        "hyper": {
+          "net": 0.1947021,
+          "win": 0.5112305,
+          "changed": 0.0296936
+        }
+      },
+      "2": {
+        "e7": {
+          "net": 0.1516418,
+          "win": 0.5086975,
+          "changed": 0.0,
+          "hyper_net_gain": {
+            "mean": 0.0290222,
+            "low": 0.0161036,
+            "high": 0.0419409,
+            "nonzero": 497
+          },
+          "hyper_win_gain": {
+            "mean": 0.0024719,
+            "low": 0.0017045,
+            "high": 0.0032393,
+            "nonzero": 162
+          }
+        },
+        "locked": {
+          "net": 0.1425476,
+          "win": 0.5080872,
+          "changed": 0.0087585,
+          "hyper_net_gain": {
+            "mean": 0.0381165,
+            "low": 0.0245346,
+            "high": 0.0516983,
+            "nonzero": 491
+          },
+          "hyper_win_gain": {
+            "mean": 0.0030823,
+            "low": 0.0022969,
+            "high": 0.0038676,
+            "nonzero": 173
+          }
+        },
+        "direct": {
+          "net": 0.1768188,
+          "win": 0.5111694,
+          "changed": 0.024231,
+          "hyper_net_gain": {
+            "mean": 0.0038452,
+            "low": -0.0013006,
+            "high": 0.0089911,
+            "nonzero": 131
+          },
+          "hyper_win_gain": {
+            "mean": 0.0,
+            "low": -0.0003488,
+            "high": 0.0003488,
+            "nonzero": 34
+          }
+        },
+        "hyper": {
+          "net": 0.1806641,
+          "win": 0.5111694,
+          "changed": 0.0227661
+        }
+      },
+      "6": {
+        "e7": {
+          "net": 0.1506653,
+          "win": 0.5086975,
+          "changed": 0.0,
+          "hyper_net_gain": {
+            "mean": 0.0119629,
+            "low": 0.0052698,
+            "high": 0.0186559,
+            "nonzero": 172
+          },
+          "hyper_win_gain": {
+            "mean": 0.0005188,
+            "low": 8.34e-05,
+            "high": 0.0009542,
+            "nonzero": 53
+          }
+        },
+        "locked": {
+          "net": 0.1498718,
+          "win": 0.5080872,
+          "changed": 0.0087585,
+          "hyper_net_gain": {
+            "mean": 0.0127563,
+            "low": 0.0058999,
+            "high": 0.0196128,
+            "nonzero": 119
+          },
+          "hyper_win_gain": {
+            "mean": 0.0011292,
+            "low": 0.0007283,
+            "high": 0.00153,
+            "nonzero": 45
+          }
+        },
+        "direct": {
+          "net": 0.1605835,
+          "win": 0.5092773,
+          "changed": 0.0090027,
+          "hyper_net_gain": {
+            "mean": 0.0020447,
+            "low": -0.0018053,
+            "high": 0.0058946,
+            "nonzero": 50
+          },
+          "hyper_win_gain": {
+            "mean": -6.1e-05,
+            "low": -0.0002848,
+            "high": 0.0001628,
+            "nonzero": 14
+          }
+        },
+        "hyper": {
+          "net": 0.1626282,
+          "win": 0.5092163,
+          "changed": 0.0084229
+        }
+      },
+      "9": {
+        "e7": {
+          "net": 0.1499329,
+          "win": 0.5086975,
+          "changed": 0.0,
+          "hyper_net_gain": {
+            "mean": 0.0086975,
+            "low": 0.0032278,
+            "high": 0.0141673,
+            "nonzero": 153
+          },
+          "hyper_win_gain": {
+            "mean": -0.0004578,
+            "low": -0.0008764,
+            "high": -3.91e-05,
+            "nonzero": 49
+          }
+        },
+        "locked": {
+          "net": 0.155365,
+          "win": 0.5080872,
+          "changed": 0.0087585,
+          "hyper_net_gain": {
+            "mean": 0.0032654,
+            "low": 0.0001057,
+            "high": 0.006425,
+            "nonzero": 21
+          },
+          "hyper_win_gain": {
+            "mean": 0.0001526,
+            "low": 1.89e-05,
+            "high": 0.0002863,
+            "nonzero": 5
+          }
+        },
+        "direct": {
+          "net": 0.1585999,
+          "win": 0.5083923,
+          "changed": 0.008606,
+          "hyper_net_gain": {
+            "mean": 3.05e-05,
+            "low": -0.0030666,
+            "high": 0.0031277,
+            "nonzero": 54
+          },
+          "hyper_win_gain": {
+            "mean": -0.0001526,
+            "low": -0.0003842,
+            "high": 7.91e-05,
+            "nonzero": 15
+          }
+        },
+        "hyper": {
+          "net": 0.1586304,
+          "win": 0.5082397,
+          "changed": 0.0084534
+        }
+      }
+    }
+  }
+}

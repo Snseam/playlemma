@@ -7,6 +7,7 @@
 *.p12
 *.token
 .omx/
+release_staging/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -18,6 +19,13 @@ cache/
 *.tmp
 *.zip
 *.log
+# Third-party checkpoints, wheels, and local VM images must never be committed.
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.whl
+*.ext4
 # Signed-off experiment evidence read by the offline verifiers.
 !projects/pp45/league13_data/gpu.log
 !projects/pp45/v13_data/label.log
