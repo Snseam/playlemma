@@ -44,3 +44,27 @@ class EvidenceTests(unittest.TestCase):
             path.write_text(json.dumps(data))
             with self.assertRaisesRegex(ValueError, "v11"):
                 summary(folder)
+
+    def test_reject_false_hits_and_changed_repetition(self):
+        for name, key in (("compact.json", "pp45/v8"), ("initiative.json", "guandan/v7")):
+            with self.subTest(name=name), TemporaryDirectory() as tmp:
+                folder = copytree(RESULTS, Path(tmp) / "results")
+                path = folder / name
+                data = json.loads(path.read_bytes())
+                if name == "compact.json":
+                    data["players"][0]["native_batches"] = 1
+                else:
+                    data["repeat"][0]["games"][0]["trace_sha256"] = "a" * 64
+                path.write_text(json.dumps(data))
+                with self.assertRaisesRegex(ValueError, key):
+                    summary(folder)
+
+    def test_isolated_games_must_match_before_timing(self):
+        with TemporaryDirectory() as tmp:
+            folder = copytree(RESULTS, Path(tmp) / "results")
+            path = folder / "initiative-trial.json"
+            data = json.loads(path.read_bytes())
+            data["trials"][0]["candidate"]["trace_sha256"] = "0" * 64
+            path.write_text(json.dumps(data))
+            with self.assertRaisesRegex(ValueError, "trace_sha256"):
+                summary(folder)

@@ -5,7 +5,16 @@ from collections import Counter
 from hashlib import sha256
 from pathlib import Path
 
-from benchmarks.backend import history, linear, phase2, ranking, value_trial
+from benchmarks.backend import (
+    compact,
+    history,
+    initiative,
+    initiative_trial,
+    linear,
+    phase2,
+    ranking,
+    value_trial,
+)
 from benchmarks.backend.doudizhu import timing
 from benchmarks.backend.inventory import PP, inventory
 
@@ -163,6 +172,127 @@ def summary(folder=RESULTS):
                     key,
                 )
                 record(key, name, scope)
+
+    name = "compact.json"
+    data = load(name)
+    check(
+        data["schema"] == "playlemma.pp45-compact/v1"
+        and data["equivalence"] == "pass"
+        and [p["player"] for p in data["players"]] == ["pp45/" + c for c in compact.CASES]
+        and len(data["player_sha256"]) == 64,
+        name,
+    )
+    for case, trial in zip(compact.CASES, data["players"], strict=True):
+        key = "pp45/" + case
+        check(
+            trial["assets"] == {compact.ASSET: compact.MODEL_SHA256}
+            and trial["library_sha256"] == data["library_sha256"]
+            and trial["player_sha256"] == data["player_sha256"],
+            key,
+        )
+        verify_asset(compact.ASSET, compact.MODEL_SHA256)
+        verify_games(trial, compact.FIRST, compact.COUNT)
+        steps = sum(game["steps"] for game in trial["games"])
+        batches, means, cells = (trial[k] for k in ("native_batches", "verified_means", "cells"))
+        hit = compact.CASES[case] > 0
+        check(
+            all(type(n) is int for n in (batches, means, cells, trial["infer_calls"]))
+            and 0 < trial["infer_calls"] <= steps
+            and 0 <= batches <= trial["infer_calls"]
+            and (
+                0 < 2 * batches <= means <= 10 * batches and means % 2 == 0 and cells >= means
+                if hit
+                else batches == means == cells == 0
+            )
+            and trial["coverage"] == ("partial" if hit else "unchanged")
+            and all(
+                len(trial["timing_ns"][k]) == steps and all(t > 0 for t in trial["timing_ns"][k])
+                for k in ("original", "candidate")
+            ),
+            key,
+        )
+        record(key, name, "compact_means" if hit else "unchanged")
+
+    name = "initiative.json"
+    data = load(name)
+    check(
+        data["schema"] == "playlemma.initiative/v1"
+        and data["equivalence"] == "pass"
+        and [t["id"] for t in data["trials"]] == ["guandan/v7/" + x for x in initiative.CASES]
+        and data["model_sha256"] == initiative.PIN
+        and 0 < data["elapsed_ns"] <= initiative.BUDGET_NS,
+        name,
+    )
+    verify_asset(initiative.MODEL, initiative.PIN)
+    for trial, repeat in zip(data["trials"], data["repeat"], strict=True):
+        check(
+            trial["id"] == repeat["id"]
+            and trial["games"] == repeat["games"]
+            and trial["reversed"] is False
+            and repeat["reversed"] is True,
+            trial["id"],
+        )
+    for trial in data["trials"] + data["repeat"]:
+        key = trial["id"]
+        verify_games(trial, initiative.FIRST, initiative.COUNT)
+        games = trial["games"]
+        calls = sum(g["calls"] for g in games)
+        check(
+            trial["decision"] == "retain_original"
+            and calls == trial["native_calls"]
+            and all(
+                g["level"] == i + 2
+                and 0 <= g["calls"] <= g["steps"]
+                and len(g["trace_sha256"]) == 64
+                and sorted(g["order"]) == list(range(4))
+                and sum(g["scores"]) == 0
+                for i, g in enumerate(games)
+            ),
+            key,
+        )
+        for field, count in (
+            ("steps", sum(g["steps"] for g in games)),
+            ("predictions", calls),
+        ):
+            for side in ("original", "candidate"):
+                stats = trial[field][side]
+                if not count:
+                    check(stats is None, key)
+                    continue
+                values = stats["samples_ns"]
+                check(
+                    len(values) == count and all(t > 0 for t in values) and timing(values) == stats,
+                    key,
+                )
+        if not trial["reversed"]:
+            record(key, name, "tree_scores" if calls else "unchanged")
+
+    name = "initiative-trial.json"
+    confirm = load(name)
+    check(
+        confirm["schema"] == "playlemma.initiative-trial/v1"
+        and confirm["library_sha256"] == data["library_sha256"]
+        and confirm["equivalence"] == "pass",
+        name,
+    )
+    expected = [(case, seed) for case in initiative.CASES for seed in initiative_trial.SEEDS]
+    check(len(confirm["trials"]) == len(expected), name)
+    for (case, seed), pair in zip(expected, confirm["trials"], strict=True):
+        key = "guandan/v7/" + case
+        check(
+            pair["original"]["id"] == key
+            and pair["original"]["seed"] == seed
+            and rows[key]["status"] == "tree_scores"
+            and initiative_trial.evaluate_pair(
+                pair["original"], pair["candidate"], confirm["library_sha256"]
+            ) == pair,
+            key,
+        )
+        if seed == initiative_trial.SEEDS[0]:
+            record(key, name, "tree_scores")
+            rows[key]["timing_gate"] = "pass"
+        if pair["verdict"] != "pass":
+            rows[key]["timing_gate"] = "hold"
 
     name = "phase2.json"
     data = load(name)
