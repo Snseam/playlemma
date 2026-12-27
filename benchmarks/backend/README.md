@@ -4,13 +4,13 @@
 
 ## 判断
 
-2026-12-28，在 Apple M1 Pro 上使用 CPython 3.12.12，第三、四轮为 3.12.11。每次使用相同合法视图、原动作次序、原模型与原搜索预算。暂列 135 个具名策略配置。78 个配置实际使用了候选计算，19 个执行了对照但没有命中，38 个未测。只有 4 个达到本机局部试用条件。9 个服务档位和跑得快竞技场的 13 个入口有重叠。没有策略切换默认实现。
+2026-12-28，在 Apple M1 Pro 上使用 CPython 3.12.12，第三至第五轮为 3.12.11。每次使用相同合法视图、原动作次序、原模型与原搜索预算。暂列 135 个具名策略配置。103 个配置实际使用了候选计算，19 个执行了对照但没有命中，13 个未测。只有 4 个达到本机局部试用条件。9 个服务档位和跑得快竞技场的 13 个入口有重叠。没有策略切换默认实现。
 
 | 游戏 | 具名配置 | 命中局部替换 | 已跑未命中 | 未测 |
 | --- | ---: | ---: | ---: | ---: |
 | 跑得快 | 65 | 46 | 13 | 6 |
-| 掼蛋 | 37 | 23 | 6 | 8 |
-| 斗地主 | 33 | 9 | 0 | 24 |
+| 掼蛋 | 37 | 25 | 6 | 6 |
+| 斗地主 | 33 | 32 | 0 | 1 |
 
 首轮为 128 个配置。第二轮依据 [screen.py](../../projects/pp45/v12/screen.py) 和 [dev.py](../../projects/pp45/v12/dev.py) 新增四个 fit1 纯网络与 r0/e5 的三档策略，重复对手不重复计数。39 个静态注册来源已映射。V14 的五份成员摘要来自清单锁定的发布包，第二轮的独立评测目录内 56 项所需资产均已校验。38 个配置另有外部依赖。仍有 110 项清单文件未归属，包含副本、规则变体与开发资源。动态构造、规则变体与第三方权重待单独确认。
 
@@ -115,4 +115,31 @@ python3 -B -m benchmarks.backend.continuation --library "$CPU_LIB" --assets "$AS
 python3 -B -S -m benchmarks.backend.student --library "$CPU_LIB" --assets "$ASSETS"
 python3 -B -m benchmarks.backend.gd_policy --assets "$ASSETS" --cpu "$CPU_LIB" --dense "$DENSE_LIB"
 python3 -B -m benchmarks.backend.choices --library "$CPU_LIB"
+```
+
+## 第五轮外部依赖与局部选优
+
+[静态核验](external_audit.py)从本仓库声明和锁文件读取摘要，在独立资产目录下以普通文件方式核对 12 类依赖。拒绝符号链接和多重硬链接。此次检查的 54 项中 42 项匹配、12 项缺失，含可选副本。38 个配置中有 32 个的直接输入匹配。文件匹配不表示已运行或取得再分发许可。脚本本身不下载、不执行外部程序，也不解包权重。静态报告中的 untested 仅表示该检查不提供运行证据。实际运行以 coverage 为准。
+
+在 CPython 3.12.11、NumPy 2.3.0 和单线程环境下完成以下三组。每个配置两副，使用相邻种子。共 1,698 步，1,108 次候选比较，18,168 个参与选优的分数。调用原策略和同版本裁判，逐步比对分数、动作、后继与结算。第二次独立启动与归档的轨迹一致。权重仅从核验过的字节读取固定形状的数值数组。未从外部目录导入代码或反序列化模型对象。
+
+| 组别 | 起始种子 | 配置 | 步数 | 原生比较 | 分数 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [DouZero 三档、V5 和 V6 两档](results/dz-choice.json) | 92019001 | 6 | 423 | 298 | 2,301 |
+| [FPDou、HyperDou、V7 和 V8 系列](results/hd-choice.json) | 92020001 | 17 | 939 | 602 | 4,859 |
+| [DanZero 默认与安全策略](results/danzero.json) | 92021001 | 2 | 336 | 208 | 11,008 |
+
+- 斗地主的固定合约由种子模 3 指定座位叫 1 分。equilibrium 使用原交互入口自动竞叫。bid123 使用各档的原叫分。第二组实际替换了 480 次合法出牌 token 的选优、74 次 FPDou 目标选优和 48 次竞叫选优。一个动作可能需要多次比较。V8 保留原顾问与搜索，V6 保留合作计划。掼蛋保留 float32 网络和残局纠正逻辑。
+- [补充测试](results/endings.json)单列固定牌未触发的分支。按应用文档的 510262 重放，合作计划所用的均匀抽签流在两条路径都从 610041 开始，6 步采用合作计划。掼蛋从 92022001 起至多检查 64 副，级牌按 2 至 14 循环，第 7 副首次改选。该测试仅证明会走到相应分支，未并入主样本、覆盖计数或计时决策。
+- **13 个配置仍未测**。跑得快 Kuapao 五档缺 model.js，RunFast 缺权重和推理库。掼蛋 AI7 两档和 DanLM 相关四档需要外部代码，当前实验只使用仓库内的数值适配器。斗地主 PerfectDou 需要 Linux x86_64 与 CPython 3.7 编解码环境。以上缺口不能由相近版本或其他平台的文件替代。
+- 25 项均只验证了原分数上的选优，未替换整网推理。实验包含观察代码和共享缓存，保留原策略。暂列配置数不代表所有历史快照或动态构造方式均已盘清。
+
+静态检查只需标准库。其余命令复用前述受信库和单线程环境。ASSETS 只用作文件来源，禁止放进 Python 导入路径。缺少必要文件时保留错误或缺口，不把输出覆盖到本目录的原报告。
+
+```sh
+python3 -B -S -m benchmarks.backend.external_audit --assets "$ASSETS"
+python3 -B -s -m benchmarks.backend.dz_choice --assets "$ASSETS" --library "$CPU_LIB"
+python3 -B -s -m benchmarks.backend.hd_choice --assets "$ASSETS" --library "$CPU_LIB"
+python3 -B -s -m benchmarks.backend.danzero --assets "$ASSETS" --library "$CPU_LIB"
+python3 -B -s -m benchmarks.backend.endings --assets "$ASSETS" --library "$CPU_LIB"
 ```

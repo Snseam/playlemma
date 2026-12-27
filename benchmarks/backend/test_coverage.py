@@ -90,3 +90,44 @@ class EvidenceTests(unittest.TestCase):
                 path.write_text(json.dumps(data))
                 with self.assertRaisesRegex(ValueError, key):
                     summary(folder)
+
+    def test_external_weights_execution_and_control_paths_are_distinct(self):
+        cases = (
+            ("danzero", "guandan", lambda r: r["trials"][0].update(assets={})),
+            (
+                "danzero",
+                "guandan",
+                lambda r: r["trials"][0]["games"][0].update(guard_corrections=1),
+            ),
+            ("hd-choice", "doudizhu", lambda r: r["trials"][0].update(native_calls=0)),
+            ("hd-choice", "doudizhu", lambda r: r["trials"][-1].update(contract="fixed")),
+            ("hd-choice", "hd-choice", lambda r: r.update(gaps=["missing"])),
+            ("dz-choice", "doudizhu", lambda r: r["trials"][-1].update(model_calls={})),
+            ("dz-choice", "doudizhu", lambda r: r["trials"][-1]["games"][0].update(plan_checks=0)),
+            ("dz-choice", "doudizhu", lambda r: r["trials"][0]["native_ns"].pop()),
+        )
+        for name, key, edit in cases:
+            with self.subTest(name=name, key=key), TemporaryDirectory() as tmp:
+                folder = copytree(RESULTS, Path(tmp) / "results")
+                path = folder / (name + ".json")
+                data = json.loads(path.read_bytes())
+                edit(data)
+                path.write_text(json.dumps(data))
+                with self.assertRaisesRegex(ValueError, key):
+                    summary(folder)
+
+    def test_targeted_replay_requires_both_branches_and_first_guard_hit(self):
+        for edit in (
+            lambda r: r["guard_screen"][0].update(guard_corrections=1),
+            lambda r: r["guard_screen"].pop(),
+            lambda r: r["trials"][0]["games"][0].update(plan_actions=0),
+            lambda r: r["trials"][1]["games"][0].update(guard_corrections=0),
+        ):
+            with TemporaryDirectory() as tmp:
+                folder = copytree(RESULTS, Path(tmp) / "results")
+                path = folder / "endings.json"
+                data = json.loads(path.read_bytes())
+                edit(data)
+                path.write_text(json.dumps(data))
+                with self.assertRaisesRegex(ValueError, "endings"):
+                    summary(folder)

@@ -9,7 +9,12 @@ from benchmarks.backend import (
     choices,
     compact,
     continuation,
+    danzero,
+    dz_choice,
+    endings,
+    external_audit,
     gd_policy,
+    hd_choice,
     history,
     initiative,
     initiative_trial,
@@ -309,12 +314,13 @@ def summary(folder=RESULTS):
     def digest_ok(value):
         return isinstance(value, str) and len(value) == 64 and set(value) <= set("0123456789abcdef")
 
-    def verify_replay(trial, key, module):
+    def verify_replay(trial, key, module, *, external=False):
         verify_games(trial, module.FIRST, module.COUNT)
-        check(not policies[key]["external"], key)
-        check(set(trial.get("assets", {})) == set(policies[key]["assets"]), key)
-        for path, digest in trial.get("assets", {}).items():
-            verify_asset(path, digest)
+        check(bool(policies[key]["external"]) == external, key)
+        if not external:
+            check(set(trial.get("assets", {})) == set(policies[key]["assets"]), key)
+            for path, digest in trial.get("assets", {}).items():
+                verify_asset(path, digest)
         seats = {"pp45": 2, "guandan": 4, "doudizhu": 3}[key.split("/")[0]]
         for g in trial["games"]:
             check(
@@ -473,6 +479,163 @@ def summary(folder=RESULTS):
             scope = "unchanged"
             check(trial["scope"] not in ("certificate_choice", "ensemble_mean"), key)
         record(key, name, scope)
+
+    groups, pins = external_audit.declarations()
+    for report, module, cases in (
+        ("dz-choice", dz_choice, dz_choice.CASES),
+        ("hd-choice", hd_choice, [r["id"] for r in hd_choice.ROWS]),
+        ("danzero", danzero, danzero.CASES),
+    ):
+        name = report + ".json"
+        data = load(name)
+        check(
+            data["schema"] == f"playlemma.{report}/v1"
+            and data["equivalence"] == "pass"
+            and not data.get("gaps")
+            and data["library_sha256"] == cpu_digest
+            and 0 < data["elapsed_ns"] <= 180_000_000_000
+            and [t["id"] for t in data["trials"]] == list(cases),
+            name,
+        )
+        for trial in data["trials"]:
+            key = trial["id"]
+            steps = verify_replay(trial, key, module, external=True)
+            # Only authenticated, direct inputs count. A matching download
+            # archive or a cached executable cannot stand in for the weights.
+            paths = {p for dep in policies[key]["external"] for p in groups[dep]["required"]}
+            check(paths and set(trial["assets"]) == paths, key)
+            for path, digest in trial["assets"].items():
+                check(digest_ok(digest) and set(pins[path].values()) == {digest}, key)
+            games = trial["games"]
+            calls = trial["native_calls"]
+            per_game = "native_calls" if module is hd_choice else "calls"
+            score_field = "keys" if module is hd_choice else "verified_scores"
+            check(
+                trial["decision"] == "retain_original"
+                and type(calls) is int
+                and calls == sum(g[per_game] for g in games)
+                and trial["keys"] == sum(g[score_field] for g in games)
+                and trial["ties"] == sum(g["ties"] for g in games)
+                and 0 <= trial["ties"] <= calls
+                and trial["coverage"] == ("partial" if calls else "unchanged"),
+                key,
+            )
+            for g in games:
+                n, scores = g[per_game], g[score_field]
+                check(
+                    type(n) is type(scores) is int
+                    and n >= 0
+                    and (scores >= 2 * n if n else scores == 0),
+                    key,
+                )
+            if module in (dz_choice, hd_choice):
+                contract = "fixed"
+                if key == dz_choice.EQUILIBRIUM:
+                    contract = "play.game"
+                if policies[key]["config"] == "bid123":
+                    contract = "bid123"
+                inference = Counter()
+                for g in games:
+                    check(all(type(n) is int and n > 0 for n in g["model_calls"].values()), key)
+                    inference.update(g["model_calls"])
+                    if contract == "fixed":
+                        check(g["landlord"] == g["seed"] % 3 and g["bid"] == 1, key)
+                    elif contract == "play.game":
+                        check(0 <= g["plan_actions"] <= g["plan_checks"] == g["steps"], key)
+                check(
+                    trial["scope"] == "order_only"
+                    and trial["entrypoint"] == policies[key]["entrypoint"]
+                    and trial["contract"] == contract
+                    and trial["model_calls"] == dict(inference)
+                    and 0 < calls == len(trial["native_ns"]) <= sum(inference.values())
+                    and all(type(t) is int and t > 0 for t in trial["native_ns"]),
+                    key,
+                )
+                if module is hd_choice:
+                    sites = {"objective"} if policies[key]["version"] == "FPDou" else {"token"}
+                    if contract == "bid123":
+                        sites.add("bid")
+                    check(
+                        set(trial["sites"]) == sites
+                        and calls == sum(trial["sites"].values())
+                        and all(type(n) is int and n > 0 for n in trial["sites"].values())
+                        and trial["sites"].get("bid", 0) == inference["bid_tokens"],
+                        key,
+                    )
+                else:
+                    deps = {dep.removeprefix("DouZero ") for dep in policies[key]["external"]}
+                    check(calls <= steps and dict(inference) == dict.fromkeys(deps, calls), key)
+            else:
+                check(
+                    trial["scope"] == "final_argmax_only"
+                    and 0 < calls <= steps
+                    and all(
+                        g["level"] == i + 2
+                        and sorted(g["order"]) == list(range(4))
+                        and 0 <= g["guard_corrections"] <= g["guard_eligible"] <= g["steps"]
+                        and g["calls"] <= g["steps"]
+                        and (key.endswith("/safe") or not g["guard_corrections"])
+                        for i, g in enumerate(games)
+                    ),
+                    key,
+                )
+            record(key, name, "external_order_only" if calls else "unchanged")
+
+    # Deliberately selected branch probes are supplementary evidence. They
+    # must not change the primary deal counts, coverage or speed verdicts.
+    name = "endings.json"
+    data = load(name)
+    screen = data["guard_screen"]
+    check(
+        data["schema"] == "playlemma.endings/v1"
+        and data["equivalence"] == "pass"
+        and data["ticket_seed"] == endings.TICKETS
+        and data["library_sha256"] == cpu_digest
+        and 0 < data["elapsed_ns"] <= endings.BUDGET_NS
+        and 1 <= len(screen) <= endings.LIMIT
+        and all(
+            g["seed"] == endings.FIRST + i
+            and g["level"] == 2 + i % 13
+            and 0 <= g["guard_corrections"] <= g["guard_eligible"] <= g["steps"]
+            and bool(g["guard_corrections"]) == (i == len(screen) - 1)
+            and digest_ok(g["trace_sha256"])
+            and sum(g["scores"]) == 0
+            for i, g in enumerate(screen)
+        )
+        and [t["id"] for t in data["trials"]] == [dz_choice.EQUILIBRIUM, danzero.CASES[1]],
+        name,
+    )
+    plan, guard = data["trials"]
+    verify_games(plan, endings.PLAN_SEED, 1)
+    last = plan["games"][0]
+    check(
+        0 < last["plan_observations"] <= last["plan_checks"] == last["steps"]
+        and 0 < last["plan_actions"] <= last["steps"] - last["calls"]
+        and plan["contract"] == "play.game"
+        and guard["games"] == [screen[-1]],
+        name,
+    )
+    for probe in (plan, guard):
+        key = probe["id"]
+        game = probe["games"][0]
+        required = {p for dep in policies[key]["external"] for p in groups[dep]["required"]}
+        check(
+            set(probe["assets"]) == required
+            and all(set(pins[p].values()) == {v} for p, v in probe["assets"].items())
+            and digest_ok(game["trace_sha256"])
+            and sum(game["scores"]) == 0
+            and 0 < probe["native_calls"] == game["calls"] <= game["steps"]
+            and probe["keys"] == game["verified_scores"] >= 2 * game["calls"]
+            and probe["decision"] == "retain_original"
+            and all(
+                len(probe["timing_ns"][k]) == game["steps"]
+                and all(type(t) is int and t > 0 for t in probe["timing_ns"][k])
+                for k in ("original", "candidate")
+            )
+            and rows[key]["status"] == "external_order_only",
+            key,
+        )
+        record(key, name, "external_order_only")
 
     name = "phase2.json"
     data = load(name)
