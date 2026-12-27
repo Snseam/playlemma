@@ -1,0 +1,66 @@
+{
+  "files": {
+    "pp45_dynamic/policies.json": "7b8db879f3aeaa18126244df97ac8478e428f54f5514cc15461687480828a573",
+    "pp45_dynamic/arena.py": "e574b7f4b36a717905bb592ccfda7c19e34f48dad4a7774ff59f399ef7f549f7",
+    "pp45_dynamic/trial.py": "5fe7cf11a44cddabbb418e8a03d37351fd03cb7f1264057feae6917598dda4bb",
+    "pp45_dynamic/probe.py": "5acfa35ecbaf519023c316f719449df3ebcf57883a5990c48db7d4779c358c5b",
+    "pp45_adapt/trial.py": "f7b43cbd67fc902e994b60062e9f0e5057a6ba5329e1b4651529c6097798c989"
+  },
+  "training_seeds": [
+    1010000001,
+    1011000001,
+    1012000001,
+    1013000001,
+    1014000001,
+    1015000001,
+    1016000001,
+    1017000001,
+    1018000001,
+    1019000001,
+    1020000001,
+    1021000001
+  ],
+  "bonuses": [
+    1,
+    2,
+    6,
+    9
+  ],
+  "pairs": [
+    "dynamic_vs_fixed",
+    "dynamic_vs_shuffled",
+    "reverse_vs_fixed",
+    "shuffled_vs_fixed",
+    "fixed_vs_reference",
+    "dynamic_vs_reference",
+    "shuffled_vs_reference",
+    "reverse_vs_reference"
+  ],
+  "mechanics_probe": [
+    1024000001,
+    16384
+  ],
+  "implementation_checks": [
+    1025000001,
+    8192
+  ],
+  "holdouts": [
+    [
+      1029000001,
+      262144
+    ],
+    [
+      1031000001,
+      262144
+    ]
+  ],
+  "confirmations": [
+    "dynamic_vs_fixed",
+    "dynamic_vs_shuffled"
+  ],
+  "draws": 10000,
+  "rng": 513019,
+  "goal": "Greedy direct duels at the same reward. Dynamic must exceed fixed and shuffled in net, with both adjusted lower bounds > 0. No model selection.",
+  "method": "Equal weight per seat, bonus, training run and deal. Independently resample whole deals and matched training groups, preserving their cross. Two-sided percentile 97.5% per comparison; Bonferroni 95% family.",
+  "diagnostic": "Conditional whole-deal 95% intervals, two batches, bonus and seed breakdowns, win change, components, reverse, reference, and probe."
+}

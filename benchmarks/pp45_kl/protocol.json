@@ -1,0 +1,54 @@
+{
+  "dev": [
+    944000001,
+    32768
+  ],
+  "test": [
+    [
+      945000001,
+      262144
+    ],
+    [
+      946000001,
+      262144
+    ]
+  ],
+  "files": {
+    "policies.json": "aa082501a3735f9a7fd1152e03416336f5bbc2adc81eecd01323fe222d0d6339",
+    "arena.py": "412d509bce13b903250733bd6efbf58e3ace030f654b74d3f284e42fca8e302d",
+    "trial.py": "981036b4b7bf604e67e7df514ecdc0f3e362476db11d4fe72244836b45036740",
+    "calibration_protocol.json": "55cc96358b4b361a4c887b5ef0f2b89284de5b4b8ece36ec837265d3df1be170",
+    "breakdown.py": "aecdbbce458ed28e1316a9ca98f5b0d27af8cd9a3693ce1aaf1eec7750829fce"
+  },
+  "arms": [
+    "beta-0",
+    "beta-2",
+    "beta-12",
+    "beta-64",
+    "previous-full",
+    "previous-ridge"
+  ],
+  "opponents": [
+    "reference",
+    "v8"
+  ],
+  "bonuses": [
+    1,
+    2,
+    6,
+    9
+  ],
+  "training_seeds": [
+    941000001,
+    942000001,
+    943000001
+  ],
+  "bootstrap": 10000,
+  "random": 213806,
+  "select": "One positive beta maximizing average dev net change vs reference and V8. Ties favor larger beta. No changes after freeze.",
+  "primary": "Pooled natural holdouts. Selected vs reference in direct duels and selected minus unpenalized vs the same reference. Both lower bounds > 0.",
+  "inference": "One difference per deal after both seats, 4 bonuses, 3 replicas. Two-sided paired 97.5% percentile intervals, Bonferroni family 95%.",
+  "diagnostics": "Individual batches, V8 controls, other arms, win rate, decomposition, KL and per-rule/per-replica splits are descriptive.",
+  "development": "eb7207324f82d6a534a665ea1d7f0e98354432897234550108cf4cc4b49b2dfe",
+  "chosen": "beta-2"
+}

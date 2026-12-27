@@ -1,0 +1,12 @@
+{
+  "population":"ascending first 64 deep vs paired opening disagreements per batch, no labels in screening; 576 samples per shortlisted lead, at most 1200 deals per batch",
+  "batches":{"a":992710001,"b":992720001},"target":64,"cap":1200,
+  "pilot":"16 existing selections from round6, no outcomes, 8 common draws per deal",
+  "pilot_worlds":8,"worlds":64,"top":3,"cut":0.205,
+  "draw":"Random('pp45-flip7/v1/'+show(own)).sample(30 unseen,15) repeated, shared across leads, no deal seed",
+  "policy":"prioritize immediate finishes; otherwise three highest e11 replies within 0.205 of best, closest absolute score pair; ties favor higher first score then legal order. Fewer than two: duplicate best, zero flip.",
+  "risk":"max over two leads of flip count / all 64 worlds. Two e11 continuations per lead per world incl duplicates, no filtering; ties by screening index",
+  "label":"either frozen lead has a different winner in e11 and complete deep on same real deal. Freeze both batches before revealing any real labels.",
+  "metric":"top 16 coverage among positive deals vs 25% uniform; 20000 whole-deal bootstrap draws reranked (270707), Wilson 95%, exact one-sided random-subset tail",
+  "decision":"need 64 paired disagreements and >=10 positive deals in each batch. Both batches require bootstrap and Wilson 95% lower bounds >0.25; else fail, insufficient counts pilot only. No changes to strategies."
+}

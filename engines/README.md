@@ -1,5 +1,9 @@
 # Engines · 对弈引擎
 
+[三款游戏的网页服务](../services/)通过同一套[适配器](../adapters/)调用各自的裁判和策略。[掼蛋](guandan/)标准档使用 V2，[斗地主](doudizhu/)使用 V4.1，两款都保留 V1 快速档。训练实验和对战结果见[评测目录](../benchmarks/)。
+
+## 跑得快
+
 PP45 的默认通用对照是 **V12 deep**。需要较低延迟时先试 V11。执行 `make build` 后，进入 `projects/pp45` 运行下面的 Python 示例。
 
 ```python

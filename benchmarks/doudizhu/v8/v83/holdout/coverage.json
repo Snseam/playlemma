@@ -1,0 +1,419 @@
+[
+  {
+    "mode": "bid123",
+    "counts": {
+      "finish_available": 649,
+      "defer": 368,
+      "delay_moves": 33,
+      "too_many_unseen": 270,
+      "responding": 90,
+      "proved": 3,
+      "no_proof": 5
+    },
+    "first_delay_by_game": [
+      {
+        "seed": 87000003,
+        "side": 0,
+        "step": 18,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000010,
+        "side": 1,
+        "step": 11,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000028,
+        "side": 1,
+        "step": 20,
+        "category": "too_many_unseen",
+        "actual_net": 24
+      },
+      {
+        "seed": 87000063,
+        "side": 0,
+        "step": 21,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000088,
+        "side": 1,
+        "step": 34,
+        "category": "too_many_unseen",
+        "actual_net": 24
+      },
+      {
+        "seed": 87000101,
+        "side": 0,
+        "step": 21,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000151,
+        "side": 0,
+        "step": 30,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000162,
+        "side": 0,
+        "step": 6,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000192,
+        "side": 0,
+        "step": 18,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000216,
+        "side": 0,
+        "step": 21,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000323,
+        "side": 0,
+        "step": 18,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000383,
+        "side": 0,
+        "step": 27,
+        "category": "too_many_unseen",
+        "actual_net": 24
+      },
+      {
+        "seed": 87000521,
+        "side": 0,
+        "step": 15,
+        "category": "too_many_unseen",
+        "actual_net": 24
+      },
+      {
+        "seed": 87000555,
+        "side": 0,
+        "step": 21,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000587,
+        "side": 1,
+        "step": 31,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000603,
+        "side": 0,
+        "step": 24,
+        "category": "too_many_unseen",
+        "actual_net": 24
+      },
+      {
+        "seed": 87000624,
+        "side": 0,
+        "step": 24,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000644,
+        "side": 0,
+        "step": 33,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000649,
+        "side": 0,
+        "step": 18,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000683,
+        "side": 1,
+        "step": 32,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000702,
+        "side": 0,
+        "step": 24,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000727,
+        "side": 1,
+        "step": 14,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000741,
+        "side": 0,
+        "step": 12,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000751,
+        "side": 1,
+        "step": 20,
+        "category": "too_many_unseen",
+        "actual_net": 48
+      },
+      {
+        "seed": 87000789,
+        "side": 0,
+        "step": 27,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000819,
+        "side": 0,
+        "step": 15,
+        "category": "no_proof",
+        "actual_net": 24
+      },
+      {
+        "seed": 87000824,
+        "side": 0,
+        "step": 12,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000880,
+        "side": 0,
+        "step": 24,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000886,
+        "side": 1,
+        "step": 34,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000900,
+        "side": 1,
+        "step": 17,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87000950,
+        "side": 1,
+        "step": 25,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87001012,
+        "side": 0,
+        "step": 36,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      },
+      {
+        "seed": 87001018,
+        "side": 1,
+        "step": 23,
+        "category": "too_many_unseen",
+        "actual_net": 12
+      }
+    ],
+    "delayed_games": 33,
+    "lost_after_delay": 0
+  },
+  {
+    "mode": "fixed",
+    "counts": {
+      "finish_available": 357,
+      "defer": 174,
+      "delay_moves": 25,
+      "responding": 54,
+      "too_many_unseen": 117,
+      "proved": 2,
+      "no_proof": 1
+    },
+    "first_delay_by_game": [
+      {
+        "seed": 87010014,
+        "side": 1,
+        "step": 35,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010023,
+        "side": 1,
+        "step": 25,
+        "category": "too_many_unseen",
+        "actual_net": 16
+      },
+      {
+        "seed": 87010036,
+        "side": 0,
+        "step": 12,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010055,
+        "side": 0,
+        "step": 30,
+        "category": "too_many_unseen",
+        "actual_net": 8
+      },
+      {
+        "seed": 87010079,
+        "side": 0,
+        "step": 18,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010089,
+        "side": 1,
+        "step": 31,
+        "category": "too_many_unseen",
+        "actual_net": 8
+      },
+      {
+        "seed": 87010158,
+        "side": 1,
+        "step": 25,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010159,
+        "side": 1,
+        "step": 10,
+        "category": "too_many_unseen",
+        "actual_net": 8
+      },
+      {
+        "seed": 87010180,
+        "side": 1,
+        "step": 28,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010230,
+        "side": 0,
+        "step": 12,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010242,
+        "side": 0,
+        "step": 21,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010250,
+        "side": 1,
+        "step": 20,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010271,
+        "side": 0,
+        "step": 21,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010309,
+        "side": 1,
+        "step": 29,
+        "category": "too_many_unseen",
+        "actual_net": 8
+      },
+      {
+        "seed": 87010323,
+        "side": 0,
+        "step": 15,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010357,
+        "side": 1,
+        "step": 25,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010386,
+        "side": 1,
+        "step": 14,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010441,
+        "side": 1,
+        "step": 19,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010462,
+        "side": 1,
+        "step": 23,
+        "category": "too_many_unseen",
+        "actual_net": 8
+      },
+      {
+        "seed": 87010473,
+        "side": 1,
+        "step": 25,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010484,
+        "side": 1,
+        "step": 22,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      },
+      {
+        "seed": 87010501,
+        "side": 1,
+        "step": 13,
+        "category": "too_many_unseen",
+        "actual_net": 4
+      }
+    ],
+    "delayed_games": 22,
+    "lost_after_delay": 0
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "frozen_utc": "2026-12-26T14:51:24.213554+00:00",
+  "protocol": {
+    "plan": {
+      "rules": "GD108-v1",
+      "level": "2 + (seed - start) % 13",
+      "sides": [
+        0,
+        1
+      ],
+      "dev": {
+        "start": 46001,
+        "seeds": 65,
+        "matches": [
+          "V1-V0",
+          "V2-V1",
+          "V2-reserve"
+        ]
+      },
+      "holdout": {
+        "start": 84260001,
+        "seeds": 260,
+        "matches": [
+          "V2-V1",
+          "V2-reserve"
+        ]
+      },
+      "primary_endpoint": "V2-V1 mean signed upgrade points per game, lower 95% CI > 0",
+      "bootstrap": {
+        "seed": 12341,
+        "replicates": 4000,
+        "unit": "one deal, both assignments"
+      }
+    },
+    "sha256": {
+      "projects/guandan/cards.py": "4db5d2c11568ec07508a946aba9e8da6f71d38ee539b264d7a548b9ddf82b228",
+      "projects/guandan/game.py": "d4f5489f8c8bb2e945e11f300ebc90ac4d3395842496411ce572e9142038b743",
+      "engines/guandan/search.py": "3efebfe1aecea7458ced63bfbb4279be05d93d20f159d3c00e938c6c38de5873",
+      "engines/guandan/policy.py": "9fb2e43a961653d2cc2689233847bb0e2aa42e4f8dbcefeb36e4a1dc52de957c",
+      "benchmarks/guandan/opponent.py": "c8785869bdbc5ead2627d9590227299b7f2229c1c69cbcbf825cf10b4d8d7f4d",
+      "benchmarks/guandan/run.py": "2a1b877d283a317d107a07e395ac723ccc84c1ddc544ccb3bcedd34b28ba305b"
+    }
+  },
+  "dev": "90049b00ce62a5a7c4053664e45010a3f0fde65fda365824038be8b3cd29fc23"
+}

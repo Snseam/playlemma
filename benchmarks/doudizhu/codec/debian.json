@@ -1,0 +1,32 @@
+{
+  "python3.7-minimal": {
+    "SHA256": "496a2fff86a2433e26b4c0736ea762426dee1eb0b7578951e0d3392aa6e242b4",
+    "Filename": "pool/main/p/python3.7/python3.7-minimal_3.7.3-2+deb10u3_amd64.deb",
+    "Size": "1737180"
+  },
+  "libpython3.7-minimal": {
+    "SHA256": "9135e295b3710c0c3fd3fbc1ba57e3925294bbf2d6cc27a42bd382dd905a044f",
+    "Filename": "pool/main/p/python3.7/libpython3.7-minimal_3.7.3-2+deb10u3_amd64.deb",
+    "Size": "588720"
+  },
+  "libpython3.7-stdlib": {
+    "SHA256": "36b978fcacde4e5cddc205e32b7d5c50525fef83481144ac9ec4cc83ed9e213a",
+    "Filename": "pool/main/p/python3.7/libpython3.7-stdlib_3.7.3-2+deb10u3_amd64.deb",
+    "Size": "1733568"
+  },
+  "libffi6": {
+    "SHA256": "d4d748d897e8e53aa239ead23a18724a1a30085cc6ca41a8c31b3b1e1b3452f4",
+    "Filename": "pool/main/libf/libffi/libffi6_3.2.1-9_amd64.deb",
+    "Size": "20812"
+  },
+  "libmpdec2": {
+    "SHA256": "9ca85e6e2645a5e660431294320658ec7a2910d9fed90ca4e648c1211a2b844b",
+    "Filename": "pool/main/m/mpdecimal/libmpdec2_2.4.2-2_amd64.deb",
+    "Size": "87156"
+  },
+  "libssl1.1": {
+    "SHA256": "92247c2c011ec4c01f5832a38de0ec1a9c2cfac5c6c5dc229e5a1ac81148854c",
+    "Filename": "pool/main/o/openssl/libssl1.1_1.1.1n-0+deb10u3_amd64.deb",
+    "Size": "1550744"
+  }
+}

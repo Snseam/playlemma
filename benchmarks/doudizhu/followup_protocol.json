@@ -1,0 +1,58 @@
+{
+  "auction": "Both call by V2 when true. Otherwise seed modulo 3 bids 1, others pass.",
+  "ci": "1.96 * SE of per-deal two-game means. No family-wise correction.",
+  "cost": "One process. No equal time constraint. Policy call includes inference and search.",
+  "development": [
+    68000001,
+    68000064
+  ],
+  "hypothesis": "Per comparison, lower 95% bounds above 0.5 (WP) and 0 (team net).",
+  "metrics": "One point per team win, 0.5 per draw. Team sum of DDZ54 scores with spring.",
+  "rules": "DDZ54-call-v1",
+  "series_candidate_opponent_auction_seed_count": [
+    [
+      "v4.1",
+      "v2",
+      true,
+      71000001,
+      192
+    ],
+    [
+      "v4.1",
+      "RLCard",
+      false,
+      72000001,
+      192
+    ],
+    [
+      "v6",
+      "ADP",
+      false,
+      73000001,
+      768
+    ],
+    [
+      "v6",
+      "WP",
+      false,
+      74000001,
+      768
+    ],
+    [
+      "v6",
+      "ResNet",
+      false,
+      75000001,
+      384
+    ]
+  ],
+  "sha256": {
+    "endplay.py": "65c7fb30e9f361f8b2b2f30cf9df234a3bc3f91451d24fee2ef83c3e3325ea73",
+    "followup.py": "cc3d4db18302c3e778c8c1d3f73536f613b0f38efa9d18b88daf848537df3143",
+    "paired.py": "a9326bca6d1c83c50ac94f201ee6064a176194e45a55c37bc159b9788e0aea14",
+    "paired_protocol.json": "0ab5593ccd9cd773b6b36a2f682d5656a93f3a7d79adbee2b588790c7cff2d9c",
+    "rerank.py": "ed5ba77f78c21e51bfd71d466b822f371b45905b7ed16f0b0b935c5e465b1137",
+    "residual.py": "868ba482c4bd68edddf834163d39a2dfaf64c00fd6d6901592253f24ab321437",
+    "worlds.py": "21297ba9fac15ba159b76974bcee99afe69ef8eab386be59cbd4b6e970d43e38"
+  }
+}

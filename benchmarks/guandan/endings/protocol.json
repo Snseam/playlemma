@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-26T15:57:46.286880+00:00",
+  "definition": {
+    "plan": {
+      "first": 84760001,
+      "deals": 260,
+      "level": "2 + offset % 13",
+      "source": "V2 self-play, first deals only",
+      "cases": "all >=2 actions, duel <=8 and opposing teams took first/second, or partner first with 3 live <=7",
+      "objective": "duel signed points at optimal play, hidden deterministic worst-case signed points",
+      "agents": [
+        "V2",
+        "V5",
+        "AI7",
+        "DanZero",
+        "DanLM"
+      ],
+      "metric": "exact best guaranteed points minus chosen, per eligible decision",
+      "bootstrap": {
+        "first": 493177,
+        "replicates": 4000,
+        "unit": "deal including all eligible positions"
+      }
+    },
+    "hashes": {
+      "benchmarks/guandan/tempo/protocol.json": "9728b03658b2d8a009f0978b0c28ecf6841d822d8c296cf2ba72520fbf4cc1ec",
+      "benchmarks/guandan/endings/audit.py": "2f74a4ebf8bf382d3a321c8fc902f17fb30a045ed9e7f3938b13ee0330b1628c",
+      "research/guandan/certificates.py": "d600fc466df20e9c27dba294ec5fee44fe181bf032b6485c41d70addd8deb2e8",
+      "research/guandan/mixed.py": "99566bc288de57aedc36623c9280f733e236c96ad18d0c7769eaa8e5c1788c79"
+    }
+  }
+}

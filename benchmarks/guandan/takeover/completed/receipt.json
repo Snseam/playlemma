@@ -1,0 +1,49 @@
+{
+  "job": "local",
+  "deals": 3120,
+  "games_or_labels": 18720,
+  "shared_nodes": 311595,
+  "workers": 1,
+  "protocol": "4df810af9e5639b32aac85fd5415530d8bae562b2557933fb19b47980277de2b",
+  "data": "4a17470f2bfd5675d224c59c46d7648dd30e68a2ace5b862189de0b620f9ffeb",
+  "levels": {
+    "2": 240,
+    "3": 240,
+    "4": 240,
+    "5": 240,
+    "6": 240,
+    "7": 240,
+    "8": 240,
+    "9": 240,
+    "10": 240,
+    "11": 240,
+    "12": 240,
+    "13": 240,
+    "14": 240
+  },
+  "prefix_data": "7b58f82594cdb53042c039913ad657dcb71f23b76ef4b38db5aaa5fbc1adea9c",
+  "prefix_deals": 2080,
+  "suffix": {
+    "started": "2026-12-26T18:53:16.907595+00:00",
+    "wall_s": 30.698,
+    "workers": 1,
+    "first": [
+      85512081,
+      2
+    ],
+    "last": [
+      85513120,
+      14
+    ],
+    "deals": 1040,
+    "protocol": "4df810af9e5639b32aac85fd5415530d8bae562b2557933fb19b47980277de2b",
+    "data": "2ea4bee59a422c1b6ecff58b91f55aba2d8d31d3045196fc8b7672da7bd4e5c3",
+    "python": "3.12.12",
+    "machine": "arm64"
+  },
+  "prefix_cpu_s": 63.438506,
+  "suffix_cpu_s": 29.731448,
+  "started": null,
+  "wall_s": null,
+  "note": "Original job interrupted. CPU sums are measured inside records(). Only the separate supplement has a complete wall time."
+}

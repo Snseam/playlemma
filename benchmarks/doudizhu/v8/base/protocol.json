@@ -1,0 +1,23 @@
+{
+  "candidate": "V8.1",
+  "compute": "One process nice 19, 600s per mode. No equal-time constraint.",
+  "deals_per_mode": 768,
+  "first": {
+    "bid123": 85010001,
+    "fixed": 85000001
+  },
+  "games_per_deal": 2,
+  "inference": "Same two per-deal gates as V8.1, report each mode separately. All-pass draws count 0.5 wins, 0 net. No extension or tuning.",
+  "inherited": "adb4f7caeb05fd83434f1ff74a24eb18ccfe4a4eccb81d1942e64df1133d57dd",
+  "original": "HyperDou-Net v1.0",
+  "pilot": [
+    84990001,
+    84990004
+  ],
+  "sha256": {
+    "base_match.py": "4d03a4e94e05a6378ac52d8ae5cea9fda64fb234eafdecadfb8c0c5e150ba940",
+    "play.py": "76d3c5918a65841d1c347eb802c41f8e891b0402fcc0c3b140730f9c040d1906",
+    "v7_bid.py": "509b163c363b19af41aa1892757b2f81aee120eddcbecfdcb76d84b157a14646"
+  },
+  "switch": "Both parties use the same bid123 bidder, or fixed one by seed mod 3. Each side independently makes its own public play decisions. Separate reports, no win pooling. Model latency excludes common auction."
+}

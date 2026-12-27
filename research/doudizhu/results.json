@@ -1,0 +1,115 @@
+{
+  "opening": {
+    "unseen_allocations_before_bids": 18132120329400,
+    "unknown_hands_after_becoming_landlord": 2333606220,
+    "joker_pair_probability_in_original_hand": "136/1431",
+    "expected_bombs_in_original_hand": "140/1431",
+    "both_jokers_in_bottom_if_neither_held": "1/222",
+    "other_joker_in_bottom_if_one_held": "3/37"
+  },
+  "93000024": {
+    "hand": [
+      "6",
+      "小王"
+    ],
+    "unseen": [
+      "5",
+      "6",
+      "7",
+      "7",
+      "8",
+      "8",
+      "10",
+      "10",
+      "Q",
+      "K",
+      "2"
+    ],
+    "branches": {
+      "6": {
+        "next_can_exit": "9/11",
+        "someone_can_cover": "1"
+      },
+      "小王": {
+        "next_can_exit": "0",
+        "someone_can_cover": "0"
+      }
+    },
+    "step": 42,
+    "observed": {
+      "v1": {
+        "action": "单张 6",
+        "scores": [
+          -2,
+          1,
+          1
+        ]
+      },
+      "v2": {
+        "action": "单张 小王",
+        "scores": [
+          2,
+          -1,
+          -1
+        ]
+      }
+    }
+  },
+  "93000054": {
+    "hand": [
+      "K",
+      "小王",
+      "大王"
+    ],
+    "unseen": [
+      "6",
+      "6",
+      "7",
+      "7",
+      "8",
+      "8",
+      "Q",
+      "Q",
+      "A",
+      "2",
+      "2"
+    ],
+    "branches": {
+      "K": {
+        "next_can_exit": "3/11",
+        "someone_can_cover": "1"
+      },
+      "小王": {
+        "next_can_exit": "0",
+        "someone_can_cover": "0"
+      },
+      "大王": {
+        "next_can_exit": "0",
+        "someone_can_cover": "0"
+      },
+      "小王 大王": {
+        "next_can_exit": "0",
+        "someone_can_cover": "0"
+      }
+    },
+    "step": 45,
+    "observed": {
+      "v1": {
+        "action": "单张 K",
+        "scores": [
+          -4,
+          2,
+          2
+        ]
+      },
+      "v2": {
+        "action": "王炸 小王 大王",
+        "scores": [
+          8,
+          -4,
+          -4
+        ]
+      }
+    }
+  }
+}

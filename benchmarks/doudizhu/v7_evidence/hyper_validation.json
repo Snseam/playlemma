@@ -1,0 +1,30 @@
+{
+  "seconds": 12.292,
+  "reference_run": {
+    "utc": "2026-12-26T16:14:04.872385+00:00",
+    "plan": {
+      "candidate": "v6",
+      "opponent": "HyperDou-Net v1.0",
+      "upstream": "ysyms/HyperDou@3fb4eb91e401f375e9550fdd7de6428371aa7f7e",
+      "hf": "ysyms/HyperDou@df1e16ebd09de7054aa8a0fac233fa84932fc71f",
+      "digest": "1d83b2e712c660ac5bacb5602fb879327f90e38f343d007ed433382817e7a672",
+      "seed": 78673001,
+      "deals": 384,
+      "auction": "fixed seat seed%3 bids 1. HyperDou pure play. Settlement by DDZ54-call-v1.",
+      "script": "e84221fbfb4cd400a8f941576385c686b43e457e6133c5a0bd140667f3ba84db",
+      "local": "6761a79ee2e3501b3ca1c0471b2e134b590b884afd30a8524a073a596ee5b1e3",
+      "ci": "95%, normal approximation on deal means"
+    },
+    "shard": 0,
+    "python": "3.12.11",
+    "numpy": "2.3.0",
+    "torch": "2.7.1"
+  },
+  "sha256": "f5f51b6461bee8ca517940a4e4cb9de810aa374e1cc700167b15d8251edcb739",
+  "results": {
+    "actions": 1940,
+    "differ": 0,
+    "nontrivial": 1402,
+    "games": 128
+  }
+}

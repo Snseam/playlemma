@@ -1,0 +1,275 @@
+{
+  "report": {
+    "start": 972000001,
+    "deals": 1024,
+    "games_per_arm": 4096,
+    "changed": 105,
+    "opening_rollouts_each": 3050496,
+    "results": {
+      "deep": {
+        "control": {
+          "win": {
+            "mean": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "ci8": [
+              0.5,
+              0.5
+            ]
+          },
+          "net": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci8": [
+              0.0,
+              0.0
+            ]
+          },
+          "sweeps": [
+            0,
+            1024,
+            0
+          ],
+          "sign_p": 1.0,
+          "replay": {
+            "deals": 1024,
+            "games": 2048,
+            "model_or_policy_choices": 14406,
+            "forced": 13506,
+            "actions": 27912,
+            "verified": true
+          },
+          "shutouts": [
+            168,
+            168
+          ],
+          "bombs": [
+            140,
+            140
+          ]
+        },
+        "delta": {
+          "win": {
+            "mean": -0.00146484375,
+            "ci95": [
+              -0.005859375,
+              0.00244140625
+            ],
+            "ci8": [
+              -0.00732421875,
+              0.00439453125
+            ]
+          },
+          "net": {
+            "mean": -0.03125,
+            "ci95": [
+              -0.10009765625,
+              0.033203125
+            ],
+            "ci8": [
+              -0.13220367431640623,
+              0.0576171875
+            ]
+          },
+          "wins": -3,
+          "points": -64
+        },
+        "paired": {
+          "win": {
+            "mean": 0.49853515625,
+            "ci95": [
+              0.494140625,
+              0.50244140625
+            ],
+            "ci8": [
+              0.49267578125,
+              0.50439453125
+            ]
+          },
+          "net": {
+            "mean": -0.03125,
+            "ci95": [
+              -0.10009765625,
+              0.033203125
+            ],
+            "ci8": [
+              -0.13220367431640623,
+              0.0576171875
+            ]
+          },
+          "sweeps": [
+            8,
+            1005,
+            11
+          ],
+          "sign_p": 0.6476058959960938,
+          "replay": {
+            "deals": 1024,
+            "games": 2048,
+            "model_or_policy_choices": 14408,
+            "forced": 13497,
+            "actions": 27905,
+            "verified": true
+          },
+          "shutouts": [
+            168,
+            168
+          ],
+          "bombs": [
+            140,
+            139
+          ]
+        }
+      },
+      "specialist": {
+        "control": {
+          "win": {
+            "mean": 0.49951171875,
+            "ci95": [
+              0.49755859375,
+              0.50146484375
+            ],
+            "ci8": [
+              0.49658203125,
+              0.50244140625
+            ]
+          },
+          "net": {
+            "mean": -0.01513671875,
+            "ci95": [
+              -0.0322265625,
+              -0.00048828125
+            ],
+            "ci8": [
+              -0.04052734375,
+              0.00341796875
+            ]
+          },
+          "sweeps": [
+            2,
+            1019,
+            3
+          ],
+          "sign_p": 1.0,
+          "replay": {
+            "deals": 1024,
+            "games": 2048,
+            "model_or_policy_choices": 14418,
+            "forced": 13525,
+            "actions": 27943,
+            "verified": true
+          },
+          "shutouts": [
+            168,
+            168
+          ],
+          "bombs": [
+            140,
+            140
+          ]
+        },
+        "delta": {
+          "win": {
+            "mean": -0.00146484375,
+            "ci95": [
+              -0.005859375,
+              0.00244140625
+            ],
+            "ci8": [
+              -0.00732421875,
+              0.00439453125
+            ]
+          },
+          "net": {
+            "mean": -0.03125,
+            "ci95": [
+              -0.10009765625,
+              0.033203125
+            ],
+            "ci8": [
+              -0.13220367431640623,
+              0.0576171875
+            ]
+          },
+          "wins": -3,
+          "points": -64
+        },
+        "paired": {
+          "win": {
+            "mean": 0.498046875,
+            "ci95": [
+              0.4931640625,
+              0.50244140625
+            ],
+            "ci8": [
+              0.49169921875,
+              0.50439453125
+            ]
+          },
+          "net": {
+            "mean": -0.04638671875,
+            "ci95": [
+              -0.1181640625,
+              0.01953125
+            ],
+            "ci8": [
+              -0.14990234375,
+              0.044921875
+            ]
+          },
+          "sweeps": [
+            10,
+            1000,
+            14
+          ],
+          "sign_p": 0.5412561893463135,
+          "replay": {
+            "deals": 1024,
+            "games": 2048,
+            "model_or_policy_choices": 14421,
+            "forced": 13515,
+            "actions": 27936,
+            "verified": true
+          },
+          "shutouts": [
+            168,
+            168
+          ],
+          "bombs": [
+            140,
+            139
+          ]
+        }
+      }
+    },
+    "searches": 977,
+    "substitutions": 105,
+    "sha256": "cce8897c408e5803c6b35656f1009191b4d00e626f8432e2de730378107a4bdc"
+  },
+  "wall_s": 246.90730745880865,
+  "cpu_s": 245.146744,
+  "peak_rss_bytes": 327958528,
+  "open_spec": {
+    "bonus": 1.8,
+    "cut": 0.205,
+    "n": 576,
+    "power": 0,
+    "prior": 6.0,
+    "top": 6
+  },
+  "sources": {
+    "benchmarks/pp45_league/round2/experiment.py": "c4a515638f956857df56bd291f10f8b2cee3d3289c3c5989531cf14baf380ba6",
+    "benchmarks/pp45_league/round2/preflight.py": "c3d0600eee5205511091f114fee2c31d8c389b43753140503dde9e4b79a8fd13",
+    "benchmarks/pp45_league/run.py": "8790210f43471f0ba9785c55074ad153719896e3e667370b3696304bb2fbd3ea",
+    "research/pp45_league/opening.py": "783618d62168b56359ac3f560eee5ee3b7574cd56fdb00ef8d13e7e228ef678b",
+    "research/pp45_league/paired.py": "b43adc376b2b9ac67a4620df551931d5f3a79d22cf9ca47c4490425cb99a0d5a",
+    "projects/pp45/v14/packed.py": "6d9424b51cb38841367eaaf6a29d40e593353d4d81303e3cee0b83f821240b98",
+    "projects/pp45/v12_data/paired-k48/protocol.json": "e502cc5a5f2a2ef462189f00d54080b42f9e3640a5b23840db5a579277b9490a",
+    "projects/pp45/v13_data/protocol.json": "2ed88376733cbf5ffc53be80d3246aa2195b4226fcb673f297dc511dc9e2d69c"
+  }
+}

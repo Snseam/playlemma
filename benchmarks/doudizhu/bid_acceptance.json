@@ -1,0 +1,46 @@
+{
+  "deals": 512,
+  "offers_changed": 587,
+  "opponents": "guard",
+  "passed": false,
+  "reference": "v2",
+  "results": {
+    "v2": {
+      "decisions": 19730,
+      "draws": 26,
+      "games": 1536,
+      "landlord_games": 600,
+      "mean_us": 17.218,
+      "net": 0.507161,
+      "p95_us": 79.666,
+      "win_credit": 0.48763,
+      "wins": 736
+    },
+    "v3": {
+      "decisions": 18132,
+      "draws": 147,
+      "games": 1536,
+      "landlord_games": 275,
+      "mean_us": 15.649,
+      "net": 0.0,
+      "net_change": {
+        "ci95": [
+          -0.655963,
+          -0.35836
+        ],
+        "mean": -0.507161
+      },
+      "p95_us": 62.375,
+      "win_change": {
+        "ci95": [
+          -0.045591,
+          -0.016258
+        ],
+        "mean": -0.030924
+      },
+      "win_credit": 0.456706,
+      "wins": 628
+    }
+  },
+  "sha256": "a7cb4ee4eb7eb92abaa324f08d1fe691571d27f6b69b5b75ec52a0ca943e345a"
+}

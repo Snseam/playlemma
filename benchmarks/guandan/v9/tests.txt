@@ -1,0 +1,13 @@
+test_chance (benchmarks.guandan.v9.test_policy.PolicyTests.test_chance) ... ok
+test_forward (benchmarks.guandan.v9.test_policy.PolicyTests.test_forward) ... ok
+test_inputs (benchmarks.guandan.v9.test_policy.PolicyTests.test_inputs) ... ok
+test_legal_and_private (benchmarks.guandan.v9.test_policy.PolicyTests.test_legal_and_private) ... ok
+test_standalone (benchmarks.guandan.v9.test_policy.PolicyTests.test_standalone) ... isolated CPU forward only 73 (1, 0, 3, 2)
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 4.780s
+
+OK
+forward candidates 2488 max error 1.3113021850585938e-06
+legal trace decisions 3991 ranked groups 1758 non-prior choices 379 hidden permutations 2568

@@ -1,0 +1,38 @@
+{
+  "trace": "c2167f21504d8898fd88d4f556a350a19cb182f634fe90c9598ce5ad145295e5",
+  "role": "post-hoc, no new matches, not causal",
+  "first_change": {
+    "same": {
+      "games": 314,
+      "net": 18,
+      "heads": 13,
+      "positive": 94,
+      "negative": 92,
+      "loss_to_win": 50,
+      "win_to_loss": 37
+    },
+    "unmatched_pattern": {
+      "games": 1,
+      "net": 0,
+      "heads": 0,
+      "positive": 0,
+      "negative": 0,
+      "loss_to_win": 0,
+      "win_to_loss": 0
+    },
+    "shorter": {
+      "games": 141,
+      "net": -6,
+      "heads": -1,
+      "positive": 44,
+      "negative": 46,
+      "loss_to_win": 20,
+      "win_to_loss": 21
+    }
+  },
+  "totals": {
+    "games": 456,
+    "net": 12,
+    "heads": 12
+  }
+}

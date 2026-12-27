@@ -1,0 +1,13 @@
+{
+  "actions": 300,
+  "discrepancies": 0,
+  "games": 8,
+  "limit": 4,
+  "offset": 0,
+  "pairs": {
+    "PerfectDou": 4
+  },
+  "seconds": 2.99,
+  "stage": "transfer"
+}
+

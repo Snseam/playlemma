@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-12-26T14:56:00.899990+00:00",
+  "manifest": {
+    "plan": {
+      "train": [
+        84310001,
+        390
+      ],
+      "validation": [
+        84320001,
+        78
+      ],
+      "holdout": [
+        84330001,
+        260
+      ],
+      "level": "2 + offset % 13",
+      "sampling": "at most one eligible decision per seat per deal",
+      "ridge": 10.0,
+      "margin": 0.15,
+      "opponent": "V2",
+      "primary": "V3-V2 net upgrade points, lower end of paired 95% interval > 0",
+      "bootstrap": {
+        "seed": 12341,
+        "replicates": 4000,
+        "unit": "one deal, both assignments"
+      }
+    },
+    "sha256": {
+      "benchmarks/guandan/protocol.json": "689efb49bb901cca784995f9e731d1cea45e35d1bfa4e08ddfc34944ad975149",
+      "engines/guandan/rerank.py": "1652b50d4c9fc805593c9854faea34ae2f2cb9481a0d869e21a0113df049bde4",
+      "benchmarks/guandan/learn.py": "4ff38d1406abf01b705b04c294a5b7862f045b01e492f8415776482d075683d9",
+      "benchmarks/guandan/v3/training.json": "6e851d48cde3d1ae47c4d95316dfbbc9fd407379ff579b17ad92b04f15d65181",
+      "benchmarks/guandan/v3/model.json": "e228ca4681b75259c457662b13c3ce2bb2dd80c3ce2ee8cb1c7fefd436997e5e"
+    }
+  }
+}

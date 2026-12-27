@@ -1,0 +1,2688 @@
+{
+  "by_role": {
+    "farmers": {
+      "base": {
+        "ci95": [
+          -0.0090647,
+          0.0561235
+        ],
+        "mean": 0.0235294
+      },
+      "bomb": {
+        "ci95": [
+          -0.028721,
+          0.0404857
+        ],
+        "mean": 0.0058824
+      },
+      "net": {
+        "ci95": [
+          -0.0326802,
+          0.0915037
+        ],
+        "mean": 0.0294118
+      },
+      "spring": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "win": {
+        "ci95": [
+          -0.0007554,
+          0.004677
+        ],
+        "mean": 0.0019608
+      }
+    },
+    "landlord": {
+      "base": {
+        "ci95": [
+          -0.0564769,
+          0.0407906
+        ],
+        "mean": -0.0078431
+      },
+      "bomb": {
+        "ci95": [
+          -0.0208859,
+          0.0953957
+        ],
+        "mean": 0.0372549
+      },
+      "net": {
+        "ci95": [
+          -0.0562882,
+          0.1151117
+        ],
+        "mean": 0.0294118
+      },
+      "spring": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "win": {
+        "ci95": [
+          -0.0052788,
+          0.0033181
+        ],
+        "mean": -0.0009804
+      }
+    }
+  },
+  "changed_by_role": {
+    "farmers": {
+      "base": 24,
+      "bomb": 6,
+      "changed": 9,
+      "lost": 0,
+      "net": 30,
+      "spring": 0,
+      "win": 2,
+      "won_back": 2
+    },
+    "landlord": {
+      "base": -8,
+      "bomb": 38,
+      "changed": 38,
+      "lost": 3,
+      "net": 30,
+      "spring": 0,
+      "win": -1,
+      "won_back": 2
+    }
+  },
+  "ci_peak": 0,
+  "counters": {
+    "break_after": 8,
+    "break_before": 15,
+    "substituted": 47,
+    "v83_eligible_overrides": 49,
+    "v83_full_games": 2048,
+    "v83_opponent_overrides": 204,
+    "v83_steps": 64416,
+    "v83_window_breaks": 75,
+    "v83_window_games": 659,
+    "v83_windows": 3508,
+    "v86_eligible_overrides": 0,
+    "v86_full_games": 63,
+    "v86_opponent_overrides": 155,
+    "v86_steps": 2462,
+    "v86_window_breaks": 73,
+    "v86_window_games": 659,
+    "v86_windows": 3521
+  },
+  "delta": {
+    "base": {
+      "ci95": [
+        -0.0164058,
+        0.0320308
+      ],
+      "leave_one": {
+        "maximum": {
+          "ci95": [
+            -0.0076436,
+            0.0350141
+          ],
+          "dropped_seed": 90000858,
+          "mean": 0.0136852
+        },
+        "minimum": {
+          "ci95": [
+            -0.01939,
+            0.0233001
+          ],
+          "dropped_seed": 90000714,
+          "mean": 0.001955
+        }
+      },
+      "mean": 0.0078125,
+      "total": 16
+    },
+    "bomb": {
+      "ci95": [
+        -0.0091273,
+        0.052096
+      ],
+      "leave_one": {
+        "maximum": {
+          "ci95": [
+            -0.0010117,
+            0.0557527
+          ],
+          "dropped_seed": 90000186,
+          "mean": 0.0273705
+        },
+        "minimum": {
+          "ci95": [
+            -0.0105022,
+            0.0300526
+          ],
+          "dropped_seed": 90000324,
+          "mean": 0.0097752
+        }
+      },
+      "mean": 0.0214844,
+      "total": 44
+    },
+    "both_lost_bomb": {
+      "ci95": [
+        -0.0065625,
+        0.0202344
+      ],
+      "leave_one": {
+        "maximum": {
+          "ci95": [
+            -0.0040498,
+            0.0216451
+          ],
+          "dropped_seed": 90000782,
+          "mean": 0.0087977
+        },
+        "minimum": {
+          "ci95": [
+            -0.0059336,
+            0.0078886
+          ],
+          "dropped_seed": 90000869,
+          "mean": 0.0009775
+        }
+      },
+      "mean": 0.0068359,
+      "total": 14
+    },
+    "net": {
+      "ci95": [
+        -0.0145026,
+        0.0730964
+      ],
+      "leave_one": {
+        "maximum": {
+          "ci95": [
+            -0.0070994,
+            0.0774807
+          ],
+          "dropped_seed": 90000186,
+          "mean": 0.0351906
+        },
+        "minimum": {
+          "ci95": [
+            -0.0197558,
+            0.0549464
+          ],
+          "dropped_seed": 90000324,
+          "mean": 0.0175953
+        }
+      },
+      "mean": 0.0292969,
+      "total": 60
+    },
+    "spring": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "leave_one": {
+        "maximum": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "dropped_seed": 90000001,
+          "mean": 0.0
+        },
+        "minimum": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "dropped_seed": 90000001,
+          "mean": 0.0
+        }
+      },
+      "mean": 0.0,
+      "total": 0
+    },
+    "win": {
+      "ci95": [
+        -0.0016525,
+        0.0026291
+      ],
+      "leave_one": {
+        "maximum": {
+          "ci95": [
+            -0.0009384,
+            0.0028935
+          ],
+          "dropped_seed": 90000227,
+          "mean": 0.0009775
+        },
+        "minimum": {
+          "ci95": [
+            -0.0019169,
+            0.0019169
+          ],
+          "dropped_seed": 90000714,
+          "mean": 0.0
+        }
+      },
+      "mean": 0.0004883,
+      "total": 1.0
+    }
+  },
+  "events": [
+    {
+      "after": [
+        "单张",
+        "6"
+      ],
+      "before": [
+        "单张",
+        "5"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "farmers",
+      "seat": 2,
+      "seed": 90000019,
+      "step": 32,
+      "substituted": true,
+      "target": [
+        "单张",
+        "3"
+      ],
+      "trumps": [
+        [
+          "K",
+          "K",
+          "K",
+          "K"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "小王"
+      ],
+      "before": [
+        "过牌"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 0,
+      "seed": 90000057,
+      "step": 21,
+      "substituted": true,
+      "target": [
+        "单张",
+        "9"
+      ],
+      "trumps": [
+        [
+          "8",
+          "8",
+          "8",
+          "8"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "9"
+      ],
+      "before": [
+        "单张",
+        "Q"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 2,
+      "seed": 90000077,
+      "step": 18,
+      "substituted": true,
+      "target": [
+        "单张",
+        "8"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "单张",
+        "大王"
+      ],
+      "break_after": false,
+      "break_before": true,
+      "new": {
+        "base": -6,
+        "bomb": -6,
+        "net": -12,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000149,
+      "step": 21,
+      "substituted": true,
+      "target": [
+        "单张",
+        "K"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "Q"
+      ],
+      "before": [
+        "过牌"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": -6,
+        "bomb": -6,
+        "net": -12,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "farmers",
+      "seat": 0,
+      "seed": 90000149,
+      "step": 29,
+      "substituted": true,
+      "target": [
+        "单张",
+        "J"
+      ],
+      "trumps": [
+        [
+          "2",
+          "2",
+          "2",
+          "2"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "对子",
+        "A",
+        "A"
+      ],
+      "break_after": false,
+      "break_before": true,
+      "new": {
+        "base": -6,
+        "bomb": -18,
+        "net": -24,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": -6,
+        "net": -12,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "farmers",
+      "seat": 0,
+      "seed": 90000186,
+      "step": 4,
+      "substituted": true,
+      "target": [
+        "对子",
+        "K",
+        "K"
+      ],
+      "trumps": [
+        [
+          "8",
+          "8",
+          "8",
+          "8"
+        ],
+        [
+          "A",
+          "A",
+          "A",
+          "A"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "单张",
+        "2"
+      ],
+      "break_after": false,
+      "break_before": true,
+      "new": {
+        "base": -4,
+        "bomb": 0,
+        "net": -4,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": 4,
+        "bomb": 0,
+        "net": 4,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000227,
+      "step": 21,
+      "substituted": true,
+      "target": [
+        "单张",
+        "Q"
+      ],
+      "trumps": [
+        [
+          "2",
+          "2",
+          "2",
+          "2"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "小王"
+      ],
+      "before": [
+        "单张",
+        "大王"
+      ],
+      "break_after": true,
+      "break_before": true,
+      "new": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 0,
+      "seed": 90000242,
+      "step": 30,
+      "substituted": true,
+      "target": [
+        "单张",
+        "2"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "小王"
+      ],
+      "before": [
+        "过牌"
+      ],
+      "break_after": true,
+      "break_before": false,
+      "new": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000257,
+      "step": 18,
+      "substituted": true,
+      "target": [
+        "单张",
+        "2"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "单张",
+        "大王"
+      ],
+      "break_after": false,
+      "break_before": true,
+      "new": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000284,
+      "step": 3,
+      "substituted": true,
+      "target": [
+        "单张",
+        "2"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "J"
+      ],
+      "before": [
+        "单张",
+        "A"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "farmers",
+      "seat": 2,
+      "seed": 90000289,
+      "step": 32,
+      "substituted": true,
+      "target": [
+        "单张",
+        "10"
+      ],
+      "trumps": [
+        [
+          "7",
+          "7",
+          "7",
+          "7"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "对子",
+        "2",
+        "2"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": -6,
+        "bomb": -18,
+        "net": -24,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": -42,
+        "net": -48,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000324,
+      "step": 15,
+      "substituted": true,
+      "target": [
+        "对子",
+        "A",
+        "A"
+      ],
+      "trumps": [
+        [
+          "10",
+          "10",
+          "10",
+          "10"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "K"
+      ],
+      "before": [
+        "单张",
+        "2"
+      ],
+      "break_after": false,
+      "break_before": true,
+      "new": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 2,
+      "seed": 90000350,
+      "step": 18,
+      "substituted": true,
+      "target": [
+        "单张",
+        "Q"
+      ],
+      "trumps": [
+        [
+          "2",
+          "2",
+          "2",
+          "2"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "单张",
+        "2"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000361,
+      "step": 6,
+      "substituted": true,
+      "target": [
+        "单张",
+        "A"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "单张",
+        "大王"
+      ],
+      "break_after": false,
+      "break_before": true,
+      "new": {
+        "base": -6,
+        "bomb": -6,
+        "net": -12,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": -6,
+        "net": -12,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000375,
+      "step": 27,
+      "substituted": true,
+      "target": [
+        "单张",
+        "2"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "对子",
+        "Q",
+        "Q"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": -6,
+        "bomb": -42,
+        "net": -48,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": -42,
+        "net": -48,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000391,
+      "step": 9,
+      "substituted": true,
+      "target": [
+        "对子",
+        "6",
+        "6"
+      ],
+      "trumps": [
+        [
+          "5",
+          "5",
+          "5",
+          "5"
+        ],
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "对子",
+        "2",
+        "2"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 18,
+        "net": 24,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 18,
+        "net": 24,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 0,
+      "seed": 90000460,
+      "step": 9,
+      "substituted": true,
+      "target": [
+        "对子",
+        "9",
+        "9"
+      ],
+      "trumps": [
+        [
+          "K",
+          "K",
+          "K",
+          "K"
+        ],
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "10"
+      ],
+      "before": [
+        "单张",
+        "A"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "farmers",
+      "seat": 1,
+      "seed": 90000493,
+      "step": 29,
+      "substituted": true,
+      "target": [
+        "单张",
+        "9"
+      ],
+      "trumps": [
+        [
+          "5",
+          "5",
+          "5",
+          "5"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "对子",
+        "J",
+        "J"
+      ],
+      "before": [
+        "过牌"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": -6,
+        "net": -12,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 0,
+      "seed": 90000505,
+      "step": 12,
+      "substituted": true,
+      "target": [
+        "对子",
+        "9",
+        "9"
+      ],
+      "trumps": [
+        [
+          "A",
+          "A",
+          "A",
+          "A"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "对子",
+        "J",
+        "J"
+      ],
+      "before": [
+        "过牌"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": -4,
+        "bomb": -4,
+        "net": -8,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -4,
+        "bomb": -4,
+        "net": -8,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "farmers",
+      "seat": 2,
+      "seed": 90000556,
+      "step": 28,
+      "substituted": true,
+      "target": [
+        "对子",
+        "8",
+        "8"
+      ],
+      "trumps": [
+        [
+          "10",
+          "10",
+          "10",
+          "10"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "大王"
+      ],
+      "before": [
+        "单张",
+        "小王"
+      ],
+      "break_after": true,
+      "break_before": true,
+      "new": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 0,
+      "seed": 90000566,
+      "step": 21,
+      "substituted": true,
+      "target": [
+        "单张",
+        "K"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "小王"
+      ],
+      "before": [
+        "单张",
+        "大王"
+      ],
+      "break_after": true,
+      "break_before": true,
+      "new": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 2,
+      "seed": 90000574,
+      "step": 15,
+      "substituted": true,
+      "target": [
+        "单张",
+        "2"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "对子",
+        "8",
+        "8"
+      ],
+      "before": [
+        "对子",
+        "5",
+        "5"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 0,
+      "seed": 90000624,
+      "step": 9,
+      "substituted": true,
+      "target": [
+        "对子",
+        "4",
+        "4"
+      ],
+      "trumps": [
+        [
+          "7",
+          "7",
+          "7",
+          "7"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "对子",
+        "7",
+        "7"
+      ],
+      "before": [
+        "对子",
+        "J",
+        "J"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 2,
+      "seed": 90000627,
+      "step": 27,
+      "substituted": true,
+      "target": [
+        "对子",
+        "3",
+        "3"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "单张",
+        "大王"
+      ],
+      "break_after": false,
+      "break_before": true,
+      "new": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000692,
+      "step": 21,
+      "substituted": true,
+      "target": [
+        "单张",
+        "A"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "对子",
+        "K",
+        "K"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": -6,
+        "bomb": -6,
+        "net": -12,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000714,
+      "step": 18,
+      "substituted": true,
+      "target": [
+        "对子",
+        "9",
+        "9"
+      ],
+      "trumps": [
+        [
+          "7",
+          "7",
+          "7",
+          "7"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "大王"
+      ],
+      "before": [
+        "过牌"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 0,
+      "seed": 90000722,
+      "step": 24,
+      "substituted": true,
+      "target": [
+        "单张",
+        "A"
+      ],
+      "trumps": [
+        [
+          "7",
+          "7",
+          "7",
+          "7"
+        ],
+        [
+          "8",
+          "8",
+          "8",
+          "8"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "单张",
+        "大王"
+      ],
+      "break_after": false,
+      "break_before": true,
+      "new": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 2,
+      "seed": 90000737,
+      "step": 9,
+      "substituted": true,
+      "target": [
+        "单张",
+        "2"
+      ],
+      "trumps": [
+        [
+          "Q",
+          "Q",
+          "Q",
+          "Q"
+        ],
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "对子",
+        "A",
+        "A"
+      ],
+      "before": [
+        "过牌"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 0,
+      "seed": 90000762,
+      "step": 24,
+      "substituted": true,
+      "target": [
+        "对子",
+        "10",
+        "10"
+      ],
+      "trumps": [
+        [
+          "9",
+          "9",
+          "9",
+          "9"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "对子",
+        "J",
+        "J"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "farmers",
+      "seat": 1,
+      "seed": 90000776,
+      "step": 22,
+      "substituted": true,
+      "target": [
+        "对子",
+        "7",
+        "7"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "单张",
+        "大王"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000780,
+      "step": 12,
+      "substituted": true,
+      "target": [
+        "单张",
+        "小王"
+      ],
+      "trumps": [
+        [
+          "8",
+          "8",
+          "8",
+          "8"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "单张",
+        "2"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": -4,
+        "bomb": -4,
+        "net": -8,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -4,
+        "bomb": 0,
+        "net": -4,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 0,
+      "seed": 90000782,
+      "step": 27,
+      "substituted": true,
+      "target": [
+        "单张",
+        "Q"
+      ],
+      "trumps": [
+        [
+          "J",
+          "J",
+          "J",
+          "J"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "单张",
+        "2"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 0,
+      "seed": 90000787,
+      "step": 21,
+      "substituted": true,
+      "target": [
+        "单张",
+        "K"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "小王"
+      ],
+      "before": [
+        "单张",
+        "大王"
+      ],
+      "break_after": true,
+      "break_before": true,
+      "new": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 2,
+      "seed": 90000799,
+      "step": 33,
+      "substituted": true,
+      "target": [
+        "单张",
+        "2"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "单张",
+        "A"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000802,
+      "step": 30,
+      "substituted": true,
+      "target": [
+        "单张",
+        "J"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "单张",
+        "大王"
+      ],
+      "break_after": false,
+      "break_before": true,
+      "new": {
+        "base": -4,
+        "bomb": 0,
+        "net": -4,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -4,
+        "bomb": 0,
+        "net": -4,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000842,
+      "step": 18,
+      "substituted": true,
+      "target": [
+        "单张",
+        "2"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "单张",
+        "小王"
+      ],
+      "break_after": false,
+      "break_before": true,
+      "new": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000858,
+      "step": 6,
+      "substituted": true,
+      "target": [
+        "单张",
+        "2"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "A"
+      ],
+      "before": [
+        "单张",
+        "4"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": -6,
+        "net": -12,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 2,
+      "seed": 90000869,
+      "step": 21,
+      "substituted": true,
+      "target": [
+        "单张",
+        "3"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "2"
+      ],
+      "before": [
+        "过牌"
+      ],
+      "break_after": true,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": -6,
+        "bomb": -6,
+        "net": -12,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "farmers",
+      "seat": 1,
+      "seed": 90000869,
+      "step": 23,
+      "substituted": true,
+      "target": [
+        "单张",
+        "A"
+      ],
+      "trumps": [
+        [
+          "2",
+          "2",
+          "2",
+          "2"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "对子",
+        "K",
+        "K"
+      ],
+      "before": [
+        "过牌"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 6,
+        "net": 12,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000871,
+      "step": 24,
+      "substituted": true,
+      "target": [
+        "对子",
+        "5",
+        "5"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "Q"
+      ],
+      "before": [
+        "单张",
+        "9"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90000879,
+      "step": 12,
+      "substituted": true,
+      "target": [
+        "单张",
+        "5"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "K"
+      ],
+      "before": [
+        "单张",
+        "Q"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "role": "landlord",
+      "seat": 0,
+      "seed": 90000885,
+      "step": 27,
+      "substituted": true,
+      "target": [
+        "单张",
+        "10"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "对子",
+        "A",
+        "A"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 2,
+      "seed": 90000933,
+      "step": 24,
+      "substituted": true,
+      "target": [
+        "对子",
+        "K",
+        "K"
+      ],
+      "trumps": [
+        [
+          "10",
+          "10",
+          "10",
+          "10"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "对子",
+        "K",
+        "K"
+      ],
+      "before": [
+        "对子",
+        "2",
+        "2"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": -6,
+        "bomb": -6,
+        "net": -12,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": -6,
+        "net": -12,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "farmers",
+      "seat": 1,
+      "seed": 90000967,
+      "step": 5,
+      "substituted": true,
+      "target": [
+        "对子",
+        "10",
+        "10"
+      ],
+      "trumps": [
+        [
+          "5",
+          "5",
+          "5",
+          "5"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "过牌"
+      ],
+      "before": [
+        "对子",
+        "K",
+        "K"
+      ],
+      "break_after": false,
+      "break_before": false,
+      "new": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 0,
+      "seed": 90000980,
+      "step": 9,
+      "substituted": true,
+      "target": [
+        "对子",
+        "10",
+        "10"
+      ],
+      "trumps": [
+        [
+          "2",
+          "2",
+          "2",
+          "2"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "大王"
+      ],
+      "before": [
+        "单张",
+        "小王"
+      ],
+      "break_after": true,
+      "break_before": true,
+      "new": {
+        "base": -6,
+        "bomb": -6,
+        "net": -12,
+        "spring": 0,
+        "win": 0
+      },
+      "old": {
+        "base": -6,
+        "bomb": -6,
+        "net": -12,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 2,
+      "seed": 90001003,
+      "step": 21,
+      "substituted": true,
+      "target": [
+        "单张",
+        "2"
+      ],
+      "trumps": [
+        [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    },
+    {
+      "after": [
+        "单张",
+        "小王"
+      ],
+      "before": [
+        "过牌"
+      ],
+      "break_after": true,
+      "break_before": false,
+      "new": {
+        "base": 6,
+        "bomb": 0,
+        "net": 6,
+        "spring": 0,
+        "win": 1
+      },
+      "old": {
+        "base": -6,
+        "bomb": 0,
+        "net": -6,
+        "spring": 0,
+        "win": 0
+      },
+      "role": "landlord",
+      "seat": 1,
+      "seed": 90001010,
+      "step": 15,
+      "substituted": true,
+      "target": [
+        "单张",
+        "2"
+      ],
+      "trumps": [
+        [
+          "小王",
+          "大王"
+        ]
+      ]
+    }
+  ],
+  "games_sha256": "85bb350c6fa07d2dd3734816e97ba04d0673150bf141eca4b601b898ab5ef1ad",
+  "joint_passed": false,
+  "monitor_sha256": "f55ee3b8bd27e8a563088d888018b8e93ff231b11c0c5184f2fdf7e331e56b89",
+  "net_passed": false,
+  "protocol": "b3564c9691487e3891e416aa8310d9cbcc6147af5a01ae3ccd68a1756d485120",
+  "resources": {
+    "cpu_s": 309.05,
+    "elapsed_s": 313.05,
+    "peak_load": 22.02,
+    "platform": "macOS",
+    "priority": 19,
+    "python": "3.12.12",
+    "rss_peak_mib": 160.0,
+    "samples": 65
+  },
+  "v83": {
+    "bomb_only_signed_points": {
+      "ci95": [
+        -0.0141074,
+        0.0219199
+      ],
+      "mean": 0.0039062
+    },
+    "deals": 1024,
+    "decisions_candidate_opponent": [
+      30096,
+      30060
+    ],
+    "draw_deals": 4,
+    "farmer_wins": 348,
+    "games": 2048,
+    "landlord_wins": 687,
+    "outcomes": {
+      "both_lost": {
+        "base": -192,
+        "bomb": -54,
+        "deals": 17,
+        "net": -246,
+        "spring": 0
+      },
+      "both_won": {
+        "base": 352,
+        "bomb": 18,
+        "deals": 32,
+        "net": 370,
+        "spring": 0
+      },
+      "draw": {
+        "base": 0,
+        "bomb": 0,
+        "deals": 4,
+        "net": 0,
+        "spring": 0
+      },
+      "split_cancel": {
+        "base": 0,
+        "bomb": -6,
+        "deals": 953,
+        "net": 0,
+        "spring": 6
+      },
+      "split_cost": {
+        "base": 0,
+        "bomb": -126,
+        "deals": 12,
+        "net": -126,
+        "spring": 0
+      },
+      "split_gain": {
+        "base": 0,
+        "bomb": 36,
+        "deals": 6,
+        "net": 54,
+        "spring": 18
+      }
+    },
+    "passed": false,
+    "roles": {
+      "farmers": {
+        "base": {
+          "ci95": [
+            -2.2260906,
+            -1.5464584
+          ],
+          "mean": -1.8862745
+        },
+        "bomb": {
+          "ci95": [
+            -2.1357104,
+            -1.432917
+          ],
+          "mean": -1.7843137
+        },
+        "contracts": 1020,
+        "net": {
+          "ci95": [
+            -4.4361461,
+            -3.1913049
+          ],
+          "mean": -3.8137255
+        },
+        "spring": {
+          "ci95": [
+            -0.2424978,
+            -0.0437767
+          ],
+          "mean": -0.1431373
+        },
+        "win": {
+          "ci95": [
+            0.3120664,
+            0.3702865
+          ],
+          "mean": 0.3411765
+        },
+        "wins": 348
+      },
+      "landlord": {
+        "base": {
+          "ci95": [
+            1.7067577,
+            2.3795169
+          ],
+          "mean": 2.0431373
+        },
+        "bomb": {
+          "ci95": [
+            1.2881982,
+            2.0216057
+          ],
+          "mean": 1.654902
+        },
+        "contracts": 1020,
+        "net": {
+          "ci95": [
+            3.2377157,
+            4.4916961
+          ],
+          "mean": 3.8647059
+        },
+        "spring": {
+          "ci95": [
+            0.0701638,
+            0.2631696
+          ],
+          "mean": 0.1666667
+        },
+        "win": {
+          "ci95": [
+            0.6447376,
+            0.7023212
+          ],
+          "mean": 0.6735294
+        },
+        "wins": 687
+      }
+    },
+    "team_net": {
+      "ci95": [
+        -0.0796613,
+        0.1304425
+      ],
+      "leave_one": {
+        "maximum": {
+          "ci95": [
+            -0.051173,
+            0.1430596
+          ],
+          "dropped_seed": 90000391,
+          "mean": 0.0459433
+        },
+        "minimum": {
+          "ci95": [
+            -0.0889311,
+            0.1163015
+          ],
+          "dropped_seed": 90000489,
+          "mean": 0.0136852
+        }
+      },
+      "mean": 0.0253906
+    },
+    "win_credit": {
+      "ci95": [
+        0.5006368,
+        0.5140117
+      ],
+      "leave_one": {
+        "maximum": {
+          "ci95": [
+            0.5011972,
+            0.514443
+          ],
+          "dropped_seed": 90000223,
+          "mean": 0.5078201
+        },
+        "minimum": {
+          "ci95": [
+            0.5002157,
+            0.5134696
+          ],
+          "dropped_seed": 90000019,
+          "mean": 0.5068426
+        }
+      },
+      "mean": 0.5073242
+    }
+  },
+  "v86": {
+    "bomb_only_signed_points": {
+      "ci95": [
+        -0.0082481,
+        0.0248497
+      ],
+      "mean": 0.0083008
+    },
+    "deals": 1024,
+    "decisions_candidate_opponent": [
+      30109,
+      30067
+    ],
+    "draw_deals": 4,
+    "farmer_wins": 350,
+    "games": 2048,
+    "landlord_wins": 686,
+    "outcomes": {
+      "both_lost": {
+        "base": -156,
+        "bomb": -40,
+        "deals": 14,
+        "net": -196,
+        "spring": 0
+      },
+      "both_won": {
+        "base": 332,
+        "bomb": 18,
+        "deals": 30,
+        "net": 350,
+        "spring": 0
+      },
+      "draw": {
+        "base": 0,
+        "bomb": 0,
+        "deals": 4,
+        "net": 0,
+        "spring": 0
+      },
+      "split_cancel": {
+        "base": 0,
+        "bomb": -6,
+        "deals": 963,
+        "net": 0,
+        "spring": 6
+      },
+      "split_cost": {
+        "base": 0,
+        "bomb": -84,
+        "deals": 8,
+        "net": -84,
+        "spring": 0
+      },
+      "split_gain": {
+        "base": 0,
+        "bomb": 24,
+        "deals": 5,
+        "net": 42,
+        "spring": 18
+      }
+    },
+    "passed": false,
+    "roles": {
+      "farmers": {
+        "base": {
+          "ci95": [
+            -2.2030501,
+            -1.5224401
+          ],
+          "mean": -1.8627451
+        },
+        "bomb": {
+          "ci95": [
+            -2.1312629,
+            -1.4255999
+          ],
+          "mean": -1.7784314
+        },
+        "contracts": 1020,
+        "net": {
+          "ci95": [
+            -4.4083709,
+            -3.1602565
+          ],
+          "mean": -3.7843137
+        },
+        "spring": {
+          "ci95": [
+            -0.2424978,
+            -0.0437767
+          ],
+          "mean": -0.1431373
+        },
+        "win": {
+          "ci95": [
+            0.3139871,
+            0.3722874
+          ],
+          "mean": 0.3431373
+        },
+        "wins": 350
+      },
+      "landlord": {
+        "base": {
+          "ci95": [
+            1.6987353,
+            2.3718529
+          ],
+          "mean": 2.0352941
+        },
+        "bomb": {
+          "ci95": [
+            1.3335411,
+            2.0507727
+          ],
+          "mean": 1.6921569
+        },
+        "contracts": 1020,
+        "net": {
+          "ci95": [
+            3.2731121,
+            4.5151232
+          ],
+          "mean": 3.8941176
+        },
+        "spring": {
+          "ci95": [
+            0.0701638,
+            0.2631696
+          ],
+          "mean": 0.1666667
+        },
+        "win": {
+          "ci95": [
+            0.643735,
+            0.7013631
+          ],
+          "mean": 0.672549
+        },
+        "wins": 686
+      }
+    },
+    "team_net": {
+      "ci95": [
+        -0.0411952,
+        0.1505702
+      ],
+      "leave_one": {
+        "maximum": {
+          "ci95": [
+            -0.0118003,
+            0.1623379
+          ],
+          "dropped_seed": 90000391,
+          "mean": 0.0752688
+        },
+        "minimum": {
+          "ci95": [
+            -0.0501915,
+            0.136213
+          ],
+          "dropped_seed": 90000489,
+          "mean": 0.0430108
+        }
+      },
+      "mean": 0.0546875
+    },
+    "win_credit": {
+      "ci95": [
+        0.5014792,
+        0.5141458
+      ],
+      "leave_one": {
+        "maximum": {
+          "ci95": [
+            0.5020447,
+            0.5145731
+          ],
+          "dropped_seed": 90000223,
+          "mean": 0.5083089
+        },
+        "minimum": {
+          "ci95": [
+            0.5010626,
+            0.5136002
+          ],
+          "dropped_seed": 90000019,
+          "mean": 0.5073314
+        }
+      },
+      "mean": 0.5078125
+    }
+  }
+}

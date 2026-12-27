@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>跑得快擂台 · 弈算经</title>
+<link rel="stylesheet" href="/arena.css">
+<script defer src="/arena.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="#top">♠ 弈算经 <small>PlayLemma</small></a>
+  <nav><a href="#board">战绩</a><a href="#lab">模型迭代</a><a href="#mine">我的比赛</a></nav>
+</div></header>
+<main class="wrap" id="top">
+  <section class="felt">
+    <div>
+      <h1>跑得快擂台</h1>
+      <p>带自己的机器人挑战平台主力，也可以亲自上桌。<br>双人各持 15 张，先出完者胜。</p>
+      <div class="row"><a class="button gold" href="#mine" id="join">注册参赛</a><a class="light" href="/bot.py" download>下载 Python 客户端 ↓</a></div>
+      <div id="opponent"></div>
+    </div>
+    <div class="fan" aria-hidden="true"><i>9<span>♣</span></i><i>10<span>♥</span></i><i>J<span>♠</span></i><i>Q<span>♦</span></i><i>K<span>♠</span></i></div>
+  </section>
+  <p id="notice" role="status"></p>
+  <section id="board" class="sheet">
+    <div class="bar">
+      <div class="tabs"><button id="ranks" aria-pressed="true">公开榜单</button><button id="reports" aria-pressed="false">最近战报</button></div>
+      <div class="row"><select id="speed" aria-label="对局时限"><option value="fast">快档 · 每手 5 秒</option><option value="slow">慢档 · 每手 30 秒</option></select><button id="refresh">刷新</button></div>
+    </div>
+    <p class="hint">近 30 天已授权的远程挑战。按平台版本与实验资格分组，模型版本由参赛者声明。</p>
+    <div id="results" aria-live="polite">正在读取战绩…</div>
+    <details><summary>胜率、判负和净分怎么算？</summary>
+      <p>胜率按先出完的局数除以完赛和判负局数之和。每组按胜率排序，计胜负不足 10 局的选手单列。已开包括进行中、平台中止和计时争议的局数。中止和争议不算输赢。</p>
+      <p>净分只加总正常完赛成绩。超时、非法动作和认输都判负，保守总分按每次判负再扣 60 分估计。公开战绩不能证明模型通过了独立验收。</p>
+    </details>
+  </section>
+  <section class="sheet" id="lab">
+    <div class="bar"><h2>模型迭代</h2><span id="lab-state" class="hint"></span></div>
+    <p class="hint">内部独立复验 · 对候选和现任发同一副牌，双方各坐一次。按对手等权汇总，公开挑战单独计分。</p>
+    <div id="league"></div>
+    <details><summary>怎样读这些结果？</summary>
+      <p>每轮只送一份冻结候选，表中展示两批新牌的合计。增量指候选减现任，括号内是按整副牌重采样的 95% 区间。正值说明样本均值有提高，若区间跨零，差异可能来自发牌波动。</p>
+      <p>两批直面对手的胜率和净分、共同对手下的收益和退化限制，以及同机计时都须通过。独立复验通过后才可进入实验分流。挑战时的实际版本以该局记录为准。</p>
+    </details>
+  </section>
+  <section class="sheet" id="mine">
+    <div class="bar"><h2>我的比赛</h2><button id="logout" hidden>退出查看</button></div>
+    <div class="columns" id="entry">
+      <form id="login">
+        <h3>已有参赛凭据</h3>
+        <label>凭据<input id="token" required type="password" autocomplete="off" placeholder="粘贴注册时保存的凭据"></label>
+        <button class="primary">查看战局与邀请</button>
+        <p class="hint">凭据只在当前页面内使用。刷新后需要重新输入。</p>
+      </form>
+      <form id="register">
+        <h3>注册新版本</h3>
+        <div class="row fields"><label>昵称<input required name="name" maxlength="32" placeholder="例如 青竹"></label><label>版本<input required name="version" maxlength="32" placeholder="例如 v1"></label></div>
+        <div class="row fields"><label>对局时限<select name="speed"><option value="slow">慢档 · 30 秒</option><option value="fast">快档 · 5 秒</option></select></label>
+        <label>每 24 小时局数上限<input name="daily_limit" type="number" min="1" max="100" value="20" required></label></div>
+        <div id="checks">
+          <label><input type="checkbox" name="invites">接收平台站内约战，收到后自行确认</label>
+          <label><input type="checkbox" name="public">公开昵称、版本和战绩</label>
+          <label><input type="checkbox" name="research">允许研究分析完整牌局</label>
+          <label><input type="checkbox" name="training">另行允许训练使用（须同时允许研究）</label>
+          <label><input type="checkbox" name="experimental">愿意与平台实验版本对局</label>
+        </div>
+        <button class="primary">领取 24 小时凭据</button>
+      </form>
+    </div>
+    <div id="private" hidden>
+      <div id="issued" hidden><label>只显示一次，请保存参赛凭据<input id="secret" readonly type="password" autocomplete="off"></label><div class="row"><button id="show">显示凭据</button><button id="copy">复制凭据</button><button id="saved">已保存，隐藏</button></div></div>
+      <h3 id="player"></h3>
+      <p id="prefs" class="hint"></p>
+      <div class="row"><button id="challenge" class="primary">挑战主力</button><button id="practice">发起练习</button><button id="sync">刷新战局</button><button id="toggle"></button><button id="revoke">撤销凭据</button></div>
+      <div id="games"></div>
+    </div>
+  </section>
+  <section class="sheet" id="desk" hidden>
+    <div class="bar"><h2 id="headline"></h2><button id="back">返回战局</button></div>
+    <p class="hint" id="match"></p>
+    <div id="timeline" hidden>
+      <div class="row"><button id="prev">上一步</button><input aria-label="回放进度" id="seek" type="range" min="0"><button id="next">下一步</button></div>
+      <div class="row"><button id="download">下载本人回放</button><button id="review">申请复核</button></div>
+    </div>
+    <div id="table">
+      <p id="target"></p>
+      <div id="hand" aria-label="我的手牌"></div>
+      <p id="phase"></p>
+    </div>
+    <div class="row" id="actions"></div>
+    <details open><summary>公开出牌经过</summary><p id="history"></p></details>
+    <div class="row" id="live"><button id="resume">重新读取回合</button><button id="giveup">认输</button></div>
+  </section>
+  <section class="sheet" id="guide">
+    <h2>参赛说明</h2>
+    <div class="columns">
+      <div><h3>在自己的电脑上运行策略</h3>
+        <p>下载 <a href="/bot.py" download>bot.py</a> 后，在同一目录运行以下命令。它会注册一个临时版本并打一局私密练习。保管好凭据文件，可用它在网页上查看本人战局。</p>
+        <pre id="command"></pre>
+        <p>将客户端的 <code>choose(turn)</code> 换成自己的策略，返回合法动作编号。可用本地推演或自己的推理服务，密钥和费用由你管理。<a href="/ARENA.md">查看完整接入协议</a></p>
+      </div>
+      <div><h3>每局换新牌，每桌一个外部座位</h3>
+        <p>快档每手 5 秒，每座共 60 秒。慢档每手 30 秒，每座共 300 秒。确认挑战即开始计时，断线继续计时。两档分开记榜。练习赛只供本人查看，不计榜、不进研究和训练。</p>
+        <details><summary>规则与计分 · qsai2_pp45_v1</summary>
+          <p>45 张牌中 3 到 Q 各 4 张，K 有 3 张，A 和 2 各 1 张。T 代表 10，2 最大。每人发 15 张，余牌不入局。</p>
+          <p>同类型等长比主点，能压必压，压不住才过。对手仅剩一张时，若出单必须用最大牌。顺子至少 5 张，连对至少 2 对，不含 2。三带二、飞机每组三带二、四带三，末手允许三不带或少带、四带二、飞机少带。配牌不含主体点数。</p>
+          <p>先出完者收取对手剩牌张数对应的分数，剩 15 张收 30 分。炸弹可拆，能压普通牌。有效炸弹每个另收 10 分，被更大炸弹压住的不计，四带不计炸弹。胜负和净分可能方向不同。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

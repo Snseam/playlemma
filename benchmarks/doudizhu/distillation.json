@@ -1,0 +1,20 @@
+{
+  "train_positions": 17482,
+  "train_actions": 194038,
+  "validation_positions": 2240,
+  "validation_actions": 24236,
+  "top1": 0.5767857142857142,
+  "epochs": 16,
+  "hidden": 32,
+  "training": [
+    61000001,
+    61000768
+  ],
+  "validation": [
+    61000769,
+    61000864
+  ],
+  "shuffle_seed": 61234567,
+  "features": 65,
+  "sha256": "ef205624aceb8fa8f19c0ab1b602ad363ba421714f2a5b90856baebe5c4a6ec4"
+}

@@ -1,0 +1,24 @@
+{
+  "count": 1024,
+  "coverage": "Archive over-budget cases, exclude only those from all comparisons. No deal replacement.",
+  "metric": "Upper minus lower (sum of unilateral gains). Exact arithmetic, equal prefix weights.",
+  "objective": "Landlord WP. Farmer pair pre-agrees plan, no sharing hands. All take immediate wins.",
+  "opponents": [
+    "v4.1",
+    "v6",
+    "ADP",
+    "WP",
+    "ResNet"
+  ],
+  "prefix": "First 5/6 cards, both teams have choices after forced finishes. Seat 0 V2 vs Guard.",
+  "prior": "Reserve remaining known bottom, then allocate remaining physical cards uniformly.",
+  "sha256": {
+    "coalition.py": "d961f472852d05e625ded1e7ef1c492f950ee2c8a327de0f3f3027ef642753f8",
+    "equilibria.py": "c9c90cd70f9373f8cddc9081708d62873610284f854347abb502fdb6eefef0c8",
+    "followup_protocol.json": "6761a79ee2e3501b3ca1c0471b2e134b590b884afd30a8524a073a596ee5b1e3",
+    "minimax.py": "977a2abf2c68119fdd88aff2d003cc11effc007cc446ee7c0ba2cb347edb8717",
+    "short_games.py": "2d7e73a6a70538888a8e31fb0ab715a04ee103bdb858a74c0124cddef502d6f0",
+    "strategy.py": "2ea98d53dc0ca21e6ca0421a266eb3e9b3642c63f6dfee3d451239bb387f401e"
+  },
+  "start": 76000001
+}

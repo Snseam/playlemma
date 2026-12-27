@@ -1,0 +1,298 @@
+{
+  "started": "2026-12-26T20:17:59.785326+00:00",
+  "wall_s": 72.337,
+  "replay_s": 69.239,
+  "definition": {
+    "rules": "GD108-v1",
+    "jobs": {
+      "pilot": [
+        85800001,
+        13
+      ],
+      "dev": [
+        85810001,
+        520
+      ]
+    },
+    "pairs": [
+      "V7-DanZero",
+      "Regain-DanZero"
+    ],
+    "sides": [
+      0,
+      1
+    ],
+    "level": "2 + offset % 13",
+    "params": {
+      "max_states": 6000,
+      "min_hand": 7,
+      "turn_cost": 32,
+      "high_cost": 5,
+      "regain": 10,
+      "length": 2,
+      "quiet_single": 7,
+      "joker_cost": 10
+    },
+    "role": "development only",
+    "endpoints": "Regain minus V7 against same DMC. Require lower 95% net > 0 and lower 95% head >= 0. Development only.",
+    "resampling": {
+      "seed": 12341,
+      "replicates": 4000,
+      "unit": "one deal, both assignments"
+    },
+    "sources": {
+      "benchmarks/guandan/dmc/match.py": "f31aa2c9a45bcef4358c500e30837af77aabe96c7ec4ee8119f7a087704e969c",
+      "benchmarks/guandan/frontier/external.py": "6320639b457d336e790a7bc9bf04aa387921798eb783df101c7deee52825c0e8",
+      "research/guandan/danzero_check.py": "c270ea4ccc1ed751a72fd081919ddf4c4873a58aa2316a882321c7b176d18386",
+      "benchmarks/guandan/initiative/protocol.json": "99aefa8bfc0b038094b803264d2a339f6ecb8701f7ac9ee39b15e9ee0c5a5526",
+      "benchmarks/guandan/initiative/model.json": "4f739f92e1cf96490a7409153f8a15f74a9b467596ab651377ee32cbcaf3c558",
+      "benchmarks/guandan/lead/match.py": "5cf4beb18199c5f13e0494cc2d6269a11ddf66fc338c91503e3d94404c7abf93",
+      "research/guandan/lead.py": "d40ed9db4a2d362feabfa026afaf74db66f585b166e72b8aab45067752175f8f",
+      "benchmarks/guandan/takeover/report.py": "7b9d60216d0b5ef0512370b3fe297f2e3a9aa64f8cd9e81a0fc6f80b98702936",
+      "benchmarks/guandan/takeover/arena.py": "30c39162517a172f86e8d51e611ce6dce0600bcd92d187fecf79c8feaf43d671",
+      "benchmarks/guandan/regain/match.py": "858a2ffa96a2cd5e94f43a5ce0745f220c979f0e98366fab17f848e8322d245d",
+      "research/guandan/regain.py": "27a94e2ca1ac052378e0f7b59075217e0866b24bf4c52a363088759da8c5cbff",
+      "benchmarks/guandan/lead/protocol.json": "257f7f520c6ba705e8bbfcf435f716472e97cf654e809dcf15aeae1072a4b947"
+    },
+    "danzero": {
+      "dz/client0.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/client0.py",
+        "sha256": "0832e5fc1e886a4d70aaf4269674f7a1568ade11e807177d55fc538a384dd09b"
+      },
+      "dz/util.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/util.py",
+        "sha256": "689243c288d4622ee61d608b6ca363fed21c617020eca5df4fb27003de99c115"
+      },
+      "dz/q_network.ckpt": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/q_network.ckpt",
+        "sha256": "a6f132e50e205709c0efdb1b550d935c5bfc313b21726b0e70e300b6cd7ea1a3"
+      }
+    },
+    "reply": {
+      "min_power": 14,
+      "min_gap": 2
+    },
+    "rule": "Only accept frozen Lead proposal at equal matched free-hand cost if a legal same-kind high reply becomes available, without spending reserves."
+  },
+  "trace": "7e760da963aba5919fb851964104442dc9a107d8e974a8b9db3ec48775b57a06",
+  "result": {
+    "deals": 520,
+    "stats": {
+      "V7-DanZero": {
+        "net": {
+          "mean": -0.9240384615384616,
+          "ci95": [
+            -1.0403846153846155,
+            -0.8115384615384615
+          ]
+        },
+        "win": {
+          "mean": 0.3490384615384615,
+          "ci95": [
+            0.32403846153846155,
+            0.375
+          ]
+        },
+        "total_net": -961,
+        "wins": 363
+      },
+      "Regain-DanZero": {
+        "net": {
+          "mean": -0.9086538461538461,
+          "ci95": [
+            -1.0201923076923076,
+            -0.7990384615384616
+          ]
+        },
+        "win": {
+          "mean": 0.3490384615384615,
+          "ci95": [
+            0.32403846153846155,
+            0.37403846153846154
+          ]
+        },
+        "total_net": -945,
+        "wins": 363
+      },
+      "difference": {
+        "net": {
+          "mean": 0.015384615384615385,
+          "ci95": [
+            -0.0875,
+            0.11730769230769231
+          ]
+        },
+        "win": {
+          "mean": 0.0,
+          "ci95": [
+            -0.023076923076923078,
+            0.023076923076923078
+          ]
+        },
+        "total_net": 16,
+        "wins": 0
+      }
+    },
+    "checks": {
+      "games": 2080,
+      "actions": 190238,
+      "pre_head_leads": 5853,
+      "unchanged": 2562,
+      "improved": 995,
+      "no_gain": 326,
+      "unequal": 543,
+      "unmatched": 7
+    },
+    "usec": {
+      "V7": 181.352,
+      "DanZero": 334.227,
+      "Regain": 251.633
+    },
+    "coverage": {
+      "changed_games": 617,
+      "negative": 179,
+      "loss_to_win": 75,
+      "win_to_loss": 75,
+      "base_losses_touched": 412,
+      "flat": 264,
+      "positive": 174
+    },
+    "samples": {
+      "negative": {
+        "seed": 85810001,
+        "level": 2,
+        "side": 1,
+        "event": {
+          "step": 22,
+          "seat": 3,
+          "base": 40,
+          "choice": 3,
+          "bombs": 1,
+          "free": 16,
+          "after": 5,
+          "base_after": 5,
+          "candidates": 29,
+          "proposal": 3,
+          "before": null,
+          "reply": 16,
+          "reason": "improved"
+        },
+        "hand": [
+          "♠3",
+          "♥3",
+          "♣3",
+          "♥4",
+          "♣6",
+          "♣6",
+          "♠7",
+          "♣7",
+          "♥8",
+          "♣8",
+          "♣8",
+          "♦10",
+          "♠J",
+          "♥J",
+          "♣J",
+          "♦J",
+          "♦Q",
+          "♦Q",
+          "♦K",
+          "♥A",
+          "♦A"
+        ],
+        "counts": [
+          26,
+          19,
+          19,
+          21
+        ],
+        "baseline": {
+          "label": "三张3带一对6",
+          "cards": [
+            "♠3",
+            "♥3",
+            "♣3",
+            "♣6",
+            "♣6"
+          ]
+        },
+        "candidate": {
+          "label": "单张4",
+          "cards": [
+            "♥4"
+          ]
+        },
+        "net": [
+          2,
+          1
+        ]
+      },
+      "positive": {
+        "seed": 85810005,
+        "level": 6,
+        "side": 0,
+        "event": {
+          "step": 19,
+          "seat": 2,
+          "base": 16,
+          "choice": 8,
+          "bombs": 1,
+          "free": 9,
+          "after": 4,
+          "base_after": 4,
+          "candidates": 10,
+          "proposal": 8,
+          "before": null,
+          "reply": 2,
+          "reason": "improved"
+        },
+        "hand": [
+          "♠4",
+          "♥5",
+          "♣6",
+          "♥7",
+          "♦7",
+          "♥8",
+          "♦8",
+          "♦9",
+          "♦10",
+          "♦10",
+          "♦J",
+          "♣K",
+          "小王",
+          "大王"
+        ],
+        "counts": [
+          22,
+          27,
+          14,
+          12
+        ],
+        "baseline": {
+          "label": "顺子（到8）",
+          "cards": [
+            "♠4",
+            "♥5",
+            "♣6",
+            "♥7",
+            "♥8"
+          ]
+        },
+        "candidate": {
+          "label": "单张10",
+          "cards": [
+            "♦10"
+          ]
+        },
+        "net": [
+          -2,
+          1
+        ]
+      }
+    }
+  },
+  "python": "3.12.11",
+  "numpy": "2.3.0",
+  "machine": "arm64",
+  "protocol": "70ad7761164452ee2228ef4b79efcef137fdc6feac9f4b9f4e6a9b96997269b7"
+}

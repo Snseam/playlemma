@@ -1,0 +1,168 @@
+{
+  "protocol": "b22e3f66c3b80ec426fff45a804bc7c7235513fed00be9f6697fd87c44649102",
+  "seal": "2693ee73e2434767977ee917bf998f9cee086fa5b2f22a8b403bc8bb3ab40700",
+  "outcomes": "e45e48ff1f24c56cb1688a682ec410634447c6e5c03e1e840b8b0ce2d2c0f0c1",
+  "checks": {
+    "paired_games": 364,
+    "paired_actions": 33134,
+    "swaps": 84,
+    "simulations_recomputed": 1008,
+    "shadow_games": 50,
+    "shadow_actions": 4632
+  },
+  "results": {
+    "deals": 91,
+    "games": 364,
+    "shadow_games": 50,
+    "scores": {
+      "V7": {
+        "net": {
+          "mean": -1.0054945054945055,
+          "ci95": [
+            -1.2748626373626373,
+            -0.7362637362637363
+          ]
+        },
+        "head": {
+          "mean": 0.3241758241758242,
+          "ci95": [
+            0.25824175824175827,
+            0.3901098901098901
+          ]
+        }
+      },
+      "Team": {
+        "net": {
+          "mean": -1.0,
+          "ci95": [
+            -1.2692307692307692,
+            -0.7417582417582418
+          ]
+        },
+        "head": {
+          "mean": 0.3131868131868132,
+          "ci95": [
+            0.24725274725274726,
+            0.3791208791208791
+          ]
+        }
+      },
+      "Team_minus_V7": {
+        "net": {
+          "mean": 0.005494505494505495,
+          "ci95": [
+            -0.12087912087912088,
+            0.12637362637362637
+          ]
+        },
+        "head": {
+          "mean": -0.01098901098901099,
+          "ci95": [
+            -0.03859890109890105,
+            0.02197802197802198
+          ]
+        }
+      }
+    },
+    "primary_pass": false,
+    "changes": {
+      "offers": 84,
+      "tied": 10,
+      "alternative_net_minus_base": 37,
+      "rejected": 50,
+      "rejected_net_minus_base": 36,
+      "changed": 34,
+      "net_gain": 1,
+      "head_gained": 3,
+      "head_lost": 5,
+      "loss": 9,
+      "gain": 9,
+      "same": 16
+    },
+    "next_lead": {
+      "base": {
+        "self": 27,
+        "partner": 29,
+        "opponents": 28
+      },
+      "alternative": {
+        "self": 21,
+        "opponents": 36,
+        "partner": 27
+      },
+      "selected": {
+        "self": 27,
+        "opponents": 32,
+        "partner": 25
+      }
+    },
+    "simulated": {
+      "base_net": 224,
+      "games": 1008,
+      "actions": 83186,
+      "base_partner": 131,
+      "alternative_net": 185,
+      "alternative_self": 129,
+      "alternative_opponents": 255,
+      "base_opponents": 244,
+      "alternative_partner": 120,
+      "base_self": 129
+    },
+    "cost": {
+      "search_ms": 16462.55745,
+      "screen_ms": 519.331635,
+      "mean_ms_per_offer": 195.98282678571428,
+      "p95_ms_per_offer": 337.97062045,
+      "total_search_ms_per_change": 484.1928661764706,
+      "total_extra_ms_per_change": 499.4673260294117,
+      "net_per_change": 0.029411764705882353,
+      "policy_us_without_search": {
+        "base": 155.91842588944257,
+        "selected": 135.20468719441212,
+        "DMC": 269.3075513038014
+      }
+    },
+    "examples": {
+      "loss": {
+        "seed": 86110002,
+        "side": 1,
+        "step": 26,
+        "base": 1,
+        "selected": -3,
+        "base_next": 1,
+        "selected_next": 2,
+        "simulated_margin": 0.3333333333333333,
+        "seat": 3
+      },
+      "gain": {
+        "seed": 86110003,
+        "side": 1,
+        "step": 39,
+        "base": 2,
+        "selected": 3,
+        "base_next": 1,
+        "selected_next": 3,
+        "simulated_margin": 0.3333333333333333,
+        "seat": 1
+      },
+      "same": {
+        "seed": 86110022,
+        "side": 0,
+        "step": 61,
+        "base": -3,
+        "selected": -3,
+        "base_next": 1,
+        "selected_next": 1,
+        "simulated_margin": 1.8333333333333333,
+        "seat": 2
+      }
+    }
+  },
+  "python": "3.12.11",
+  "numpy": "2.3.0",
+  "label_start": "2026-12-26T21:36:51.569826+00:00",
+  "forecast_s": 20.87,
+  "outcome_s": 10.133,
+  "replay_and_stats_s": 29.961,
+  "finished": "2026-12-26T21:37:31.668196+00:00"
+}

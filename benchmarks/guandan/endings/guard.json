@@ -1,0 +1,1065 @@
+{
+  "inputs": {
+    "V4-V2": "8c2aad0aa4ed530b73b1b313c7decc2ad0dbc990cd198aac00e643c41b9d8b98",
+    "V4-V3": "907f40aa798b902756f2d52cd4f7b3cc6498f8a1e1cf716c7b567c465e650819",
+    "V4-AI7": "e2bf768c8a815dcebb87fcf94607c6372634df05cdc8cadcc9c0b4c0b44c8f88",
+    "V4-DanZero": "6f4377e89c2d9c37677b40959858d6f4e3babd219eed5637dacd3c5a045e24c7",
+    "V4-DanLM": "75d4314726abf76accea48f24f22572c58faf0e002df7aaea996fe200cad2824",
+    "Plus-DanZero": "ac68087815f2354b073a8f127926580f0691dcefb24a15f68a63ab8fdddc71d1",
+    "Plus-DanLM": "647cbe3e4b54f4431bc8f710beb85bd221dfb9a93d50cb43ed777ab6194816a2",
+    "V5-V4": "89588704f319c018260d3b6e84918e4459fded31916876b5c7e4cec349c6fd06",
+    "V5-AI7": "e604ddfe73095225ff3b8912d1c0f7a87003d72b4bbd2d753b8dad2ec0515961",
+    "V5-DanZero": "523c0cea8bd491340bb610649259091655cecc4b0048f87e73e10a0881333f7e",
+    "V5-DanLM": "7e23cd21d91853eb37e2e304f4403d204af5e6b91fa8a7cb4b49ce8a9216be2f"
+  },
+  "source": {
+    "guard_audit.py": "3436af2c60a7505838944a56b87ae445dde72e641c4ab03230c7f58ff1b9908e",
+    "guard.py": "b8141248a9afab09a0690b3a60db7d63c3ed6c99a9c498941568240e01ba4401"
+  },
+  "summary": {
+    "V4-V2": {
+      "V4": {
+        "games": 780,
+        "changes": 0,
+        "gained": 0,
+        "unchanged": 0
+      },
+      "V2": {
+        "games": 780,
+        "changes": 18,
+        "gained": 18,
+        "unchanged": 0
+      }
+    },
+    "V4-V3": {
+      "V4": {
+        "games": 780,
+        "changes": 0,
+        "gained": 0,
+        "unchanged": 0
+      },
+      "V3": {
+        "games": 780,
+        "changes": 13,
+        "gained": 13,
+        "unchanged": 0
+      }
+    },
+    "V4-AI7": {
+      "V4": {
+        "games": 520,
+        "changes": 0,
+        "gained": 0,
+        "unchanged": 0
+      },
+      "AI7": {
+        "games": 520,
+        "changes": 3,
+        "gained": 3,
+        "unchanged": 0
+      }
+    },
+    "V4-DanZero": {
+      "V4": {
+        "games": 520,
+        "changes": 0,
+        "gained": 0,
+        "unchanged": 0
+      },
+      "DanZero": {
+        "games": 520,
+        "changes": 7,
+        "gained": 7,
+        "unchanged": 0
+      }
+    },
+    "V4-DanLM": {
+      "V4": {
+        "games": 208,
+        "changes": 0,
+        "gained": 0,
+        "unchanged": 0
+      },
+      "DanLM": {
+        "games": 208,
+        "changes": 1,
+        "gained": 1,
+        "unchanged": 0
+      }
+    },
+    "Plus-DanZero": {
+      "Plus": {
+        "games": 312,
+        "changes": 0,
+        "gained": 0,
+        "unchanged": 0
+      },
+      "DanZero": {
+        "games": 312,
+        "changes": 1,
+        "gained": 1,
+        "unchanged": 0
+      }
+    },
+    "Plus-DanLM": {
+      "Plus": {
+        "games": 312,
+        "changes": 0,
+        "gained": 0,
+        "unchanged": 0
+      },
+      "DanLM": {
+        "games": 312,
+        "changes": 1,
+        "gained": 1,
+        "unchanged": 0
+      }
+    },
+    "V5-V4": {
+      "V5": {
+        "games": 780,
+        "changes": 0,
+        "gained": 0,
+        "unchanged": 0
+      },
+      "V4": {
+        "games": 780,
+        "changes": 0,
+        "gained": 0,
+        "unchanged": 0
+      }
+    },
+    "V5-AI7": {
+      "V5": {
+        "games": 1040,
+        "changes": 0,
+        "gained": 0,
+        "unchanged": 0
+      },
+      "AI7": {
+        "games": 1040,
+        "changes": 22,
+        "gained": 22,
+        "unchanged": 0
+      }
+    },
+    "V5-DanZero": {
+      "V5": {
+        "games": 520,
+        "changes": 0,
+        "gained": 0,
+        "unchanged": 0
+      },
+      "DanZero": {
+        "games": 520,
+        "changes": 8,
+        "gained": 8,
+        "unchanged": 0
+      }
+    },
+    "V5-DanLM": {
+      "V5": {
+        "games": 208,
+        "changes": 0,
+        "gained": 0,
+        "unchanged": 0
+      },
+      "DanLM": {
+        "games": 208,
+        "changes": 0,
+        "gained": 0,
+        "unchanged": 0
+      }
+    }
+  },
+  "first_changes": [
+    {
+      "pair": "V4-V2",
+      "seed": 84560038,
+      "level": 13,
+      "side": 1,
+      "player": "V2",
+      "step": 75,
+      "proposal": 0,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560039,
+      "level": 14,
+      "side": 1,
+      "player": "V2",
+      "step": 80,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560040,
+      "level": 2,
+      "side": 0,
+      "player": "V2",
+      "step": 88,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560054,
+      "level": 3,
+      "side": 1,
+      "player": "V2",
+      "step": 81,
+      "proposal": 0,
+      "selected": 4,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560058,
+      "level": 7,
+      "side": 1,
+      "player": "V2",
+      "step": 79,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560059,
+      "level": 8,
+      "side": 0,
+      "player": "V2",
+      "step": 80,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560108,
+      "level": 5,
+      "side": 1,
+      "player": "V2",
+      "step": 60,
+      "proposal": 3,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560156,
+      "level": 14,
+      "side": 1,
+      "player": "V2",
+      "step": 91,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560251,
+      "level": 5,
+      "side": 0,
+      "player": "V2",
+      "step": 87,
+      "proposal": 0,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560255,
+      "level": 9,
+      "side": 1,
+      "player": "V2",
+      "step": 98,
+      "proposal": 0,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560269,
+      "level": 10,
+      "side": 0,
+      "player": "V2",
+      "step": 91,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560283,
+      "level": 11,
+      "side": 0,
+      "player": "V2",
+      "step": 93,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560301,
+      "level": 3,
+      "side": 1,
+      "player": "V2",
+      "step": 91,
+      "proposal": 0,
+      "selected": 3,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560317,
+      "level": 6,
+      "side": 1,
+      "player": "V2",
+      "step": 82,
+      "proposal": 0,
+      "selected": 4,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560343,
+      "level": 6,
+      "side": 1,
+      "player": "V2",
+      "step": 82,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560352,
+      "level": 2,
+      "side": 0,
+      "player": "V2",
+      "step": 84,
+      "proposal": 0,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560353,
+      "level": 3,
+      "side": 0,
+      "player": "V2",
+      "step": 63,
+      "proposal": 2,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-V2",
+      "seed": 84560385,
+      "level": 9,
+      "side": 0,
+      "player": "V2",
+      "step": 94,
+      "proposal": 0,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-V3",
+      "seed": 84560038,
+      "level": 13,
+      "side": 1,
+      "player": "V3",
+      "step": 75,
+      "proposal": 0,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-V3",
+      "seed": 84560040,
+      "level": 2,
+      "side": 0,
+      "player": "V3",
+      "step": 88,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V3",
+      "seed": 84560054,
+      "level": 3,
+      "side": 1,
+      "player": "V3",
+      "step": 81,
+      "proposal": 0,
+      "selected": 4,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V3",
+      "seed": 84560059,
+      "level": 8,
+      "side": 0,
+      "player": "V3",
+      "step": 80,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V3",
+      "seed": 84560226,
+      "level": 6,
+      "side": 0,
+      "player": "V3",
+      "step": 71,
+      "proposal": 2,
+      "selected": 3,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V3",
+      "seed": 84560237,
+      "level": 4,
+      "side": 0,
+      "player": "V3",
+      "step": 79,
+      "proposal": 0,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-V3",
+      "seed": 84560251,
+      "level": 5,
+      "side": 0,
+      "player": "V3",
+      "step": 87,
+      "proposal": 0,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-V3",
+      "seed": 84560283,
+      "level": 11,
+      "side": 0,
+      "player": "V3",
+      "step": 93,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V3",
+      "seed": 84560301,
+      "level": 3,
+      "side": 1,
+      "player": "V3",
+      "step": 91,
+      "proposal": 0,
+      "selected": 3,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V3",
+      "seed": 84560317,
+      "level": 6,
+      "side": 1,
+      "player": "V3",
+      "step": 82,
+      "proposal": 0,
+      "selected": 4,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V3",
+      "seed": 84560343,
+      "level": 6,
+      "side": 1,
+      "player": "V3",
+      "step": 82,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-V3",
+      "seed": 84560352,
+      "level": 2,
+      "side": 0,
+      "player": "V3",
+      "step": 84,
+      "proposal": 0,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-V3",
+      "seed": 84560353,
+      "level": 3,
+      "side": 0,
+      "player": "V3",
+      "step": 63,
+      "proposal": 2,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-AI7",
+      "seed": 84560158,
+      "level": 3,
+      "side": 1,
+      "player": "AI7",
+      "step": 95,
+      "proposal": 0,
+      "selected": 2,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-AI7",
+      "seed": 84560170,
+      "level": 2,
+      "side": 1,
+      "player": "AI7",
+      "step": 94,
+      "proposal": 0,
+      "selected": 3,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-AI7",
+      "seed": 84560184,
+      "level": 3,
+      "side": 0,
+      "player": "AI7",
+      "step": 75,
+      "proposal": 0,
+      "selected": 4,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-DanZero",
+      "seed": 84560012,
+      "level": 13,
+      "side": 0,
+      "player": "DanZero",
+      "step": 65,
+      "proposal": 2,
+      "selected": 3,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-DanZero",
+      "seed": 84560022,
+      "level": 10,
+      "side": 1,
+      "player": "DanZero",
+      "step": 67,
+      "proposal": 2,
+      "selected": 5,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-DanZero",
+      "seed": 84560139,
+      "level": 10,
+      "side": 0,
+      "player": "DanZero",
+      "step": 90,
+      "proposal": 0,
+      "selected": 4,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-DanZero",
+      "seed": 84560161,
+      "level": 6,
+      "side": 1,
+      "player": "DanZero",
+      "step": 84,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V4-DanZero",
+      "seed": 84560218,
+      "level": 11,
+      "side": 1,
+      "player": "DanZero",
+      "step": 92,
+      "proposal": 2,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-DanZero",
+      "seed": 84560229,
+      "level": 9,
+      "side": 1,
+      "player": "DanZero",
+      "step": 88,
+      "proposal": 0,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-DanZero",
+      "seed": 84560250,
+      "level": 4,
+      "side": 1,
+      "player": "DanZero",
+      "step": 74,
+      "proposal": 5,
+      "selected": 0,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V4-DanLM",
+      "seed": 84560049,
+      "level": 11,
+      "side": 0,
+      "player": "DanLM",
+      "step": 82,
+      "proposal": 3,
+      "selected": 4,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "Plus-DanZero",
+      "seed": 84560030,
+      "level": 5,
+      "side": 0,
+      "player": "DanZero",
+      "step": 81,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "Plus-DanLM",
+      "seed": 84560100,
+      "level": 10,
+      "side": 1,
+      "player": "DanLM",
+      "step": 78,
+      "proposal": 3,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660053,
+      "level": 2,
+      "side": 0,
+      "player": "AI7",
+      "step": 99,
+      "proposal": 5,
+      "selected": 3,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660113,
+      "level": 10,
+      "side": 0,
+      "player": "AI7",
+      "step": 90,
+      "proposal": 0,
+      "selected": 4,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660115,
+      "level": 12,
+      "side": 0,
+      "player": "AI7",
+      "step": 88,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660125,
+      "level": 9,
+      "side": 0,
+      "player": "AI7",
+      "step": 98,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660126,
+      "level": 10,
+      "side": 1,
+      "player": "AI7",
+      "step": 78,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660129,
+      "level": 13,
+      "side": 1,
+      "player": "AI7",
+      "step": 91,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660173,
+      "level": 5,
+      "side": 0,
+      "player": "AI7",
+      "step": 98,
+      "proposal": 1,
+      "selected": 2,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660182,
+      "level": 14,
+      "side": 0,
+      "player": "AI7",
+      "step": 113,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660200,
+      "level": 6,
+      "side": 1,
+      "player": "AI7",
+      "step": 87,
+      "proposal": 0,
+      "selected": 2,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660219,
+      "level": 12,
+      "side": 0,
+      "player": "AI7",
+      "step": 88,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660221,
+      "level": 14,
+      "side": 1,
+      "player": "AI7",
+      "step": 86,
+      "proposal": 0,
+      "selected": 4,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660276,
+      "level": 4,
+      "side": 0,
+      "player": "AI7",
+      "step": 89,
+      "proposal": 4,
+      "selected": 5,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660317,
+      "level": 6,
+      "side": 1,
+      "player": "AI7",
+      "step": 88,
+      "proposal": 0,
+      "selected": 4,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660347,
+      "level": 10,
+      "side": 1,
+      "player": "AI7",
+      "step": 80,
+      "proposal": 3,
+      "selected": 0,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660348,
+      "level": 11,
+      "side": 0,
+      "player": "AI7",
+      "step": 82,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660372,
+      "level": 9,
+      "side": 1,
+      "player": "AI7",
+      "step": 73,
+      "proposal": 1,
+      "selected": 0,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660389,
+      "level": 13,
+      "side": 0,
+      "player": "AI7",
+      "step": 103,
+      "proposal": 0,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660436,
+      "level": 8,
+      "side": 1,
+      "player": "AI7",
+      "step": 82,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660466,
+      "level": 12,
+      "side": 1,
+      "player": "AI7",
+      "step": 82,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660483,
+      "level": 3,
+      "side": 0,
+      "player": "AI7",
+      "step": 83,
+      "proposal": 0,
+      "selected": 5,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660490,
+      "level": 10,
+      "side": 1,
+      "player": "AI7",
+      "step": 89,
+      "proposal": 2,
+      "selected": 3,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-AI7",
+      "seed": 84660505,
+      "level": 12,
+      "side": 0,
+      "player": "AI7",
+      "step": 72,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-DanZero",
+      "seed": 84660010,
+      "level": 11,
+      "side": 0,
+      "player": "DanZero",
+      "step": 103,
+      "proposal": 0,
+      "selected": 5,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-DanZero",
+      "seed": 84660028,
+      "level": 3,
+      "side": 0,
+      "player": "DanZero",
+      "step": 83,
+      "proposal": 5,
+      "selected": 0,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-DanZero",
+      "seed": 84660058,
+      "level": 7,
+      "side": 1,
+      "player": "DanZero",
+      "step": 83,
+      "proposal": 0,
+      "selected": 1,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V5-DanZero",
+      "seed": 84660066,
+      "level": 2,
+      "side": 0,
+      "player": "DanZero",
+      "step": 70,
+      "proposal": 1,
+      "selected": 2,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-DanZero",
+      "seed": 84660106,
+      "level": 3,
+      "side": 0,
+      "player": "DanZero",
+      "step": 77,
+      "proposal": 0,
+      "selected": 2,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V5-DanZero",
+      "seed": 84660131,
+      "level": 2,
+      "side": 0,
+      "player": "DanZero",
+      "step": 100,
+      "proposal": 1,
+      "selected": 2,
+      "original": 1,
+      "secured": 2
+    },
+    {
+      "pair": "V5-DanZero",
+      "seed": 84660252,
+      "level": 6,
+      "side": 0,
+      "player": "DanZero",
+      "step": 77,
+      "proposal": 0,
+      "selected": 1,
+      "original": -2,
+      "secured": -1
+    },
+    {
+      "pair": "V5-DanZero",
+      "seed": 84660254,
+      "level": 8,
+      "side": 1,
+      "player": "DanZero",
+      "step": 95,
+      "proposal": 4,
+      "selected": 0,
+      "original": -2,
+      "secured": -1
+    }
+  ]
+}

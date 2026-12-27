@@ -1,0 +1,47 @@
+{
+  "utc": "2026-12-26T21:50:54.692032+00:00",
+  "definition": {
+    "parent": "6853dc1ee707507f121f5dcb45330573c20d14f6798263a65e0397d2677ca4ee",
+    "opponent": {
+      "dz/client0.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/client0.py",
+        "sha256": "0832e5fc1e886a4d70aaf4269674f7a1568ade11e807177d55fc538a384dd09b"
+      },
+      "dz/util.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/util.py",
+        "sha256": "689243c288d4622ee61d608b6ca363fed21c617020eca5df4fb27003de99c115"
+      },
+      "dz/q_network.ckpt": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/q_network.ckpt",
+        "sha256": "a6f132e50e205709c0efdb1b550d935c5bfc313b21726b0e70e300b6cd7ea1a3"
+      }
+    },
+    "runner": "b71bbc81d57097f51ea898e3b6beab5d231c662730d98b2ecdb3d198742ecea3",
+    "arena": "53a5ad55696b1cebe7a022c5048ef14119fef3ba1fe4b7021a1f7e9762279914",
+    "rules": "GD108-v1",
+    "level": "2 + offset % 13",
+    "sides": [
+      0,
+      1
+    ],
+    "pairs": [
+      "V7-DanZero",
+      "Once-DanZero"
+    ],
+    "policy": "use first pre-head lead where Keep differs from V7 once, else V7; no rollouts",
+    "pilot": [
+      86200001,
+      13
+    ],
+    "test_start": 86210001,
+    "size": "780 if generation + replay of 13 pilot deals <= 4.5 s, 520 otherwise",
+    "primary": "test only: Once minus V7 mean signed team levels per game, lower 95% bound > 0",
+    "secondary": "head difference, both marginal scores, trigger rate, elapsed and decision cost",
+    "bootstrap": {
+      "seed": 12341,
+      "draws": 4000,
+      "method": "whole-deal multinomial percentile",
+      "unit": "both assignments and both policies, including unchanged games"
+    }
+  }
+}

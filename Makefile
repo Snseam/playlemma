@@ -7,8 +7,12 @@ export VECLIB_MAXIMUM_THREADS := 1
 export MKL_NUM_THREADS := 1
 export NUMEXPR_NUM_THREADS := 1
 
-.PHONY: help lesson goals practice build demo test verify audit stage1 reproduce-stage1
+.PHONY: help lesson goals practice build demo test verify audit stage1 reproduce-stage1 up down test-services check-games
 help:
+	@echo 'up       启动跑得快、掼蛋和斗地主的本机完整服务'
+	@echo 'down     停止本机服务，保留牌局和练习记录'
+	@echo 'test-services  检查三款游戏、网页接口、管理入口和部署器'
+	@echo 'check-games    复核掼蛋和斗地主的冻结牌谱与训练实验'
 	@echo 'goals    比较第一课的胜率、净分与综合策略'
 	@echo 'practice 报单练习，可指定 ARGS="--count 5 --objective win"'
 	@echo 'stage1   验证三目标、数学证书、完整牌谱、开局实验和教学题库'
@@ -19,6 +23,19 @@ help:
 	@echo 'test     验证第一期裁判、牌谱与换座逻辑'
 	@echo 'verify   检查归档文件完整性'
 	@echo 'audit    复核 V11 到 League13 主赛与补充实验，耗时较长'
+up:
+	./playlemma up pp45 guandan doudizhu --mode full $(ARGS)
+down:
+	./playlemma down $(ARGS)
+test-services: build
+	"$(PYTHON)" -B -m unittest services.test_service manager.test_manager projects.guandan.test_guandan projects.doudizhu.test_game deploy.test_deploy
+check-games:
+	"$(PYTHON)" -B -m benchmarks.guandan.run check
+	"$(PYTHON)" -B -m benchmarks.guandan.learn check
+	"$(PYTHON)" -B -m benchmarks.doudizhu.arena --check
+	"$(PYTHON)" -B -m benchmarks.doudizhu.train_bid --check
+	"$(PYTHON)" -B -m benchmarks.doudizhu.paired --check
+	"$(PYTHON)" -B -m benchmarks.doudizhu.followup --check
 goals:
 	"$(PYTHON)" -B -m engines.pp45
 practice:

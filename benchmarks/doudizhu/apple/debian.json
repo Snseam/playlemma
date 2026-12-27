@@ -1,0 +1,77 @@
+{
+  "libbz2-1.0": {
+    "SHA256": "238193cbaa71cc5365ef2aa5ad45de8521ac38dd54f4ab53bafa7de15046fa89",
+    "Filename": "pool/main/b/bzip2/libbz2-1.0_1.0.6-9.2~deb10u1_amd64.deb",
+    "Size": "45264"
+  },
+  "libexpat1": {
+    "SHA256": "57487f376fd22c3f104355f9febb8ff2f52f3c1b02aaaca63a2248fec68c9a74",
+    "Filename": "pool/main/e/expat/libexpat1_2.2.6-2+deb10u4_amd64.deb",
+    "Size": "107616"
+  },
+  "libgcc1": {
+    "SHA256": "b1bb7611f3372732889d502cb1d09fe572b5fbb5288a4a8b1ed0363fecc3555a",
+    "Filename": "pool/main/g/gcc-8/libgcc1_8.3.0-6_amd64.deb",
+    "Size": "40640"
+  },
+  "libstdc++6": {
+    "SHA256": "5cc70625329655ff9382580971d4616db8aa39af958b7c995ee84598f142a4ee",
+    "Filename": "pool/main/g/gcc-8/libstdc++6_8.3.0-6_amd64.deb",
+    "Size": "394664"
+  },
+  "libc6": {
+    "SHA256": "0ee0f0bfcd7b59ffda1dbc76ef58fa79512913204f2a336206467bfbf45bc69f",
+    "Filename": "pool/main/g/glibc/libc6_2.28-10+deb10u1_amd64.deb",
+    "Size": "2863212"
+  },
+  "libffi6": {
+    "SHA256": "d4d748d897e8e53aa239ead23a18724a1a30085cc6ca41a8c31b3b1e1b3452f4",
+    "Filename": "pool/main/libf/libffi/libffi6_3.2.1-9_amd64.deb",
+    "Size": "20812"
+  },
+  "libmpdec2": {
+    "SHA256": "9ca85e6e2645a5e660431294320658ec7a2910d9fed90ca4e648c1211a2b844b",
+    "Filename": "pool/main/m/mpdecimal/libmpdec2_2.4.2-2_amd64.deb",
+    "Size": "87156"
+  },
+  "libssl1.1": {
+    "SHA256": "92247c2c011ec4c01f5832a38de0ec1a9c2cfac5c6c5dc229e5a1ac81148854c",
+    "Filename": "pool/main/o/openssl/libssl1.1_1.1.1n-0+deb10u3_amd64.deb",
+    "Size": "1550744"
+  },
+  "libpython3.7": {
+    "SHA256": "ff6f99690d9d85bee5876b53e52248f1ead1a646c5d1beb8f99195d0f43bc260",
+    "Filename": "pool/main/p/python3.7/libpython3.7_3.7.3-2+deb10u3_amd64.deb",
+    "Size": "1497576"
+  },
+  "libpython3.7-minimal": {
+    "SHA256": "9135e295b3710c0c3fd3fbc1ba57e3925294bbf2d6cc27a42bd382dd905a044f",
+    "Filename": "pool/main/p/python3.7/libpython3.7-minimal_3.7.3-2+deb10u3_amd64.deb",
+    "Size": "588720"
+  },
+  "libpython3.7-stdlib": {
+    "SHA256": "36b978fcacde4e5cddc205e32b7d5c50525fef83481144ac9ec4cc83ed9e213a",
+    "Filename": "pool/main/p/python3.7/libpython3.7-stdlib_3.7.3-2+deb10u3_amd64.deb",
+    "Size": "1733568"
+  },
+  "python3.7-minimal": {
+    "SHA256": "496a2fff86a2433e26b4c0736ea762426dee1eb0b7578951e0d3392aa6e242b4",
+    "Filename": "pool/main/p/python3.7/python3.7-minimal_3.7.3-2+deb10u3_amd64.deb",
+    "Size": "1737180"
+  },
+  "libuuid1": {
+    "SHA256": "90b90bef4593d4f347fb1e74a63c5609daa86d4c5003b14e85f58628d6c118b2",
+    "Filename": "pool/main/u/util-linux/libuuid1_2.33.1-0.1_amd64.deb",
+    "Size": "78260"
+  },
+  "liblzma5": {
+    "SHA256": "c054750abd5b2c5b2b023329d04e4a8b432df11cd4a64bf842478a4b60a8e140",
+    "Filename": "pool/main/x/xz-utils/liblzma5_5.2.4-1+deb10u1_amd64.deb",
+    "Size": "152628"
+  },
+  "zlib1g": {
+    "SHA256": "a14bcffc39528f422625715cb8c05a921b283bc4d37e27c6db8d77106cd7d8a9",
+    "Filename": "pool/main/z/zlib/zlib1g_1.2.11.dfsg-1+deb10u1_amd64.deb",
+    "Size": "90828"
+  }
+}

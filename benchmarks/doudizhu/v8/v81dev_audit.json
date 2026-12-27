@@ -1,0 +1,109 @@
+{
+  "audit": {
+    "candidate": {
+      "bomb_only_signed_points": {
+        "ci95": [
+          -0.0687945,
+          0.3305133
+        ],
+        "mean": 0.1308594
+      },
+      "deals": 256,
+      "decisions_candidate_opponent": [
+        7622,
+        7796
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 168,
+      "games": 512,
+      "landlord_wins": 99,
+      "mean_us_candidate_opponent": [
+        5491.437,
+        1809.865
+      ],
+      "passed": false,
+      "team_net": {
+        "ci95": [
+          -0.0931498,
+          0.7103373
+        ],
+        "mean": 0.3085938
+      },
+      "win_credit": {
+        "ci95": [
+          0.4970664,
+          0.5459024
+        ],
+        "mean": 0.5214844
+      }
+    },
+    "control": {
+      "bomb_only_signed_points": {
+        "ci95": [
+          -0.0879355,
+          0.3223105
+        ],
+        "mean": 0.1171875
+      },
+      "deals": 256,
+      "decisions_candidate_opponent": [
+        7599,
+        7763
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 166,
+      "games": 512,
+      "landlord_wins": 100,
+      "mean_us_candidate_opponent": [
+        5398.276,
+        1901.327
+      ],
+      "passed": false,
+      "team_net": {
+        "ci95": [
+          -0.1312713,
+          0.6937713
+        ],
+        "mean": 0.28125
+      },
+      "win_credit": {
+        "ci95": [
+          0.4960087,
+          0.5430538
+        ],
+        "mean": 0.5195312
+      }
+    },
+    "delta_net": {
+      "ci95": [
+        -0.0746604,
+        0.1293479
+      ],
+      "mean": 0.0273438
+    },
+    "delta_wp": {
+      "ci95": [
+        -0.0118743,
+        0.0157806
+      ],
+      "mean": 0.0019531
+    },
+    "events": {
+      "changed_games": 75,
+      "farmers_changed": 52,
+      "farmers_net_delta": 4,
+      "farmers_wins_delta": 2,
+      "interventions": 85,
+      "landlord_changed": 23,
+      "landlord_net_delta": 10,
+      "landlord_wins_delta": -1,
+      "loss_to_win": 7,
+      "win_to_loss": 6
+    },
+    "games": 1024,
+    "sha256": "ac628864a43d9edb77549f0991da98fea41ad6601409bfdb400ea4148458f72a"
+  },
+  "replay_s": 9.771,
+  "replayed": 77,
+  "reused": 435
+}

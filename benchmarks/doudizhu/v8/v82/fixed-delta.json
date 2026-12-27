@@ -1,0 +1,20 @@
+{
+  "games": 1536,
+  "net_change": {
+    "ci95": [
+      0.0130721,
+      0.052032
+    ],
+    "mean": 0.0325521
+  },
+  "replay_sha256": "00bdc945f86dbd9eb9c009b677b968b2d49ffb52335bd390652b8a795f5ebd29",
+  "replayed": 72,
+  "seconds": 9.487,
+  "win_change": {
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "mean": 0.0
+  }
+}

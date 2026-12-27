@@ -1,0 +1,205 @@
+{
+  "results": [
+    {
+      "auction": true,
+      "bomb_only_signed_points": {
+        "ci95": [
+          0.5277021,
+          0.7652666
+        ],
+        "mean": 0.6464844
+      },
+      "candidate": "v4",
+      "deals": 256,
+      "decisions_candidate_opponent": [
+        8892,
+        8625
+      ],
+      "draw_deals": 2,
+      "farmer_wins": 174,
+      "games": 512,
+      "landlord_wins": 193,
+      "mean_us_candidate_opponent": [
+        960.117,
+        22.737
+      ],
+      "passed": true,
+      "rival": "v2",
+      "team_net": {
+        "ci95": [
+          2.1394728,
+          3.3605272
+        ],
+        "mean": 2.75
+      },
+      "win_credit": {
+        "ci95": [
+          0.6849019,
+          0.7565043
+        ],
+        "mean": 0.7207031
+      }
+    },
+    {
+      "auction": false,
+      "bomb_only_signed_points": {
+        "ci95": [
+          0.5747142,
+          0.7612233
+        ],
+        "mean": 0.6679688
+      },
+      "candidate": "v4",
+      "deals": 256,
+      "decisions_candidate_opponent": [
+        10058,
+        9697
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 199,
+      "games": 512,
+      "landlord_wins": 185,
+      "mean_us_candidate_opponent": [
+        874.676,
+        28.806
+      ],
+      "passed": true,
+      "rival": "RLCard",
+      "team_net": {
+        "ci95": [
+          1.1494284,
+          1.5224466
+        ],
+        "mean": 1.3359375
+      },
+      "win_credit": {
+        "ci95": [
+          0.7156931,
+          0.7843069
+        ],
+        "mean": 0.75
+      }
+    },
+    {
+      "auction": false,
+      "bomb_only_signed_points": {
+        "ci95": [
+          -0.6197891,
+          -0.3098984
+        ],
+        "mean": -0.4648438
+      },
+      "candidate": "v4",
+      "deals": 128,
+      "decisions_candidate_opponent": [
+        4104,
+        4256
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 53,
+      "games": 256,
+      "landlord_wins": 35,
+      "mean_us_candidate_opponent": [
+        888.885,
+        370.873
+      ],
+      "passed": false,
+      "rival": "ADP",
+      "team_net": {
+        "ci95": [
+          -1.2201217,
+          -0.5923783
+        ],
+        "mean": -0.90625
+      },
+      "win_credit": {
+        "ci95": [
+          0.2992621,
+          0.3882379
+        ],
+        "mean": 0.34375
+      }
+    },
+    {
+      "auction": false,
+      "bomb_only_signed_points": {
+        "ci95": [
+          -0.0077891,
+          0.0761485
+        ],
+        "mean": 0.0341797
+      },
+      "candidate": "v5",
+      "deals": 1024,
+      "decisions_candidate_opponent": [
+        33567,
+        33343
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 637,
+      "games": 2048,
+      "landlord_wins": 479,
+      "mean_us_candidate_opponent": [
+        739.16,
+        362.276
+      ],
+      "passed": false,
+      "rival": "ADP",
+      "team_net": {
+        "ci95": [
+          -0.0025895,
+          0.1686051
+        ],
+        "mean": 0.0830078
+      },
+      "win_credit": {
+        "ci95": [
+          0.5317329,
+          0.5581109
+        ],
+        "mean": 0.5449219
+      }
+    },
+    {
+      "auction": false,
+      "bomb_only_signed_points": {
+        "ci95": [
+          0.0318217,
+          0.134194
+        ],
+        "mean": 0.0830078
+      },
+      "candidate": "v5",
+      "deals": 1024,
+      "decisions_candidate_opponent": [
+        32499,
+        32653
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 586,
+      "games": 2048,
+      "landlord_wins": 412,
+      "mean_us_candidate_opponent": [
+        850.427,
+        428.693
+      ],
+      "passed": false,
+      "rival": "WP",
+      "team_net": {
+        "ci95": [
+          0.0664109,
+          0.275386
+        ],
+        "mean": 0.1708984
+      },
+      "win_credit": {
+        "ci95": [
+          0.4750674,
+          0.499542
+        ],
+        "mean": 0.4873047
+      }
+    }
+  ],
+  "sha256": "3c9d46e409d101f8242f193e4e012083a9b01196d4fe6508fd91fc774b534aea"
+}

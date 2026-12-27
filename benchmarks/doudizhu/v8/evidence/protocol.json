@@ -1,0 +1,54 @@
+{
+  "budget": "Mac single process priority 19. Up to 1200 seconds per batch. No forced equal latency. Record cold starts and consult time.",
+  "continuation": "Run the remaining, disjoint, transfer suite only after a full primary pass.",
+  "development": [
+    [
+      83000001,
+      83000016
+    ],
+    [
+      83001001,
+      83001256
+    ]
+  ],
+  "inherited_protocol": "0d8f1a073d1b764b1de71d129bbab5aeda4b26d1911faee52a16beaf4d53b07b",
+  "metric": "Identical to V7. Both 95% lower bounds >50% WP and >0 team net. 1.96 times SE over equal-weight two-game deal means. No sample extension. No family-wise correction or intermediate result-based decisions.",
+  "model": "Only the currently acting player's View. No opponent, seed or unseen hands. V7 constraints first. Among close single-token actions, consult FPDou. Retain base choice if either action is a bomb or rocket.",
+  "name": "V8.1",
+  "primary": "ResNet",
+  "schedule": {
+    "FPDou-score": [
+      84010001,
+      1024
+    ],
+    "FPDou-winrate": [
+      84010001,
+      2048
+    ],
+    "PerfectDou": [
+      84010001,
+      1024
+    ],
+    "ResNet": [
+      84000001,
+      4096
+    ]
+  },
+  "sha256": {
+    "apple/DiskHost.swift": "a46ca630217d78f86e29297d1be86e515d5b2b29cb95599ad82179c3c9dc0109",
+    "apple/bridge.py": "e590c1055bdd6a34fc47475ec4d63509ce283f6958ffe59e80a7160c5112475e",
+    "apple/init": "b4dbdf6ccec9b1bfb63a2f9fa080a6cdcb8cdd35cae4870a551b798a90ae98ce",
+    "apple/prepare.py": "f4e3d052b1c788690d3b18dc977de4a09c138486ce3cfe7dfb18d88804be4de0",
+    "v7_audit.py": "e0db5c5cc03da6a07cdc8ae6c4e7cbec24d7615e5a734d3c0c073425c6244a4a",
+    "v7_local.py": "aaf2d331c68c3d5ebb4ff9adaf42cbc5351761a0adff1c78a5b2fe9cc358d931",
+    "v7_verify.py": "fcfe48ee9985890083872f2b8c6d82fc529e60f7867f8a8caa338e4b2f3e76dc",
+    "v8/ablation.py": "f9e1343a472b3eb1bdbecd9a74837863a336219b0bab22907213bc6066202d1f",
+    "v8/development.py": "40078633cc2074718d4da0c77043d4a160bb154058e2173156e2f581a4785ef4",
+    "v8/diagnose.py": "4272c924ba26bfe19d3f6c4dae0271f1f91f43bbfc179c2eb61b70cf66b4d40d",
+    "v8/guarded.py": "ac5592aedd2deca5c6d3222e8e8c47c43ca6e478bc755b2365651cfe6212bacb",
+    "v8/league.py": "4c961aed0b26ee681d9afeedc71d058a85a50cc4bd676d4b46fbcab95b4f4822",
+    "v8/policy.py": "3f831ac7c570e3ec6d3731356bf1b61d6c227b5631646756282ba3ca1d8abd57",
+    "v8/v81dev.jsonl.gz": "3ac5e74edc0955c52a5ad88a07b2bff5e3b494bac148c1cfada93cca34cf76b4",
+    "v8/v8dev.jsonl.gz": "b00fe9aa3bab82df650f7a0fbf3738a0cf9ab4a0616ebe194a2c1c5c3a61e33f"
+  }
+}

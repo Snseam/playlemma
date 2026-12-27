@@ -1,0 +1,74 @@
+{
+  "branch_sha256": "40f7798ba3483d4684029611b12ea61099a93562cd3a9478c769aae43c2b1e33",
+  "changed_games": 43,
+  "delta_net": {
+    "ci95": [
+      0.0891262,
+      0.225978
+    ],
+    "mean": 0.1575521
+  },
+  "delta_wp": {
+    "ci95": [
+      -0.0019271,
+      0.000625
+    ],
+    "mean": -0.000651
+  },
+  "mode": "bid123",
+  "policy_sha256": "67e97ee1da70a1de581c389b355394c74622c900f1a840763175e582c4da3675",
+  "replayed": 61,
+  "seconds": 9.736,
+  "source_sha256": "8bab8bc4854b5dd8af3c5a6e43b946937c60c69cab3e2e604fbd7a33e5a4ddf9",
+  "stats": {
+    "bids": {
+      "0": 3,
+      "1": 1,
+      "2": 77,
+      "3": 687
+    },
+    "bomb_only_signed_points": {
+      "ci95": [
+        -0.0179181,
+        0.0244285
+      ],
+      "mean": 0.0032552
+    },
+    "changes": {
+      "finish": 23,
+      "locked_multiplier": 3,
+      "proof": 4,
+      "win_advisor": 268
+    },
+    "deals": 768,
+    "decisions_candidate_opponent": [
+      22974,
+      22907
+    ],
+    "draw_deals": 3,
+    "farmer_wins": 234,
+    "games": 1536,
+    "landlord_wins": 538,
+    "passed": false,
+    "team_net": {
+      "ci95": [
+        -0.0977421,
+        0.1498254
+      ],
+      "mean": 0.0260417
+    },
+    "win_credit": {
+      "ci95": [
+        0.4976887,
+        0.5114259
+      ],
+      "mean": 0.5045573
+    },
+    "wins_per_nondraw_pair": {
+      "0": 11,
+      "1": 736,
+      "2": 18
+    }
+  },
+  "unchanged_by_construction": 1475
+}

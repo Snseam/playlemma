@@ -1,0 +1,38 @@
+{
+  "candidate_counts": {
+    "all": {
+      "first_reply": 114,
+      "move_7_plus": 64,
+      "identical": 83,
+      "moves_4_to_6": 92,
+      "opener_second": 71
+    },
+    "changed_winner": {
+      "opener_second": 8,
+      "first_reply": 20,
+      "moves_4_to_6": 13,
+      "move_7_plus": 8
+    },
+    "unchanged_winner": {
+      "first_reply": 94,
+      "move_7_plus": 56,
+      "identical": 83,
+      "moves_4_to_6": 79,
+      "opener_second": 63
+    }
+  },
+  "by_deal": {
+    "changed": {
+      "n": 40,
+      "first_reply_diff": 23,
+      "first_two_diff": 28
+    },
+    "same": {
+      "n": 172,
+      "first_reply_diff": 64,
+      "first_two_diff": 105
+    }
+  },
+  "sha": "a6384fe6cab8aeb04b5f8db080f77081af52c5759004f2479e9409ad682dc0fe",
+  "seconds": 0.2150358750950545
+}

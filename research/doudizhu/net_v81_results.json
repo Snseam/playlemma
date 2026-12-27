@@ -1,0 +1,10 @@
+{
+  "cases": 29,
+  "positive": 0,
+  "mean_gap": "0",
+  "worst_gap": "0",
+  "local_choices": 3346,
+  "certificates_sha256": "16dcda3461235e5317f325497812adc140ea9af48319f0c1d128e2433dab8af0",
+  "plans_sha256": "77e6fbdacff5416662466b5df74858410cb2c85a54407119f37859aa375e6226",
+  "seconds": 37.837
+}

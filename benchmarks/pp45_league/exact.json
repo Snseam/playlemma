@@ -1,0 +1,17 @@
+{
+  "start": 967000001,
+  "last": 967005730,
+  "count": 4096,
+  "jobs": "26586c662594a61c3f206267d300d164c12ce02190739c68c6058f06f0e5ae1e",
+  "worlds": 144,
+  "legal_checks": 4320,
+  "paired_variance": {
+    "better": 2817,
+    "tie": 353,
+    "worse": 926
+  },
+  "iid_rmse": 0.035139658626586294,
+  "paired_rmse": 0.03318525031207536,
+  "relative_variance_reduction": 0.10814321755784895,
+  "seconds": 11.47863041702658
+}

@@ -1,0 +1,24 @@
+{
+  "queries": 4096,
+  "reply_checks": 4320,
+  "repetitions": 1024,
+  "empirical_rmse": [
+    0.03515105848447892,
+    0.033206511864651476
+  ],
+  "exact_rmse": [
+    0.035139658626586315,
+    0.03318525031207534
+  ],
+  "receipt": {
+    "node": "v24.24.0",
+    "digest": "26586c662594a61c3f206267d300d164c12ce02190739c68c6058f06f0e5ae1e",
+    "file": "f960106bde48ef949dbaae19115221ff77aed0bfffddb9fa14af9dbb31f99f36",
+    "n": 16,
+    "repetitions": 1024,
+    "count": 4096,
+    "result": "62dc4de7171e858f4eed54486b97265997c51ea5bf53f6bdb4eb4e2e49cffb8c",
+    "ms": 27812,
+    "system_busy": 0.3881074424044999
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "constant_observations": {
+    "net": true,
+    "wp": true
+  },
+  "deals": 512,
+  "delta_net": {
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "mean": 0.0
+  },
+  "delta_wp": {
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "mean": 0.0
+  },
+  "demonstrated": false,
+  "events": [
+    {
+      "after": [
+        "顺子",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "before": [
+        "顺子",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "change": 0,
+      "changed": false,
+      "lost": false,
+      "physical": 66,
+      "role": "landlord",
+      "seed": 87010335,
+      "step": 54,
+      "v82_net": 4,
+      "v83_net": 4,
+      "witnesses": 1,
+      "won_back": false,
+      "worlds": 24
+    },
+    {
+      "after": [
+        "对子",
+        "A",
+        "A"
+      ],
+      "before": [
+        "对子",
+        "A",
+        "A"
+      ],
+      "change": 0,
+      "changed": false,
+      "lost": false,
+      "physical": 792,
+      "role": "landlord",
+      "seed": 87010365,
+      "step": 36,
+      "v82_net": 2,
+      "v83_net": 2,
+      "witnesses": 6,
+      "won_back": false,
+      "worlds": 119
+    }
+  ],
+  "flip_deal_upper95_if_none": 0.005833955600556273,
+  "games_sha256": "442183222f6f58aaeb357a2831949642f3ea47c1b1f27ac01b44271a87e694fd",
+  "mode": "fixed",
+  "monitor_sha256": "04962a7954b07b1e782da5a96e5279934862112092cfe639cb7a03a665988e72",
+  "note": "Each unit averages the two swapped legs. Degenerate intervals do not imply equivalence.",
+  "protocol": "7866dfc4ba12f838440344d52abea2fd02030dd400280103bae16e8b328e78c4",
+  "resources": {
+    "cpu_s": 139.06,
+    "elapsed_s": 140.48,
+    "peak_load": 8.42,
+    "platform": "macOS",
+    "priority": 19,
+    "python": "3.12.12",
+    "rss_peak_mib": 164.2,
+    "samples": 33
+  },
+  "stats": {
+    "changed": 0,
+    "checked_actions": 34377,
+    "checked_legs": 1024,
+    "cost": 0,
+    "full_reruns": 18,
+    "gain": 0,
+    "games": 1024,
+    "lost": 0,
+    "rerun_actions": 652,
+    "triggered": 2,
+    "won_back": 0
+  },
+  "v82": {
+    "bomb_only_signed_points": {
+      "ci95": [
+        -0.0022969,
+        0.0335469
+      ],
+      "mean": 0.015625
+    },
+    "deals": 512,
+    "decisions_candidate_opponent": [
+      15646,
+      15659
+    ],
+    "draw_deals": 0,
+    "farmer_wins": 324,
+    "games": 1024,
+    "landlord_wins": 198,
+    "passed": false,
+    "team_net": {
+      "ci95": [
+        -0.0014711,
+        0.0717836
+      ],
+      "mean": 0.0351562
+    },
+    "win_credit": {
+      "ci95": [
+        0.5021488,
+        0.5173824
+      ],
+      "mean": 0.5097656
+    }
+  },
+  "v83": {
+    "bomb_only_signed_points": {
+      "ci95": [
+        -0.0022969,
+        0.0335469
+      ],
+      "mean": 0.015625
+    },
+    "deals": 512,
+    "decisions_candidate_opponent": [
+      15646,
+      15659
+    ],
+    "draw_deals": 0,
+    "farmer_wins": 324,
+    "games": 1024,
+    "landlord_wins": 198,
+    "passed": false,
+    "team_net": {
+      "ci95": [
+        -0.0014711,
+        0.0717836
+      ],
+      "mean": 0.0351562
+    },
+    "win_credit": {
+      "ci95": [
+        0.5021488,
+        0.5173824
+      ],
+      "mean": 0.5097656
+    }
+  }
+}

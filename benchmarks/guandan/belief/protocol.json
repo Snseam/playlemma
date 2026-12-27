@@ -1,0 +1,98 @@
+{
+  "utc": "2026-12-26T17:14:41.799819+00:00",
+  "definition": {
+    "plan": {
+      "rules": "GD108-v1",
+      "level": "2 + offset % 13",
+      "assignment": [
+        0,
+        1
+      ],
+      "dev": [
+        85100001,
+        85100195
+      ],
+      "train": [
+        85200001,
+        85200260
+      ],
+      "validation": [
+        85210001,
+        85210065
+      ],
+      "pairs": {
+        "V6-DanZero": [
+          85300001,
+          156
+        ],
+        "V6-DanLM": [
+          85310001,
+          520
+        ]
+      },
+      "success_per_pair": "paired 95% marginal lower bounds >0 net points and >0.5 team first",
+      "inference": "DanLM v1 public Q + residual hand prior + same-sample search + duel guard",
+      "bootstrap": {
+        "seed": 12341,
+        "replicates": 4000,
+        "unit": "one deal, both assignments"
+      }
+    },
+    "hashes": {
+      "projects/guandan/cards.py": "4db5d2c11568ec07508a946aba9e8da6f71d38ee539b264d7a548b9ddf82b228",
+      "projects/guandan/game.py": "d4f5489f8c8bb2e945e11f300ebc90ac4d3395842496411ce572e9142038b743",
+      "engines/guandan/search.py": "3efebfe1aecea7458ced63bfbb4279be05d93d20f159d3c00e938c6c38de5873",
+      "engines/guandan/policy.py": "9fb2e43a961653d2cc2689233847bb0e2aa42e4f8dbcefeb36e4a1dc52de957c",
+      "benchmarks/guandan/opponent.py": "c8785869bdbc5ead2627d9590227299b7f2229c1c69cbcbf825cf10b4d8d7f4d",
+      "benchmarks/guandan/run.py": "2a1b877d283a317d107a07e395ac723ccc84c1ddc544ccb3bcedd34b28ba305b",
+      "engines/guandan/endgame.py": "93258767f355695e47599792bf287dfb9509dd9165a7e2d0af63e280e3d6e0ca",
+      "benchmarks/guandan/frontier/external.py": "6320639b457d336e790a7bc9bf04aa387921798eb783df101c7deee52825c0e8",
+      "research/guandan/allocation.py": "770461826c7a573b2bd472aabcaeff367be2aace8a93112a6817fb0a2918d64e",
+      "research/guandan/belief.py": "ac0449305a89f800e627f8ed6a671ff25edf79a76a5a9c93b75c6a2cd00832bd",
+      "research/guandan/guard.py": "b8141248a9afab09a0690b3a60db7d63c3ed6c99a9c498941568240e01ba4401",
+      "research/guandan/prefix.py": "9918cff9043fd1f42de1905a15bea1834438a6e9b8b7a07fabd7c9cbba1ed882",
+      "benchmarks/guandan/belief/collect.py": "e78a1d06c98aaeef3ee4bbad488fc1ddc496c0d8e5fe89834f504b66ace54c6b",
+      "benchmarks/guandan/belief/examples.py": "d37bb262d9db12650037bbc18457d6cc87a870ce5e08b72e84cdea3e87858c80",
+      "benchmarks/guandan/belief/train.py": "b833dd023002bc02ea56ac5e92399ed98421205f4940a943f64c531b0edb5379",
+      "benchmarks/guandan/belief/training.json": "9444c3ca6f12d004ef29288cccc94e3c3ec3a2b014fb661f4360e401a271da47",
+      "benchmarks/guandan/belief/train.jsonl": "a23288ff9da1ac28ec17c3742009f9a677d990d071c7e4c94a4d4d06ee362d89",
+      "benchmarks/guandan/belief/validation.jsonl": "e33a7b9030b3139dd861b559de04d9ebe11e89250aba7cb1fbbc84455caa7092",
+      "benchmarks/guandan/belief/ranker.json": "c91c0ee9f6c3f637d23d5c4bfe694d50f6307b2495d5f6f745bdd5fe09d6f7e1",
+      "benchmarks/guandan/belief/match.py": "b3289535fb7b91ee298a0b685b5786316596272402ac921c3ab70ef2ab905eb8"
+    },
+    "checkpoints": {
+      "dz/client0.py": [
+        "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/client0.py",
+        "0832e5fc1e886a4d70aaf4269674f7a1568ade11e807177d55fc538a384dd09b"
+      ],
+      "dz/util.py": [
+        "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/util.py",
+        "689243c288d4622ee61d608b6ca363fed21c617020eca5df4fb27003de99c115"
+      ],
+      "dz/q_network.ckpt": [
+        "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/q_network.ckpt",
+        "a6f132e50e205709c0efdb1b550d935c5bfc313b21726b0e70e300b6cd7ea1a3"
+      ],
+      "lm/LICENSE": [
+        "dashidhy/DanLM/88a9f0e2c6104bc5be54ca04f8b5d64959e7d2c6/LICENSE",
+        "b13d119e611ea2f65e71d9fd67897c64e405214fd0a0f522a688ac7c604d83b3"
+      ],
+      "lm/model.py": [
+        "dashidhy/DanLM/88a9f0e2c6104bc5be54ca04f8b5d64959e7d2c6/linux/danlm/model.py",
+        "17065b8df972332b83f74b721c9c386cf91e86548889e6aa58b8c7ae76c3000b"
+      ],
+      "lm/encoder.py": [
+        "dashidhy/DanLM/88a9f0e2c6104bc5be54ca04f8b5d64959e7d2c6/linux/danlm/encoder.py",
+        "b047657ddbed7ef97d9ca9dfc295bee88d5857329cfbdb621b1280236fba22de"
+      ],
+      "lm/reference.json": [
+        "dashidhy/DanLM/88a9f0e2c6104bc5be54ca04f8b5d64959e7d2c6/linux/tests/reference.json",
+        "a4430fad195fdd8d3f8004d97705747b1c9c4dc9c2ce4bda3a457b5a1e903a17"
+      ],
+      "lm/dansformer_v1_best_eval.pt": [
+        "dashidhy/DanLM/88a9f0e2c6104bc5be54ca04f8b5d64959e7d2c6/ckpts/DanLM_v1/dansformer_v1_best_eval.pt",
+        "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244"
+      ]
+    }
+  }
+}

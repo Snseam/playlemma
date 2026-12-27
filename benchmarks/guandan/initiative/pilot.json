@@ -1,0 +1,55 @@
+{
+  "started": "2026-12-26T17:55:13.642749+00:00",
+  "python": "3.12.12",
+  "platform": "arm64",
+  "wall_s": 5.993,
+  "digest": "3106d8afb471a07fbee06162d1fd138a3a7de27544b01168dd186501545f7f8e",
+  "stats": {
+    "net": {
+      "mean": 0.06923076923076923,
+      "ci95": [
+        -0.007692307692307693,
+        0.15384615384615385
+      ]
+    },
+    "win": {
+      "mean": 0.5192307692307693,
+      "ci95": [
+        0.5,
+        0.5384615384615384
+      ]
+    },
+    "games": 260,
+    "deals": 130,
+    "policy_us_per_action": {
+      "V7": 186.15,
+      "V5": 145.206
+    },
+    "games_won": 135,
+    "both_loss_split_both_win": [
+      1,
+      123,
+      6
+    ],
+    "actor_turns": 12176,
+    "pre_head": 9017,
+    "eligible": 2378,
+    "changes": 18,
+    "fraction_eligible_changed": 0.007569386038687973,
+    "fraction_all_changed": 0.001478318002628121,
+    "games_changed": 17,
+    "by_leader": {
+      "partner": {
+        "eligible": 360,
+        "pass_to_take": 1,
+        "take_to_pass": 0
+      },
+      "opponent": {
+        "eligible": 2018,
+        "pass_to_take": 4,
+        "take_to_pass": 13
+      }
+    },
+    "meets_both_bounds": false
+  }
+}

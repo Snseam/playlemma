@@ -1,0 +1,17 @@
+{
+  "games_sha256": "cbb217de6f5ed3073fde2939483e86912c2c7afa4f123755abf076aa3996ffe0",
+  "monitor_sha256": "bbb45293a77091a539ac7f07da5a8955cabd86fdb3ae527d5837e8a565aa9df5",
+  "offset": 1536,
+  "pairs": 1536,
+  "protocol": "adb4f7caeb05fd83434f1ff74a24eb18ccfe4a4eccb81d1942e64df1133d57dd",
+  "resources": {
+    "cpu_s": 317.78,
+    "elapsed_s": 323.18,
+    "peak_load": 13.59,
+    "platform": "macOS",
+    "priority": 19,
+    "python": "3.12.12",
+    "rss_peak_mib": 227.7,
+    "samples": 98
+  }
+}

@@ -1,0 +1,40 @@
+*{box-sizing:border-box}
+body{background:#f1f5f4;color:#193638;font:15px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;margin:0}
+header,main{width:min(1080px,94%);margin:auto}
+header,.current,label,.buttons{display:flex;align-items:center;gap:10px}
+header,.current{justify-content:space-between}
+header{padding:28px 0 18px;color:#23524e}
+header b{font:bold 22px Georgia,serif}
+h1,h2,p{margin:0}
+h2{font-size:18px;margin:4px 0 13px}
+h2:not(:first-child){margin-top:22px}
+section{background:white;border-radius:18px;padding:25px;border:1px solid #dce6e2;min-width:0}
+.current{background:linear-gradient(105deg,#10453f,#1a6b60);color:white;border:none;margin-bottom:20px}
+.current p{color:#ceebe4;overflow-wrap:anywhere}
+.current h1{font-size:25px}
+.grid{display:grid;grid-template-columns:380px 1fr;gap:20px;padding-bottom:24px}
+label{border-bottom:1px solid #e8eeed;padding:9px 0;cursor:pointer}
+label b{min-width:75px}
+select,input,button,a{font:inherit;color:inherit}
+input[type=checkbox]{width:18px;height:18px;accent-color:#176054}
+select,input[type=number],button,a{background:white;padding:8px 12px;border-radius:9px;border:1px solid #d1dfdc}
+a{background:#ffda83;color:#372d12;font-weight:bold;text-decoration:none;white-space:nowrap}
+select,input[type=number]{margin-left:auto;width:60%}
+.buttons{flex-wrap:wrap;margin:12px 0}
+button{cursor:pointer;font-weight:600}
+button:hover{background:#edf6f3}
+.primary,.primary:hover{background:#176055;border-color:#176055;color:white;flex:1}
+button:disabled{cursor:wait;opacity:.56}
+p{font-size:14px;color:#586d6d;margin-top:10px}
+#confirm{background:#fff5d9;padding:10px;border-radius:10px}
+#confirm p{margin-bottom:10px}
+#notice{color:#155a4c;font-weight:600;margin:19px 0 12px;overflow-wrap:anywhere}
+#report{background:#eff6f3;border-radius:14px;padding:6px 20px}
+#report:empty{display:none}
+#report div{display:flex;gap:12px;justify-content:space-between;padding:16px 0}
+#report div+div{border-top:1px solid #d8e8e2}
+#report b{flex:none;color:#164a43}
+#report span{overflow-wrap:anywhere}
+summary{cursor:pointer;color:#405b5b;font-size:14px;margin-top:18px}
+pre{font:13px/1.6 Menlo,monospace;background:#f3f7f6;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:390px;overflow:auto;padding:18px}
+@media(max-width:800px){.grid{grid-template-columns:1fr}section{padding:17px}.current{flex-wrap:wrap}header b{font-size:17px}}

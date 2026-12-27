@@ -1,0 +1,860 @@
+{
+  "delays": {
+    "candidate": {
+      "actual_minus_immediate": 78,
+      "defer_moves": 13,
+      "games": 12,
+      "immediate": 78,
+      "moves": 13,
+      "realised": 156,
+      "won": 12
+    },
+    "original": {
+      "actual_minus_immediate": 76,
+      "defer_moves": 13,
+      "games": 22,
+      "immediate": 182,
+      "moves": 25,
+      "realised": 258,
+      "won": 22
+    }
+  },
+  "groups": {
+    "bid": {
+      "0": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 2,
+        "divergent": 0,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 2
+      },
+      "2": {
+        "base": -16,
+        "bomb": -12,
+        "costs": 44,
+        "deals": 47,
+        "divergent": 16,
+        "gains": 16,
+        "negative": 4,
+        "net": -28,
+        "positive": 2,
+        "spring": 0,
+        "zero": 41
+      },
+      "3": {
+        "base": -24,
+        "bomb": -102,
+        "costs": 276,
+        "deals": 463,
+        "divergent": 122,
+        "gains": 150,
+        "negative": 15,
+        "net": -126,
+        "positive": 10,
+        "spring": 0,
+        "zero": 438
+      }
+    },
+    "delay_by": {
+      "candidate": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 1,
+        "divergent": 1,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 1
+      },
+      "candidate+original": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 11,
+        "divergent": 2,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 11
+      },
+      "neither": {
+        "base": -32,
+        "bomb": -114,
+        "costs": 312,
+        "deals": 489,
+        "divergent": 124,
+        "gains": 166,
+        "negative": 18,
+        "net": -146,
+        "positive": 12,
+        "spring": 0,
+        "zero": 459
+      },
+      "original": {
+        "base": -8,
+        "bomb": 0,
+        "costs": 8,
+        "deals": 11,
+        "divergent": 11,
+        "gains": 0,
+        "negative": 1,
+        "net": -8,
+        "positive": 0,
+        "spring": 0,
+        "zero": 10
+      }
+    },
+    "delay_outcome": {
+      "candidate+original/split_cancel": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 11,
+        "divergent": 2,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 11
+      },
+      "candidate/split_cancel": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 1,
+        "divergent": 1,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 1
+      },
+      "neither/both_lost": {
+        "base": -144,
+        "bomb": -138,
+        "costs": 282,
+        "deals": 13,
+        "divergent": 13,
+        "gains": 0,
+        "negative": 13,
+        "net": -282,
+        "positive": 0,
+        "spring": 0,
+        "zero": 0
+      },
+      "neither/both_won": {
+        "base": 112,
+        "bomb": 24,
+        "costs": 0,
+        "deals": 10,
+        "divergent": 10,
+        "gains": 136,
+        "negative": 0,
+        "net": 136,
+        "positive": 10,
+        "spring": 0,
+        "zero": 0
+      },
+      "neither/draw": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 2,
+        "divergent": 0,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 2
+      },
+      "neither/split_cancel": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 457,
+        "divergent": 94,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 457
+      },
+      "neither/split_cost": {
+        "base": 0,
+        "bomb": -30,
+        "costs": 30,
+        "deals": 5,
+        "divergent": 5,
+        "gains": 0,
+        "negative": 5,
+        "net": -30,
+        "positive": 0,
+        "spring": 0,
+        "zero": 0
+      },
+      "neither/split_gain": {
+        "base": 0,
+        "bomb": 30,
+        "costs": 0,
+        "deals": 2,
+        "divergent": 2,
+        "gains": 30,
+        "negative": 0,
+        "net": 30,
+        "positive": 2,
+        "spring": 0,
+        "zero": 0
+      },
+      "original/both_lost": {
+        "base": -8,
+        "bomb": 0,
+        "costs": 8,
+        "deals": 1,
+        "divergent": 1,
+        "gains": 0,
+        "negative": 1,
+        "net": -8,
+        "positive": 0,
+        "spring": 0,
+        "zero": 0
+      },
+      "original/split_cancel": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 10,
+        "divergent": 10,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 10
+      }
+    },
+    "first_context": {
+      "lead": {
+        "base": 4,
+        "bomb": 24,
+        "costs": 46,
+        "deals": 44,
+        "divergent": 44,
+        "gains": 74,
+        "negative": 4,
+        "net": 28,
+        "positive": 5,
+        "spring": 0,
+        "zero": 35
+      },
+      "opponent": {
+        "base": -36,
+        "bomb": -144,
+        "costs": 254,
+        "deals": 68,
+        "divergent": 68,
+        "gains": 74,
+        "negative": 13,
+        "net": -180,
+        "positive": 6,
+        "spring": 0,
+        "zero": 49
+      },
+      "partner": {
+        "base": -8,
+        "bomb": 6,
+        "costs": 20,
+        "deals": 26,
+        "divergent": 26,
+        "gains": 18,
+        "negative": 2,
+        "net": -2,
+        "positive": 1,
+        "spring": 0,
+        "zero": 23
+      },
+      "same": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 374,
+        "divergent": 0,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 374
+      }
+    },
+    "first_could_finish": {
+      "False": {
+        "base": -40,
+        "bomb": -114,
+        "costs": 320,
+        "deals": 129,
+        "divergent": 129,
+        "gains": 166,
+        "negative": 19,
+        "net": -154,
+        "positive": 12,
+        "spring": 0,
+        "zero": 98
+      },
+      "True": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 9,
+        "divergent": 9,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 9
+      },
+      "same": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 374,
+        "divergent": 0,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 374
+      }
+    },
+    "first_outcome": {
+      "finish/split_cancel": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 9,
+        "divergent": 9,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 9
+      },
+      "locked_multiplier/split_cancel": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 1,
+        "divergent": 1,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 1
+      },
+      "proof/split_cost": {
+        "base": 0,
+        "bomb": -6,
+        "costs": 6,
+        "deals": 1,
+        "divergent": 1,
+        "gains": 0,
+        "negative": 1,
+        "net": -6,
+        "positive": 0,
+        "spring": 0,
+        "zero": 0
+      },
+      "same/draw": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 2,
+        "divergent": 0,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 2
+      },
+      "same/split_cancel": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 372,
+        "divergent": 0,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 372
+      },
+      "win_advisor/both_lost": {
+        "base": -152,
+        "bomb": -138,
+        "costs": 290,
+        "deals": 14,
+        "divergent": 14,
+        "gains": 0,
+        "negative": 14,
+        "net": -290,
+        "positive": 0,
+        "spring": 0,
+        "zero": 0
+      },
+      "win_advisor/both_won": {
+        "base": 112,
+        "bomb": 24,
+        "costs": 0,
+        "deals": 10,
+        "divergent": 10,
+        "gains": 136,
+        "negative": 0,
+        "net": 136,
+        "positive": 10,
+        "spring": 0,
+        "zero": 0
+      },
+      "win_advisor/split_cancel": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 97,
+        "divergent": 97,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 97
+      },
+      "win_advisor/split_cost": {
+        "base": 0,
+        "bomb": -24,
+        "costs": 24,
+        "deals": 4,
+        "divergent": 4,
+        "gains": 0,
+        "negative": 4,
+        "net": -24,
+        "positive": 0,
+        "spring": 0,
+        "zero": 0
+      },
+      "win_advisor/split_gain": {
+        "base": 0,
+        "bomb": 30,
+        "costs": 0,
+        "deals": 2,
+        "divergent": 2,
+        "gains": 30,
+        "negative": 0,
+        "net": 30,
+        "positive": 2,
+        "spring": 0,
+        "zero": 0
+      }
+    },
+    "first_reason": {
+      "finish": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 9,
+        "divergent": 9,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 9
+      },
+      "locked_multiplier": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 1,
+        "divergent": 1,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 1
+      },
+      "proof": {
+        "base": 0,
+        "bomb": -6,
+        "costs": 6,
+        "deals": 1,
+        "divergent": 1,
+        "gains": 0,
+        "negative": 1,
+        "net": -6,
+        "positive": 0,
+        "spring": 0,
+        "zero": 0
+      },
+      "same": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 374,
+        "divergent": 0,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 374
+      },
+      "win_advisor": {
+        "base": -40,
+        "bomb": -108,
+        "costs": 314,
+        "deals": 127,
+        "divergent": 127,
+        "gains": 166,
+        "negative": 18,
+        "net": -148,
+        "positive": 12,
+        "spring": 0,
+        "zero": 97
+      }
+    },
+    "first_role": {
+      "farmers": {
+        "base": -56,
+        "bomb": -108,
+        "costs": 258,
+        "deals": 90,
+        "divergent": 90,
+        "gains": 94,
+        "negative": 13,
+        "net": -164,
+        "positive": 7,
+        "spring": 0,
+        "zero": 70
+      },
+      "landlord": {
+        "base": 16,
+        "bomb": -6,
+        "costs": 62,
+        "deals": 48,
+        "divergent": 48,
+        "gains": 72,
+        "negative": 6,
+        "net": 10,
+        "positive": 5,
+        "spring": 0,
+        "zero": 37
+      },
+      "same": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 374,
+        "divergent": 0,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 374
+      }
+    },
+    "outcome": {
+      "both_lost": {
+        "base": -152,
+        "bomb": -138,
+        "costs": 290,
+        "deals": 14,
+        "divergent": 14,
+        "gains": 0,
+        "negative": 14,
+        "net": -290,
+        "positive": 0,
+        "spring": 0,
+        "zero": 0
+      },
+      "both_won": {
+        "base": 112,
+        "bomb": 24,
+        "costs": 0,
+        "deals": 10,
+        "divergent": 10,
+        "gains": 136,
+        "negative": 0,
+        "net": 136,
+        "positive": 10,
+        "spring": 0,
+        "zero": 0
+      },
+      "draw": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 2,
+        "divergent": 0,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 2
+      },
+      "split_cancel": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 479,
+        "divergent": 107,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 479
+      },
+      "split_cost": {
+        "base": 0,
+        "bomb": -30,
+        "costs": 30,
+        "deals": 5,
+        "divergent": 5,
+        "gains": 0,
+        "negative": 5,
+        "net": -30,
+        "positive": 0,
+        "spring": 0,
+        "zero": 0
+      },
+      "split_gain": {
+        "base": 0,
+        "bomb": 30,
+        "costs": 0,
+        "deals": 2,
+        "divergent": 2,
+        "gains": 30,
+        "negative": 0,
+        "net": 30,
+        "positive": 2,
+        "spring": 0,
+        "zero": 0
+      }
+    },
+    "split_multiplier": {
+      "candidate_loss_bigger": {
+        "base": 0,
+        "bomb": -30,
+        "costs": 30,
+        "deals": 5,
+        "divergent": 5,
+        "gains": 0,
+        "negative": 5,
+        "net": -30,
+        "positive": 0,
+        "spring": 0,
+        "zero": 0
+      },
+      "candidate_win_bigger": {
+        "base": 0,
+        "bomb": 30,
+        "costs": 0,
+        "deals": 2,
+        "divergent": 2,
+        "gains": 30,
+        "negative": 0,
+        "net": 30,
+        "positive": 2,
+        "spring": 0,
+        "zero": 0
+      },
+      "equal": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 479,
+        "divergent": 107,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 479
+      }
+    },
+    "winner": {
+      "draw/draw": {
+        "base": 0,
+        "bomb": 0,
+        "costs": 0,
+        "deals": 2,
+        "divergent": 0,
+        "gains": 0,
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "spring": 0,
+        "zero": 2
+      },
+      "farmers/farmers": {
+        "base": 0,
+        "bomb": 12,
+        "costs": 12,
+        "deals": 151,
+        "divergent": 40,
+        "gains": 24,
+        "negative": 2,
+        "net": 12,
+        "positive": 1,
+        "spring": 0,
+        "zero": 148
+      },
+      "farmers/landlord": {
+        "base": -152,
+        "bomb": -138,
+        "costs": 290,
+        "deals": 14,
+        "divergent": 14,
+        "gains": 0,
+        "negative": 14,
+        "net": -290,
+        "positive": 0,
+        "spring": 0,
+        "zero": 0
+      },
+      "landlord/farmers": {
+        "base": 112,
+        "bomb": 24,
+        "costs": 0,
+        "deals": 10,
+        "divergent": 10,
+        "gains": 136,
+        "negative": 0,
+        "net": 136,
+        "positive": 10,
+        "spring": 0,
+        "zero": 0
+      },
+      "landlord/landlord": {
+        "base": 0,
+        "bomb": -12,
+        "costs": 18,
+        "deals": 335,
+        "divergent": 74,
+        "gains": 6,
+        "negative": 3,
+        "net": -12,
+        "positive": 1,
+        "spring": 0,
+        "zero": 331
+      }
+    }
+  },
+  "multipliers": {
+    "bombs": 505,
+    "reverse": 20,
+    "spring": 34
+  },
+  "negative_seeds": [
+    88000003,
+    88000009,
+    88000056,
+    88000059,
+    88000123,
+    88000130,
+    88000156,
+    88000263,
+    88000286,
+    88000316,
+    88000351,
+    88000373,
+    88000407,
+    88000411,
+    88000438,
+    88000441,
+    88000458,
+    88000481,
+    88000506
+  ],
+  "note": "Post-hoc V8.3 mirrored sums, 2 games per deal. Group associations only.",
+  "per_game": {
+    "base": {
+      "ci95": [
+        -0.1435271,
+        0.0654021
+      ],
+      "mean": -0.0390625
+    },
+    "bomb": {
+      "ci95": [
+        -0.2732061,
+        0.0505498
+      ],
+      "mean": -0.1113281
+    },
+    "net": {
+      "ci95": [
+        -0.3761596,
+        0.0753783
+      ],
+      "mean": -0.1503906
+    },
+    "spring": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0
+    }
+  },
+  "positive_seeds": [
+    88000024,
+    88000039,
+    88000073,
+    88000250,
+    88000283,
+    88000302,
+    88000323,
+    88000326,
+    88000337,
+    88000366,
+    88000470,
+    88000489
+  ],
+  "rows_sha256": "fb4b3b43b81eae3655924768ffdb0a96b4cb346eab0223e4fa5c986f25c87587",
+  "source": "ff8b0bdc1c6c1c66cd52a122283e07ff91f57d9d384fb986ad9951ca7e905d02",
+  "total": {
+    "base": -40,
+    "bomb": -114,
+    "costs": 320,
+    "deals": 512,
+    "divergent": 138,
+    "gains": 166,
+    "negative": 19,
+    "net": -154,
+    "positive": 12,
+    "spring": 0,
+    "zero": 481
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "start": 84570001,
+  "deals": 130,
+  "summary": {
+    "hidden_positions": 40,
+    "hidden_actions": 120,
+    "hidden_allocations": 152,
+    "duel_positions": 131,
+    "duel_actions": 517,
+    "duel_allocations": 131,
+    "duel_v2_regrets": 4,
+    "hidden_v2_regrets": 5
+  },
+  "examples": {
+    "duel": {
+      "seed": 84570002,
+      "level": 3,
+      "step": 79,
+      "seat": 1,
+      "counts": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "order": [
+        3,
+        2
+      ],
+      "allocations": 1,
+      "hand": [
+        "♣7",
+        "♣J"
+      ],
+      "target": null,
+      "options": [
+        "单张7 ♣7",
+        "单张J ♣J"
+      ],
+      "v2": 0,
+      "values": [
+        1,
+        2
+      ]
+    },
+    "hidden": {
+      "seed": 84570117,
+      "level": 14,
+      "step": 74,
+      "seat": 2,
+      "counts": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "order": [
+        0
+      ],
+      "allocations": 4,
+      "hand": [
+        "♦8",
+        "♠10",
+        "♥J"
+      ],
+      "target": "单张3",
+      "options": [
+        "过牌 ",
+        "单张8 ♦8",
+        "单张10 ♠10",
+        "单张J ♥J"
+      ],
+      "v2": 3,
+      "values": [
+        1,
+        1,
+        2,
+        1
+      ]
+    }
+  }
+}

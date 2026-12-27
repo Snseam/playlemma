@@ -1,0 +1,235 @@
+{
+  "started": "2026-12-26T19:34:56.907188+00:00",
+  "finished": "2026-12-26T19:34:59.682278+00:00",
+  "wall_s": 0.904,
+  "replay_s": 1.871,
+  "definition": {
+    "plan": {
+      "pair": "V7-DanZero",
+      "rules": "GD108-v1",
+      "schedules": {
+        "pilot": [
+          85600001,
+          13
+        ],
+        "test": [
+          85610001,
+          156
+        ]
+      },
+      "level": "2 + offset % 13",
+      "sides": [
+        0,
+        1
+      ],
+      "inputs": [
+        "seat",
+        "hand",
+        "counts",
+        "level",
+        "target",
+        "leader",
+        "order",
+        "history",
+        "tribute",
+        "resisted",
+        "moves"
+      ],
+      "bootstrap": {
+        "seed": 12341,
+        "replicates": 4000,
+        "unit": "one deal, both assignments"
+      },
+      "primary": "test only: both 95% lower bounds strictly above 50% head and 0 signed levels",
+      "pilot": "check public observations, pinned DMC features and all actions; never pool",
+      "test": "one fixed sample without early stopping; referee and both policies replay every game"
+    },
+    "sources": {
+      "benchmarks/guandan/dmc/match.py": "f31aa2c9a45bcef4358c500e30837af77aabe96c7ec4ee8119f7a087704e969c",
+      "benchmarks/guandan/frontier/external.py": "6320639b457d336e790a7bc9bf04aa387921798eb783df101c7deee52825c0e8",
+      "research/guandan/danzero_check.py": "c270ea4ccc1ed751a72fd081919ddf4c4873a58aa2316a882321c7b176d18386",
+      "benchmarks/guandan/initiative/protocol.json": "99aefa8bfc0b038094b803264d2a339f6ecb8701f7ac9ee39b15e9ee0c5a5526",
+      "benchmarks/guandan/initiative/model.json": "4f739f92e1cf96490a7409153f8a15f74a9b467596ab651377ee32cbcaf3c558"
+    },
+    "danzero": {
+      "dz/client0.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/client0.py",
+        "sha256": "0832e5fc1e886a4d70aaf4269674f7a1568ade11e807177d55fc538a384dd09b"
+      },
+      "dz/util.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/util.py",
+        "sha256": "689243c288d4622ee61d608b6ca363fed21c617020eca5df4fb27003de99c115"
+      },
+      "dz/q_network.ckpt": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/q_network.ckpt",
+        "sha256": "a6f132e50e205709c0efdb1b550d935c5bfc313b21726b0e70e300b6cd7ea1a3"
+      }
+    }
+  },
+  "protocol": null,
+  "trace": "d9f54fec934754a725e4c288a9fa3e2810ef31e1ce8d8a170b36d051cb4f3a5c",
+  "python": "3.12.11",
+  "numpy": "2.3.0",
+  "machine": "arm64",
+  "checks": {
+    "v7_private_swaps": 1038,
+    "verified_actions": 2342,
+    "dmc_decisions": 1092,
+    "dmc_action_rows": 28688,
+    "dmc_private_swaps": 1031,
+    "verified_games": 26,
+    "post_double_skipped": 26
+  },
+  "stats": {
+    "net": {
+      "mean": -1.0,
+      "ci95": [
+        -1.7692307692307692,
+        -0.23076923076923078
+      ]
+    },
+    "win": {
+      "mean": 0.3076923076923077,
+      "ci95": [
+        0.15384615384615385,
+        0.46153846153846156
+      ]
+    },
+    "games": 26,
+    "deals": 13,
+    "policy_us_per_action": {
+      "V7": 185.871,
+      "DanZero": 348.431
+    },
+    "wins": 8,
+    "total_net": -26,
+    "both_loss_split_both_win": [
+      6,
+      6,
+      1
+    ],
+    "eligible": 222,
+    "changes": 2,
+    "opponent_pass_to_take": 2,
+    "opponent_take_to_pass": 0,
+    "partner_changes": 0
+  },
+  "examples": [
+    {
+      "seed": 85600011,
+      "level": 12,
+      "side": 0,
+      "step": 47,
+      "seat": 2,
+      "leader": 1,
+      "counts": [
+        4,
+        1,
+        23,
+        10
+      ],
+      "hand": [
+        "♠2",
+        "♥2",
+        "♦2",
+        "♣3",
+        "♦3",
+        "♠4",
+        "♣4",
+        "♦4",
+        "♥7",
+        "♣7",
+        "♦7",
+        "♠8",
+        "♣8",
+        "♦8",
+        "♣9",
+        "♣9",
+        "♦10",
+        "♦10",
+        "♠J",
+        "♥J",
+        "♦J",
+        "♦A",
+        "♦A"
+      ],
+      "target": {
+        "label": "顺子（到9）",
+        "cards": [
+          "♦5",
+          "♠6",
+          "♥7",
+          "♣8",
+          "♦9"
+        ]
+      },
+      "take": {
+        "label": "顺子（到J）",
+        "cards": [
+          "♥7",
+          "♠8",
+          "♣9",
+          "♦10",
+          "♠J"
+        ]
+      },
+      "prediction": 1.690870047563973,
+      "order": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "net": -3
+    },
+    {
+      "seed": 85600012,
+      "level": 13,
+      "side": 1,
+      "step": 82,
+      "seat": 3,
+      "leader": 2,
+      "counts": [
+        1,
+        1,
+        2,
+        13
+      ],
+      "hand": [
+        "♥7",
+        "♠8",
+        "♣8",
+        "♠9",
+        "♥9",
+        "♥J",
+        "♣J",
+        "♦J",
+        "♠Q",
+        "♣Q",
+        "♦Q",
+        "♠K",
+        "♦K"
+      ],
+      "target": {
+        "label": "单张A",
+        "cards": [
+          "♠A"
+        ]
+      },
+      "take": {
+        "label": "单张K",
+        "cards": [
+          "♠K"
+        ]
+      },
+      "prediction": 1.5150198926677718,
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "net": 3
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"positives":10,"hits":5,"expected":0.25,"selected":[4,5,11,12,17,20,24,27],"coverage":0.5,"bootstrap":[0.25,0.8],"wilson":[0.236593090512564,0.763406909487436],"defined":20000,"status":"fail","frozen":"29fa18f14c4259ea779150abe3f0bcd219e91863f3df02ae149f2f2040ec9bc7","paths":"dfc5f00ae483fde90dca0c42ba060a1f7ce75bcb4152ebbdac39ec79b257b1ad","seconds":8.381715958938003}

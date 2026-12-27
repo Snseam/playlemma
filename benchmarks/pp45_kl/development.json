@@ -1,0 +1,292 @@
+{
+  "config": {
+    "dev": [
+      944000001,
+      32768
+    ],
+    "test": [
+      [
+        945000001,
+        262144
+      ],
+      [
+        946000001,
+        262144
+      ]
+    ],
+    "files": {
+      "policies.json": "aa082501a3735f9a7fd1152e03416336f5bbc2adc81eecd01323fe222d0d6339",
+      "arena.py": "412d509bce13b903250733bd6efbf58e3ace030f654b74d3f284e42fca8e302d",
+      "trial.py": "981036b4b7bf604e67e7df514ecdc0f3e362476db11d4fe72244836b45036740",
+      "calibration_protocol.json": "55cc96358b4b361a4c887b5ef0f2b89284de5b4b8ece36ec837265d3df1be170",
+      "breakdown.py": "aecdbbce458ed28e1316a9ca98f5b0d27af8cd9a3693ce1aaf1eec7750829fce"
+    },
+    "arms": [
+      "beta-0",
+      "beta-2",
+      "beta-12",
+      "beta-64",
+      "previous-full",
+      "previous-ridge"
+    ],
+    "opponents": [
+      "reference",
+      "v8"
+    ],
+    "bonuses": [
+      1,
+      2,
+      6,
+      9
+    ],
+    "training_seeds": [
+      941000001,
+      942000001,
+      943000001
+    ],
+    "bootstrap": 10000,
+    "random": 213806,
+    "select": "One positive beta maximizing average dev net change vs reference and V8. Ties favor larger beta. No changes after freeze.",
+    "primary": "Pooled natural holdouts. Selected vs reference in direct duels and selected minus unpenalized vs the same reference. Both lower bounds > 0.",
+    "inference": "One difference per deal after both seats, 4 bonuses, 3 replicas. Two-sided paired 97.5% percentile intervals, Bonferroni family 95%.",
+    "diagnostics": "Individual batches, V8 controls, other arms, win rate, decomposition, KL and per-rule/per-replica splits are descriptive."
+  },
+  "digest": "a56a5bcb66903241413cb4ad1cb96fafe631cecd7f32bb3cfa0a40fce3fa1071",
+  "chosen": "beta-2",
+  "deals": 32768,
+  "stored": 2535,
+  "against": {
+    "reference": {
+      "beta-0": {
+        "net": {
+          "mean": -0.00100708,
+          "low": -0.00348266,
+          "high": 0.0014685,
+          "nonzero": 1271
+        },
+        "win": {
+          "mean": -0.00012716,
+          "low": -0.00027879,
+          "high": 2.448e-05,
+          "nonzero": 362
+        },
+        "remaining": -0.0021019,
+        "shutout": -0.0022316,
+        "bombs": 0.00332642,
+        "changed": 0.00789388
+      },
+      "beta-2": {
+        "net": {
+          "mean": 0.00108973,
+          "low": -0.00036196,
+          "high": 0.00254142,
+          "nonzero": 967
+        },
+        "win": {
+          "mean": 4.45e-05,
+          "low": -4.931e-05,
+          "high": 0.00013832,
+          "nonzero": 269
+        },
+        "remaining": 0.00060018,
+        "shutout": -0.00020981,
+        "bombs": 0.00069936,
+        "changed": 0.00422414
+      },
+      "beta-12": {
+        "net": {
+          "mean": 0.00082143,
+          "low": 8.869e-05,
+          "high": 0.00155417,
+          "nonzero": 373
+        },
+        "win": {
+          "mean": 3.052e-05,
+          "low": -1.336e-05,
+          "high": 7.44e-05,
+          "nonzero": 104
+        },
+        "remaining": 0.00057856,
+        "shutout": 0.00011444,
+        "bombs": 0.00012843,
+        "changed": 0.00126139
+      },
+      "beta-64": {
+        "net": {
+          "mean": 0.00033824,
+          "low": -8.25e-06,
+          "high": 0.00068472,
+          "nonzero": 92
+        },
+        "win": {
+          "mean": 1.017e-05,
+          "low": -9.45e-06,
+          "high": 2.98e-05,
+          "nonzero": 25
+        },
+        "remaining": 0.00015895,
+        "shutout": 9.537e-05,
+        "bombs": 8.392e-05,
+        "changed": 0.00027593
+      },
+      "previous-full": {
+        "net": {
+          "mean": -0.00235494,
+          "low": -0.00458856,
+          "high": -0.00012132,
+          "nonzero": 1675
+        },
+        "win": {
+          "mean": -0.00010554,
+          "low": -0.00024781,
+          "high": 3.673e-05,
+          "nonzero": 452
+        },
+        "remaining": -0.00323868,
+        "shutout": -0.00061035,
+        "bombs": 0.00149409,
+        "changed": 0.00937907
+      },
+      "previous-ridge": {
+        "net": {
+          "mean": 0.00112279,
+          "low": 2.88e-06,
+          "high": 0.00224271,
+          "nonzero": 698
+        },
+        "win": {
+          "mean": 4.959e-05,
+          "low": -2.694e-05,
+          "high": 0.00012612,
+          "nonzero": 168
+        },
+        "remaining": 0.00031662,
+        "shutout": 9.537e-05,
+        "bombs": 0.00071081,
+        "changed": 0.00289154
+      }
+    },
+    "v8": {
+      "beta-0": {
+        "net": {
+          "mean": -0.00099564,
+          "low": -0.00341593,
+          "high": 0.00142465,
+          "nonzero": 1262
+        },
+        "win": {
+          "mean": -0.0001653,
+          "low": -0.00031454,
+          "high": -1.607e-05,
+          "nonzero": 368
+        },
+        "remaining": -0.00230916,
+        "shutout": -0.0022316,
+        "bombs": 0.00354513,
+        "changed": 0.0078125
+      },
+      "beta-2": {
+        "net": {
+          "mean": 0.00084178,
+          "low": -0.00054394,
+          "high": 0.00222749,
+          "nonzero": 948
+        },
+        "win": {
+          "mean": 7.63e-06,
+          "low": -8.02e-05,
+          "high": 9.546e-05,
+          "nonzero": 275
+        },
+        "remaining": 0.00019582,
+        "shutout": -0.00020981,
+        "bombs": 0.00085576,
+        "changed": 0.00416819
+      },
+      "beta-12": {
+        "net": {
+          "mean": 0.00070063,
+          "low": -4.024e-05,
+          "high": 0.00144151,
+          "nonzero": 361
+        },
+        "win": {
+          "mean": 1.399e-05,
+          "low": -2.794e-05,
+          "high": 5.591e-05,
+          "nonzero": 104
+        },
+        "remaining": 0.00039037,
+        "shutout": 0.00011444,
+        "bombs": 0.00019582,
+        "changed": 0.00123851
+      },
+      "beta-64": {
+        "net": {
+          "mean": 0.00036748,
+          "low": 1.102e-05,
+          "high": 0.00072394,
+          "nonzero": 94
+        },
+        "win": {
+          "mean": 1.144e-05,
+          "low": -6.35e-06,
+          "high": 2.924e-05,
+          "nonzero": 25
+        },
+        "remaining": 0.00015767,
+        "shutout": 9.537e-05,
+        "bombs": 0.00011444,
+        "changed": 0.00027466
+      },
+      "previous-full": {
+        "net": {
+          "mean": -0.00258001,
+          "low": -0.00471298,
+          "high": -0.00044703,
+          "nonzero": 1648
+        },
+        "win": {
+          "mean": -0.00015513,
+          "low": -0.00029397,
+          "high": -1.629e-05,
+          "nonzero": 461
+        },
+        "remaining": -0.003582,
+        "shutout": -0.00061035,
+        "bombs": 0.00161235,
+        "changed": 0.00930278
+      },
+      "previous-ridge": {
+        "net": {
+          "mean": 0.00082397,
+          "low": -0.00027756,
+          "high": 0.00192551,
+          "nonzero": 681
+        },
+        "win": {
+          "mean": 1.144e-05,
+          "low": -6.345e-05,
+          "high": 8.634e-05,
+          "nonzero": 179
+        },
+        "remaining": -0.00010427,
+        "shutout": 9.537e-05,
+        "bombs": 0.00083288,
+        "changed": 0.00290171
+      }
+    }
+  },
+  "kl_states": [
+    7876,
+    8533,
+    10046,
+    10249
+  ],
+  "kl": {
+    "beta-0": 0.05608953,
+    "beta-2": 0.01757249,
+    "beta-12": 0.0017199,
+    "beta-64": 8.801e-05
+  }
+}

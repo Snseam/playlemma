@@ -1,0 +1,30 @@
+# CLI injects the verified image ID, loopback port and unique instance label.
+services:
+  playlemma:
+    image: "${PL_IMAGE:?}"
+    pull_policy: never
+    init: true
+    user: "${PL_USER:?}"
+    command: >-
+      --host 0.0.0.0 --port 8765 --games ${PL_GAMES:?} --mode ${PL_MODE:?}
+      --data-dir /data
+    labels:
+      playlemma.instance: "${PL_TOKEN:?}"
+    ports:
+      - "127.0.0.1:${PL_PORT:?}:8765"
+    volumes:
+      - type: bind
+        source: "${PL_DATA:?}"
+        target: /data
+        bind:
+          create_host_path: false
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+    pids_limit: 128
+    mem_limit: 1g
+    cpus: 1.0
+    healthcheck:
+      test: ["CMD", "python", "-B", "-c", "import json,urllib.request; assert json.load(urllib.request.urlopen('http://127.0.0.1:8765/healthz',timeout=2))['ok']"]
+      interval: 15s
+      timeout: 4s
+      retries: 3

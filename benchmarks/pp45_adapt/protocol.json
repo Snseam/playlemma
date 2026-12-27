@@ -1,0 +1,62 @@
+{
+  "dev": [
+    935000001,
+    16384
+  ],
+  "test": [
+    936000001,
+    131072
+  ],
+  "bonuses": [
+    1,
+    2,
+    6,
+    9
+  ],
+  "seeds": [
+    931000001,
+    932000001,
+    933000001
+  ],
+  "arms": [
+    "zero",
+    "scratch-128",
+    "scratch-512",
+    "scratch-1024",
+    "old-128",
+    "old-512",
+    "old-1024",
+    "tuned-128",
+    "tuned-512",
+    "tuned-1024",
+    "plain-128",
+    "plain-512",
+    "plain-1024",
+    "direct-128",
+    "direct-512",
+    "direct-1024",
+    "scratch-4096"
+  ],
+  "opponents": [
+    "zero",
+    "v8"
+  ],
+  "hashes": {
+    "training.json": "658d986fc762f496ab6001fc436a0a6f04ef40a38a000c86b6958c45e5f75e42",
+    "arena.py": "f2a4084509ceb7742f279c2a24e2e468a738e6f5416a6251ad1bc3a58ff9f044",
+    "trial.py": "f7b43cbd67fc902e994b60062e9f0e5057a6ba5329e1b4651529c6097798c989"
+  },
+  "primary": "tuned-1024",
+  "bootstrap": 10000,
+  "random_seed": 250175,
+  "goal": "Net > 0 vs zero in direct seat-swapped play, 95% paired percentile bootstrap lower bound > 0. Same exact solver on both sides.",
+  "controls": [
+    "scratch-1024",
+    "old-1024",
+    "plain-1024",
+    "direct-1024",
+    "scratch-4096"
+  ],
+  "secondary": "Tuned-1024 minus each control on the same two opponents, Bonferroni 95% familywise paired normal intervals.",
+  "method": "Equal weights across 4 bonuses, 3 training runs and both seats per deal. V8 measures changes vs zero against V8, with the same exact solver. Win rate, other budgets, single bonuses and single seeds descriptive."
+}

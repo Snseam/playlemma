@@ -1,0 +1,146 @@
+{
+  "utc": "2026-12-27T05:36:09.298307+00:00",
+  "definition": {
+    "rules": "GD108-v1",
+    "policy": "V8",
+    "weights": "benchmarks/guandan/v8/a1/actor-2000.bin",
+    "opponents": [
+      "DanZero DMC (wintest)",
+      "DanLM v1 (linux inference / local legal list)"
+    ],
+    "seed_start_and_deals": {
+      "DanZero": [
+        88610001,
+        260
+      ],
+      "DanLM": [
+        88620001,
+        1040
+      ]
+    },
+    "level": "2 + offset % 13",
+    "sides": [
+      0,
+      1
+    ],
+    "settings": {
+      "samples": 48,
+      "broad": true,
+      "critic": true,
+      "beta": 0.62,
+      "anchor": 1.0
+    },
+    "endpoint": "For EACH opponent require BOTH marginal 95% lower bounds to exceed 0 for mean signed team levels and 0.5 for first-out team fraction. One pre-planned intersection; no interim selection or extension.",
+    "bootstrap": {
+      "unit": "whole pair",
+      "seed": 88600000,
+      "reps": 12000,
+      "method": "percentile"
+    },
+    "secondaries": "Bonferroni 98.75% marginal intervals, two-sided sign test of non-split pairs",
+    "verify": "replay all traces and rerun offsets 0, 1, 2 and every 100th offset for both assignments",
+    "files": {
+      "benchmarks/guandan/frontier/external.py": "6320639b457d336e790a7bc9bf04aa387921798eb783df101c7deee52825c0e8",
+      "benchmarks/guandan/run.py": "2a1b877d283a317d107a07e395ac723ccc84c1ddc544ccb3bcedd34b28ba305b",
+      "benchmarks/guandan/v8/a1/actor-2000.bin": "5b08395362b75a8821e13a72eb7eebc0163c095834c0b98be5063c96da5f930c",
+      "benchmarks/guandan/v8/a1/actor-400.bin": "ac177d81a2633b1dc3775205ebf19defa0d1901e6676dc7a2b0f87d6452407aa",
+      "benchmarks/guandan/v8/a1/belief.bin": "2e7bfe108cdc735c0bde194da8ce08db52c75e1f06eb93672d13530c12ef4670",
+      "benchmarks/guandan/v8/a1/belief.json": "09a4adeca53ef0d2fd60ca26f2c67d88153126b29322319350b45f34263b5d94",
+      "benchmarks/guandan/v8/a1/counter.json": "e7ae02b03849938f563bbf4bb6e61fc1dbf674fce1e97ff0d751010364357a73",
+      "benchmarks/guandan/v8/a1/log.jsonl": "15e13670a98821509efe2fa1968cd0eea80b7c14ae1158bf15a17edb1f68ef07",
+      "benchmarks/guandan/v8/a1/plan.json": "cac2f5e26ed8d6d12e8b5cc577b8dc02c42eb20e2af0af0a17559b53c2e79893",
+      "benchmarks/guandan/v8/a1/refit.json": "c2a8be020fbe449b088a6eac10a8a339ae08de0d725723bad2c6baca64e671ea",
+      "benchmarks/guandan/v8/a1/return.bin": "1a5be3feae303b2e1b3912bcfcacf15de371bd66b06060df5da2d27a1de84eb5",
+      "benchmarks/guandan/v8/a1/return.json": "99650621303de78790f3e405b4df1e8b2298ee7f6ebcf0e3372dc205936a1ebe",
+      "benchmarks/guandan/v8/a2/actor-2000.bin": "58dd8715f529cbccb21fedf82e89662282b593f69d641aca7253ca07c615e879",
+      "benchmarks/guandan/v8/a2/belief.bin": "f4f29398025e681bb7ef4d72649301abe2cf6740303b89dee64c16b9f4722bd2",
+      "benchmarks/guandan/v8/a2/belief.json": "5e4138b882f195f8ca129578422c7f4a8d5b3be1a5d2b81bfc47ea4d3d54a352",
+      "benchmarks/guandan/v8/a2/log.jsonl": "89e48692afbd87d415268163e15851555bf584417841da5b352e397832992455",
+      "benchmarks/guandan/v8/a2/plan.json": "59d30a10e29982879697b790ff30d48db82c09c3c2df494dc7034b7977b466f5",
+      "benchmarks/guandan/v8/breadth-a1-2000--48-DanLM.json": "e96e62f94c88af34298b8b0e3c0207e6bf7c73ce5ac5ac65917fa7abc90d59c5",
+      "benchmarks/guandan/v8/breadth-a1-2000--48-DanLM.jsonl": "ce713035eb0157abc447f094be678735aa1b4d4b7fbbb30a29a9b0ebcbdc9f92",
+      "benchmarks/guandan/v8/calibrated-a1-2000-48-DanLM.json": "fd5561f7bc486f6177ad68a552d1b59b3d74e5dc0d6f7b49ffdf5eb105f2ad52",
+      "benchmarks/guandan/v8/calibrated-a1-2000-48-DanLM.jsonl": "bd4737f5c76b8ec30c1ae87d5d3d2091a525b2b79ba908e40af670cddcaa7aa6",
+      "benchmarks/guandan/v8/dev.py": "9d2ad344758655153be9ad2afb297e22e575ce5b0b49bda438e685769cdfd5bf",
+      "benchmarks/guandan/v8/match.py": "c6ef90ff9dd60420746b6937c37b1af2b42b4fcb665b1b24f51080dcfc6e51ad",
+      "benchmarks/guandan/v8/pilot-a1-2000-0-DanLM.json": "5290e051c9541261b5e30912767b12ad670144b642d846fd6a678efcddc8f1d6",
+      "benchmarks/guandan/v8/pilot-a1-2000-0-DanLM.jsonl": "157ec5cfcefa5a7e489bf5e5461c9f1ad2bbc503153ea1f568854a8ab7197684",
+      "benchmarks/guandan/v8/pilot-a1-2000-0-DanZero.json": "1d2bd8f28bd4cc8a446b59a137301a138751e125b02f7da40ddbfb54a9664d69",
+      "benchmarks/guandan/v8/pilot-a1-2000-0-DanZero.jsonl": "a96625f9091238a4239ee8fdf17718bebdddadda44f07010e4512cebc9a79b0e",
+      "benchmarks/guandan/v8/pilot-a1-2000-18-DanLM.json": "e4df8a1e86e261f8a2388b04001317a3a022391fd5d4b398d9ea1cb6b4b3c26a",
+      "benchmarks/guandan/v8/pilot-a1-2000-18-DanLM.jsonl": "8b5fdb1d1bbbe6c0702c5c1cdb06d97b6c29d37fe3130d2d8c4673f7429ad093",
+      "benchmarks/guandan/v8/pilot-a1-400-0-DanLM.json": "0386403890150a65551ea641ba02d6c077e0b43d92dbd0f31c5460e592a36d08",
+      "benchmarks/guandan/v8/pilot-a1-400-0-DanLM.jsonl": "802f282a31ef090a12bc5550119cdb6b8a668b304fcdc918c1cfebb279ec542d",
+      "benchmarks/guandan/v8/pilot-a1-400-0-DanZero.json": "372b3c1565e9bbb15a1f72e97b0dc854f11acae7f3f718ba26aa9a607ec0380d",
+      "benchmarks/guandan/v8/pilot-a1-400-0-DanZero.jsonl": "9638fdb6d5f22d556fc71215dfe6bf04b49ba151fce1966215b41b467ffedd15",
+      "benchmarks/guandan/v8/repeat-a2-2000-0-DanZero.json": "8495f07424c55aeccc31d559a2c8fe0d5c2c34b686d4e14a4aa80dbd7ce97bb8",
+      "benchmarks/guandan/v8/repeat-a2-2000-0-DanZero.jsonl": "9541e8ec498f91438148594a3c0d992bd6a773134d2c667a0b14954419dfbec8",
+      "benchmarks/guandan/v8/test_native.py": "d6316b5559c12bd1c559c21bcf8b996249b05969f93fc4a4bedc19580e12217e",
+      "benchmarks/guandan/v8/wider-a1-2000-64-DanLM.json": "478775770f897a1216b5d3e5b051c6c5982e805e27565f00a219608ae47bb7de",
+      "benchmarks/guandan/v8/wider-a1-2000-64-DanLM.jsonl": "258ecb8b0ce5a991359cca7e3d195819847da024b4cf2ddf2f7510ab84bc32a9",
+      "benchmarks/guandan/v8/wider-a1-2000-64-DanZero.json": "5738f1ef8189c6b91853ee2e26b9e255bd905dc7138f4a441875873fd392b6b0",
+      "benchmarks/guandan/v8/wider-a1-2000-64-DanZero.jsonl": "492f0a808b8ceb52b677fa8941d29fd82e3b8745810977d2e0e19f8e20609154",
+      "engines/guandan/endgame.py": "93258767f355695e47599792bf287dfb9509dd9165a7e2d0af63e280e3d6e0ca",
+      "projects/guandan/cards.py": "4db5d2c11568ec07508a946aba9e8da6f71d38ee539b264d7a548b9ddf82b228",
+      "projects/guandan/game.py": "d4f5489f8c8bb2e945e11f300ebc90ac4d3395842496411ce572e9142038b743",
+      "research/guandan/v8/audit.cpp": "7e6cf41ea41adb9429d82b6ecb8ed7ecc0e2914c250aa6c73dc27a01ef69177a",
+      "research/guandan/v8/belief.hpp": "88294ab37963fc41effcd6345570e3557687210b1b4e3cad037d09151be276fc",
+      "research/guandan/v8/cards.hpp": "074879a0f5a943ca0055108b30fbbc350918a7a160e4b70247025d084bce533d",
+      "research/guandan/v8/collect.py": "844163a02b82739d9bcc9b182bdc14125c9a407bd49906b95473cdee29775c69",
+      "research/guandan/v8/counter.cpp": "9a30c171e744155f32cee1aad5a21beddaa325231b26a5c19a9e46a053b33328",
+      "research/guandan/v8/counter.hpp": "1814abb5a6b650fbbce51437a58f17f5c6c3889b62d80f9dd81086361e3b4525",
+      "research/guandan/v8/fit.py": "df8d3fc86b4963c25c926ad4145a3a95fe6ead447ac2c47e82ad2336633c75bf",
+      "research/guandan/v8/inference.py": "216efe26aa02259f5eae0e9def825f108571694d0c891e4fadbcbb61c2015125",
+      "research/guandan/v8/native.py": "54b6131a73b18253031e4e86568f8cc61c3934a0c83d9f4f0dacd42e8ef11720",
+      "research/guandan/v8/policy.hpp": "71442e1ef4f4d5f4cc3ab6e73f7f907f41d189bf528084df1a7a4f79499eb0f0",
+      "research/guandan/v8/posterior.cpp": "b43ba92f07a3980da4473e9fc9d1b3b3236cc4942d0848a6d2179ea182c42e69",
+      "research/guandan/v8/search.cpp": "71b565c040b0022e1bc4d1cae1af60584128e0efdb903c0ec83b066f0d313981",
+      "research/guandan/v8/search.py": "bf198471ec113085462d739ffc89c3f0d339c6af99ceb24db19ad871069c4f4d",
+      "research/guandan/v8/selfplay.cpp": "d5c66a2e542178cdf0291aaefd037b84fb948a3c7806745fd93cdacdffa23fd9",
+      "research/guandan/v8/train.py": "fce1c1381eec34f22340e53c34d34323de412d752a187bd411af36b117d889ea",
+      "research/guandan/v8/value.hpp": "78a7b9b0085dbca48ffdd003d50c48101f436444cc55a480084c5a536e2329ee",
+      "research/guandan/v8/value.py": "83d6406ac2a68ddbb0306fd76e634a940db8353dc64ebf7ce268195b9afad1fe"
+    },
+    "external": {
+      "dz/q_network.ckpt": "a6f132e50e205709c0efdb1b550d935c5bfc313b21726b0e70e300b6cd7ea1a3",
+      "lm/LICENSE": "b13d119e611ea2f65e71d9fd67897c64e405214fd0a0f522a688ac7c604d83b3",
+      "lm/model.py": "17065b8df972332b83f74b721c9c386cf91e86548889e6aa58b8c7ae76c3000b",
+      "lm/encoder.py": "b047657ddbed7ef97d9ca9dfc295bee88d5857329cfbdb621b1280236fba22de",
+      "lm/reference.json": "a4430fad195fdd8d3f8004d97705747b1c9c4dc9c2ce4bda3a457b5a1e903a17",
+      "lm/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244"
+    }
+  },
+  "danlm_fixtures": {
+    "decisions": 63,
+    "max_abs_error": 1.9669532775878906e-06,
+    "hands": 7,
+    "candidate_differences": [
+      [
+        "cand_wild_pair_fh",
+        0,
+        12
+      ],
+      [
+        "cand_wild_variants",
+        0,
+        12
+      ],
+      [
+        "cand_level_tube",
+        0,
+        12
+      ],
+      [
+        "cand_level_straight_flush",
+        0,
+        12
+      ]
+    ]
+  },
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "numpy": "2.3.0",
+    "python": "3.12.11",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.5.3.3)"
+  }
+}

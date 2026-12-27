@@ -1,0 +1,24 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
+runner=$(command -v python3.12 || true)
+if [ -z "$runner" ] && command -v python3 >/dev/null 2>&1 &&
+    python3 -IB -c 'import sys; sys.exit(sys.version_info[:2] != (3, 12))'; then
+    runner=$(command -v python3)
+fi
+if [ -z "$runner" ] && command -v uv >/dev/null 2>&1; then
+    runner=$(uv python find --no-project --offline 3.12 2>/dev/null || true)
+    if [ -z "$runner" ]; then
+        case " $* " in
+            *" --offline "*|*" --config "*|*" --config="*) ;;
+            *" up "*|*" install "*|*" pack "*|*" update "*)
+                uv python install --no-bin 3.12
+                runner=$(uv python find --no-project --offline 3.12) ;;
+        esac
+    fi
+fi
+if [ -z "$runner" ]; then
+    echo '需要 Python 3.12。联网环境可运行 uv python install 3.12。' >&2
+    exit 1
+fi
+exec "$runner" -B -E -s "$root/deploy/cli.py" "$@"

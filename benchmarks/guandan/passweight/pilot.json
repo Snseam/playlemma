@@ -1,0 +1,163 @@
+{
+  "seal": "6b21d303a730d49e7dadff6357beefd26dba3b9cf377bfccc3277f731410936b",
+  "outcomes": "8b4600a54fbbed2d493db42d3915f5e5c33644773e337f1e4f6c59d5a9c6778f",
+  "results": {
+    "ess": {
+      "raw": {
+        "min": 5.4,
+        "mean": 5.814021164021163,
+        "median": 6.0
+      },
+      "used": {
+        "min": 5.4,
+        "mean": 5.814021164021163,
+        "median": 6.0
+      }
+    },
+    "deals": 13,
+    "assignments": 26,
+    "triggers": 12,
+    "untriggered": 14,
+    "checks": {
+      "games": 52,
+      "actions": 4679,
+      "screened": 89,
+      "changed_swaps": 12,
+      "prediction_swaps": 12,
+      "world_histories": 72,
+      "simulation_games": 144,
+      "simulation_actions": 12187
+    },
+    "paired_draws": 4000,
+    "mse": {
+      "uniform": {
+        "mean": 3.1620370370370368,
+        "ci95": [
+          0.724372329059829,
+          6.243680555555555
+        ]
+      },
+      "history": {
+        "mean": 2.877424176486226,
+        "ci95": [
+          0.8504182910981155,
+          5.519263330714901
+        ]
+      },
+      "difference": {
+        "mean": -0.2846128605508114,
+        "ci95": [
+          -0.9137814446256005,
+          0.17791353073215826
+        ]
+      }
+    },
+    "passed": false,
+    "flags": {
+      "no_pass": 5,
+      "prediction_changed": 5,
+      "actual_tie": 6,
+      "disagree": 0,
+      "weighted": 5,
+      "flat": 2
+    },
+    "direction": {
+      "uniform": {
+        "changed": 7,
+        "forecast_ties": 0,
+        "actual_only_tie": 6,
+        "same": 5,
+        "opposite": 1
+      },
+      "history": {
+        "changed": 7,
+        "forecast_ties": 0,
+        "actual_only_tie": 6,
+        "same": 5,
+        "opposite": 1
+      }
+    },
+    "all_games": {
+      "V7": {
+        "net": {
+          "mean": -1.2692307692307692,
+          "ci95": [
+            -1.8076923076923077,
+            -0.7692307692307693
+          ]
+        },
+        "head": {
+          "mean": 0.23076923076923078,
+          "ci95": [
+            0.11538461538461539,
+            0.34615384615384615
+          ]
+        }
+      },
+      "uniform": {
+        "net": {
+          "mean": -1.0769230769230769,
+          "ci95": [
+            -1.6923076923076923,
+            -0.5
+          ]
+        },
+        "head": {
+          "mean": 0.2692307692307692,
+          "ci95": [
+            0.11538461538461539,
+            0.38461538461538464
+          ]
+        }
+      },
+      "history": {
+        "net": {
+          "mean": -1.0769230769230769,
+          "ci95": [
+            -1.6923076923076923,
+            -0.5
+          ]
+        },
+        "head": {
+          "mean": 0.2692307692307692,
+          "ci95": [
+            0.11538461538461539,
+            0.38461538461538464
+          ]
+        }
+      },
+      "difference": {
+        "net": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "head": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "timings": {
+      "uniform": {
+        "mean_ms": 194.59436466666668,
+        "p95_ms": 304.06227745
+      },
+      "history": {
+        "mean_ms": 219.46875708333334,
+        "p95_ms": 304.08840054999996
+      }
+    }
+  },
+  "label_start": "2026-12-26T22:26:53.088578+00:00",
+  "outcome_s": 1.637,
+  "audit_s": 4.748,
+  "finished": "2026-12-26T22:26:59.473398+00:00",
+  "python": "3.12.11",
+  "numpy": "2.3.0"
+}

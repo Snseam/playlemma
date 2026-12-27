@@ -1,0 +1,66 @@
+{
+  "started": "2026-12-26T20:34:27.546793+00:00",
+  "inputs": {
+    "screen": {
+      "first": 85900001,
+      "deals": 39,
+      "min_filtered": 5,
+      "min_fraction": 0.1
+    },
+    "sha256": {
+      "benchmarks/guandan/dmc/match.py": "f31aa2c9a45bcef4358c500e30837af77aabe96c7ec4ee8119f7a087704e969c",
+      "benchmarks/guandan/frontier/external.py": "6320639b457d336e790a7bc9bf04aa387921798eb783df101c7deee52825c0e8",
+      "research/guandan/danzero_check.py": "c270ea4ccc1ed751a72fd081919ddf4c4873a58aa2316a882321c7b176d18386",
+      "benchmarks/guandan/initiative/protocol.json": "99aefa8bfc0b038094b803264d2a339f6ecb8701f7ac9ee39b15e9ee0c5a5526",
+      "benchmarks/guandan/initiative/model.json": "4f739f92e1cf96490a7409153f8a15f74a9b467596ab651377ee32cbcaf3c558",
+      "benchmarks/guandan/lead/match.py": "5cf4beb18199c5f13e0494cc2d6269a11ddf66fc338c91503e3d94404c7abf93",
+      "research/guandan/lead.py": "d40ed9db4a2d362feabfa026afaf74db66f585b166e72b8aab45067752175f8f",
+      "benchmarks/guandan/takeover/report.py": "7b9d60216d0b5ef0512370b3fe297f2e3a9aa64f8cd9e81a0fc6f80b98702936",
+      "benchmarks/guandan/takeover/arena.py": "30c39162517a172f86e8d51e611ce6dce0600bcd92d187fecf79c8feaf43d671",
+      "benchmarks/guandan/regain/match.py": "858a2ffa96a2cd5e94f43a5ce0745f220c979f0e98366fab17f848e8322d245d",
+      "research/guandan/regain.py": "27a94e2ca1ac052378e0f7b59075217e0866b24bf4c52a363088759da8c5cbff",
+      "benchmarks/guandan/lead/protocol.json": "257f7f520c6ba705e8bbfcf435f716472e97cf654e809dcf15aeae1072a4b947",
+      "benchmarks/guandan/continuation/pilot.py": "0b21b6c0c27193f06ac4e44d4ebfacdd5658bd3a5ac8c4002cf5d6eb35a70e57",
+      "research/guandan/continuation.py": "f929386e547e8274348f114b04c26f7c9f41be93c5cf8c5e69bbd3cfb6eb4f19",
+      "benchmarks/guandan/regain/protocol.json": "70ad7761164452ee2228ef4b79efcef137fdc6feac9f4b9f4e6a9b96997269b7"
+    },
+    "danzero": {
+      "dz/client0.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/client0.py",
+        "sha256": "0832e5fc1e886a4d70aaf4269674f7a1568ade11e807177d55fc538a384dd09b"
+      },
+      "dz/util.py": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/util.py",
+        "sha256": "689243c288d4622ee61d608b6ca363fed21c617020eca5df4fb27003de99c115"
+      },
+      "dz/q_network.ckpt": {
+        "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/q_network.ckpt",
+        "sha256": "a6f132e50e205709c0efdb1b550d935c5bfc313b21726b0e70e300b6cd7ea1a3"
+      }
+    }
+  },
+  "result": {
+    "checks": {
+      "pre_head_leads": 460,
+      "swaps": 460,
+      "improved": 68,
+      "cost_checks": 1718,
+      "reply_checks": 180,
+      "unchanged": 207,
+      "no_gain": 22,
+      "games": 78,
+      "actions": 7136,
+      "continuation_swaps": 459,
+      "keep": 49,
+      "reply_sets": 68,
+      "individual_replies": 138,
+      "unequal": 41,
+      "split": 19
+    },
+    "fraction": 0.27941176470588236,
+    "proceed": true
+  },
+  "trace": "dfc1fd804b15fe03b726aafe758bab8e9ae1dd538dbb67a8d1ff913ecc2f919c",
+  "wall_s": 2.73,
+  "replay_s": 5.407
+}

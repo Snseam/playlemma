@@ -1,0 +1,9 @@
+{
+  "batches":{"a":993910001,"b":993920001},"cap":800,"target":40,"worlds":6,
+  "cohort":"First 40 deep vs paired opening disagreements per ascending window. Same frozen shortlist and 576 simulations per searched candidate. Do not exclude low signal deals.",
+  "draw":"Random('pp45-r9-v1/'+show(own)).sample(remaining30,15), repeated, 6 common synthetic worlds per deal. Never use real opposing cards for evaluation. Each actor only receives View.",
+  "methods":"Two fixed opening moves. For each simulated hand evaluate both with pure e11 or frozen e7 for first 3 decisions with >1 legal action across both seats after the opener, then e11. Respect immediate finishes. Equal 12 trajectories per method per deal, not equal time. Freeze both batches before deep labels.",
+  "target_score":"For each deal and policy, mean across worlds of paired opener net minus deep opener net (second fixed action minus first). Reference uses identical synthetic worlds and complete deep continuations after each fixed move.",
+  "primary":"Per deal, squared error of estimated mean difference vs same-world full-deep mean difference. Report mean hybrid minus e11 with 20000 whole-deal percentile bootstrap draws, seed 270909. Require negative 95% upper bound in both full batches. Else fail or incomplete.",
+  "secondary":"Paired individual-world gap squared error, mean winner mismatch over both actions, exact sign match of deal mean net gap incl ties as a distinct category; show nontied reference count. All aggregate by deal. Diagnostic only."
+}

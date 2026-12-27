@@ -1,0 +1,69 @@
+{
+  "utc": "2026-12-26T19:35:14.494283+00:00",
+  "lock": {
+    "definition": {
+      "plan": {
+        "pair": "V7-DanZero",
+        "rules": "GD108-v1",
+        "schedules": {
+          "pilot": [
+            85600001,
+            13
+          ],
+          "test": [
+            85610001,
+            156
+          ]
+        },
+        "level": "2 + offset % 13",
+        "sides": [
+          0,
+          1
+        ],
+        "inputs": [
+          "seat",
+          "hand",
+          "counts",
+          "level",
+          "target",
+          "leader",
+          "order",
+          "history",
+          "tribute",
+          "resisted",
+          "moves"
+        ],
+        "bootstrap": {
+          "seed": 12341,
+          "replicates": 4000,
+          "unit": "one deal, both assignments"
+        },
+        "primary": "test only: both 95% lower bounds strictly above 50% head and 0 signed levels",
+        "pilot": "check public observations, pinned DMC features and all actions; never pool",
+        "test": "one fixed sample without early stopping; referee and both policies replay every game"
+      },
+      "sources": {
+        "benchmarks/guandan/dmc/match.py": "f31aa2c9a45bcef4358c500e30837af77aabe96c7ec4ee8119f7a087704e969c",
+        "benchmarks/guandan/frontier/external.py": "6320639b457d336e790a7bc9bf04aa387921798eb783df101c7deee52825c0e8",
+        "research/guandan/danzero_check.py": "c270ea4ccc1ed751a72fd081919ddf4c4873a58aa2316a882321c7b176d18386",
+        "benchmarks/guandan/initiative/protocol.json": "99aefa8bfc0b038094b803264d2a339f6ecb8701f7ac9ee39b15e9ee0c5a5526",
+        "benchmarks/guandan/initiative/model.json": "4f739f92e1cf96490a7409153f8a15f74a9b467596ab651377ee32cbcaf3c558"
+      },
+      "danzero": {
+        "dz/client0.py": {
+          "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/client0.py",
+          "sha256": "0832e5fc1e886a4d70aaf4269674f7a1568ade11e807177d55fc538a384dd09b"
+        },
+        "dz/util.py": {
+          "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/util.py",
+          "sha256": "689243c288d4622ee61d608b6ca363fed21c617020eca5df4fb27003de99c115"
+        },
+        "dz/q_network.ckpt": {
+          "source": "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/q_network.ckpt",
+          "sha256": "a6f132e50e205709c0efdb1b550d935c5bfc313b21726b0e70e300b6cd7ea1a3"
+        }
+      }
+    },
+    "pilot_report": "dff50eac8f1d4765fbf16209830e546ce8c04d24d9884e72cd9fddad9a6c0ce3"
+  }
+}

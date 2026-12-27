@@ -1,0 +1,76 @@
+{
+  "utc": "2026-12-26T18:27:56.393040+00:00",
+  "definition": {
+    "plan": {
+      "rules": "GD108-v1",
+      "jobs": {
+        "pilot": [
+          85500001,
+          13
+        ],
+        "local": [
+          85510001,
+          3120
+        ],
+        "nodePilot": [
+          85500051,
+          13
+        ],
+        "node": [
+          85520001,
+          9360
+        ],
+        "trainPilot": [
+          85500081,
+          26
+        ],
+        "train": [
+          85530001,
+          5850
+        ]
+      },
+      "player": "Take permits V7 pass-to-take only on opposing leader before first exit",
+      "pairs": [
+        "Take-V5",
+        "V7-V5",
+        "Take-V7"
+      ],
+      "sides": [
+        0,
+        1
+      ],
+      "levels": "2 + offset % 13",
+      "primary": "Take-V5 paired 95% lower bounds > 0 net and > 0.5 head on local; node separate",
+      "secondary": "V7-V5, Take-V7, Take vs V7 paired difference against common V5",
+      "attribution": "positive Take-V5 alone cannot establish dominance over V7",
+      "resample": {
+        "seed": 12341,
+        "replicates": 4000,
+        "unit": "one deal, both assignments"
+      },
+      "train": "first 5200 V5 self-play for fit; last 650 validation; never used in frozen tests"
+    },
+    "sha256": {
+      "projects/guandan/cards.py": "4db5d2c11568ec07508a946aba9e8da6f71d38ee539b264d7a548b9ddf82b228",
+      "projects/guandan/game.py": "d4f5489f8c8bb2e945e11f300ebc90ac4d3395842496411ce572e9142038b743",
+      "engines/guandan/search.py": "3efebfe1aecea7458ced63bfbb4279be05d93d20f159d3c00e938c6c38de5873",
+      "engines/guandan/policy.py": "9fb2e43a961653d2cc2689233847bb0e2aa42e4f8dbcefeb36e4a1dc52de957c",
+      "benchmarks/guandan/opponent.py": "c8785869bdbc5ead2627d9590227299b7f2229c1c69cbcbf825cf10b4d8d7f4d",
+      "benchmarks/guandan/run.py": "2a1b877d283a317d107a07e395ac723ccc84c1ddc544ccb3bcedd34b28ba305b",
+      "engines/guandan/tempo.py": "1498ff35280bd6e462ee51b4690999507cc20794b054535900b04bbce4d5397c",
+      "engines/guandan/structure.py": "fca9ae83dbc3399a1155cb1f09943f5734e24643b73cb34690d4c2ed7193d1c3",
+      "engines/guandan/rerank.py": "1652b50d4c9fc805593c9854faea34ae2f2cb9481a0d869e21a0113df049bde4",
+      "engines/guandan/endgame.py": "93258767f355695e47599792bf287dfb9509dd9165a7e2d0af63e280e3d6e0ca",
+      "research/guandan/initiative.py": "0ddbd9b06dae402f3aa4da42c5228cbe3a19f618bc7ac0b0bf4e83234dca93b5",
+      "deploy/experiments/guard.py": "af6d1626632fe31fde485f1fbe925234dbe3d4c9a1ee09a190eb3fd40333e8ed",
+      "benchmarks/guandan/initiative/collect.py": "e15031d0650ca72e02b435edd141d20cb0c0dbd3a3d5133f1544f60aac2afd08",
+      "benchmarks/guandan/initiative/train.py": "d8eb52bf80c2ae0a476cee95360a0e3aff42d43eca09914091f89ce9e022706b",
+      "benchmarks/guandan/initiative/model.json": "4f739f92e1cf96490a7409153f8a15f74a9b467596ab651377ee32cbcaf3c558",
+      "benchmarks/guandan/initiative/protocol.json": "99aefa8bfc0b038094b803264d2a339f6ecb8701f7ac9ee39b15e9ee0c5a5526",
+      "benchmarks/guandan/takeover/policy.py": "e16b0419da031113f1f23a2c1d7b53e8ec5ab7182bdaa033d4ba009d2b5bd232",
+      "benchmarks/guandan/takeover/arena.py": "30c39162517a172f86e8d51e611ce6dce0600bcd92d187fecf79c8feaf43d671",
+      "benchmarks/guandan/takeover/entry.py": "410b856c1e4726e0630ce97eb706449d66ee871e72ddde48b19343822a442233",
+      "benchmarks/guandan/takeover/report.py": "7b9d60216d0b5ef0512370b3fe297f2e3a9aa64f8cd9e81a0fc6f80b98702936"
+    }
+  }
+}

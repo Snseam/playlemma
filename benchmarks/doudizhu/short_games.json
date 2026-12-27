@@ -1,0 +1,44 @@
+{
+  "deals": 1024,
+  "mass": 1320,
+  "max_solve_ms": 2761.237,
+  "mean_solve_ms": 296.41,
+  "qualifying": 26,
+  "rivals": {
+    "ADP": {
+      "mean_gap": "7/780",
+      "mean_percentage_points": 0.897436,
+      "positive": 3,
+      "worst": "2/15"
+    },
+    "ResNet": {
+      "mean_gap": "3/520",
+      "mean_percentage_points": 0.576923,
+      "positive": 4,
+      "worst": "1/15"
+    },
+    "WP": {
+      "mean_gap": "1/60",
+      "mean_percentage_points": 1.666667,
+      "positive": 2,
+      "worst": "2/5"
+    },
+    "v4.1": {
+      "mean_gap": "2/65",
+      "mean_percentage_points": 3.076923,
+      "positive": 8,
+      "worst": "1/5"
+    },
+    "v6": {
+      "mean_gap": "0",
+      "mean_percentage_points": 0.0,
+      "positive": 0,
+      "worst": "0"
+    }
+  },
+  "sha256": "712b3a8aa401b88b743005a1470243dc71341c03b5d2b432f1ca104dc29104b5",
+  "solved": 26,
+  "solved_gap": "0",
+  "unresolved": [],
+  "worlds": 785
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>服务管理 · 弈算经</title>
+<link rel="stylesheet" href="/manager.css">
+<script defer src="/manager.js"></script>
+<body>
+<header><b>♠　弈算经　PlayLemma</b><span>本机服务管理</span></header>
+<main>
+<section class="current">
+<div><h1 id="state">正在读取本机服务…</h1><p id="release"></p></div>
+<a id="open" hidden target="_blank" rel="noopener noreferrer">打开服务 ↗</a>
+</section>
+<div class="grid">
+<section class="tools">
+<h2>选择游戏</h2>
+<label><input type="checkbox" value="pp45" checked><b>跑得快</b>双人 45 张</label>
+<label><input type="checkbox" value="guandan" checked><b>掼蛋</b>四人组队</label>
+<label><input type="checkbox" value="doudizhu" checked><b>斗地主</b>三人叫分</label>
+<h2>部署设置</h2>
+<label>服务内容<select id="mode"><option value="full">对弈、复盘与练习</option><option value="engine">对弈引擎</option><option value="academy">教学练习</option></select></label>
+<label>运行环境<select id="backend"><option value="local">本机进程</option><option value="compose">Docker Compose</option></select></label>
+<label>本机端口<input type="number" id="port" value="8765" min="1024" max="65535"></label>
+<label><input type="checkbox" id="offline"><span id="origin">仅使用本机已有资源</span></label>
+<div class="buttons"><button data-cmd="doctor">检查环境</button><button data-cmd="up" class="primary">一键部署</button></div>
+<p>首次启动会准备依赖并校验模型。仅在本机开放，停止服务不会清空对局和进度。</p>
+</section>
+<section>
+<h2>运行与维护</h2>
+<div class="buttons"><button data-cmd="status">刷新状态</button><button data-cmd="smoke">服务自检</button><button data-cmd="verify">校验版本</button><button data-cmd="logs">查看日志</button></div>
+<div class="buttons"><button data-cmd="update">更新所选游戏</button><button data-cmd="rollback">回滚所选游戏</button><button data-cmd="down">停止服务</button></div>
+<div id="confirm" hidden><p id="question"></p><button id="cancel">取消</button><button id="yes" class="primary">确认执行</button></div>
+<p id="notice" role="status">正在读取…</p>
+<div id="report"></div>
+<details id="details"><summary>查看执行详情</summary><pre id="output"></pre></details>
+</section>
+</div>
+</main>
+</body>
+</html>

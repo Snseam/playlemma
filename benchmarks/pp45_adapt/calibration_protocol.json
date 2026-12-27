@@ -1,0 +1,19 @@
+{
+  "primary_protocol": "654450238facf23ebf7d746bdfa56f431f6133f3782a646f0e08de4d3ad0619f",
+  "corrections": "66fd64aa1bcda9427e4d3b8ae11b9d225878a35fed835553c2599960346dd4cc",
+  "code": "2708088242ddb7bdbb20cf2f999c2c00063a396114091e0966029d077173ac50",
+  "dev": [
+    935000001,
+    16384
+  ],
+  "fresh": [
+    937000001,
+    131072
+  ],
+  "bootstrap": 10000,
+  "random_seed": 250175,
+  "selection": "Maximize mean direct duel net on dev across three penalties. Break ties by larger penalty.",
+  "primary": "On new deals, direct duel vs zero. Average both seats, four bonuses and three replicates per deal. 95% percentile bootstrap lower bound > 0. V8 descriptive.",
+  "development": "8dff24032eecdfb6bec6578699243cf3d118f185c3c6b3c75fb39e951526c81f",
+  "penalty": 2000
+}

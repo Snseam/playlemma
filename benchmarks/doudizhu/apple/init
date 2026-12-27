@@ -1,0 +1,10 @@
+#!/bin/busybox sh
+/bin/busybox mount -t proc proc /proc
+/bin/busybox mount -t sysfs sysfs /sys
+/bin/busybox mount -t virtiofs -o ro,nosuid,nodev rosetta /rosetta
+/bin/busybox mount -t tmpfs tmpfs /tmp
+/bin/busybox stty -echo raw
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONHASHSEED=0 PYTHONPATH=/work HOME=/tmp LANG=C.UTF-8
+cd /work
+/rosetta/rosetta /usr/bin/python3.7 -B -u worker.py
+/bin/busybox poweroff -f

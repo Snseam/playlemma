@@ -1,0 +1,27 @@
+{
+  "plan": {
+    "pilot": [
+      980000001,
+      128
+    ],
+    "a": [
+      981000001,
+      2048
+    ],
+    "b": [
+      982000001,
+      2048
+    ]
+  },
+  "previous": 323466,
+  "fresh": 4224,
+  "duplicate_seeds": 0,
+  "duplicate_unordered_hands": 0,
+  "frozen_files": 53,
+  "reference_multiple": 16,
+  "hashes": {
+    "pilot": "1cd57675b848249ddcf9dce78fc1e95255ca69a5504113689690c46c6602b9b7",
+    "a": "fc9b512c92d921a564a72f2608e9cc76ec6ac453d8e1258305f4c0ff0e315324",
+    "b": "4305f8a8623caba242a6cadf953b1dc765067bbea2b74e1e72835d38b6f0ea8a"
+  }
+}

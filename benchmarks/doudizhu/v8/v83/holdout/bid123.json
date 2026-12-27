@@ -1,0 +1,207 @@
+{
+  "constant_observations": {
+    "net": true,
+    "wp": true
+  },
+  "deals": 1024,
+  "delta_net": {
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "mean": 0.0
+  },
+  "delta_wp": {
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "mean": 0.0
+  },
+  "demonstrated": false,
+  "events": [
+    {
+      "after": [
+        "三带一",
+        "K",
+        "2",
+        "2",
+        "2"
+      ],
+      "before": [
+        "三带一",
+        "K",
+        "2",
+        "2",
+        "2"
+      ],
+      "change": 0,
+      "changed": false,
+      "lost": false,
+      "physical": 126,
+      "role": "farmers",
+      "seed": 87000342,
+      "step": 31,
+      "v82_net": 6,
+      "v83_net": 6,
+      "witnesses": 3,
+      "won_back": false,
+      "worlds": 31
+    },
+    {
+      "after": [
+        "四带两单",
+        "7",
+        "9",
+        "9",
+        "9",
+        "9",
+        "A"
+      ],
+      "before": [
+        "四带两单",
+        "7",
+        "9",
+        "9",
+        "9",
+        "9",
+        "A"
+      ],
+      "change": 0,
+      "changed": false,
+      "lost": false,
+      "physical": 924,
+      "role": "farmers",
+      "seed": 87000531,
+      "step": 34,
+      "v82_net": 12,
+      "v83_net": 12,
+      "witnesses": 5,
+      "won_back": false,
+      "worlds": 226
+    },
+    {
+      "after": [
+        "三带一",
+        "6",
+        "K",
+        "K",
+        "K"
+      ],
+      "before": [
+        "三带一",
+        "6",
+        "K",
+        "K",
+        "K"
+      ],
+      "change": 0,
+      "changed": false,
+      "lost": false,
+      "physical": 28,
+      "role": "farmers",
+      "seed": 87000767,
+      "step": 32,
+      "v82_net": 6,
+      "v83_net": 6,
+      "witnesses": 1,
+      "won_back": false,
+      "worlds": 17
+    }
+  ],
+  "flip_deal_upper95_if_none": 0.002921244635388028,
+  "games_sha256": "b6189b1eab8d43e9ebab5c502d615f870fc5ad74be6356c1b6b9555bf8e18276",
+  "mode": "bid123",
+  "monitor_sha256": "2b5e610485e127a60599997640d44dbf607a8e192d2f447d572f681c3f091ebb",
+  "note": "Each unit averages the two swapped legs. Degenerate intervals do not imply equivalence.",
+  "protocol": "7866dfc4ba12f838440344d52abea2fd02030dd400280103bae16e8b328e78c4",
+  "resources": {
+    "cpu_s": 290.31,
+    "elapsed_s": 294.02,
+    "peak_load": 12.82,
+    "platform": "macOS",
+    "priority": 19,
+    "python": "3.12.12",
+    "rss_peak_mib": 166.2,
+    "samples": 65
+  },
+  "stats": {
+    "changed": 0,
+    "checked_actions": 65552,
+    "checked_legs": 2048,
+    "cost": 0,
+    "full_reruns": 19,
+    "gain": 0,
+    "games": 2048,
+    "lost": 0,
+    "rerun_actions": 692,
+    "triggered": 3,
+    "won_back": 0
+  },
+  "v82": {
+    "bomb_only_signed_points": {
+      "ci95": [
+        -0.0320247,
+        0.0212825
+      ],
+      "mean": -0.0053711
+    },
+    "deals": 1024,
+    "decisions_candidate_opponent": [
+      30627,
+      30639
+    ],
+    "draw_deals": 3,
+    "farmer_wins": 344,
+    "games": 2048,
+    "landlord_wins": 681,
+    "passed": false,
+    "team_net": {
+      "ci95": [
+        -0.1458486,
+        0.1380361
+      ],
+      "mean": -0.0039062
+    },
+    "win_credit": {
+      "ci95": [
+        0.4960519,
+        0.5078543
+      ],
+      "mean": 0.5019531
+    }
+  },
+  "v83": {
+    "bomb_only_signed_points": {
+      "ci95": [
+        -0.0320247,
+        0.0212825
+      ],
+      "mean": -0.0053711
+    },
+    "deals": 1024,
+    "decisions_candidate_opponent": [
+      30627,
+      30639
+    ],
+    "draw_deals": 3,
+    "farmer_wins": 344,
+    "games": 2048,
+    "landlord_wins": 681,
+    "passed": false,
+    "team_net": {
+      "ci95": [
+        -0.1458486,
+        0.1380361
+      ],
+      "mean": -0.0039062
+    },
+    "win_credit": {
+      "ci95": [
+        0.4960519,
+        0.5078543
+      ],
+      "mean": 0.5019531
+    }
+  }
+}

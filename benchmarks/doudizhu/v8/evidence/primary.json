@@ -1,0 +1,131 @@
+{
+  "batches": [
+    {
+      "games_sha256": "62fbb71024a6317a116c2336e5238fc17342ba2b1212d8c3fda8d34a7fcc6559",
+      "monitor_sha256": "97a8d9e65a7d47f5d07b795fd2434c1e668da20bc50471a2b465488bf74dfba4",
+      "offset": 0,
+      "pairs": 1536,
+      "protocol": "adb4f7caeb05fd83434f1ff74a24eb18ccfe4a4eccb81d1942e64df1133d57dd",
+      "resources": {
+        "cpu_s": 322.96,
+        "elapsed_s": 328.78,
+        "peak_load": 12.65,
+        "platform": "macOS",
+        "priority": 19,
+        "python": "3.12.12",
+        "rss_peak_mib": 222.6,
+        "samples": 98
+      }
+    },
+    {
+      "games_sha256": "cbb217de6f5ed3073fde2939483e86912c2c7afa4f123755abf076aa3996ffe0",
+      "monitor_sha256": "bbb45293a77091a539ac7f07da5a8955cabd86fdb3ae527d5837e8a565aa9df5",
+      "offset": 1536,
+      "pairs": 1536,
+      "protocol": "adb4f7caeb05fd83434f1ff74a24eb18ccfe4a4eccb81d1942e64df1133d57dd",
+      "resources": {
+        "cpu_s": 317.78,
+        "elapsed_s": 323.18,
+        "peak_load": 13.59,
+        "platform": "macOS",
+        "priority": 19,
+        "python": "3.12.12",
+        "rss_peak_mib": 227.7,
+        "samples": 98
+      }
+    },
+    {
+      "games_sha256": "eb1ddcf544f0af4b830cc27ff9dc067c7b340633cedfad0fe24198fd4a481504",
+      "monitor_sha256": "311926e08538636e1403876a5799ebf41deb1d6cfaf5d8b4708b214460ee6629",
+      "offset": 3072,
+      "pairs": 1024,
+      "protocol": "adb4f7caeb05fd83434f1ff74a24eb18ccfe4a4eccb81d1942e64df1133d57dd",
+      "resources": {
+        "cpu_s": 206.96,
+        "elapsed_s": 209.06,
+        "peak_load": 11.72,
+        "platform": "macOS",
+        "priority": 19,
+        "python": "3.12.12",
+        "rss_peak_mib": 221.7,
+        "samples": 66
+      }
+    }
+  ],
+  "elapsed_s": 861.02,
+  "games": 8192,
+  "passed": true,
+  "protocol": "adb4f7caeb05fd83434f1ff74a24eb18ccfe4a4eccb81d1942e64df1133d57dd",
+  "results": {
+    "ResNet": {
+      "bomb_only_signed_points": {
+        "ci95": [
+          0.0449515,
+          0.0898141
+        ],
+        "mean": 0.0673828
+      },
+      "deals": 4096,
+      "decisions_candidate_opponent": [
+        124614,
+        127319
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 2554,
+      "games": 8192,
+      "games_with_override": 1621,
+      "landlord_wins": 1693,
+      "mean_us_candidate_opponent": [
+        5037.519,
+        1726.594
+      ],
+      "net_by_role": {
+        "farmers": {
+          "ci95": [
+            0.6901064,
+            0.902667
+          ],
+          "mean": 0.7963867
+        },
+        "landlord": {
+          "ci95": [
+            -0.5585934,
+            -0.3388675
+          ],
+          "mean": -0.4487305
+        }
+      },
+      "overrides": {
+        "finish": 215,
+        "locked_multiplier": 326,
+        "proof": 10,
+        "win_advisor": 1361
+      },
+      "passed": true,
+      "removed_actions_candidate_opponent": [
+        0,
+        0
+      ],
+      "team_net": {
+        "ci95": [
+          0.1278894,
+          0.2197668
+        ],
+        "mean": 0.1738281
+      },
+      "win_credit": {
+        "ci95": [
+          0.5118995,
+          0.5249658
+        ],
+        "mean": 0.5184326
+      },
+      "wins_per_pair": {
+        "0": 300,
+        "1": 3345,
+        "2": 451
+      }
+    }
+  },
+  "stage": "primary"
+}

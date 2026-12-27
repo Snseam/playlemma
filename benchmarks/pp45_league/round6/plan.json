@@ -1,0 +1,14 @@
+{
+  "scope": "PP45 public opening diagnostic, frozen sample count, no policy change",
+  "pilot": "first 16 previously fixed candidate pairs in round3/bias.jsonl, no outcome labels",
+  "pilot_worlds": 8,
+  "batches": {"a": 991600001, "b": 991700001},
+  "scan_cap": 640, "target": 32, "worlds": 64,
+  "candidates": "first 32 V12 deep vs round2 paired opening disagreements in ascending seed order, both use same shortlist and 576 estimates",
+  "draw": "random.Random('pp45-risk6-v1/'+show(own)).sample(remaining_30,15), same simulated hands on both leads",
+  "score": "maximum over two leads of fraction of worlds with >=2 legal replies and max minus min free lead plays >=2",
+  "label": "either action differs in winner between frozen e11 and complete V12 deep continuation on same unseen deal, after feature freeze",
+  "ties": "ascending registration index",
+  "metric": "fraction of positive deals in top quarter, compared to 0.25; cluster bootstrap resample deals and rerank 20000 times, 270606, percentile CI; Wilson interval also reported",
+  "decision": "both batches must each have >=10 positive deals and both CI lower bounds >0.25; otherwise insufficient if <10 or incomplete, else fail. No gameplay strength inference."
+}

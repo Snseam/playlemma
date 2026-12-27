@@ -1,0 +1,83 @@
+{
+  "utc": "2026-12-26T17:55:13.062953+00:00",
+  "definition": {
+    "plan": {
+      "rules": "GD108-v1",
+      "splits": {
+        "smoke": [
+          85400001,
+          13
+        ],
+        "train": [
+          85410001,
+          3900
+        ],
+        "validation": [
+          85420001,
+          260
+        ],
+        "pilot": [
+          85430001,
+          130
+        ],
+        "development": [
+          85440001,
+          1560
+        ]
+      },
+      "params": {
+        "trees": 66,
+        "depth": 4,
+        "shrinkage": 0.08,
+        "ridge": 50.0,
+        "min_leaf": 95,
+        "bonus_head": 2.0,
+        "margins": [
+          0.0,
+          0.08,
+          0.15,
+          0.25,
+          0.4,
+          0.65
+        ]
+      },
+      "pair": "V7-V5",
+      "sides": [
+        0,
+        1
+      ],
+      "level": "2 + offset % 13",
+      "primary": "development: both marginal 95% lower bounds > 0 net and > 0.5 heads",
+      "role": "pilot is a sanity check only; no tuning or pooling",
+      "bootstrap": {
+        "seed": 12341,
+        "replicates": 4000,
+        "unit": "one deal, both assignments"
+      }
+    },
+    "sha256": {
+      "projects/guandan/cards.py": "4db5d2c11568ec07508a946aba9e8da6f71d38ee539b264d7a548b9ddf82b228",
+      "projects/guandan/game.py": "d4f5489f8c8bb2e945e11f300ebc90ac4d3395842496411ce572e9142038b743",
+      "engines/guandan/search.py": "3efebfe1aecea7458ced63bfbb4279be05d93d20f159d3c00e938c6c38de5873",
+      "engines/guandan/policy.py": "9fb2e43a961653d2cc2689233847bb0e2aa42e4f8dbcefeb36e4a1dc52de957c",
+      "benchmarks/guandan/opponent.py": "c8785869bdbc5ead2627d9590227299b7f2229c1c69cbcbf825cf10b4d8d7f4d",
+      "benchmarks/guandan/run.py": "2a1b877d283a317d107a07e395ac723ccc84c1ddc544ccb3bcedd34b28ba305b",
+      "engines/guandan/tempo.py": "1498ff35280bd6e462ee51b4690999507cc20794b054535900b04bbce4d5397c",
+      "engines/guandan/structure.py": "fca9ae83dbc3399a1155cb1f09943f5734e24643b73cb34690d4c2ed7193d1c3",
+      "engines/guandan/rerank.py": "1652b50d4c9fc805593c9854faea34ae2f2cb9481a0d869e21a0113df049bde4",
+      "engines/guandan/endgame.py": "93258767f355695e47599792bf287dfb9509dd9165a7e2d0af63e280e3d6e0ca",
+      "research/guandan/initiative.py": "0ddbd9b06dae402f3aa4da42c5228cbe3a19f618bc7ac0b0bf4e83234dca93b5",
+      "benchmarks/guandan/initiative/collect.py": "e15031d0650ca72e02b435edd141d20cb0c0dbd3a3d5133f1544f60aac2afd08",
+      "benchmarks/guandan/initiative/train.py": "d8eb52bf80c2ae0a476cee95360a0e3aff42d43eca09914091f89ce9e022706b",
+      "benchmarks/guandan/initiative/match.py": "367e7cd29a8276032e3d1a39ee8351e2ee2fced8a131df75038fa9c65f28e6ba",
+      "benchmarks/guandan/initiative/smoke.jsonl": "b3b1c160e2f56479ebc43cf5e24525880945e42e5e2d640f24240a1b4bcbb7ea",
+      "benchmarks/guandan/initiative/train.jsonl": "7c75695181d538bde323586bcad086d88ff7760a5a1e730c2d128c5e09495dc0",
+      "benchmarks/guandan/initiative/validation.jsonl": "e163acaf4d098af225a226d9d06e412858e04aef4156687ad4ce869d974f45d2",
+      "benchmarks/guandan/initiative/smoke.json": "5825134e8fe369e73b1c69b09314f0b8b256ecdeb5303c1f8be2340965a5ad44",
+      "benchmarks/guandan/initiative/train.json": "d5af621ccd9b23af708eb9afe9b488a6914c494bd24ddcde17df09e5310f7e47",
+      "benchmarks/guandan/initiative/validation.json": "85bc0c0f605ceaa7a120f71d9cbf18ef2481fa81bea83a61f366105a76018eac",
+      "benchmarks/guandan/initiative/model.json": "4f739f92e1cf96490a7409153f8a15f74a9b467596ab651377ee32cbcaf3c558",
+      "benchmarks/guandan/initiative/training.json": "3ae9a14f65d1f02e7592837ccd810cd91d2fa7688cc6e9c806876d5efe47aded"
+    }
+  }
+}

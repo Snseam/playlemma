@@ -1,0 +1,118 @@
+{
+  "utc": "2026-12-26T15:41:16.556627+00:00",
+  "definition": {
+    "plan": {
+      "development": [
+        84400001,
+        84400213
+      ],
+      "first_seed": 84560001,
+      "level": "2 + offset % 13",
+      "games_per_deal": 2,
+      "deals": {
+        "V4-V2": 390,
+        "V4-V3": 390,
+        "V4-AI7": 260,
+        "V4-DanZero": 260,
+        "V4-DanLM": 104,
+        "Plus-DanZero": 156,
+        "Plus-DanLM": 156
+      },
+      "primary": "V4-V2 lower 95% bound on average signed points > 0",
+      "external_success": "both paired marginal 95% lower bounds: points > 0 AND wins > 0.5",
+      "bootstrap": {
+        "seed": 12341,
+        "replicates": 4000,
+        "unit": "one deal, both assignments"
+      }
+    },
+    "hashes": {
+      "benchmarks/guandan/frontier/external.py": "6320639b457d336e790a7bc9bf04aa387921798eb783df101c7deee52825c0e8",
+      "benchmarks/guandan/frontier/match.py": "8516e293b33e8ba08784a734f506861422c1d643b51fc6943ceaf5a91e92f250",
+      "benchmarks/guandan/frontier/plus.py": "61d05106fc8618bbb20662944cc3b4bfe001355f2bdbd318767285335cb7ca28",
+      "benchmarks/guandan/opponent.py": "c8785869bdbc5ead2627d9590227299b7f2229c1c69cbcbf825cf10b4d8d7f4d",
+      "benchmarks/guandan/run.py": "2a1b877d283a317d107a07e395ac723ccc84c1ddc544ccb3bcedd34b28ba305b",
+      "benchmarks/guandan/v3/protocol.json": "f02df6dec046f86ac565af655f9e97fbac2b7e5425cbe46b43c68050251b8212",
+      "engines/guandan/endgame.py": "93258767f355695e47599792bf287dfb9509dd9165a7e2d0af63e280e3d6e0ca",
+      "engines/guandan/policy.py": "9fb2e43a961653d2cc2689233847bb0e2aa42e4f8dbcefeb36e4a1dc52de957c",
+      "engines/guandan/rerank.py": "1652b50d4c9fc805593c9854faea34ae2f2cb9481a0d869e21a0113df049bde4",
+      "engines/guandan/search.py": "3efebfe1aecea7458ced63bfbb4279be05d93d20f159d3c00e938c6c38de5873",
+      "engines/guandan/structure.py": "fca9ae83dbc3399a1155cb1f09943f5734e24643b73cb34690d4c2ed7193d1c3",
+      "engines/guandan/v3.json": "e228ca4681b75259c457662b13c3ce2bb2dd80c3ce2ee8cb1c7fefd436997e5e",
+      "projects/guandan/cards.py": "4db5d2c11568ec07508a946aba9e8da6f71d38ee539b264d7a548b9ddf82b228",
+      "projects/guandan/game.py": "d4f5489f8c8bb2e945e11f300ebc90ac4d3395842496411ce572e9142038b743",
+      "research/guandan/danzero_check.py": "c270ea4ccc1ed751a72fd081919ddf4c4873a58aa2316a882321c7b176d18386"
+    },
+    "upstream": {
+      "competition/mysolve.py": [
+        "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/ai7/mysolve.py",
+        "eb48e088fb2ae9ea196301df0378f21b025ffb7d3d68358f17301b2ad7ab0ecb"
+      ],
+      "dz/client0.py": [
+        "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/client0.py",
+        "0832e5fc1e886a4d70aaf4269674f7a1568ade11e807177d55fc538a384dd09b"
+      ],
+      "dz/util.py": [
+        "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/util.py",
+        "689243c288d4622ee61d608b6ca363fed21c617020eca5df4fb27003de99c115"
+      ],
+      "dz/q_network.ckpt": [
+        "submit-paper/Danzero_plus/e2b900b01096e0743de945f9963df35cd544f36d/wintest/danzero/q_network.ckpt",
+        "a6f132e50e205709c0efdb1b550d935c5bfc313b21726b0e70e300b6cd7ea1a3"
+      ],
+      "lm/LICENSE": [
+        "dashidhy/DanLM/88a9f0e2c6104bc5be54ca04f8b5d64959e7d2c6/LICENSE",
+        "b13d119e611ea2f65e71d9fd67897c64e405214fd0a0f522a688ac7c604d83b3"
+      ],
+      "lm/model.py": [
+        "dashidhy/DanLM/88a9f0e2c6104bc5be54ca04f8b5d64959e7d2c6/linux/danlm/model.py",
+        "17065b8df972332b83f74b721c9c386cf91e86548889e6aa58b8c7ae76c3000b"
+      ],
+      "lm/encoder.py": [
+        "dashidhy/DanLM/88a9f0e2c6104bc5be54ca04f8b5d64959e7d2c6/linux/danlm/encoder.py",
+        "b047657ddbed7ef97d9ca9dfc295bee88d5857329cfbdb621b1280236fba22de"
+      ],
+      "lm/reference.json": [
+        "dashidhy/DanLM/88a9f0e2c6104bc5be54ca04f8b5d64959e7d2c6/linux/tests/reference.json",
+        "a4430fad195fdd8d3f8004d97705747b1c9c4dc9c2ce4bda3a457b5a1e903a17"
+      ],
+      "lm/dansformer_v1_best_eval.pt": [
+        "dashidhy/DanLM/88a9f0e2c6104bc5be54ca04f8b5d64959e7d2c6/ckpts/DanLM_v1/dansformer_v1_best_eval.pt",
+        "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244"
+      ]
+    }
+  },
+  "danzero": {
+    "decisions": 1001,
+    "rows": 31296,
+    "mismatches": 0,
+    "examples": []
+  },
+  "danlm": {
+    "decisions": 63,
+    "max_abs_error": 1.9669532775878906e-06,
+    "hands": 7,
+    "candidate_differences": [
+      [
+        "cand_wild_pair_fh",
+        0,
+        12
+      ],
+      [
+        "cand_wild_variants",
+        0,
+        12
+      ],
+      [
+        "cand_level_tube",
+        0,
+        12
+      ],
+      [
+        "cand_level_straight_flush",
+        0,
+        12
+      ]
+    ]
+  }
+}

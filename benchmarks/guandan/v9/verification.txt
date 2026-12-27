@@ -1,0 +1,6 @@
+Sun Dec 27 06:31:13 UTC 2026
+benchmarks.guandan.v9.match sample
+replay 3120 actions 266004 V9 recomputed 130049 DanLM recomputed 1576 opponent games 36
+nice -n 15 research/guandan/cache/py -m benchmarks.guandan.v9.match sample  53.67s user 2.29s system 98% cpu 57.083 total
+Sun Dec 27 06:32:11 UTC 2026
+All checks passed.

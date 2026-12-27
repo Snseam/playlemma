@@ -1,0 +1,125 @@
+{
+  "result": {
+    "deals": 13,
+    "games": 78,
+    "distinct_paths": 14,
+    "shared_nodes": 1273,
+    "schedule": "pilot",
+    "standalone_deals": 13,
+    "every": 1,
+    "stats": {
+      "Take-V5": {
+        "net": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "win": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ]
+        },
+        "counts": {
+          "both_loss_split_both_win_1": 13,
+          "wins": 13,
+          "net": 0,
+          "moves": 2470,
+          "Take_eligible": 223,
+          "Take_changes": 0,
+          "Take_changed_games": 0,
+          "V5_eligible": 223,
+          "V5_changes": 0,
+          "V5_changed_games": 0
+        },
+        "both_positive": false
+      },
+      "V7-V5": {
+        "net": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "win": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ]
+        },
+        "counts": {
+          "both_loss_split_both_win_1": 13,
+          "wins": 13,
+          "net": 0,
+          "moves": 2460,
+          "V7_eligible": 224,
+          "V7_changes": 1,
+          "V7_changed_games": 1,
+          "V5_eligible": 222,
+          "V5_changes": 0,
+          "V5_changed_games": 0,
+          "V7_opponent_pass": 1
+        },
+        "both_positive": false
+      },
+      "Take-V7": {
+        "net": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "win": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ]
+        },
+        "counts": {
+          "both_loss_split_both_win_1": 13,
+          "wins": 13,
+          "net": 0,
+          "moves": 2460,
+          "Take_eligible": 222,
+          "Take_changes": 0,
+          "Take_changed_games": 0,
+          "V7_eligible": 224,
+          "V7_changes": 1,
+          "V7_changed_games": 1,
+          "V7_opponent_pass": 1
+        },
+        "both_positive": false
+      },
+      "Take_minus_V7_vs_V5": {
+        "net": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "win": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "counts": {}
+      }
+    }
+  },
+  "standalone_wall_s": {
+    "Take-V5": 0.6983251660130918,
+    "V7-V5": 0.692379790591076,
+    "Take-V7": 0.7406727490015328
+  },
+  "verification_s": 2.365
+}

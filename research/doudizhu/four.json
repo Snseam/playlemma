@@ -1,0 +1,16 @@
+{
+  "cases": 79,
+  "worlds": 817,
+  "physical": 1131,
+  "both_choose": 29,
+  "cards": {
+    "4": 52,
+    "3": 15,
+    "6": 5,
+    "5": 7
+  },
+  "landlord_single": 71,
+  "sha256": "5bc721925f2937378e1407a67a61a8cd26e5bf36cf0edcddf6d18d0e2540a468",
+  "mismatches": 0,
+  "seconds": 17.213
+}

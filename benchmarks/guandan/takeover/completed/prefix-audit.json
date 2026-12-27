@@ -1,0 +1,20 @@
+{
+  "protocol": "4df810af9e5639b32aac85fd5415530d8bae562b2557933fb19b47980277de2b",
+  "manifest": "884fc6b7070a85f1a97cf19ea554b5feebcf7cb3039b16c939e08a1243fdde52",
+  "deals": 2080,
+  "games": 12480,
+  "unique_paths": 2394,
+  "first": [
+    85510001,
+    2
+  ],
+  "last": [
+    85512080,
+    14
+  ],
+  "next": [
+    85512081,
+    2
+  ],
+  "wall_s": 27.662
+}

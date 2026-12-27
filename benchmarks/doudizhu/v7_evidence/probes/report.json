@@ -1,0 +1,362 @@
+{
+  "development": {
+    "deals": 64,
+    "first": 81002001,
+    "games": 512,
+    "monitoring": {
+      "ci_peak": 0,
+      "elapsed_s": 115.98,
+      "host_busy_pct": 42.33,
+      "min_available_mib": 10144,
+      "min_disk_mib": 7381,
+      "peak_load": 7.37,
+      "samples": 138
+    },
+    "overrides": null,
+    "policy_reasons": {
+      "finish": 280,
+      "locked_multiplier": 40,
+      "network": 7536,
+      "proof": 14
+    },
+    "results": {
+      "FPDou-score": {
+        "bomb_only_signed_points": {
+          "ci95": [
+            -0.0627572,
+            0.3127572
+          ],
+          "mean": 0.125
+        },
+        "deals": 64,
+        "decisions_candidate_opponent": [
+          1954,
+          1991
+        ],
+        "draw_deals": 0,
+        "farmer_wins": 41,
+        "games": 128,
+        "landlord_wins": 30,
+        "mean_us_candidate_opponent": [
+          64111.909,
+          78110.603
+        ],
+        "passed": false,
+        "team_net": {
+          "ci95": [
+            -0.0803601,
+            0.6741101
+          ],
+          "mean": 0.296875
+        },
+        "win_credit": {
+          "ci95": [
+            0.4887836,
+            0.6205914
+          ],
+          "mean": 0.5546875
+        }
+      },
+      "FPDou-winrate": {
+        "bomb_only_signed_points": {
+          "ci95": [
+            -0.0323919,
+            0.2823919
+          ],
+          "mean": 0.125
+        },
+        "deals": 64,
+        "decisions_candidate_opponent": [
+          1937,
+          1938
+        ],
+        "draw_deals": 0,
+        "farmer_wins": 41,
+        "games": 128,
+        "landlord_wins": 24,
+        "mean_us_candidate_opponent": [
+          63724.508,
+          77961.529
+        ],
+        "passed": false,
+        "team_net": {
+          "ci95": [
+            -0.0647839,
+            0.5647839
+          ],
+          "mean": 0.25
+        },
+        "win_credit": {
+          "ci95": [
+            0.4521995,
+            0.5634255
+          ],
+          "mean": 0.5078125
+        }
+      },
+      "PerfectDou": {
+        "bomb_only_signed_points": {
+          "ci95": [
+            0.041569,
+            0.349056
+          ],
+          "mean": 0.1953125
+        },
+        "deals": 64,
+        "decisions_candidate_opponent": [
+          2034,
+          2044
+        ],
+        "draw_deals": 0,
+        "farmer_wins": 44,
+        "games": 128,
+        "landlord_wins": 29,
+        "mean_us_candidate_opponent": [
+          67358.435,
+          18323.593
+        ],
+        "passed": true,
+        "team_net": {
+          "ci95": [
+            0.1015595,
+            0.7109405
+          ],
+          "mean": 0.40625
+        },
+        "win_credit": {
+          "ci95": [
+            0.5131159,
+            0.6275091
+          ],
+          "mean": 0.5703125
+        }
+      },
+      "ResNet": {
+        "bomb_only_signed_points": {
+          "ci95": [
+            -0.0006856,
+            0.2975606
+          ],
+          "mean": 0.1484375
+        },
+        "deals": 64,
+        "decisions_candidate_opponent": [
+          1945,
+          1977
+        ],
+        "draw_deals": 0,
+        "farmer_wins": 46,
+        "games": 128,
+        "landlord_wins": 25,
+        "mean_us_candidate_opponent": [
+          66163.545,
+          18127.105
+        ],
+        "passed": true,
+        "team_net": {
+          "ci95": [
+            0.0893988,
+            0.6918512
+          ],
+          "mean": 0.390625
+        },
+        "win_credit": {
+          "ci95": [
+            0.5007045,
+            0.6086705
+          ],
+          "mean": 0.5546875
+        }
+      }
+    },
+    "sha256": "8ff0b6466c0cc95ef4fc6baa54a8133ffbc5be143744c53fbd8dd3e7ca7d9325"
+  },
+  "interrupted": {
+    "differences_excluding_time": 0,
+    "included_in_estimate": false,
+    "monitoring": {
+      "ci_peak": 0,
+      "elapsed_s": 95.27,
+      "host_busy_pct": 85.27,
+      "min_available_mib": 8265,
+      "min_disk_mib": 7381,
+      "peak_load": 14.77,
+      "samples": 104
+    },
+    "pairs_matched": 126,
+    "reason": "Host free-memory floor of 8300 MiB on 16 workers",
+    "sha256": "a1d9cd27a85907a09bf1665e0e67488b92bfeb0916187fa046080e630004e6e6"
+  },
+  "pilot": {
+    "deals": 2,
+    "first": 81001001,
+    "games": 16,
+    "monitoring": {
+      "ci_peak": 0,
+      "elapsed_s": 11.57,
+      "host_busy_pct": 10.22,
+      "min_available_mib": 11870,
+      "min_disk_mib": 7381,
+      "peak_load": 0.56,
+      "samples": 16
+    },
+    "overrides": null,
+    "policy_reasons": {
+      "finish": 12,
+      "locked_multiplier": 3,
+      "network": 303
+    },
+    "results": {
+      "FPDou-score": {
+        "bomb_only_signed_points": {
+          "ci95": [
+            -0.48,
+            1.48
+          ],
+          "mean": 0.5
+        },
+        "deals": 2,
+        "decisions_candidate_opponent": [
+          87,
+          94
+        ],
+        "draw_deals": 0,
+        "farmer_wins": 2,
+        "games": 4,
+        "landlord_wins": 1,
+        "mean_us_candidate_opponent": [
+          31796.775,
+          34996.386
+        ],
+        "passed": false,
+        "team_net": {
+          "ci95": [
+            -0.96,
+            2.96
+          ],
+          "mean": 1.0
+        },
+        "win_credit": {
+          "ci95": [
+            0.26,
+            1.24
+          ],
+          "mean": 0.75
+        }
+      },
+      "FPDou-winrate": {
+        "bomb_only_signed_points": {
+          "ci95": [
+            0.26,
+            1.24
+          ],
+          "mean": 0.75
+        },
+        "deals": 2,
+        "decisions_candidate_opponent": [
+          81,
+          80
+        ],
+        "draw_deals": 0,
+        "farmer_wins": 2,
+        "games": 4,
+        "landlord_wins": 1,
+        "mean_us_candidate_opponent": [
+          31545.568,
+          38168.071
+        ],
+        "passed": false,
+        "team_net": {
+          "ci95": [
+            0.52,
+            2.48
+          ],
+          "mean": 1.5
+        },
+        "win_credit": {
+          "ci95": [
+            0.26,
+            1.24
+          ],
+          "mean": 0.75
+        }
+      },
+      "PerfectDou": {
+        "bomb_only_signed_points": {
+          "ci95": [
+            0.26,
+            1.24
+          ],
+          "mean": 0.75
+        },
+        "deals": 2,
+        "decisions_candidate_opponent": [
+          74,
+          67
+        ],
+        "draw_deals": 0,
+        "farmer_wins": 2,
+        "games": 4,
+        "landlord_wins": 1,
+        "mean_us_candidate_opponent": [
+          33152.163,
+          17649.424
+        ],
+        "passed": false,
+        "team_net": {
+          "ci95": [
+            0.52,
+            2.48
+          ],
+          "mean": 1.5
+        },
+        "win_credit": {
+          "ci95": [
+            0.26,
+            1.24
+          ],
+          "mean": 0.75
+        }
+      },
+      "ResNet": {
+        "bomb_only_signed_points": {
+          "ci95": [
+            -0.48,
+            1.48
+          ],
+          "mean": 0.5
+        },
+        "deals": 2,
+        "decisions_candidate_opponent": [
+          76,
+          76
+        ],
+        "draw_deals": 0,
+        "farmer_wins": 2,
+        "games": 4,
+        "landlord_wins": 1,
+        "mean_us_candidate_opponent": [
+          33388.743,
+          12240.703
+        ],
+        "passed": false,
+        "team_net": {
+          "ci95": [
+            -0.96,
+            2.96
+          ],
+          "mean": 1.0
+        },
+        "win_credit": {
+          "ci95": [
+            0.26,
+            1.24
+          ],
+          "mean": 0.75
+        }
+      }
+    },
+    "sha256": "b3beaf26fa5176f3f03b8c0905eca28888a88afc3463badf3f2691346bff6e27"
+  }
+}
+

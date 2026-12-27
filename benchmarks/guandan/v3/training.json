@@ -1,0 +1,29 @@
+{
+  "evidence": {
+    "train": {
+      "states": 1508,
+      "alternatives": 2777,
+      "changes": 106,
+      "zero_mse": 2.181130716600648,
+      "fit_mse": 1.974073968277451,
+      "mean_change_per_state": 0.007294429708222812,
+      "beneficial": 20,
+      "harmful": 15,
+      "rows_sha256": "88d4502f793437e1c43dc55920cb1619697bb4f9aee267b2e1be360e9c0a924b"
+    },
+    "validation": {
+      "states": 303,
+      "alternatives": 547,
+      "changes": 21,
+      "zero_mse": 2.1389396709323583,
+      "fit_mse": 2.0436188615946196,
+      "mean_change_per_state": 0.036303630363036306,
+      "beneficial": 6,
+      "harmful": 2,
+      "rows_sha256": "b66e81f00beda902925c5e78c881d343180454ae2a1fdc2cfbe2c391fbf4eda0"
+    }
+  },
+  "wall_s": 10.705,
+  "python": "3.12.12",
+  "machine": "arm64"
+}

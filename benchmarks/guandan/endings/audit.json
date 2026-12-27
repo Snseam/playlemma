@@ -1,0 +1,120 @@
+{
+  "python": "3.12.11",
+  "machine": "arm64",
+  "wall_s": 13.609,
+  "digest": "ce20806b7f1234a961fffba64a1831796d7ade86f5f29a3e69a1a7e5e75811ac",
+  "stats": {
+    "duel": {
+      "positions": 224,
+      "decisions": 955,
+      "source_deals": 90,
+      "allocations": 224,
+      "solved": 224,
+      "mixed_solved": 0,
+      "mixed_gain": 0,
+      "agents": {
+        "V2": {
+          "suboptimal": 13,
+          "total_loss": 13,
+          "mean_loss": 0.05803571428571429,
+          "ci95": [
+            0.029556650246305417,
+            0.0903954802259887
+          ]
+        },
+        "V5": {
+          "suboptimal": 0,
+          "total_loss": 0,
+          "mean_loss": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "AI7": {
+          "suboptimal": 7,
+          "total_loss": 7,
+          "mean_loss": 0.03125,
+          "ci95": [
+            0.00909090909090909,
+            0.05803571428571429
+          ]
+        },
+        "DanZero": {
+          "suboptimal": 5,
+          "total_loss": 5,
+          "mean_loss": 0.022321428571428572,
+          "ci95": [
+            0.004830917874396135,
+            0.04390243902439024
+          ]
+        },
+        "DanLM": {
+          "suboptimal": 2,
+          "total_loss": 2,
+          "mean_loss": 0.008928571428571428,
+          "ci95": [
+            0.0,
+            0.023255813953488372
+          ]
+        }
+      }
+    },
+    "hidden": {
+      "positions": 93,
+      "decisions": 236,
+      "source_deals": 64,
+      "allocations": 408,
+      "solved": 93,
+      "mixed_solved": 93,
+      "mixed_gain": 0,
+      "agents": {
+        "V2": {
+          "suboptimal": 12,
+          "total_loss": 13,
+          "mean_loss": 0.13978494623655913,
+          "ci95": [
+            0.07142857142857142,
+            0.21212121212121213
+          ]
+        },
+        "V5": {
+          "suboptimal": 0,
+          "total_loss": 0,
+          "mean_loss": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "AI7": {
+          "suboptimal": 11,
+          "total_loss": 12,
+          "mean_loss": 0.12903225806451613,
+          "ci95": [
+            0.061224489795918366,
+            0.20408163265306123
+          ]
+        },
+        "DanZero": {
+          "suboptimal": 8,
+          "total_loss": 8,
+          "mean_loss": 0.08602150537634409,
+          "ci95": [
+            0.034482758620689655,
+            0.14736842105263157
+          ]
+        },
+        "DanLM": {
+          "suboptimal": 4,
+          "total_loss": 4,
+          "mean_loss": 0.043010752688172046,
+          "ci95": [
+            0.009433962264150943,
+            0.08695652173913043
+          ]
+        }
+      }
+    }
+  }
+}

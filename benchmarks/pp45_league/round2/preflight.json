@@ -1,0 +1,42 @@
+{
+  "windows": {
+    "pilot": [
+      971000001,
+      8
+    ],
+    "clock": [
+      974000001,
+      1300
+    ],
+    "a": [
+      972000001,
+      1024
+    ],
+    "b": [
+      973000001,
+      1024
+    ]
+  },
+  "new_deals": 3356,
+  "previous_deals": 312416,
+  "historical_groups": {
+    "v12_v13_formal_v14_fleet": 102912,
+    "v12_train": 58316,
+    "v12_fleet": 115712,
+    "v12_dev_source_ranges": 17408,
+    "v13_train": 12288,
+    "v13_dev": 2048,
+    "timing": 4200,
+    "league13": 4128,
+    "round1_and_opening_reservations": 15884
+  },
+  "frozen_files": 53,
+  "seed_overlap": 0,
+  "unordered_hand_pair_overlap": 0,
+  "deal_hashes": {
+    "pilot": "cc0a8d2704f8316f2904680d72b78433dde8e17f478c32ec27cba7ba843cbc76",
+    "clock": "e273d5c38ab39df437b8cf3adb844cdcde848725027b1282d3ded7edcef7dcb9",
+    "a": "c705bd717e44ace2e3453337cc45ce9e085cb771f6dfa8bf5a04902b49bbde1e",
+    "b": "ccdd2fb3f6c8dda5d9cdf4c1c14dafee62f47844caeb2cc0bd98d3a4d7d68fc0"
+  }
+}

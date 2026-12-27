@@ -1,0 +1,131 @@
+{
+  "groups": {
+    "FPDou-score": {
+      "both_lost": 58,
+      "both_won": 133,
+      "games": 2048,
+      "holm_sign_p": 1.196106088979383e-07,
+      "largest_favorable_sum": 24,
+      "sign_p": 5.864174969351094e-08,
+      "split": 833,
+      "team_net": {
+        "ci95": [
+          0.1542511,
+          0.3359833
+        ],
+        "mean": 0.2451172
+      },
+      "win_credit": {
+        "ci95": [
+          0.5235799,
+          0.5496623
+        ],
+        "mean": 0.5366211
+      },
+      "wins": 1099,
+      "without_one_best_pair_net": {
+        "ci95": [
+          0.1455097,
+          0.3217435
+        ],
+        "mean": 0.2336266
+      }
+    },
+    "FPDou-winrate": {
+      "both_lost": 133,
+      "both_won": 228,
+      "games": 4096,
+      "holm_sign_p": 6.529478187533561e-07,
+      "largest_favorable_sum": 32,
+      "sign_p": 6.529478187533561e-07,
+      "split": 1687,
+      "team_net": {
+        "ci95": [
+          0.3693524,
+          0.5056476
+        ],
+        "mean": 0.4375
+      },
+      "win_credit": {
+        "ci95": [
+          0.514155,
+          0.5322317
+        ],
+        "mean": 0.5231934
+      },
+      "wins": 2143,
+      "without_one_best_pair_net": {
+        "ci95": [
+          0.3633664,
+          0.4964284
+        ],
+        "mean": 0.4298974
+      }
+    },
+    "PerfectDou": {
+      "both_lost": 50,
+      "both_won": 191,
+      "games": 2048,
+      "holm_sign_p": 5.320452045943069e-20,
+      "largest_favorable_sum": 32,
+      "sign_p": 1.3301130114857673e-20,
+      "split": 783,
+      "team_net": {
+        "ci95": [
+          0.332061,
+          0.5487984
+        ],
+        "mean": 0.4404297
+      },
+      "win_credit": {
+        "ci95": [
+          0.5545946,
+          0.5831007
+        ],
+        "mean": 0.5688477
+      },
+      "wins": 1165,
+      "without_one_best_pair_net": {
+        "ci95": [
+          0.3209304,
+          0.5295095
+        ],
+        "mean": 0.4252199
+      }
+    },
+    "ResNet": {
+      "both_lost": 300,
+      "both_won": 451,
+      "games": 8192,
+      "holm_sign_p": 1.196106088979383e-07,
+      "largest_favorable_sum": 24,
+      "sign_p": 3.987020296597944e-08,
+      "split": 3345,
+      "team_net": {
+        "ci95": [
+          0.1278894,
+          0.2197668
+        ],
+        "mean": 0.1738281
+      },
+      "win_credit": {
+        "ci95": [
+          0.5118995,
+          0.5249658
+        ],
+        "mean": 0.5184326
+      },
+      "wins": 4247,
+      "without_one_best_pair_net": {
+        "ci95": [
+          0.1253404,
+          0.21654
+        ],
+        "mean": 0.1709402
+      }
+    }
+  },
+  "pairs": 8192,
+  "protocol": "adb4f7caeb05fd83434f1ff74a24eb18ccfe4a4eccb81d1942e64df1133d57dd",
+  "unique_deals": 6144
+}

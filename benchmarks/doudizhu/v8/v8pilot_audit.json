@@ -1,0 +1,101 @@
+{
+  "candidate": {
+    "bomb_only_signed_points": {
+      "ci95": [
+        -0.162721,
+        0.350221
+      ],
+      "mean": 0.09375
+    },
+    "deals": 16,
+    "decisions_candidate_opponent": [
+      447,
+      463
+    ],
+    "draw_deals": 0,
+    "farmer_wins": 9,
+    "games": 32,
+    "landlord_wins": 8,
+    "mean_us_candidate_opponent": [
+      8382.176,
+      2567.113
+    ],
+    "passed": false,
+    "team_net": {
+      "ci95": [
+        -0.3557522,
+        0.7307522
+      ],
+      "mean": 0.1875
+    },
+    "win_credit": {
+      "ci95": [
+        0.47,
+        0.5925
+      ],
+      "mean": 0.53125
+    }
+  },
+  "control": {
+    "bomb_only_signed_points": {
+      "ci95": [
+        -0.162721,
+        0.350221
+      ],
+      "mean": 0.09375
+    },
+    "deals": 16,
+    "decisions_candidate_opponent": [
+      443,
+      461
+    ],
+    "draw_deals": 0,
+    "farmer_wins": 9,
+    "games": 32,
+    "landlord_wins": 8,
+    "mean_us_candidate_opponent": [
+      7719.901,
+      2629.898
+    ],
+    "passed": false,
+    "team_net": {
+      "ci95": [
+        -0.3557522,
+        0.7307522
+      ],
+      "mean": 0.1875
+    },
+    "win_credit": {
+      "ci95": [
+        0.47,
+        0.5925
+      ],
+      "mean": 0.53125
+    }
+  },
+  "delta_net": {
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "mean": 0.0
+  },
+  "delta_wp": {
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "mean": 0.0
+  },
+  "events": {
+    "changed_games": 2,
+    "farmers_changed": 2,
+    "farmers_net_delta": 0,
+    "farmers_wins_delta": 0,
+    "interventions": 2,
+    "loss_to_win": 0,
+    "win_to_loss": 0
+  },
+  "games": 64,
+  "sha256": "6adaaf992059c895e2ce2778f15911b406909926cdaaae570ae0977f672970c3"
+}

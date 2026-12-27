@@ -1,0 +1,29 @@
+Sun Dec 27 05:45:07 UTC 2026
+benchmarks.guandan.v8.match sample
+DanZero replayed 520 policy recomputations 10
+DanLM replayed 2080 policy recomputations 26
+nice -n 15 research/guandan/cache/py -m benchmarks.guandan.v8.match sample  40.05s user 1.74s system 98% cpu 42.282 total
+research.guandan.danzero_check
+{"decisions": 1001, "rows": 31296, "mismatches": 0, "examples": []}
+unittest -v benchmarks.guandan.v8.test_native
+test_candidates (benchmarks.guandan.v8.test_native.Referee.test_candidates) ... ok
+test_dark_cards (benchmarks.guandan.v8.test_native.Referee.test_dark_cards) ... ok
+test_finish (benchmarks.guandan.v8.test_native.Referee.test_finish) ... ok
+test_learning (benchmarks.guandan.v8.test_native.Referee.test_learning) ... ok
+test_trace (benchmarks.guandan.v8.test_native.Referee.test_trace) ... ok
+test_value_model (benchmarks.guandan.v8.test_native.Referee.test_value_model) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 5.759s
+
+OK
+observations 5666 representatives checked 42270
+hidden hand permutations 795
+native trajectories 260 decisions 29575
+nice -n 15 research/guandan/cache/py -m unittest -v   5.79s user 0.05s system 99% cpu 5.874 total
+V8 from private directory containing only local runtime sources and three V8 weights, clean native build, python -I -B, torch and benchmark imports forbidden
+copied ['projects/guandan/cards.py', 'projects/guandan/game.py', 'engines/guandan/endgame.py', 'research/guandan/v8/native.py', 'research/guandan/v8/inference.py', 'research/guandan/v8/search.py', 'research/guandan/v8/cards.hpp', 'research/guandan/v8/policy.hpp', 'research/guandan/v8/counter.hpp', 'research/guandan/v8/belief.hpp', 'research/guandan/v8/value.hpp', 'research/guandan/v8/search.cpp', 'benchmarks/guandan/v8/a1/actor-2000.bin', 'benchmarks/guandan/v8/a1/belief.bin', 'benchmarks/guandan/v8/a1/return.bin']
+opener 176 三连对（到6）
+completed seed 123 level 7 plies 82 order (1, 3, 0, 2) net -3 rollouts 3432 changes 9 proofs 24
+Sun Dec 27 05:46:01 UTC 2026
+All checks passed.

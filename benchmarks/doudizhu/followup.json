@@ -1,0 +1,205 @@
+{
+  "results": [
+    {
+      "auction": true,
+      "bomb_only_signed_points": {
+        "ci95": [
+          0.5542863,
+          0.794672
+        ],
+        "mean": 0.6744792
+      },
+      "candidate": "v4.1",
+      "deals": 192,
+      "decisions_candidate_opponent": [
+        6607,
+        6399
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 133,
+      "games": 384,
+      "landlord_wins": 148,
+      "mean_us_candidate_opponent": [
+        997.383,
+        22.166
+      ],
+      "passed": true,
+      "rival": "v2",
+      "team_net": {
+        "ci95": [
+          2.1199646,
+          3.3592021
+        ],
+        "mean": 2.7395833
+      },
+      "win_credit": {
+        "ci95": [
+          0.6949586,
+          0.7685831
+        ],
+        "mean": 0.7317708
+      }
+    },
+    {
+      "auction": false,
+      "bomb_only_signed_points": {
+        "ci95": [
+          0.6250281,
+          0.8958052
+        ],
+        "mean": 0.7604167
+      },
+      "candidate": "v4.1",
+      "deals": 192,
+      "decisions_candidate_opponent": [
+        7337,
+        7098
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 148,
+      "games": 384,
+      "landlord_wins": 140,
+      "mean_us_candidate_opponent": [
+        916.112,
+        31.56
+      ],
+      "passed": true,
+      "rival": "RLCard",
+      "team_net": {
+        "ci95": [
+          1.2653278,
+          1.8075888
+        ],
+        "mean": 1.5364583
+      },
+      "win_credit": {
+        "ci95": [
+          0.7117041,
+          0.7882959
+        ],
+        "mean": 0.75
+      }
+    },
+    {
+      "auction": false,
+      "bomb_only_signed_points": {
+        "ci95": [
+          0.0762429,
+          0.1763613
+        ],
+        "mean": 0.1263021
+      },
+      "candidate": "v6",
+      "deals": 768,
+      "decisions_candidate_opponent": [
+        24979,
+        24889
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 497,
+      "games": 1536,
+      "landlord_wins": 382,
+      "mean_us_candidate_opponent": [
+        1854.673,
+        494.655
+      ],
+      "passed": true,
+      "rival": "ADP",
+      "team_net": {
+        "ci95": [
+          0.1739272,
+          0.3807603
+        ],
+        "mean": 0.2773438
+      },
+      "win_credit": {
+        "ci95": [
+          0.5564738,
+          0.5880575
+        ],
+        "mean": 0.5722656
+      }
+    },
+    {
+      "auction": false,
+      "bomb_only_signed_points": {
+        "ci95": [
+          0.1087671,
+          0.2063371
+        ],
+        "mean": 0.1575521
+      },
+      "candidate": "v6",
+      "deals": 768,
+      "decisions_candidate_opponent": [
+        24162,
+        24458
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 474,
+      "games": 1536,
+      "landlord_wins": 332,
+      "mean_us_candidate_opponent": [
+        1762.315,
+        472.564
+      ],
+      "passed": true,
+      "rival": "WP",
+      "team_net": {
+        "ci95": [
+          0.2440802,
+          0.4434198
+        ],
+        "mean": 0.34375
+      },
+      "win_credit": {
+        "ci95": [
+          0.5101743,
+          0.5393049
+        ],
+        "mean": 0.5247396
+      }
+    },
+    {
+      "auction": false,
+      "bomb_only_signed_points": {
+        "ci95": [
+          -0.0834566,
+          0.057415
+        ],
+        "mean": -0.0130208
+      },
+      "candidate": "v6",
+      "deals": 384,
+      "decisions_candidate_opponent": [
+        12148,
+        12193
+      ],
+      "draw_deals": 0,
+      "farmer_wins": 231,
+      "games": 768,
+      "landlord_wins": 158,
+      "mean_us_candidate_opponent": [
+        1720.928,
+        1660.938
+      ],
+      "passed": false,
+      "rival": "ResNet",
+      "team_net": {
+        "ci95": [
+          -0.2149957,
+          0.1056207
+        ],
+        "mean": -0.0546875
+      },
+      "win_credit": {
+        "ci95": [
+          0.4872285,
+          0.5257923
+        ],
+        "mean": 0.5065104
+      }
+    }
+  ],
+  "sha256": "bd06b9be53257dd271cf97fa1d113cf9ee1e3e1d24a62335d182578a54a372e3"
+}
