@@ -214,7 +214,7 @@ class Deployment(unittest.TestCase):
         (self.source / "projects/pp45/compact_data/v8-6.bin").write_bytes(b"damaged")
         (self.source / "adapters/guandan.py").write_text('raise RuntimeError("bad import")\n')
         partial = self.call("up", *artifacts.GAMES, "--mode", "full", "--port", str(self.port),
-                            "--offline", "--timeout", "5", code=2)
+                            "--offline", "--timeout", "15", code=2)
         self.assertEqual(set(partial["failed"]), {"guandan", "pp45"})
         self.assertIn("v8-6.bin", partial["failed"]["pp45"])
         self.assertEqual(partial["games"], ["doudizhu"])
@@ -228,7 +228,7 @@ class Deployment(unittest.TestCase):
         code = server.read_text().replace("args = parser.parse_args()",
             f"args = parser.parse_args()\n    if args.port == {self.port}: raise SystemExit(1)")
         server.write_text(code)
-        self.assertIn("原服务已恢复", self.call("update", "--timeout", "5", code=1)["error"])
+        self.assertIn("原服务已恢复", self.call("update", "--timeout", "15", code=1)["error"])
         recovered = self.call("smoke")
         self.assertNotEqual(recovered["pid"], first["pid"])
         self.assertEqual(recovered["release"], first["release"])

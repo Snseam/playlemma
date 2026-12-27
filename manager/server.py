@@ -1,6 +1,6 @@
 """Owner-only loopback UI. No deployment operations in the game server."""
 import argparse
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from http.server import BaseHTTPRequestHandler, HTTPServer, ThreadingHTTPServer
 import json
 from pathlib import Path
 import re
@@ -97,6 +97,15 @@ class Handler(BaseHTTPRequestHandler):
             self.server.lock.release()
 
 
+class LocalHTTPServer(ThreadingHTTPServer):
+    def server_bind(self):
+        # Skip socket.getfqdn() to avoid multi-second reverse-DNS stalls on macOS/offline hosts.
+        super(HTTPServer, self).server_bind()
+        host, port = self.server_address[:2]
+        self.server_name = host
+        self.server_port = port
+
+
 def manager():
     manifest = HERE / "bundle.sha256"
     digest = None
@@ -104,7 +113,7 @@ def manager():
         digest = manifest.read_text().strip()
         if not re.fullmatch(r"[a-f0-9]{64}", digest):
             raise ValueError("离线包摘要无效")
-    server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    server = LocalHTTPServer(("127.0.0.1", 0), Handler)
     server.bundle_digest = digest
     server.host = f"127.0.0.1:{server.server_port}"
     server.secret = secrets.token_urlsafe(32)

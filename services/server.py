@@ -2,7 +2,7 @@
 import argparse
 import hashlib
 from http.cookies import SimpleCookie, CookieError
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from http.server import BaseHTTPRequestHandler, HTTPServer, ThreadingHTTPServer
 import json
 from pathlib import Path
 import re
@@ -100,6 +100,15 @@ class Handler(BaseHTTPRequestHandler):
     do_POST = do_GET
 
 
+class LocalHTTPServer(ThreadingHTTPServer):
+    def server_bind(self):
+        # Skip socket.getfqdn() to avoid multi-second reverse-DNS stalls on macOS/offline hosts.
+        super(HTTPServer, self).server_bind()
+        host, port = self.server_address[:2]
+        self.server_name = host
+        self.server_port = port
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--host", default="127.0.0.1")
@@ -109,7 +118,7 @@ def main():
     parser.add_argument("--data-dir", type=Path, required=True)
     args = parser.parse_args()
     app = App(args.games, args.mode, args.data_dir)
-    with ThreadingHTTPServer((args.host, args.port), Handler) as server:
+    with LocalHTTPServer((args.host, args.port), Handler) as server:
         server.app = app
         print(f"PlayLemma http://{args.host}:{server.server_port}  {args.mode}  {', '.join(app.games)}", flush=True)
         try:

@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from contextlib import contextmanager
 import hashlib
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from http.server import BaseHTTPRequestHandler, HTTPServer, ThreadingHTTPServer
 import json
 from pathlib import Path
 import re
@@ -716,6 +716,12 @@ class Handler(BaseHTTPRequestHandler):
 
 
 class Server(ThreadingHTTPServer):
+    def server_bind(self):
+        super(HTTPServer, self).server_bind()
+        host, port = self.server_address[:2]
+        self.server_name = host
+        self.server_port = port
+
     def __init__(self, home, host="127.0.0.1", port=0, *, origin=None):
         if origin and not re.fullmatch(r"https://[a-zA-Z0-9.-]+(?::[0-9]{1,5})?", origin):
             raise ValueError("反向代理须指定 HTTPS 源，不能含路径或凭据")

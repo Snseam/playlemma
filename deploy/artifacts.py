@@ -64,7 +64,7 @@ def group(name):
     if (not parts or name != path.as_posix() or path.is_absolute() or "\\" in name
             or any(p.startswith(".") or ":" in p for p in parts)):
         return None
-    if name in ("Makefile", "requirements.txt"):
+    if name in ("Makefile", "requirements.txt", "LICENSE", "THIRD_PARTY_NOTICES.md"):
         return "common"
     if parts[0] == "wheels" and len(parts) == 2 and re.fullmatch(
             r"numpy-2\.3\.5-cp312-cp312-[\w.]+\.whl", path.name):
@@ -152,8 +152,9 @@ def from_tree(key):
                 if group(name) == key:
                     files[name] = check_file(ROOT, name)
     if key == "common":
-        for name in ("Makefile", "requirements.txt"):
-            files[name] = check_file(ROOT, name)
+        for name in ("Makefile", "requirements.txt", "LICENSE", "THIRD_PARTY_NOTICES.md"):
+            if name in ("Makefile", "requirements.txt") or (ROOT / name).is_file():
+                files[name] = check_file(ROOT, name)
     if key == "pp45":
         archive = read(ROOT / PP45 / "SHA256SUMS.json")
         for name in sorted(set(PP45_DATA) | {n for n in archive if n.endswith(NATIVE)}):
