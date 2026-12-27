@@ -10,6 +10,7 @@ from benchmarks.backend import (
     compact,
     continuation,
     danzero,
+    danzero_trial,
     dz_choice,
     endings,
     external_audit,
@@ -580,6 +581,35 @@ def summary(folder=RESULTS):
                     key,
                 )
             record(key, name, "external_order_only" if calls else "unchanged")
+
+    # This is a separate float32 replay, without a native ranking library.
+    # Preserve the round-five comparison and count this configuration once.
+    previous = load("danzero.json")["trials"][0]
+    check(previous["id"] == danzero.CASES[0], "missing DanZero control")
+    key = previous["id"]
+    # Freeze checkpoint, code, environment, exact games, layer hashes and the
+    # first counterexample independently from the variable timing samples.
+    frozen = "a33b07c76360ebe4b5b0b1c9a27efd8bedd4991c6e3f8e97a72856f8cb061484"
+    for name in ("danzero-trial.json", "danzero-repeat.json"):
+        raw = (folder / name).read_bytes()
+        report = json.loads(raw)
+        audit = report["audit"]
+        check(
+            danzero_trial.summarize(audit, report["pairs"], previous["games"], report["wall_ns"])
+            == report,
+            name,
+        )
+        check(
+            report["decision"] == "retain_original" and report["split_decision"] == "reject", name
+        )
+        stable = {
+            k: v for k, v in audit.items() if k not in ("profile", "elapsed_ns", "peak_rss_bytes")
+        }
+        pin = sha256(json.dumps(stable, sort_keys=True, separators=(",", ":")).encode())
+        check(pin.hexdigest() == frozen, "DanZero audit drift")
+        hashes[name] = sha256(raw).hexdigest()
+        rows[key]["evidence"].append(name)
+    rows[key]["status"] = "float32_replay"
 
     # Deliberately selected branch probes are supplementary evidence. They
     # must not change the primary deal counts, coverage or speed verdicts.
