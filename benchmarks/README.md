@@ -1,6 +1,6 @@
 # Benchmarks · 评测
 
-[掼蛋](guandan/)固定发牌并交换两队。[斗地主](doudizhu/)早期实验固定另外两座策略并轮换测试座位，后续[换边赛](doudizhu/followup_protocol.json)在相同发牌与叫分条件下互换地主和农民两方。两者都按整副牌统计，同时保留开发赛、冻结验收、训练实验和复核命令。装好根目录依赖后运行 `make check-games PYTHON=python3.12`，无需下载第三方模型即可核对存档动作、结算及统计。
+[掼蛋](guandan/)固定发牌并交换两队。[斗地主](doudizhu/)早期实验固定另外两座策略并轮换测试座位，后续[换边赛](doudizhu/followup_protocol.json)在相同发牌与叫分条件下互换地主和农民两方。两者都按整副牌统计，同时保留开发赛、冻结验收、训练实验和复核命令。通过 `python3 scripts/fetch_assets.py fetch --group guandan-benchmarks --group doudizhu-benchmarks` 恢复冻结牌谱后，装好根目录依赖运行 `make check-games PYTHON=python3.12`，无需下载第三方模型即可核对存档动作、结算及统计。
 
 ## 跑得快 · PP45
 
@@ -20,7 +20,7 @@
 | --- | ---: | --- |
 | [V11 确认赛](../projects/pp45/phase2_reports/V11.md) | 112,000 局 | 保留为低延迟档。对手是冻结的 V9 和 K8。 |
 | [V12 三档主赛](../projects/pp45/phase2_reports/V12.md) | 262,144 局 | 纯网通过，限定搜索量和共同平均耗时两档未能稳定战胜两个基线。 |
-| [V12 deep 附加检验](../projects/pp45/v12_data/paired-k48/summary.json) | 12,288 局 | 对完整 K48 胜率 52.14%，场均净分 +0.204。这里按平均耗时匹配，搜索量不同。 |
+| V12 deep 附加检验（`projects/pp45/v12_data/paired-k48/summary.json`，见 `pp45-archive`） | 12,288 局 | 对完整 K48 胜率 52.14%，场均净分 +0.204。这里按平均耗时匹配，搜索量不同。 |
 | [V13 Specialist](../projects/pp45/phase2_reports/V13.md) | 16,384 局 | 其中对 deep 的 8,192 局，胜率 50.049%，95% 区间覆盖 50%，场均净分 +0.01257。没有限制双方耗时相同。 |
 | [League13 和 Adaptive](../projects/pp45/phase2_reports/League13.md) | 16,384 局 | League 对 Specialist 胜率 49.76%。在 48 个未见的小残局里，safe 的局部可利用度更低。 |
 | [手牌推断补充实验](../projects/pp45/phase2_reports/League13-update.md) | 22,528 局开发赛 | 14,336 局和 8,192 局两组去重计算。没有足够证据替换原模型。 |
@@ -35,9 +35,9 @@
 | --- | --- |
 | `make stage1` | 核对本阶段测试、均衡证书、逐局动作与训练答案。 |
 | `make reproduce-stage1` | 加跑所有本阶段策略和搜索，重新生成题库及历史报告并比较。 |
-| `make verify` | 对照脱敏归档清单核验 2,628 个文件，只读。 |
+| `make verify` | 对照脱敏归档清单核验本机存在的文件与核心权重；恢复 `pp45-models` 与 `pp45-archive` 后可用 `check_archive.py --full` 核验全部 2,628 个文件，只读。 |
 | `make test` | 一期规则与推演测试，332 局存档快速重放，换座与非法动作测试。 |
-| `make audit` | 编译并复算 V11 和 V12 的归档比赛，检查 V13、League13 和后续实验的协议、牌谱、统计及抽样决策。 |
+| `make audit` | 需先拉取 `pp45-models` 与 `pp45-archive`；编译并复算 V11 和 V12 的归档比赛，检查 V13、League13 和后续实验的协议、牌谱、统计及抽样决策。 |
 
 `make audit` 会按原验证程序重新写出少量 V13 和 League13 结果 JSON，最后复查归档摘要。若在其他硬件或数值环境运行，请先保留独立工作副本，检查任何差异。完整重训、第三方对手实时出牌和原机耗时复测均未包含在此命令内。
 

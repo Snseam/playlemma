@@ -2,7 +2,7 @@
 
 [总设计](README.md) · [独立验收](evaluation.md) · [接入样例](arena.md)
 
-2026-12-27 只读复算，基于现有的 [开发 A](../../benchmarks/pp45_league/dev-a/games.jsonl) 和 [开发 B](../../benchmarks/pp45_league/dev-b/games.jsonl)。每副含两个对手、旧版与开局改进版、两个座位。用原裁判按动作序号重放，核对行动、先手、结算、手牌余量和炸弹。没有重跑模型推理、训练或计时。这两批牌已公开用于开发，不具备正式晋级资格。
+2026-12-27 只读复算，基于开发 A（`benchmarks/pp45_league/dev-a/games.jsonl`）和开发 B（`benchmarks/pp45_league/dev-b/games.jsonl`，两者可通过 `scripts/fetch_assets.py fetch --group pp45-league` 拉取）。每副含两个对手、旧版与开局改进版、两个座位。用原裁判按动作序号重放，核对行动、先手、结算、手牌余量和炸弹。没有重跑模型推理、训练或计时。这两批牌已公开用于开发，不具备正式晋级资格。
 
 | 复算结果 | 数量 | 含义 |
 |---|---:|---|

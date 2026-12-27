@@ -42,7 +42,9 @@ jobs:
           make test-services PYTHON=python
           make test PYTHON=python
           make goals PYTHON=python
-          python -B -m unittest deploy.test_experiments evolution.test_arena evolution.test_radar evolution.test_runtime -v
+          make stage1 PYTHON=python
+          python -B -m unittest scripts.test_fetch_assets deploy.test_experiments evolution.test_arena evolution.test_radar evolution.test_runtime -v
+          python -B scripts/fetch_assets.py list
 
       - name: Verify deployment CLI doctor
         run: ./playlemma doctor pp45 guandan doudizhu --mode full --json

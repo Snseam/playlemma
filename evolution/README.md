@@ -6,7 +6,7 @@
 
 ## 启动
 
-在仓库根目录执行。需要完整 PP45 档案、含 V14 开发清单的历史联赛文件、Python 3.12、NumPy 2.3.5、C++17 编译器和支持 flock 的本地磁盘。可先运行 `python3 benchmarks/check_archive.py --full`。首次启动会串行准备原生库。项目使用 uv 的本机离线缓存，已备好环境时也可直接用该环境的 Python。
+在仓库根目录执行。需要完整 PP45 档案、含 V14 开发清单的历史联赛文件、Python 3.12、NumPy 2.3.5、C++17 编译器和支持 flock 的本地磁盘。首次从瘦身主仓克隆后，可先运行 `python3 scripts/fetch_assets.py fetch --group pp45-models --group pp45-archive --group pp45-v14 --group pp45-league` 拉取历史归档，再运行 `python3 benchmarks/check_archive.py --full`。首次启动会串行准备原生库。项目使用 uv 的本机离线缓存，已备好环境时也可直接用该环境的 Python。
 
 ```sh
 playlemma_evolution_python() {

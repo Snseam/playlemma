@@ -69,7 +69,7 @@ def main(argv=None):
         print(
             f"PP45 core + present SHA-256 OK ({verified} files verified; "
             f"{len(missing_archive)} offloaded archive files not hydrated — "
-            f"run `python3 scripts/fetch_assets.py fetch --group pp45-archive` for --full)"
+            f"run `python3 scripts/fetch_assets.py fetch --group pp45-models --group pp45-archive` for --full)"
         )
     else:
         print(f"PP45 SHA-256 OK ({verified} files)")

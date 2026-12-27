@@ -68,4 +68,4 @@ if match["actions"]:
 
 ## 开发复核
 
-装好根目录依赖后可运行 `make test-services PYTHON=python3.12`。这会在源码目录构建跑得快推理库，若有从源码直接运行的进程，先退出它以免覆盖已加载的库。部署器使用单独的版本目录。`make check-games PYTHON=python3.12` 只读复核两款新游戏的实验和牌谱。
+装好根目录依赖后可运行 `make test-services PYTHON=python3.12`。这会在源码目录构建跑得快推理库，若有从源码直接运行的进程，先退出它以免覆盖已加载的库。部署器使用单独的版本目录。通过 `python3 scripts/fetch_assets.py fetch --group guandan-benchmarks --group doudizhu-benchmarks` 恢复冻结牌谱后，可运行 `make check-games PYTHON=python3.12` 只读复核两款新游戏的实验和牌谱。

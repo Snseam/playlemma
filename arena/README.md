@@ -17,7 +17,7 @@ make demo ARGS="--a balanced --b deep --seed 873000002"
 
 ## 在第十手暂停
 
-默认种子 `743000617` 取自 [V13 正式赛 A 批](../projects/pp45/v13_data/formal/deep-A.jsonl)。A 使用 deep，B 使用 specialist。两局开头从出牌座位观察，依次为
+默认种子 `743000617` 取自 V13 正式赛 A 批（`projects/pp45/v13_data/formal/deep-A.jsonl`，可通过 `scripts/fetch_assets.py fetch --group pp45-archive` 拉取）。A 使用 deep，B 使用 specialist。两局开头从出牌座位观察，依次为
 
 ```text
 顺 34567 → 顺 56789 → 顺 89TJQ → 过 → 单 3 → 单 Q → 过 → 单 6 → 单 T

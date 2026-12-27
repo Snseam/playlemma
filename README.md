@@ -42,7 +42,7 @@ PlayLemma 是一个面向牌类不完全信息博弈的研究与教学工程，�
 
 ## 仓库分层与模型 / 实验数据拉取
 
-为保持 GitHub 主仓轻量（约 13 MB），PlayLemma 将资产按用途拆分为三部分：
+为保持 GitHub 主仓轻量（约 17 MB），PlayLemma 将资产按用途拆分为三部分：
 
 | 仓库 | 内容 | 推荐访问渠道 |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ make goals PYTHON=python3
 make stage1 PYTHON=python3
 ```
 
-恢复 `pp45-models` 与 `pp45-archive` 后，可运行 `python3 -B benchmarks/check_archive.py --full` 与 `make audit PYTHON=python3` 复核全部 2,628 个 PP45 历史归档文件。
+恢复 `pp45-models` 与 `pp45-archive` 后，可运行 `python3 -B benchmarks/check_archive.py --full` 与 `make audit PYTHON=python3` 复核全部 2,628 个 PP45 历史归档文件；恢复 `guandan-benchmarks` 与 `doudizhu-benchmarks` 后，可运行 `make check-games PYTHON=python3` 复核掼蛋与斗地主全部冻结牌谱；完整运行 `evolution` 全部 65 项单测另需恢复 `pp45-v14` 与 `pp45-league`。
 
 ---
 
