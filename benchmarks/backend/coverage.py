@@ -15,6 +15,7 @@ from benchmarks.backend import (
     endings,
     external_audit,
     gd_policy,
+    gd_trial,
     hd_choice,
     history,
     initiative,
@@ -610,6 +611,27 @@ def summary(folder=RESULTS):
         hashes[name] = sha256(raw).hexdigest()
         rows[key]["evidence"].append(name)
     rows[key]["status"] = "float32_replay"
+
+    # The new costs cover enumeration and feature writing on this same policy.
+    # Keep the earlier network verdict and the census unchanged.
+    names = ("gd-trial.json", "gd-repeat.json")
+    reports = []
+    for name in names:
+        raw = (folder / name).read_bytes()
+        hashes[name] = sha256(raw).hexdigest()
+        reports.append(json.loads(raw))
+    decisions = gd_trial.joint(reports)
+    check(
+        decisions == {"moves": "retain_original", "rows": "local_trial"}
+        and [hashes[name] for name in names]
+        == [
+            "8defe1ebe614925412ac0502ec4ebf8f6859fb57c31da646427e02803385e8ed",
+            "730b7447ae53c55ba73ce56a08f3833b853f4c57a05032870b9922c1178ba0d6",
+        ],
+        "GD108 action trial drift",
+    )
+    rows[key]["evidence"].extend(names)
+    rows[key]["action_trials"] = decisions
 
     # Deliberately selected branch probes are supplementary evidence. They
     # must not change the primary deal counts, coverage or speed verdicts.
