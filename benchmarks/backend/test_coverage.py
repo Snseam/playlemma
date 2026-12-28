@@ -4,6 +4,7 @@ from pathlib import Path
 from shutil import copytree
 from tempfile import TemporaryDirectory
 
+from benchmarks.backend import evidence
 from benchmarks.backend.coverage import RESULTS, summary
 
 
@@ -55,6 +56,77 @@ class EvidenceTests(unittest.TestCase):
             )
         self.assertNotIn("unchanged", report["counts"])
         self.assertEqual(report["counts"]["untested"], 13)
+
+    def test_ddz_frozen_evidence_rejects_inconsistent_reports(self):
+        cases = (
+            ("short", lambda r: r["timing"]["candidate"]["samples_ns"].pop()),
+            (
+                "p99",
+                lambda r: r["timing"]["candidate"].update(
+                    p99_ns=10 * r["timing"]["original"]["p99_ns"]
+                ),
+            ),
+            ("limits", lambda r: r.update(limits={})),
+            ("model", lambda r: r.update(model_sha256="0" * 64)),
+            ("games", lambda r: r.update(games=[])),
+        )
+        with TemporaryDirectory() as tmp:
+            path = copytree(RESULTS, Path(tmp) / "results") / "ddz-v4.1-92001001.json"
+            original = path.read_bytes()
+            for case, change in cases:
+                with self.subTest(case=case):
+                    report = json.loads(original)
+                    change(report)
+                    path.write_text(json.dumps(report))
+                    with self.assertRaisesRegex(ValueError, "ddz-v4.1-92001001"):
+                        summary(path.parent)
+
+    def test_ddz_semantics_are_checked_independently_of_file_digests(self):
+        raw = (RESULTS / "ddz-v4-92003001.json").read_bytes()
+        library = json.loads(raw)["library_sha256"]
+        for change in (
+            lambda r: r.pop("limits"),
+            lambda r: r.update(files={}),
+            lambda r: r.update(rules="bid123"),
+            lambda r: r.update(paired=1),
+            lambda r: r.update(model_calls=True),
+            lambda r: r.update(raw_scores=1),
+            lambda r: r.update(peak_rss_bytes=0),
+            lambda r: r.update(peak_rss_bytes=512 * 1024**2 + 1),
+            lambda r: r.update(elapsed_s=181),
+            lambda r: r.update(elapsed_s=float("nan")),
+            lambda r: r["games"].pop(),
+            lambda r: r["games"][1].update(candidate_net=99),
+            lambda r: r["games"][0].update(trajectory="a" * 64),
+            lambda r: r["paired_outcomes"].update(draw_deals=1),
+            lambda r: r["timing"]["original"].update(samples_ns=[]),
+            lambda r: r["timing"]["original"].update(p95_ns=1),
+            lambda r: r["timing"]["candidate"].update(total_ns=1),
+            lambda r: r["timing"]["candidate"]["samples_ns"].__setitem__(0, False),
+        ):
+            with self.subTest(line=change.__code__.co_firstlineno):
+                report = json.loads(raw)
+                change(report)
+                with self.assertRaisesRegex(ValueError, "ddz-v4-92003001"):
+                    evidence.ddz(report, "v4", 92003001, library)
+        report = json.loads(raw)
+        report.update(elapsed_s=181, verdict="hold")
+        report["limits"]["wall"] = False
+        evidence.ddz(report, "v4", 92003001, library)
+
+    def test_matching_but_replaced_trajectories_and_false_resource_claims(self):
+        with TemporaryDirectory() as tmp:
+            folder = copytree(RESULTS, Path(tmp) / "results")
+            path = folder / "value.json"
+            original = path.read_bytes()
+            for field, value in (("trajectory_sha256", "b" * 64), ("peak_rss_bytes", -1)):
+                with self.subTest(field=field):
+                    data = json.loads(original)
+                    for side in ("original", "candidate"):
+                        data["trials"][0][side][field] = value
+                    path.write_text(json.dumps(data))
+                    with self.assertRaisesRegex(ValueError, "phase2|value.json"):
+                        summary(folder)
 
     def test_downgrade_cannot_count_as_a_replacement(self):
         with TemporaryDirectory() as tmp:

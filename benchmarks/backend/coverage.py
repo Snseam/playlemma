@@ -13,6 +13,7 @@ from benchmarks.backend import (
     danzero_trial,
     dz_choice,
     endings,
+    evidence,
     external_audit,
     gd_lookup_trial,
     gd_policy,
@@ -59,9 +60,13 @@ def summary(folder=RESULTS):
         )
 
     def load(name):
-        data = (folder / name).read_bytes()
+        try:
+            data = (folder / name).read_bytes()
+            report = json.loads(data)
+        except (OSError, ValueError) as exc:
+            raise ValueError(f"{name}: unreadable evidence") from exc
+        check(isinstance(report, dict), name)
         hashes[name] = sha256(data).hexdigest()
-        report = json.loads(data)
         digest = report.get("library_sha256", "")
         check(
             isinstance(digest, str)
@@ -81,25 +86,11 @@ def summary(folder=RESULTS):
         for seed in (92001001, 92002001, 92003001):
             name = f"ddz-{version}-{seed}.json"
             d = load(name)
-            check(
-                d["backend"] == "chalkstub"
-                and d["version"] == version
-                and d["first_seed"] == seed
-                and d["model_calls"] > 0
-                and d["fallbacks"] == 0
-                and d["deals"] == 16
-                and d["verdict"] == "pass"
-                and all(d["limits"].values()),
-                name,
+            evidence.ddz(
+                d, version, seed, "ae9f19a18a56cf5780325be8ae042606060db3046b8db1a86de84eb1b3b21ad2"
             )
-            if seed == 92003001:
-                check(
-                    d["paired"]
-                    and len(d["games"]) == 32
-                    and d["paired_outcomes"]["team_net"] == 0
-                    and d["paired_outcomes"]["win_credit"] == 0.5,
-                    name,
-                )
+            verify_asset("engines/doudizhu/compact.json", d["model_sha256"])
+            check(d["verdict"] == "pass" and hashes[name] == evidence.FROZEN[name], name)
             record(f"doudizhu/{version}/v2-bid", name, "compact_replay")
 
     for suffix in ("default", "uniform"):
@@ -765,7 +756,9 @@ def summary(folder=RESULTS):
     name = "value.json"
     confirm = load(name)
     check(
-        confirm["library_sha256"] == data["library_sha256"] and confirm["equivalence"] == "pass",
+        confirm["schema"] == "playlemma.pp45-value/v1"
+        and confirm["library_sha256"] == data["library_sha256"]
+        and confirm["equivalence"] == "pass",
         name,
     )
     for net in value_trial.NETWORKS:
@@ -775,12 +768,16 @@ def summary(folder=RESULTS):
         for pair in pairs:
             for side in ("candidate", "original"):
                 trial = pair[side]
-                times = trial["timing"]["samples_ns"]
+                evidence.samples(trial["timing"], trial["steps"], key)
                 check(
                     trial["deals"] == value_trial.DEALS
-                    and len(times) == trial["steps"]
-                    and all(t > 0 for t in times)
-                    and timing(times) == trial["timing"],
+                    and type(trial["choices"]) is int
+                    and 0 < trial["choices"] <= trial["steps"]
+                    and type(trial["peak_rss_bytes"]) is int
+                    and trial["peak_rss_bytes"] > 0
+                    and type(trial["native_calls"]) is type(trial["verified_scores"]) is int
+                    and (side == "candidate" or trial["verified_scores"] == 0)
+                    and digest_ok(trial["trajectory_sha256"]),
                     key,
                 )
                 verify_asset(policies[key]["assets"][0], trial["model_sha256"])
@@ -911,6 +908,11 @@ def summary(folder=RESULTS):
             len(row["evidence"]) == len(set(row["evidence"])),
             f"duplicate evidence for {key}",
         )
+    # Keep historical evidence immutable even if both sides or all summaries
+    # are rewritten consistently. New measurements live outside results/.
+    check(hashes.keys() == evidence.FROZEN.keys(), "incomplete frozen report set")
+    for name, digest in hashes.items():
+        check(evidence.FROZEN[name] == digest, f"frozen report drift: {name}")
     counts = Counter(r["status"] for r in rows.values())
     return {
         "counts": dict(counts),
