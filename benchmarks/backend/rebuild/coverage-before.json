@@ -1,0 +1,22 @@
+{
+  "games": {
+    "result": "admitted",
+    "sha256": "3e1d6c94772084def4eb6b938c7fc830beb5123705c590f0214714a86c687a4a"
+  },
+  "limits": {
+    "result": "admitted",
+    "sha256": "381cd57d886aff8a13b8daf1d3ce239f3351e52715c1c6ee391c6102f62b29da"
+  },
+  "missing_sample": {
+    "result": "admitted",
+    "sha256": "5b3213c0eb32ca0ef29ce5116e4c5535230c3cfc0823be9ec54b920bda7ec227"
+  },
+  "model": {
+    "result": "admitted",
+    "sha256": "971fae32aa48aeacb6df35ee76679c09111fa61267495b18a4e6a33583f7c668"
+  },
+  "p99": {
+    "result": "admitted",
+    "sha256": "1a60ab501758348de409110df21b683c6e0eaa5a48f448c12b093e73209316c1"
+  }
+}

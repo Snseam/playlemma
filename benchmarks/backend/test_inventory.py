@@ -64,6 +64,14 @@ class InventoryTests(unittest.TestCase):
             asset = self.data["assets"][census.PP + "v14_data/" + file]
             self.assertEqual(asset["pins"]["bundles/pp45-v14.tar.gz"], digest)
 
+    def test_indirect_files_of_frozen_factories_are_declared(self):
+        for key, path in (
+            ("v12/strict", "v12_data/roller/e11.bin"),
+            ("league13/adaptive", "league13_data/safe.npz"),
+        ):
+            with self.subTest(key=key):
+                self.assertIn(census.PP + path, self.rows["pp45/" + key]["assets"])
+
     def test_configurations_and_dependencies(self):
         for mode in ("pure", "strict", "time", "deep"):
             self.assertIn("pp45/v12/" + mode, self.rows)

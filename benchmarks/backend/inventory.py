@@ -143,7 +143,8 @@ def pp45():
             "v12_data/imit/e7.bin",
             f"v12_data/formal-{mode}/protocol.json",
         ]
-        if mode == "time":
+        # search.make loads the protocol roller in both continuation modes.
+        if mode != "pure":
             files.append("v12_data/roller/e11.bin")
         yield add(
             "v12",
@@ -184,8 +185,8 @@ def pp45():
         "adaptive",
         "league13/adaptive.py:Adaptive",
         "adaptive",
-        league + ["league13_data/choice.json"],
-        review="Resolve the selected tag and its network from choice.json.",
+        league + ["league13_data/choice.json", "league13_data/safe.npz"],
+        review="The frozen choice.json selects safe. Recheck the tag and gpu.json before replay.",
     )
     net = ["v14_data/learn/report.json", "v14_data/learn/net0.npz"]
     for kind, entry, deps in (
