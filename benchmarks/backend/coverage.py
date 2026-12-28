@@ -15,6 +15,7 @@ from benchmarks.backend import (
     endings,
     external_audit,
     gd_policy,
+    gd_safe,
     gd_trial,
     hd_choice,
     history,
@@ -688,6 +689,29 @@ def summary(folder=RESULTS):
             key,
         )
         record(key, name, "external_order_only")
+
+    # The safe policy keeps the original duel solver. Reconcile this only
+    # after checking both its earlier argmax and directed correction evidence.
+    key = danzero.CASES[1]
+    names = ("gd-safe-trial.json", "gd-safe-repeat.json")
+    reports = []
+    for name in names:
+        raw = (folder / name).read_bytes()
+        hashes[name] = sha256(raw).hexdigest()
+        reports.append(json.loads(raw))
+    decision = gd_safe.joint(reports)
+    check(
+        decision == "local_trial"
+        and [hashes[name] for name in names]
+        == [
+            "ac35e349b6b30cb887a2f04619517caaa163be7f422f11f5491b872ca4f4fca6",
+            "e897552ff4e5f9280c7fc51b628bcab28a22e70b2976f66a862abb9a2313ba7d",
+        ],
+        "GD108 safe trial drift",
+    )
+    rows[key]["evidence"].extend(names)
+    rows[key]["action_trials"] = {"rows": decision}
+    rows[key]["status"] = "float32_replay"
 
     name = "phase2.json"
     data = load(name)
