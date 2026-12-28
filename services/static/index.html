@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>弈算经 · PlayLemma</title>
-  <link rel="icon" href="/prof.svg">
-  <link rel="stylesheet" href="/style.css">
-  <script defer src="/app.js"></script>
+  <link rel="icon" href="./prof.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
 </head>
 <body>
   <header>
@@ -18,7 +18,10 @@
         </g><path fill="#fff2c4" d="M26 10c-2 3-8 6-8 10 0 4 4 5 6 3l-2 5 6 1-1-5c3 3 7 .5 6-3-1-4-5-6-7-11Z" transform="rotate(10 25 20)"/>
       </svg>弈算经 <small>PlayLemma</small></div>
       <nav id="nav" aria-label="主导航"></nav>
-      <button type="button" id="status" data-action="status" class="subtle"><i></i>服务信息</button>
+      <div class="service-links">
+        <a id="arena" href="../" hidden>返回擂台</a>
+        <button type="button" id="status" data-action="status" class="subtle"><i></i>服务信息</button>
+      </div>
     </div>
   </header>
   <main class="frame" id="app" aria-live="polite">正在准备牌桌…</main>

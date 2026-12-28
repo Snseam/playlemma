@@ -1,4 +1,5 @@
 """A closed policy language. Snapshots contain numbers, never imported code."""
+from copy import deepcopy
 from functools import lru_cache
 import fcntl
 from hashlib import sha256
@@ -18,12 +19,14 @@ from v12.accelerator import Fast
 from v13.compact import Specialist
 from v13.evidence import evidence, model
 
-from . import PP, RULES
+from . import PP, RULES, pp_policy
 from .store import digest, read, seal
 
 NATIVE = RLock()
 BUILTINS = ("deep", "specialist", "strict", "pure")
 BASE = dict(posterior=None, pilot=0, guard=0., bonus=2., prior=2., mix=.12)
+LEGACY_ENGINE = "ca644a1f6f34a10d236d3d6b81e7307a458b355048865b4804b4c28998f16cfb"
+LEGACY_POLICY = "97a0914ee2d77f81a633608d9bb4b4cd554118802f691c3ebac21e14889953bc"
 
 
 def prepare():
@@ -52,7 +55,9 @@ def engine_files():
         "v12_data/formal-pure/protocol.json", "v13_data/weights.json",
         "v13_data/fast/report.json", "v13_data/fast/best.npz")]
     result = {str(p.relative_to(PP)): sha256(p.read_bytes()).hexdigest() for p in paths}
-    result["policy"] = sha256(Path(__file__).read_bytes()).hexdigest()
+    # The packager treats every other key as a path relative to projects/pp45.
+    result["policy"] = digest({name: sha256(Path(__file__).with_name(name).read_bytes()).hexdigest()
+                               for name in ("policies.py", "pp_policy.py")})
     return result
 
 
@@ -61,9 +66,21 @@ def engine_id():
     return digest(engine_files())
 
 
+@lru_cache(maxsize=1)
+def legacy_engine_id():
+    """Recognize one prior interpreter only with its exact original native inputs."""
+    if digest(dict(engine_files(), policy=LEGACY_POLICY)) != LEGACY_ENGINE:
+        raise ValueError("legacy engine inputs changed")
+    return LEGACY_ENGINE
+
+
 def validate(spec):
-    if not isinstance(spec, dict) or spec.keys() != BASE.keys():
+    if not isinstance(spec, dict) or spec.keys() not in (BASE.keys(), BASE.keys() | {"phased"}):
         raise ValueError("unexpected policy fields")
+    if "phased" in spec:
+        pp_policy.validate(spec["phased"])
+        if spec["phased"]["base"] == "deep" and any(spec[k] != v for k, v in BASE.items()):
+            raise ValueError("deep base cannot override search")
     coef = spec["posterior"]
     if coef is not None and (not isinstance(coef, list) or len(coef) != 25 or
                              any(type(v) not in (int, float) or not -100 <= v <= 100 for v in coef)):
@@ -75,22 +92,37 @@ def validate(spec):
             raise ValueError(f"invalid {k}")
 
 
-def register(home, spec):
+def register(home, spec, *, legacy=False):
     validate(spec)
-    data = dict(schema=1, rules=RULES, engine=engine_id(), spec=spec)
+    if legacy and "phased" in spec:
+        raise ValueError("legacy policy cannot contain phased weights")
+    data = dict(schema=2 if "phased" in spec else 1, rules=RULES,
+                engine=legacy_engine_id() if legacy else engine_id(), spec=spec)
     key = digest(data)
     seal(home / "models" / f"{key}.json", data)
     return key
 
 
-def config(home, version):
+def config(home, version, *, legacy=False):
     if version == "deep":
         return dict(BASE)
     if not isinstance(version, str) or not re.fullmatch("[0-9a-f]{64}", version):
         raise ValueError("invalid version")
-    data = read(home / "models" / f"{version}.json")
-    if (digest(data) != version or data["schema"] != 1 or data["rules"] != RULES or
-            data["engine"] != engine_id()):
+    return validate_snapshot(read(home / "models" / f"{version}.json"), version, legacy=legacy)
+
+
+def validate_snapshot(data, version, *, legacy=False):
+    """Validate the same immutable payload whether loaded from a league or a teaching bundle."""
+    if (digest(data) != version or not isinstance(data, dict)
+            or data.keys() != {"schema", "rules", "engine", "spec"}
+            or data["rules"] != RULES or type(data["schema"]) is not int
+            or not isinstance(data["spec"], dict)
+            or data["schema"] != (2 if "phased" in data["spec"] else 1)):
+        raise ValueError("snapshot or engine mismatch")
+    if data["engine"] == LEGACY_ENGINE:
+        if data["schema"] != 1 or data["engine"] != legacy_engine_id():
+            raise ValueError("legacy snapshot or engine mismatch")
+    elif legacy or data["engine"] != engine_id():
         raise ValueError("snapshot or engine mismatch")
     validate(data["spec"])
     return data["spec"]
@@ -114,6 +146,16 @@ def clear():
     deep.load().clear_caches()
 
 
+def rollout(view, ids, hands):
+    """Caller holds NATIVE. Restore the frozen e11 continuation before every batch."""
+    import ctypes as C
+    roller = components()[1]
+    buf = model()[2]
+    if not roller.lib.fast11_init(buf.ctypes.data_as(C.POINTER(C.c_float)), len(buf)):
+        raise ArithmeticError("continuation weights")
+    return np.asarray(roller.evaluate(view, ids, hands), float)
+
+
 def _scores(view, ids, hands, spec, priors):
     # Collapse identical rank allocations, retaining their physical multiplicities.
     from collections import Counter
@@ -127,12 +169,7 @@ def _scores(view, ids, hands, spec, priors):
         logits = evidence(view, support) @ np.asarray(spec["posterior"])
     w = mass * np.exp(logits - logits.max())
     w = (1 - spec["mix"]) * w / w.sum() + spec["mix"] * mass / mass.sum()
-    roller = components()[1]
-    buf = model()[2]
-    import ctypes as C
-    if not roller.lib.fast11_init(buf.ctypes.data_as(C.POINTER(C.c_float)), len(buf)):
-        raise ArithmeticError("continuation weights")
-    outcomes = np.asarray(roller.evaluate(view, ids, support), float)
+    outcomes = rollout(view, ids, support)
     values = outcomes[:, 0] + spec["bonus"] * outcomes[:, 1]
     return {i: float(score + spec["prior"] * priors[i]) for i, score in zip(ids, values @ w)}
 
@@ -162,9 +199,32 @@ def late(view, spec):
     return top
 
 
+def base_action(view, spec):
+    """The actual search choice, before any residual. Caller holds NATIVE."""
+    if (spec is not None and view.opp_n in (2, 3)
+            and spec.get("phased", {}).get("base") != "deep"):
+        return late(view, spec)
+    return deep.choose(view)
+
+
 def player(home, version):
-    """No access to an opponent id, seed, actual hidden cards or match history."""
     spec = None if version in BUILTINS else config(home, version)
+    return make_player(version, spec)
+
+
+def make_player(version, spec):
+    """Build from a verified spec. Only a public View crosses the decision boundary."""
+    if version in BUILTINS:
+        if spec is not None:
+            raise ValueError("builtin policy cannot take a spec")
+    else:
+        validate(spec)
+        spec = deepcopy(spec)
+    head = spec.get("phased") if spec is not None else None
+
+    def rerank(view, base):
+        with NATIVE:
+            return pp_policy.choose(view, base, head, components()[0])
 
     def choose(view):
         if not isinstance(view, View) or not view.actions:
@@ -177,7 +237,8 @@ def player(home, version):
                 return specialist()(view)
             if version in ("strict", "pure"):
                 return v12.choose(view, mode=version)
-            if spec is not None and view.opp_n in (2, 3):
-                return late(view, spec)
-            return deep.choose(view)
+            base = base_action(view, spec)
+            return rerank(view, base) if head else base
+    # Development may reuse deep's public choice, never another policy's residual.
+    choose.rerank = rerank if head else None
     return choose

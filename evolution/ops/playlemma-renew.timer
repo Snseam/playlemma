@@ -1,0 +1,8 @@
+[Unit]
+Description=Check PlayLemma IP certificate every six hours
+[Timer]
+OnCalendar=*-*-* 00,06,12,18:19:00
+RandomizedDelaySec=20min
+Persistent=true
+[Install]
+WantedBy=timers.target

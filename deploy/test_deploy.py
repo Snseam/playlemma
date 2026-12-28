@@ -305,6 +305,42 @@ class Deployment(unittest.TestCase):
         self.assertIn("small-5.bin", self.call("verify", code=1)["error"])
         self.call("up", "--offline", code=1)
 
+    @unittest.skipUnless(all((artifacts.ROOT / (artifacts.PP45 + n)).is_file() for n in artifacts.PP_EXTRA),
+                         "optional pp45-models assets not hydrated")
+    def test_pp_inference_bundle_is_complete_and_opt_in(self):
+        bundle = self.root / "pp.tar.gz"
+        self.call("pack", "doudizhu", "--with-pp-inference", "-o", bundle, code=1)
+        published = self.call("pack", "pp45", "--with-pp-inference", "-o", bundle)
+        with tarfile.open(bundle) as archive:
+            names = set(archive.getnames())
+            self.assertEqual({n for n in names if n.startswith("evolution/")}, set(artifacts.PP_INFERENCE))
+            self.assertTrue({artifacts.PP45 + n for n in artifacts.PP_EXTRA} <= names)
+            self.assertFalse(any("v14" in n or "/cache/" in n for n in names))
+        self.call("verify", "--offline", "--bundle", bundle, "--sha256", published["sha256"])
+        _, files = artifacts.from_tree("pp45")
+        files[artifacts.PP_INFERENCE[0]] = "a" * 64
+        with self.assertRaisesRegex(ValueError, "缺少"):
+            artifacts.validate(self.root, "pp45", files)
+
+    @unittest.skipUnless(all((artifacts.ROOT / n).is_file() for n in artifacts.GD_INPUTS),
+                         "optional guandan-benchmarks / V10-V11 assets not hydrated")
+    def test_guandan_inference_bundle_is_exact_and_opt_in(self):
+        bundle = self.root / "gd.tar.gz"
+        self.call("pack", "doudizhu", "--with-gd-inference", "-o", bundle, code=1)
+        published = self.call("pack", "guandan", "--with-gd-inference", "-o", bundle)
+        with tarfile.open(bundle) as archive:
+            names = set(archive.getnames())
+            self.assertEqual({n for n in names if n.startswith(("research/", "benchmarks/"))},
+                             set(artifacts.GD_INPUTS))
+            self.assertTrue({"evolution/gd_policy.py", "evolution/gd_native.py",
+                             "engines/guandan/stage.py", artifacts.GD_LOCK} <= names)
+            self.assertFalse(any("/cache/" in n or n.endswith(".so") for n in names))
+        self.call("verify", "--offline", "--bundle", bundle, "--sha256", published["sha256"])
+        _, files = artifacts.from_tree("guandan")
+        files[artifacts.GD_LOCK] = artifacts.sha(artifacts.ROOT / artifacts.GD_LOCK)
+        with self.assertRaisesRegex(ValueError, "掼蛋推理清单"):
+            artifacts.validate(self.root, "guandan", files)
+
     def test_tar_path_and_link_rejection(self):
         for i, path in enumerate(["../outside", "/absolute", "services/evil.py"]):
             file = self.root / f"malicious{i}.tgz"

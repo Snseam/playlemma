@@ -1,0 +1,32 @@
+[Unit]
+Description=PlayLemma DDZ54 research and automatic verification
+After=network-online.target playlemma.service
+ConditionPathExists=!/var/lib/playlemma/STOP
+ConditionPathExists=!/var/lib/playlemma/doudizhu/STOP
+[Service]
+Type=oneshot
+User=playlemma
+Group=playlemma
+WorkingDirectory=/opt/playlemma/current
+Environment=PLAYLEMMA_DDZ_CHAMPION=/var/lib/playlemma-ddz-published/champion.json
+Environment=PLAYLEMMA_DDZ_WORKERS=2
+ExecStart=/opt/playlemma/venv/bin/python -B -m evolution.ddz_cycle tick --home /var/lib/playlemma --online
+TimeoutStartSec=3600
+Nice=12
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+PrivateDevices=yes
+CapabilityBoundingSet=
+RestrictSUIDSGID=yes
+ReadWritePaths=/var/lib/playlemma/doudizhu /var/lib/playlemma-ddz-published
+InaccessiblePaths=/opt/playlemma/current/baseline /var/lib/playlemma/arena
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+TasksMax=24
+MemoryMax=1536M
+CPUQuota=200%

@@ -21,6 +21,10 @@
 
 PP45 每个本机运行版本只编译一次，保留编译器以满足引擎运行时检查。数值库的线程数固定为 1。安装器先读取 [requirements.txt](../requirements.txt)，再用 [requirements.lock](requirements.lock) 中的 CPython 3.12 wheel 摘要校验依赖。优先使用 uv，无 uv 时使用 venv 和 pip。源码归档、现有 Python 环境和其他服务不参与构建。
 
+跑得快标准陪练需要跟随晋级时，在包含 pp45 的包上加 `--with-pp-inference`，仅增加经过清单校验的推理数据与推理代码。斗地主包自带本地模型读取器。三款标准桌只在设置对应发布路径时读取主力。
+
+需要让教学牌桌跟随掼蛋擂台主力时，给包含 guandan 的打包命令加 `--with-gd-inference`。它只额外携带[冻结推理清单](gd_inference.json)列出的第一方源码、配置与权重。该组合的实战模式需要 clang++ 支持 C++20 以及 NumPy 2.3.5。默认独立教学包保持轻量，未配置晋级快照时仍可使用原有 Python 策略。服务器配置见[运维说明](../evolution/ops/README.md)。
+
 ## 安装与管理
 
 ```sh

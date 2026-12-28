@@ -1,5 +1,7 @@
 """PP45 bindings. The referee alone knows both hands, even during review."""
 from functools import cache
+import json
+from pathlib import Path
 
 from engines.pp45 import solve
 from academy.pp45 import train
@@ -57,6 +59,31 @@ def choose(state, profile):
     else:
         return solve(v, profile).choice
     return actor(v)
+
+
+def _unique_fields(pairs):
+    fields = dict(pairs)
+    if len(fields) != len(pairs):
+        raise ValueError("策略快照有重复字段")
+    return fields
+
+
+def read_champion(path):
+    try:
+        raw = Path(path).read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return None
+    return validate_champion(json.loads(raw, object_pairs_hook=_unique_fields))
+
+
+def validate_champion(data):
+    from evolution.pp_publish import validate_champion as validate
+    return validate(data)
+
+
+def choose_champion(state, model):
+    from evolution.pp_publish import choose
+    return choose(View.from_state(state), model)
 
 
 def analyze(state, objective, include=None):

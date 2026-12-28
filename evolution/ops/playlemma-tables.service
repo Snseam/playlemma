@@ -1,0 +1,37 @@
+[Unit]
+Description=PlayLemma three-game practice and replay
+After=network.target
+[Service]
+User=playlemma-table
+Group=playlemma-table
+WorkingDirectory=/opt/playlemma/tables/current
+EnvironmentFile=/etc/playlemma/arena.env
+Environment=PLAYLEMMA_PP_CHAMPION=/var/lib/playlemma-pp-published/champion.json
+Environment=PLAYLEMMA_DDZ_CHAMPION=/var/lib/playlemma-ddz-published/champion.json
+Environment=PLAYLEMMA_GD_CHAMPION=/var/lib/playlemma-gd-published/champion.json
+Environment=OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+ExecStart=/opt/playlemma/venv/bin/python -B -m services.server --host 127.0.0.1 --port 8765 --games pp45 guandan doudizhu --mode full --data-dir /var/lib/playlemma-tables --origin ${PUBLIC_ORIGIN}
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+PrivateDevices=yes
+CapabilityBoundingSet=
+RestrictSUIDSGID=yes
+ReadWritePaths=/var/lib/playlemma-tables
+InaccessiblePaths=/var/lib/playlemma /opt/playlemma/admin /opt/playlemma/releases
+RestrictAddressFamilies=AF_UNIX AF_INET
+IPAddressDeny=any
+IPAddressAllow=localhost
+TasksMax=40
+MemoryMax=2G
+CPUQuota=150%
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,35 @@
+[Unit]
+Description=PlayLemma PP45 arena
+After=network.target
+[Service]
+User=playlemma
+Group=playlemma
+WorkingDirectory=/opt/playlemma/current
+EnvironmentFile=/etc/playlemma/arena.env
+Environment=PLAYLEMMA_PP_CHAMPION=/var/lib/playlemma-pp-published/champion.json
+ExecStart=/opt/playlemma/venv/bin/python -B -m evolution serve --home /var/lib/playlemma --port 8787 --origin ${PUBLIC_ORIGIN}
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+PrivateDevices=yes
+CapabilityBoundingSet=
+RestrictSUIDSGID=yes
+ReadWritePaths=/var/lib/playlemma /var/lib/playlemma-pp-published /opt/playlemma/current/projects/pp45/gpu/cache/evolution.lock
+ReadOnlyPaths=-/var/lib/playlemma/models -/var/lib/playlemma/rounds -/var/lib/playlemma/history.sqlite3 -/var/lib/playlemma/history.json -/var/lib/playlemma/lab.json
+InaccessiblePaths=/opt/playlemma/current/baseline
+RestrictAddressFamilies=AF_UNIX AF_INET
+IPAddressDeny=any
+IPAddressAllow=localhost
+TasksMax=96
+MemoryMax=2G
+CPUQuota=200%
+[Install]
+WantedBy=multi-user.target

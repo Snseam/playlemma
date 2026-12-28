@@ -97,6 +97,22 @@ class RadarTest(unittest.TestCase):
         self.assertEqual(0, radar.scan(self.home)["added"])
         self.download.assert_not_called()
 
+    def test_ddz_search_accepts_dash_names_without_accepting_path_segments(self):
+        stamp = "2026-12-27T01:23:00Z"
+
+        def projects(*names):
+            data = {"items": [dict(full_name=name, description="斗地主 AI", pushed_at=stamp)
+                              for name in names]}
+            return radar._projects("github.search", json.dumps(data), "doudizhu")
+
+        rows, dates = projects("demo/-", "demo/douzero")
+        self.assertEqual(["github:demo/-", "github:demo/douzero"], [r["family"] for r in rows])
+        self.assertEqual(2, len(dates))
+        self.assertFalse(any(card["eligible"] for r in rows for card in radar._experiments(r, "doudizhu")))
+        for name in ("demo/.", "demo/..", "demo/a/b", "demo/%2f", "demo/a?x"):
+            with self.subTest(name=name), self.assertRaises(ValueError):
+                projects(name)
+
     def test_online_distinct_versions_tags_and_discovery(self):
         stamp = "2026-12-27T01:23:00Z"
         sha = "a"*40
@@ -193,6 +209,140 @@ class RadarTest(unittest.TestCase):
         self.assertTrue(all("watermark" not in f for f in result["feeds"].values()))
         with self.assertRaises(ValueError):
             radar._bounded(io.BytesIO(b"x" * (radar._MAX_BYTES + 1)))
+
+    def test_guandan_offline_sources_and_pp45_isolation(self):
+        self.assertEqual([], radar.cards(self.home, game="guandan"))
+        first = radar.scan(self.home, game="guandan")
+        self.assertFalse(self.inbox.exists())
+        self.assertEqual([], radar.cards(self.home))
+        self.assertEqual(first["cards"], radar.cards(self.home, game="guandan"))
+        self.assertEqual(0, radar.scan(self.home, game="guandan")["added"])
+        self.assertEqual(first, json.loads(json.dumps(first, allow_nan=False)))
+        self.assertEqual([], first["errors"])
+        self.assertEqual(10, first["total"])
+        self.assertEqual(6, first["eligible"])
+        knobs = {"partner", "posterior", "structure", "value", "guard", "search"}
+        self.assertEqual({k: 1 for k in knobs}, first["summary"]["knobs"])
+        by_source = {c["family"]: c for c in first["cards"]}
+        self.assertEqual("value", by_source["arxiv:2210.17087"]["knob"])
+        self.assertEqual("search", by_source["arxiv:2312.02561"]["knob"])
+        self.assertEqual("structure", by_source["arxiv:2612.18124"]["knob"])
+        self.assertEqual("https://github.com/GameAI-NJUPT/OpenGuanDan",
+                         by_source["arxiv:2602.00676"]["project_url"])
+        for name in ("calix-l/cardks", "calix-l/danks", "submit-paper/danzero_plus"):
+            card = by_source["github:" + name]
+            self.assertEqual("unknown", card["code_license"])
+            self.assertRegex(card["version"], r"^[a-f0-9]{40}$")
+        danlm = by_source["github:dashidhy/danlm"]
+        self.assertIn("non-commercial", danlm["code_license"])
+        self.assertIn("第 10 节", danlm["rejection"])
+        self.assertIn("红桃级牌", danlm["rule_gap"])
+        for card in first["cards"]:
+            self.assertEqual("GD108-v1", card["rules"])
+            self.assertIn("独立单副", card["rule_gap"])
+            self.assertIn("换队", " ".join(card["controls"]))
+            self.assertFalse(card["external_assets_allowed"])
+            self.assertEqual(card["eligible"], card["family"].startswith("arxiv:"))
+            self.assertEqual(not card["eligible"], bool(card["rejection"]))
+        pp = radar.scan(self.home)
+        self.assertNotIn("summary", pp)
+        self.assertEqual(pp["cards"], radar.cards(self.home, game="pp45"))
+        # Both games use this paper, revision and knob. Preserve the pre-GD PP45 ID.
+        guard = next(c for c in pp["cards"] if c["family"] == "arxiv:2610.29411")
+        self.assertEqual("1d2e28a82f9d474299571160", guard["id"])
+        self.assertTrue({c["id"] for c in pp["cards"]}.isdisjoint(c["id"] for c in first["cards"]))
+        for operation in (radar.scan, radar.cards):
+            with self.assertRaises(ValueError):
+                operation(self.home, game="../another")
+        self.download.assert_not_called()
+
+    def test_guandan_inbox_verification_and_anonymous_summary(self):
+        radar.scan(self.home, game="guandan")
+        inbox = self.home / "radar" / "guandan" / "inbox"
+        source = dict(title="GuanDan teammate belief", url="https://arxiv.org/abs/2612.00001v2",
+                      claim="private@example.org https://untrusted.invalid/weights.pt")
+        project = dict(source, url="https://github.com/demo/guandan", version="f"*40,
+                       code_license="MIT", weight_license="MIT")
+        rows = [source, project, dict(project, url="https://githubXcom/demo/guandan"),
+                dict(source, title="PP45 MCTS", url="https://arxiv.org/abs/2612.00002v1"),
+                dict(source, knob="unsafe", eligible=True), dict(project, version="main")]
+        (inbox / "private-file.json").write_text(json.dumps(rows))
+        result = radar.scan(self.home, game="guandan")
+        self.assertEqual(3, result["added"])
+        self.assertEqual(3, len(result["errors"]))
+        self.assertEqual(8, result["eligible"])
+        local = [c for c in result["cards"] if c["origin"] == "local"]
+        self.assertEqual({"partner", "posterior"}, {c["knob"] for c in local if c["eligible"]})
+        self.assertFalse(any(c["external_assets_allowed"] for c in local))
+        self.assertTrue(all(not c["eligible"] for c in local if c["family"].startswith("github:")))
+        self.assertEqual("none", local[-1]["knob"])
+        summary = result["summary"]
+        self.assertEqual(3, summary["errors"])
+        self.assertEqual(len(result["cards"]), summary["cards"])
+        self.assertEqual(result["eligible"], sum(summary["knobs"].values()))
+        self.assertNotRegex(json.dumps(summary), r"private|example|https|untrusted|demo|\.json|\.pt")
+        self.assertFalse(any(c["origin"] == "local" for c in radar.scan(self.home)["cards"]))
+        self.download.assert_not_called()
+
+    def test_guandan_metadata_only_and_rate_limits(self):
+        stamp = "2026-12-27T01:23:00Z"
+        sha = "b" * 40
+
+        def fetch(url):
+            parsed = urlsplit(url)
+            if parsed.netloc == "export.arxiv.org":
+                return atom(1).replace(b"card games", b"GuanDan"), {}
+            self.assertEqual("api.github.com", parsed.netloc)
+            if parsed.path == "/search/repositories":
+                data = {"items": [dict(full_name="demo/guandan", description="DanLM AI",
+                                       license={"spdx_id": "Apache-2.0"}, pushed_at=stamp),
+                                  dict(full_name="demo/paodekuai", description="MCTS", pushed_at=stamp)]}
+            elif parsed.path.endswith("/commits"):
+                data = [dict(sha=sha, commit=dict(message="candidate pruning", committer=dict(date=stamp)))]
+            elif parsed.path.endswith("/tags"):
+                data = [dict(name="v1", commit=dict(sha=sha))]
+            else:
+                self.assertTrue(parsed.path.endswith("/releases"))
+                data = [dict(id=5, tag_name="v1", updated_at=stamp, published_at=stamp,
+                             assets=[dict(url="https://untrusted.invalid/asset")])]
+            return json.dumps(data).encode(), {}
+
+        self.download.side_effect = fetch
+        result = radar.scan(self.home, game="guandan", online=True)
+        self.assertEqual([], result["errors"])
+        urls = [urlsplit(c.args[0]) for c in self.download.call_args_list]
+        self.assertEqual(18, len(urls))
+        for q in ("GuanDan", "DanZero", "DanLM", "CardKS", "DanKS", "OpenGuanDan"):
+            self.assertIn(q, parse_qs(urls[0].query)["search_query"][0])
+        self.assertIn("掼蛋", parse_qs(urls[2].query)["q"][0])
+        expected = {f"/repos/{repo}/{endpoint}"
+                    for repo in ("Calix-L/DanKS", "Calix-L/CardKS", "GameAI-NJUPT/OpenGuanDan",
+                                 "submit-paper/Danzero_plus", "dashidhy/DanLM")
+                    for endpoint in ("commits", "tags", "releases")}
+        self.assertEqual(expected, {u.path for u in urls[3:]})
+        self.assertFalse(any("path" in parse_qs(u.query) for u in urls))
+        self.assertGreaterEqual(self.clock.sleep.call_args_list[1].args[0], 3)
+        self.assertTrue(all(c.args[0] >= 1 for c in self.clock.sleep.call_args_list[3:]))
+        self.assertEqual(0, result["feeds"]["github.tags.danlm"]["added"])
+        incoming = [c for c in result["cards"] if c["origin"] != "seed"]
+        self.assertEqual(["posterior"], [c["knob"] for c in incoming if c["eligible"]])
+        self.assertFalse(any(c["external_assets_allowed"] for c in incoming))
+        self.assertFalse(any("paodekuai" in c["url"] for c in incoming))
+        self.assertFalse(any("untrusted" in str(c) for c in incoming))
+        self.assertEqual(0, radar.scan(self.home, game="guandan", online=True)["added"])
+        self.assertEqual(18, self.download.call_count)
+
+    def test_guandan_retry_after_holds_all_tracked_repositories(self):
+        self.download.side_effect = [
+            (atom(), {}), (atom(), {}), HTTPError("ignored", 429, "limit", {"Retry-After": "900"}, None),
+        ]
+        failed = radar.scan(self.home, game="guandan", online=True)
+        self.assertEqual("failed", failed["feeds"]["github.search"]["status"])
+        self.assertEqual("deferred", failed["feeds"]["github.commits.danzero"]["status"])
+        self.advance(899)
+        again = radar.scan(self.home, game="guandan", online=True)
+        self.assertEqual("deferred", again["feeds"]["github.releases.openguandan"]["status"])
+        self.assertEqual(3, self.download.call_count)
 
 
 if __name__ == "__main__":

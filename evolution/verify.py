@@ -6,12 +6,12 @@ import tempfile
 
 import numpy as np
 
-from . import cycle, gate, history, league, policies, runtime, store, train
+from . import cycle, gate, history, league, policies, pp_train, runtime, store, train
 from .store import read, digest
 
 # The first field campaign stored tied counterexamples in the seeded execution
 # order. Support that archived coordinator for read-only audits, never staging.
-FIELD_V1 = "0a30ce3850feb68e132015fbb2568bab86c4b42f9bda4b6cbdcaa4999ac85f9d"
+FIELD_V1 = cycle.FIELD_V1
 
 
 def same(actual, expected, name):
@@ -49,11 +49,8 @@ def check(home, folder, *, refit=False, rerun=0):
                                        for key in ("plan", "freeze", "fit", "report", "clock")]
     if (folder / "done.json").exists():
         same(read(folder/"done.json"), dict(report=digest(report)), "journal")
-    expected_protocol = cycle.protocol()
+    legacy = cycle.check_protocol(plan["protocol"], audit=True)
     original = plan["protocol"]["code"]["cycle"] == FIELD_V1
-    if original:
-        expected_protocol["code"]["cycle"] = FIELD_V1
-    same(plan["protocol"], expected_protocol, "protocol")
     index = plan["round"]
     if index < 1 or folder.name != f"{index:06d}":
         raise ValueError("wrong round folder")
@@ -62,12 +59,22 @@ def check(home, folder, *, refit=False, rerun=0):
     same(plan["history"], read(home/"history.json")["rows_sha256"], "prior index")
     control, parent, opponents = (plan[k] for k in ("control", "parent", "opponents"))
     versions = fit["versions"]
+    expected_names = [*cycle.ORIGINAL, "shuffle"]
+    if plan["recipe"]["teacher"]:
+        expected_names.append("no_teacher")
+    if plan["recipe"]["guard"]:
+        expected_names.append("no_guard")
+    if not legacy:
+        expected_names += [name for name in cycle.PHASED if fit["phased"]["calibration"][name]["accepted"]]
+    same(sorted(versions), sorted(expected_names), "development candidates")
     for key in set([control, parent, *opponents, *versions.values()]) - set(policies.BUILTINS):
-        policies.config(home, key)
+        policies.config(home, key, legacy=legacy)
     same(train.propose(previous, plan["source"], policies.config(home, parent)), plan["recipe"], "recipe")
     same(plan["external"], cycle._inputs(home, [], plan["external"]), "arena ledger")
-    if any(not row["research"] or not row["training"] or row["practice"] for row in plan["external"]):
-        raise ValueError("permissions")
+    if len(plan["external"]) > min(100, plan["counts"]["train"] // 10):
+        raise ValueError("external training budget exceeded")
+    for row in plan["external"]:
+        pp_train.authorize(row)
     def allocated(label, seeds):
         same(len(seeds), plan["counts"].get(label, plan["counts"]["batch"]), "sample count")
         store.assert_allocation(home, folder.name + ":" + label, seeds)
@@ -89,8 +96,12 @@ def check(home, folder, *, refit=False, rerun=0):
         with tempfile.TemporaryDirectory() as td:
             scratch = Path(td)
             if parent != "deep":
-                policies.register(scratch, policies.config(home, parent))
-            same(train.train(scratch, train_rows, plan["external"], parent, plan["recipe"]), fit, "refit")
+                # A new plan may have an old parent. Preserve its verified content
+                # address instead of re-registering it under the running engine.
+                path = Path("models") / f"{parent}.json"
+                store.seal(scratch/path, read(home/path))
+            same(train.train(scratch, train_rows, plan["external"], parent, plan["recipe"],
+                             legacy=legacy), fit, "refit")
     def match(label, arms):
         rows = chunks(folder/label)
         seeds = [r["seed"] for r in rows]
@@ -99,11 +110,10 @@ def check(home, folder, *, refit=False, rerun=0):
         for r in rows[:rerun]:
             same(league._pair((home, r["seed"], label, arms, opponents, cycle.LIMITS)), r, "policy replay")
         return rows, dict(info, digest=digest(rows))
-    order = ("model", "search", "joint", "free", "shuffle", "no_teacher", "no_guard")
-    arms = list(dict.fromkeys([control, parent, *(versions[a] for a in order if a in versions)]))
+    arms = list(dict.fromkeys([control, parent, *(versions[a] for a in cycle.ARM_ORDER if a in versions)]))
     rows, dev_info = match("dev", arms)
     dev = gate.summarize(rows, control=control)
-    chosen = cycle.select(dev, versions, freeze["blocked"])
+    chosen = cycle.select(dev, versions, freeze["blocked"], eligible=plan["protocol"]["selection"])
     candidate = chosen["key"]
     if candidate in (control, parent):
         raise ValueError("duplicate snapshot")
@@ -164,18 +174,48 @@ def verify(home, *, refit=False, rerun=0):
         return results
 
 
-def release(home, folder):
+def release(home, folder, *, direct=False):
     """Called inside the coordinator lock. No user-supplied verdict or candidate."""
     if folder != cycle.rounds(home)[-1]:
         raise ValueError("stale release")
-    same(read(folder/"plan.json")["protocol"], cycle.protocol(), "current release protocol")
+    plan = read(folder/"plan.json")
+    same(plan["protocol"], cycle.protocol(), "current release protocol")
+    before = runtime.status(home)
+    if direct and (not (folder/"done.json").is_file() or before["since"] > plan["start"]):
+        raise ValueError("unfinished round or stale release")
     same(history.prepare(home), read(home/"history.json"), "history")
     result = check(home, folder, refit=True, rerun=1)
     if result["passed"] is not True:
         raise ValueError("candidate did not pass confirmation")
-    status = runtime.status(home)
-    if status["report_id"] == result["report"]:
-        return status
+    if before["report_id"] == result["report"]:
+        return before
+    if direct:
+        same(read(folder/"done.json"), dict(report=result["report"]), "final journal")
     runtime.stage(home, candidate=result["candidate"], expected=result["control"],
-                  report_id=result["report"], passed=result["passed"])
+                  report_id=result["report"], passed=result["passed"],
+                  direct=direct, expected_release=before["release"])
     return runtime.status(home)
+
+
+def promote_latest(home):
+    """Reconcile a sealed round after completion or a restart, never alter a frozen plan."""
+    with store.coordinator(home):
+        folders = cycle.rounds(home)
+        if not folders or (home/"STOP").exists():
+            return
+        folder = folders[-1]
+        if not (folder/"done.json").is_file():
+            return
+        report = read(folder/"report.json")
+        receipt = digest(report)
+        same(read(folder/"done.json"), dict(report=receipt), "journal")
+        if report["verdict"]["passed"] is not True or runtime.released(home, receipt):
+            return
+        if cycle.check_protocol(read(folder/"plan.json")["protocol"], audit=True):
+            return  # Old evidence can be audited, never used for a new release.
+        current = runtime.status(home)
+        if (current["champion"] != report["control"] or current["canary"] is not None
+                or current["since"] > report["start"] or report["selected"]["key"] in current["blocked"]):
+            return
+        policies.prepare()
+        return release(home, folder, direct=True)

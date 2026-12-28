@@ -53,6 +53,8 @@ def arguments():
     parser.add_argument("--output", "-o", help="pack 输出 tar.gz 路径")
     parser.add_argument("--sign-key", help="pack 的本地发布私钥 PEM")
     parser.add_argument("--with-wheels", action="store_true", help="pack 附带本平台 NumPy wheel")
+    parser.add_argument("--with-pp-inference", action="store_true", help="pack 附带跑得快晋级策略的冻结推理文件")
+    parser.add_argument("--with-gd-inference", action="store_true", help="pack 附带掼蛋晋级策略的冻结推理文件")
     parser.add_argument("--wheel-dir", help="pack 从此目录选择已下载并锁定的 wheel")
     parser.add_argument("--wheel-platform", choices=("linux-x86_64", "linux-aarch64"),
                         help="pack 为指定 glibc 平台准备 CPython 3.12 wheel，默认本机")
@@ -98,7 +100,8 @@ def arguments():
         raise ValueError("验证包需要 --bundle")
     if args.cmd == "pack" and (not args.output or args.bundle):
         raise ValueError("pack 请指定 --output，输入为仓库源码")
-    if args.cmd != "pack" and (args.output or args.sign_key or args.wheel_dir or args.with_wheels):
+    if args.cmd != "pack" and (args.output or args.sign_key or args.wheel_dir or args.with_wheels
+                               or args.with_gd_inference or args.with_pp_inference):
         raise ValueError("打包参数只能用于 pack")
     return args
 

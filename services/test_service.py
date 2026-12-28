@@ -1,7 +1,9 @@
 """Exercise the same game contract as the CLI and the web client."""
 import concurrent.futures
+from contextlib import redirect_stderr
 from http.client import HTTPConnection
-from http.server import ThreadingHTTPServer
+from http.cookies import SimpleCookie
+import io
 import json
 from pathlib import Path
 import sqlite3
@@ -12,7 +14,7 @@ from unittest.mock import patch
 
 from adapters import pp45
 from .app import App, GAMES, Problem, encode
-from .server import Handler
+from .server import LocalHTTPServer, MAX_REQUESTS
 
 
 class ServiceTests(unittest.TestCase):
@@ -163,8 +165,7 @@ class ServiceTests(unittest.TestCase):
         self.assertTrue(all(pp45.grade(tied["id"], i)["correct"] for i in best))
 
     def test_real_http_session_static_assets_and_smoke(self):
-        server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
-        server.app = self.app
+        server = LocalHTTPServer(("127.0.0.1", 0), self.app)
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
         self.addCleanup(server.server_close)
@@ -181,12 +182,160 @@ class ServiceTests(unittest.TestCase):
                 conn.close()
         for path in ("/", "/style.css", "/app.js", "/prof.svg", "/healthz", "/api/catalog"):
             self.assertEqual(request(path)[0], 200)
+        self.assertNotIn("proxy", json.loads(request("/api/catalog")[1]))
         self.assertEqual(request("/academy/pp45/data/answers.jsonl")[0], 404)
         self.assertTrue(json.loads(request("/api/smoke")[1])["ok"])
         status, body, cookie = request("/api/start", {"game":"pp45"})
         self.assertEqual(status, 200)
+        self.assertTrue(cookie.startswith("playlemma="))
+        self.assertEqual(SimpleCookie(cookie)["playlemma"]["path"], "/")
+        self.assertFalse(SimpleCookie(cookie)["playlemma"]["secure"])
         args = dict(game="pp45",id=json.loads(body)["id"])
         self.assertEqual(request("/api/state", args)[0], 404)
         self.assertEqual(request("/api/state", args, cookie.split(";")[0])[0], 200)
         self.assertEqual(request("/api/start", args, origin="https://example.org")[0], 403)
         self.assertEqual(request("/api/start", {"game":"bad"})[0], 404)
+
+
+class ProxyTests(unittest.TestCase):
+    host = "192.0.2.10:8443"
+    origin = "https://" + host
+
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.folder = Path(folder.name)
+        self.start_server()
+
+    def start_server(self):
+        self.app = App(GAMES, "full", self.folder)
+        self.server = LocalHTTPServer(("127.0.0.1", 0), self.app, origin=self.origin)
+        self.addCleanup(self.server.server_close)
+        self.addCleanup(self.server.shutdown)
+        threading.Thread(target=self.server.serve_forever, args=(0.01,), daemon=True).start()
+
+    def request(self, path, data=None, **headers):
+        headers.setdefault("Host", self.host)
+        body = None
+        if data is not None:
+            headers.setdefault("Origin", self.origin)
+            headers.setdefault("Content-Type", "application/json")
+            body = data if isinstance(data, bytes) else encode(data).encode()
+        connection = HTTPConnection(*self.server.server_address, timeout=10)
+        try:
+            connection.request("GET" if body is None else "POST", path, body,
+                               {k: v for k, v in headers.items() if v is not None})
+            response = connection.getresponse()
+            return response.status, response.read(), response.getheader("Set-Cookie")
+        finally:
+            connection.close()
+
+    def test_only_configured_origin_and_loopback_binding(self):
+        for origin in ("http://" + self.host, self.origin + "/", "https://192.0.2.10:443",
+                       "https://192.0.2.256:8443", "https://example.org:8443"):
+            with self.subTest(origin=origin), self.assertRaises(ValueError):
+                LocalHTTPServer(("127.0.0.1", 0), self.app, origin=origin)
+        with self.assertRaises(ValueError):
+            LocalHTTPServer(("0.0.0.0", 0), self.app, origin=self.origin)
+        self.assertEqual(self.request("/healthz")[0], 200)
+        self.assertEqual(self.request("/healthz", Host="127.0.0.1:8765")[0], 403)
+        self.assertEqual(self.request("/", Host="192.0.2.10", **{"X-Forwarded-Host": self.host})[0], 403)
+        self.assertEqual(self.request("/", Origin=self.origin)[0], 200)
+        self.assertEqual(self.request("/", Origin="http://" + self.host)[0], 403)
+        for origin in (None, "", "null", self.origin + "/", "http://" + self.host, "https://192.0.2.10"):
+            with self.subTest(origin=origin):
+                status, _, cookie = self.request("/api/start", {"game": "doudizhu"}, Origin=origin)
+                self.assertEqual(status, 403)
+                self.assertIsNone(cookie)
+
+    def test_proxy_assets_catalog_and_no_smoke_or_private_logs(self):
+        logs = io.StringIO()
+        with redirect_stderr(logs):
+            status, html, _ = self.request("/?game=guandan")
+            self.assertEqual(status, 200)
+            for name in ("style.css", "prof.svg", "app.js"):
+                self.assertIn(f'"./{name}"'.encode(), html)
+                self.assertEqual(self.request("/" + name)[0], 200)
+            self.assertIsNone(self.request("/", **{"Sec-Fetch-Site": "cross-site"})[2])
+            catalog = json.loads(self.request("/api/catalog")[1])
+            self.assertTrue(catalog["proxy"])
+            self.assertEqual([g["id"] for g in catalog["games"]], list(GAMES))
+            with patch.object(self.app, "smoke") as smoke:
+                self.assertEqual(self.request("/api/smoke")[0], 404)
+                smoke.assert_not_called()
+            with patch.object(self.app, "catalog", side_effect=RuntimeError("private detail")):
+                status, body, _ = self.request("/api/catalog?private=query")
+                self.assertEqual(status, 500)
+                self.assertNotIn(b"private", body)
+        self.assertEqual(logs.getvalue(), "")
+
+    def test_three_tables_play_review_and_practice_over_http(self):
+        cookie = self.request("/api/catalog")[2].split(";")[0]
+
+        def post(route, **fields):
+            status, body, renewal = self.request("/api/" + route, fields, Cookie=cookie)
+            self.assertEqual(status, 200)
+            self.assertIsNone(renewal)
+            return json.loads(body)
+
+        for key in GAMES:
+            with self.subTest(game=key), patch("services.app.secrets.randbits", return_value=873000001):
+                match = post("start", game=key)
+                turn = dict(game=key, id=match["id"], revision=match["revision"])
+                choice = post("choose", **turn)["choice"]
+                played = post("play", index=choice, **turn)
+                self.assertGreater(played["revision"], match["revision"])
+                review = post("review", game=key, id=match["id"], step=match["revision"])
+                self.assertEqual((review["position"], review["selected"]), (match, choice))
+                lesson = post("lessons", game=key)["lessons"][0]["id"]
+                self.assertTrue(post("grade", game=key, lesson=lesson, index=0)["explanation"])
+                self.assertEqual(post("lessons", game=key)["progress"][lesson]["attempts"], 1)
+
+    def test_signed_cookie_survives_restart_and_isolates_records(self):
+        cookie = self.request("/")[2]
+        jar = SimpleCookie(cookie)
+        name = "__Secure-playlemma-play"
+        self.assertEqual(list(jar), [name])
+        item = jar[name]
+        self.assertEqual((item["path"], item["samesite"], item["domain"]), ("/play/", "Strict", ""))
+        self.assertTrue(item["secure"] and item["httponly"])
+        self.assertEqual((self.folder / ".play-session.key").stat().st_mode & 0o777, 0o600)
+        signed = cookie.split(";")[0]
+        game = {"game": "doudizhu"}
+        status, body, renewal = self.request("/api/start", game, Cookie=signed)
+        self.assertEqual(status, 200)
+        self.assertIsNone(renewal)
+        match = json.loads(body)
+        lesson = json.loads(self.request("/api/lessons", game, Cookie=signed)[1])["lessons"][0]["id"]
+        grade = dict(game, lesson=lesson, index=0, reason="保留大牌")
+        self.assertEqual(self.request("/api/grade", grade, Cookie=signed)[0], 200)
+        self.server.shutdown()
+        self.server.server_close()
+        self.start_server()
+        status, body, renewal = self.request("/api/state", dict(game, id=match["id"]), Cookie=signed)
+        self.assertEqual((status, json.loads(body), renewal), (200, match, None))
+        progress = json.loads(self.request("/api/lessons", game, Cookie=signed)[1])["progress"]
+        self.assertEqual(progress[lesson]["reason"], grade["reason"])
+        unsigned = signed.partition(".")[0]
+        changed = signed[:-1] + ("0" if signed[-1] != "0" else "1")
+        for other in ("", unsigned, changed, "playlemma=" + item.value[:64]):
+            status, body, replacement = self.request("/api/history", game, Cookie=other)
+            self.assertEqual((status, json.loads(body)["matches"]), (200, []))
+            self.assertTrue(replacement.startswith(name + "="))
+            other_cookie = replacement.split(";")[0]
+            self.assertNotIn(other_cookie, (signed, other))
+            self.assertEqual(self.request("/api/state", dict(game, id=match["id"]), Cookie=other_cookie)[0], 404)
+            self.assertFalse(json.loads(self.request("/api/lessons", game, Cookie=other_cookie)[1])["progress"])
+
+    def test_request_size_and_bounded_workers(self):
+        for _ in range(MAX_REQUESTS):
+            self.assertTrue(self.server.capacity.acquire(blocking=False))
+        try:
+            self.assertEqual(self.request("/healthz")[0], 503)
+        finally:
+            for _ in range(MAX_REQUESTS):
+                self.server.capacity.release()
+        body = b'{"game":"pp45"}'.ljust(16384)
+        self.assertEqual(self.request("/api/history", body)[0], 200)
+        self.assertEqual(self.request("/api/history", body + b" ")[0], 413)
+        self.assertEqual(self.request("/api/history", body, **{"Content-Type": "text/plain"})[0], 415)

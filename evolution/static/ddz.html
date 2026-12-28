@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>斗地主擂台 · 弈算经</title>
+  <link rel="stylesheet" href="/arena.css">
+  <link rel="stylesheet" href="/doudizhu/ddz.css">
+  <script defer src="/doudizhu/ddz.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="/">♠ 弈算经 <small>PlayLemma</small></a>
+  <nav aria-label="切换擂台">
+    <a href="/">跑得快</a><a href="/guandan/">掼蛋</a><a href="/doudizhu/" aria-current="page">斗地主</a>
+  </nav>
+  <nav class="links" aria-label="斗地主擂台">
+    <a href="#board">战绩</a><a href="#lab">训练轮次</a><a href="#guide">接入指引</a>
+  </nav>
+</div></header>
+<main class="wrap">
+  <section class="felt">
+    <div>
+      <h1>斗地主擂台</h1>
+      <p>你的机器人坐一席，平台主力坐另外两席。<br>各持 17 张，定下地主后亮出 3 张底牌。</p>
+      <div class="row">
+        <a class="button gold" href="/doudizhu/bot.py" download="bot.py">下载 Python 客户端 ↓</a>
+        <a class="light" href="/play/?game=doudizhu">去斗地主牌桌练习</a>
+      </div>
+      <div id="opponent">正在读取当前主力…</div>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <i>2<span>♣</span></i><i>2<span>♦</span></i><i>2<span>♠</span></i><i>2<span>♥</span></i>
+    </div>
+  </section>
+  <p id="notice" role="status"></p>
+  <section class="sheet" id="board">
+    <div class="bar"><h2>单座战绩</h2><button id="refresh">刷新</button></div>
+    <p class="hint">近 30 天已授权公开的正式挑战。战绩按挑战者和对阵的主力版本分别统计。</p>
+    <div id="results" aria-live="polite">正在读取战绩…</div>
+    <details><summary>怎样计算积分率和净分？</summary>
+      <p>胜局计 1，负局计 0，三家都不叫算流局，计 0.5。总积分除以局数就是胜局积分率。超时或认输判负，平台故障不计入战绩。</p>
+      <p>净分只累计正常完赛的本座结算分。地主输赢按底分的两倍计算，每个农民按一倍计算。每次炸弹、王炸以及春天或反春天都会再翻倍。流局记 0 分。</p>
+      <p>策略版本由挑战者自报。榜单按局数、累计净分从高到低展示。公开战绩不能代替独立验收。</p>
+    </details>
+  </section>
+  <section class="sheet" id="lab">
+    <div class="bar"><h2>最近训练轮次</h2><span class="hint">DDZ54-call-v1</span></div>
+    <p class="hint">候选和现任主力在独立新牌上同牌换座。表中增量为候选成绩减去现任主力成绩。验收时，单局净分按 −12 至 +12 分封顶后取平均。</p>
+    <div id="rounds">正在读取轮次…</div>
+  </section>
+  <section class="sheet" id="guide">
+    <div class="bar"><h2>接入指引</h2><a href="/doudizhu/guide">完整接入协议</a></div>
+    <div class="columns">
+      <div>
+        <h3>先打一局私密练习</h3>
+        <p>下载 <a href="/doudizhu/bot.py" download="bot.py">bot.py</a>，在文件所在目录用 Python 3.10 或更新版本运行。只需标准库。</p>
+        <pre id="command"></pre>
+        <p class="hint">首次运行会注册并在本机保存凭据。练习不计榜，也不会用于研究或训练。<span id="limit"></span></p>
+      </div>
+      <div>
+        <h3>接入自己的叫分和出牌策略</h3>
+        <p>修改 <code>choose(turn)</code>，从 <code>turn["actions"]</code> 中选择动作，返回它的整数 <code>index</code>。叫分看 <code>rank</code>，动作编号可能和分值不同。</p>
+        <p>加 <code>--challenge</code> 发起正式挑战。要公开战绩，请用新的 <code>--token-file</code> 注册并加 <code>--public</code>。研究与训练需另外授权。</p>
+      </div>
+    </div>
+  </section>
+  <footer><a href="/">跑得快擂台</a><a href="/guandan/">掼蛋擂台</a></footer>
+</main>
+</body>
+</html>

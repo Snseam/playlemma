@@ -61,6 +61,22 @@ def _player(home, name):
     return policies.player(home, name)
 
 
+def _development(home, version, view, cache):
+    key = (version, view)
+    if key not in cache:
+        if version == "specialist" and view.opp_n > 3:
+            action = _development(home, "deep", view, cache)
+        elif version not in policies.BUILTINS and view.opp_n not in (2, 3):
+            action = _development(home, "deep", view, cache)
+            rerank = _player(home, version).rerank
+            if rerank:
+                action = rerank(view, action)
+        else:
+            action = _player(home, version)(view)
+        cache[key] = action
+    return cache[key]
+
+
 def game(home, seed, versions, seat, cache=None, step_ms=5000, game_ms=30000):
     """Memoize identical *public* positions in development only, never across deals."""
     if cache is None:
@@ -70,27 +86,18 @@ def game(home, seed, versions, seat, cache=None, step_ms=5000, game_ms=30000):
     while s.winner is None:
         view = View.from_state(s)
         version = versions[view.seat]
-        # These approved variants all delegate to frozen deep outside their support.
-        key = version
-        if version == "specialist" and view.opp_n > 3:
-            key = "deep"
-        if version not in policies.BUILTINS and view.opp_n not in (2, 3):
-            key = "deep"
         if len(view.actions) == 1:
             i = 0
-        elif cache is not None and (key, view) in cache:
-            i = cache[key, view]
         else:
             t = perf_counter_ns()
-            i = _player(home, version)(view)
+            i = (_player(home, version)(view) if cache is None
+                 else _development(home, version, view, cache))
             cost = perf_counter_ns() - t
             elapsed[view.seat] += cost
             if cost > step_ms * 1e6 or elapsed[view.seat] > game_ms * 1e6:
                 raise TimeoutError(f"policy deadline: {version}")
             if type(i) is not int or not 0 <= i < len(view.actions):
                 raise ValueError(f"illegal move by {version}")
-            if cache is not None:
-                cache[key, view] = i
         steps.append(i)
         s = s.play(view.actions[i])
     return outcome(s, seat, steps)

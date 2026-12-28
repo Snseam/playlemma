@@ -9,8 +9,8 @@ from pp45.engine import deal
 from pp45.player import View
 from v13.evidence import evidence
 
-from . import policies
-from .league import blocks, check_game, game, replay
+from . import policies, pp_train
+from .league import blocks, check_game, game
 from .store import digest
 
 
@@ -43,15 +43,11 @@ def examples(records, external):
     """One private positive and fifteen legal negatives. No privileged inference features."""
     x, validation = [], []
     for index, row in enumerate(records + external):
-        seed = row["seed"]
         internal = index < len(records)
-        steps = row["game"]["steps"] if internal else row["moves"]
         if not internal:
-            if not (row.get("training") is True and row.get("research") is True
-                    and row.get("status") == "complete" and not row.get("practice")):
-                raise ValueError("unauthorized training trajectory")
-            replay(seed, steps)
-        s = deal(seed)
+            pp_train.authorize(row)
+        steps = row["game"]["steps"] if internal else row["moves"]
+        s = deal(row["seed"])
         for i in steps:
             v = View.from_state(s)
             if (v.opp_n in (2, 3) and len(v.actions) > 1 and finish(v, True) is None
@@ -100,9 +96,9 @@ def fit(x, prior, ridge, teacher=0.):
     return np.clip(w/scale, -50., 50.).round(10).tolist()
 
 
-def train(home, records, external, parent, recipe):
+def train(home, records, external, parent, recipe, *, legacy=False, pool=None, check_stop=None):
     x, valid = examples(records, external)
-    old = policies.config(home, parent)
+    old = policies.config(home, parent, legacy=legacy)
     initial = old["posterior"] or [.88] + [0.] * 24
     prior = .65*np.asarray(initial) + .35*policies.specialist().beta["late"]
     anchored = fit(x[~valid], prior, recipe["ridge"], recipe["teacher"])
@@ -123,18 +119,29 @@ def train(home, records, external, parent, recipe):
                            ("shuffle", shuffled)]}
     # The same parent, action set and continuation network for every ablation.
     search = {k: recipe[k] for k in ("guard", "pilot", "bonus", "prior")}
-    specs = {"model": dict(old, posterior=anchored),
-             "search": dict(old, **search),
-             "joint": dict(old, posterior=anchored, **search),
-             "free": dict(old, posterior=free),
-             "shuffle": dict(old, posterior=shuffled)}
+    base = old
+    if "phased" in old:
+        # Preserve a promoted residual while activating the trainable late-game
+        # search, even when the residual was first trained directly on deep.
+        base = dict(old, phased=dict(old["phased"], base="late"))
+    specs = {"model": dict(base, posterior=anchored),
+             "search": dict(base, **search),
+             "joint": dict(base, posterior=anchored, **search),
+             "free": dict(base, posterior=free),
+             "shuffle": dict(base, posterior=shuffled)}
     if recipe["teacher"]:
-        specs["no_teacher"] = dict(old, posterior=fit(x[~valid], prior, recipe["ridge"]))
+        specs["no_teacher"] = dict(base, posterior=fit(x[~valid], prior, recipe["ridge"]))
     if recipe["guard"]:
         specs["no_guard"] = dict(specs["joint"], guard=0.)
-    versions = {name: policies.register(home, spec) for name, spec in specs.items()}
-    return dict(versions=versions, train=int(sum(~valid)), validation=int(sum(valid)),
-                data_sha=digest(x.tolist()), losses=losses)
+    result = dict(train=int(sum(~valid)), validation=int(sum(valid)),
+                  data_sha=digest(x.tolist()), losses=losses)
+    if not legacy:
+        phased, result["phased"] = pp_train.fit(old, records, external, deep=parent == "deep",
+                                              pool=pool, check_stop=check_stop)
+        specs.update(phased)
+    result["versions"] = {name: policies.register(home, spec, legacy=legacy)
+                          for name, spec in specs.items()}
+    return result
 
 
 def propose(previous, card, base):

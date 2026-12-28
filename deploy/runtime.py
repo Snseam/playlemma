@@ -14,7 +14,7 @@ import sys
 import tempfile
 import time
 
-from artifacts import DEPLOY, LOCK, DIGEST, assemble, digest, read, sha, verify, write
+from artifacts import DEPLOY, GD_LOCK, LOCK, DIGEST, assemble, digest, read, sha, verify, write
 
 HOST = "127.0.0.1"
 RULES = {"pp45": "qsai2_pp45_v1", "guandan": "GD108-v1", "doudizhu": "DDZ54-call-v1"}
@@ -227,24 +227,31 @@ def prepare(profile, spec, parts, offline):
         verify(app, spec["release"])
     if spec["backend"] == "compose":
         return dict(image=build_image(directory, parts, offline))
-    if not needs_native(spec):
+    gd_models = (app / GD_LOCK).is_file() and spec["mode"] != "academy"
+    if not needs_native(spec) and not gd_models:
         return dict(python=sys.executable)
     try:
         python = python_env(profile, app, offline)
         if not (directory / "native.json").exists():
             with (profile / "service.log").open("a") as log:
-                print(f"make -j1 build · {spec['release']}", file=log, flush=True)
-                result = subprocess.run(["make", "-j1", "build", "PYTHON=" + python], cwd=app, env=environment(),
-                                        stdout=log, stderr=log, timeout=600)
-                if result.returncode:
-                    raise RuntimeError(f"PP45 编译失败，详见 {log.name}")
+                if needs_native(spec):
+                    print(f"make -j1 build · {spec['release']}", file=log, flush=True)
+                    result = subprocess.run(["make", "-j1", "build", "PYTHON=" + python], cwd=app, env=environment(),
+                                            stdout=log, stderr=log, timeout=600)
+                    if result.returncode:
+                        raise RuntimeError(f"PP45 编译失败，详见 {log.name}")
+                if gd_models:
+                    subprocess.run([python, "-B", "-m", "evolution.gd_native"], cwd=app, env=environment(),
+                                   stdout=log, stderr=log, timeout=180, check=True)
             built = native_files(app)
             if not built:
-                raise RuntimeError("PP45 构建未产生原生库")
+                raise RuntimeError("未产生原生库")
             write(directory / "native.json", built)
         verify_native(directory)
         return dict(python=python)
     except (OSError, RuntimeError, ValueError, subprocess.SubprocessError) as error:
+        if gd_models:
+            raise RuntimeError(f"含掼蛋推理模型的版本构建失败，详见 service.log。{error}") from error
         raise NativeUnavailable(str(error)) from error
 
 
@@ -255,7 +262,7 @@ def native_files(app):
 def verify_native(directory):
     expected = read(directory / "native.json")
     if not expected or native_files(directory / "app") != expected:
-        raise ValueError("PP45 原生库清单或 SHA-256 校验失败")
+        raise ValueError("原生库清单或 SHA-256 校验失败")
 
 
 def compose(instance, *args, timeout=40):

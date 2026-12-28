@@ -1,0 +1,48 @@
+/* Keep the shared arena palette and fan out a four-of-a-kind. */
+nav [aria-current]{border-bottom:2px solid var(--jade)}
+.fan i:nth-child(1){transform:rotate(-19deg)}
+.fan i:nth-child(2){transform:rotate(-6deg)}
+.fan i:nth-child(3){transform:rotate(6deg)}
+.fan i:nth-child(4){transform:rotate(19deg)}
+#opponent{overflow-wrap:anywhere}
+#opponent code{color:white}
+.scroll{border-radius:8px}
+.scroll:focus-visible{outline-offset:1px}
+td:first-child,td.reason{white-space:normal;overflow-wrap:anywhere;min-width:7em;max-width:20em}
+td.reason,th.reason{text-align:left}
+td small{display:block;color:var(--mute);font-size:13px;font-weight:400}
+td.positive{color:var(--jade);font-weight:650}
+td.negative{color:#a53542}
+.metric-label{display:none}
+#guide{margin-bottom:14px}
+code{font:.93em Menlo,Consolas,monospace}
+p code{white-space:nowrap}
+pre{user-select:all;overflow-wrap:anywhere}
+footer{display:flex;gap:18px;padding:0 5px 36px;font-size:14px}
+@media(max-width:1000px){
+  .felt p{max-width:25em}
+  .fan{transform:scale(.78) rotate(9deg);margin-right:13%}
+}
+@media(max-width:760px){
+  header .bar{padding:12px 0;gap:10px}
+  .fan{transform:scale(.56) rotate(9deg);margin-right:9%}
+  .felt>div:first-child{z-index:1}
+  td,th{padding:10px 8px}
+  #rounds thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #rounds tbody{display:block}
+  #rounds tr{display:grid;grid-template-columns:auto 1fr auto;align-items:center;border-bottom:1px solid var(--line);padding-bottom:7px}
+  #rounds td{border:0;min-width:0;padding:5px 10px}
+  #rounds td:nth-child(2){text-align:left;font-weight:600}
+  #rounds td.reason{grid-column:3;grid-row:1;text-align:right;color:var(--mute)}
+  #rounds td:first-child,#rounds td:nth-child(2),#rounds td.reason{background:#f1f6f3;padding-block:9px}
+  #rounds td:nth-child(3),#rounds td:nth-child(4){grid-column:1/-1;display:flex;justify-content:space-between;gap:10px}
+  #rounds td:nth-child(3){margin-top:5px}
+  #rounds .metric-label{display:block;white-space:normal;text-align:left;color:var(--mute);font-weight:400}
+}
+@media(max-width:570px){
+  .links{width:100%;justify-content:space-between;border-top:1px solid var(--line);padding-top:8px}
+  .felt p{max-width:none}
+  #refresh{font-size:14px;padding:6px 11px}
+  #guide h3{margin-top:12px}
+  .scroll,.empty{margin:13px 0}
+}

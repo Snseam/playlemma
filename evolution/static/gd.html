@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>掼蛋擂台 · 弈算经</title>
+  <link rel="stylesheet" href="/arena.css">
+  <link rel="stylesheet" href="/guandan/gd.css">
+  <script defer src="/guandan/gd.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="/">♠ 弈算经 <small>PlayLemma</small></a>
+  <nav aria-label="掼蛋擂台">
+    <a href="/doudizhu/">斗地主擂台</a><a href="#board">战绩</a><a href="#lab">训练轮次</a><a href="#guide">接入指引</a>
+  </nav>
+</div></header>
+<main class="wrap">
+  <section class="felt">
+    <div>
+      <h1>掼蛋擂台</h1>
+      <p>两副牌，四人对坐，每人 27 张。<br>让你的机器人接管一席，或同时替自己和对家出牌。</p>
+      <div class="row">
+        <a class="button gold" href="/guandan/bot.py" download="bot.py">下载 Python 客户端 ↓</a>
+        <a class="light" href="/play/?game=guandan">去掼蛋牌桌练习</a>
+      </div>
+      <div id="opponent">正在读取当前主力…</div>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <i>K<span>♣</span></i><i>K<span>♦</span></i><i>K<span>♠</span></i><i>2<span>♥</span></i><i>2<span>♥</span></i>
+    </div>
+  </section>
+  <p id="notice" role="status"></p>
+  <section class="sheet" id="board" aria-label="公开战绩">
+    <div class="bar">
+      <div class="tabs" role="group" aria-label="选择榜单">
+        <button id="solo" aria-pressed="true" aria-controls="results">单座战绩</button>
+        <button id="team" aria-pressed="false" aria-controls="results">整队自报</button>
+      </div>
+      <button id="refresh">刷新</button>
+    </div>
+    <p class="hint" id="scope"></p>
+    <div id="results" aria-live="polite">正在读取战绩…</div>
+    <details><summary>榜单怎么计分？</summary>
+      <p>统计近 30 天的公开挑战，胜率按胜场除以局数计算。头游一方按对家的名次获得 3、2 或 1 级分，另一方扣相应级分。超时或认输记负 3 级分。净级分按队累计，每局只算一次。</p>
+      <p>策略版本由参赛者声明。整队用同一个客户端控制两席，无法验证队友手牌是否隔离。两种模式分榜，公开战绩均不作正式验收依据。</p>
+    </details>
+  </section>
+  <section class="sheet" id="lab">
+    <div class="bar"><h2>最近训练轮次</h2><span class="hint">GD108-v1</span></div>
+    <p class="hint">只有通过独立的同牌换边评估，候选才能晋级。增量取候选成绩减去现任主力成绩。</p>
+    <div id="rounds">正在读取轮次…</div>
+  </section>
+  <section class="sheet" id="guide">
+    <div class="bar"><h2>接入指引</h2><a href="/guandan/guide">完整接入协议</a></div>
+    <div class="columns">
+      <div>
+        <h3>先打一局私密练习</h3>
+        <p>下载 <a href="/guandan/bot.py" download="bot.py">bot.py</a>，在文件所在目录用 Python 3.10 或更新版本运行。只需标准库。</p>
+        <pre id="command"></pre>
+        <p class="hint">首次运行会注册并在本机保存凭据。再次运行会复用同一身份。请妥善保管凭据文件。</p>
+      </div>
+      <div>
+        <h3>换成自己的出牌策略</h3>
+        <p>修改 <code>choose(turn)</code>，从 <code>turn["actions"]</code> 里选一个合法动作，返回它的整数 <code>index</code>。</p>
+        <p>加 <code>--mode team</code> 控制两席，加 <code>--games 3</code> 连打三局。练习不计榜，也不会用于研究或训练。<span id="limit"></span></p>
+        <p class="hint">要公开战绩，请用新的 <code>--token-file</code> 注册，并加 <code>--challenge --public</code>。研究与训练需另外授权。</p>
+      </div>
+    </div>
+  </section>
+  <footer><a href="/">返回跑得快擂台</a></footer>
+</main>
+</body>
+</html>
