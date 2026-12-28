@@ -44,7 +44,8 @@ jobs:
           make test PYTHON=python
           make goals PYTHON=python
           make stage1 PYTHON=python
-          python -B -m unittest scripts.test_fetch_assets deploy.test_experiments evolution.test_arena evolution.test_radar evolution.test_runtime -v
+          node --check evolution/static/arena.js
+          python -B -m unittest scripts.test_fetch_assets deploy.test_experiments evolution.test_arena evolution.test_room_cards evolution.test_rooms evolution.test_radar evolution.test_runtime -v
           python -B scripts/fetch_assets.py list
 
       - name: Verify deployment CLI doctor

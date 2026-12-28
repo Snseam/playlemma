@@ -21,6 +21,7 @@ from .store import reserve
 
 ROOT = Path(__file__).parent
 API = "/arena/v1"
+ROOM_API = "/arena/v2"
 GD_API = "/arena/gd/v1"
 DDZ_API = "/arena/ddz/v1"
 CLOCKS = {"fast": (5, 60), "slow": (30, 300)}  # step and cumulative seconds per seat
@@ -63,8 +64,9 @@ CREATE TABLE IF NOT EXISTS receipts(
 
 
 class Problem(Exception):
-    def __init__(self, code, message):
+    def __init__(self, code, message, **details):
         self.code = code
+        self.details = details
         super().__init__(message)
 
 
@@ -76,9 +78,15 @@ def digest(value):
     return hashlib.sha256(value.encode()).hexdigest()
 
 
-def check(ok, message="参数无效", code=400):
+def check(ok, message="参数无效", code=400, **details):
     if not ok:
-        raise Problem(code, message)
+        raise Problem(code, message, **details)
+
+
+def unique_fields(pairs):
+    result = dict(pairs)
+    check(len(pairs) == len(result), "JSON 字段重复")
+    return result
 
 
 def move_data(move):
@@ -86,15 +94,19 @@ def move_data(move):
         return dict(kind=move.kind, cards=show(move.cards), rank=move.rank)
 
 
-def frame(s, seat):
+def frame(s, seat, initial_codes=None):
     """Strict projection. Never enumerate opposing actions in a client frame."""
     mine = s.winner is None and s.turn == seat
     actions = [dict(index=i, **move_data(m)) for i, m in enumerate(s.actions())] if mine else []
-    return dict(seat=seat, revision=len(s.history), actor=s.turn if s.winner is None else None,
+    result = dict(seat=seat, revision=len(s.history), actor=s.turn if s.winner is None else None,
                 view=dict(hand=show(s.hands[seat]), counts=list(map(len, s.hands)),
                           bombs_by_seat=list(s.bombs), target=move_data(s.target),
                           history=[[p, m.kind, show(m.cards), m.rank] for p, m in s.history]),
                 actions=actions)
+    if initial_codes is not None:
+        from .room_cards import project_codes
+        project_codes(result, s, initial_codes)
+    return result
 
 
 def action_hash(actions):
@@ -102,21 +114,33 @@ def action_hash(actions):
 
 
 def rebuild(g, frames=None):
-    s = deal(g["seed"])
-    check(g["rules"] == RULES, "规则版本不一致", 409)
+    codes = None
+    if "hand_no" in g:
+        from . import room_cards
+        variant = room_cards.BY_RULES.get(g["rules"])
+        check(variant, "房间规则版本不一致", 409)
+        s = room_cards.deal(variant, g["seed"], g["first"])
+        if frames is not None:
+            codes = room_cards.draw(variant, g["seed"])[g["seat"]]
+    else:
+        check(g["rules"] == RULES, "规则版本不一致", 409)
+        s = deal(g["seed"])
     for step in g["steps"]:
         actions = s.actions()
         check(s.winner is None and step["hash"] == action_hash(actions)
               and 0 <= step["index"] < len(actions), "回放校验失败", 409)
+        if "hand_no" in g:
+            check(step["seat"] == s.turn and step["move"] == move_data(actions[step["index"]]),
+                  "动作语义不一致", 409)
         if frames is not None:
-            f = frame(s, g["seat"])
+            f = frame(s, g["seat"], codes)
             if s.turn == g["seat"]:
                 f["choice"] = step["index"]
             f["elapsed_ms"] = step["elapsed_ms"]
             frames.append(f)
         s = s.play(actions[step["index"]])
     if frames is not None:
-        frames.append(frame(s, g["seat"]))
+        frames.append(frame(s, g["seat"], codes))
     if g["status"] == "complete":
         check(s.winner == g["winner"] and list(s.scores) == g["scores"], "回放结算不一致", 409)
     return s
@@ -235,13 +259,15 @@ def preferences(data):
 
 class Arena:
     def __init__(self, home: Path):
+        from .rooms import Rooms, ROOM_SCHEMA
         self.home = home
         folder = home / "arena"
         folder.mkdir(mode=0o700, parents=True, exist_ok=True)
         self.path = folder / "private.sqlite3"
         self.path.touch(mode=0o600, exist_ok=True)
         with self.transaction() as db:
-            db.executescript(SCHEMA)
+            db.executescript(SCHEMA + ROOM_SCHEMA)
+        self.rooms = Rooms(self)
         self.policies = {}
         self.locks = [threading.Lock() for _ in range(64)]
 
@@ -283,6 +309,21 @@ class Arena:
     def get(db, uid, mid):
         return row_game(db.execute("SELECT data FROM games WHERE owner=? AND id=?", (uid, mid)).fetchone())
 
+    @staticmethod
+    def capacity(db, uid, now, daily_limit, units):
+        # Both protocols reserve capacity under the same BEGIN IMMEDIATE.
+        for table in ("games", "rooms"):
+            check(not db.execute(f"SELECT 1 FROM {table} WHERE owner=? AND status IN ('pending','playing')",
+                                 (uid,)).fetchone(), "已有待确认或进行中的挑战", 409)
+        recent = db.execute("""SELECT coalesce(sum(cost),0),coalesce(sum(cost*(owner=?)),0)
+            FROM (SELECT owner,1 AS cost FROM games WHERE created>?
+                  UNION ALL SELECT owner,units FROM rooms WHERE created>?)""",
+                            (uid, now - DAY, now - DAY)).fetchone()
+        opened = sum(db.execute(f"SELECT count(*) FROM {table} WHERE status IN ('pending','playing')").fetchone()[0]
+                     for table in ("games", "rooms"))
+        check(recent[1] + units <= daily_limit and recent[0] + units <= MAX_GAMES and opened < MAX_OPEN,
+              "对局额度不足，连庄房按整房局数预留", 429)
+
     def create(self, db, bot, source, key, practice=False):
         uid, now = bot["id"], time.time()
         prefs = json.loads(bot["settings"])
@@ -293,13 +334,7 @@ class Arena:
             return g
         check(bot["expires"] > now + 2 * CLOCKS[prefs["speed"]][1], "凭据即将到期", 403)
         check(available(prefs, now), "当前不在报名时段内", 409)
-        check(not db.execute("SELECT 1 FROM games WHERE owner=? AND status IN ('pending','playing')",
-                             (uid,)).fetchone(), "已有待确认或进行中的挑战", 409)
-        recent = db.execute("SELECT count(*),sum(owner=?) FROM games WHERE created>?",
-                            (uid, now - DAY)).fetchone()
-        opened = db.execute("SELECT count(*) FROM games WHERE status IN ('pending','playing')").fetchone()[0]
-        check((recent[1] or 0) < prefs["daily_limit"] and recent[0] < MAX_GAMES and opened < MAX_OPEN,
-              "对局额度已满", 429)
+        self.capacity(db, uid, now, prefs["daily_limit"], 1)
         mid = secrets.token_hex(16)
         g = dict(id=mid, owner=uid, source=source, status="pending", created=now, rules=RULES,
                  model=bot["model"], expires=now + TTL, practice=practice, **prefs)
@@ -442,6 +477,7 @@ class Arena:
                     save(db, g)
 
     def sweep(self, db, *, invitations_only=False, restarting=False):
+        self.rooms.sweep(db, restarting=restarting, invitations_only=invitations_only)
         for row in db.execute("SELECT data FROM games WHERE status IN ('playing','pending')").fetchall():
             g = row_game(row)
             if invitations_only and g["status"] != "pending":
@@ -460,8 +496,11 @@ class Arena:
         with self.transaction() as db:
             self.sweep(db, restarting=True)
             games = db.execute("SELECT owner,id FROM games WHERE status='playing'").fetchall()
+            rooms = db.execute("SELECT owner,id FROM rooms WHERE status='playing'").fetchall()
         for uid, mid in games:
             self.advance(uid, mid)
+        for uid, mid in rooms:
+            self.rooms.advance(uid, mid)
         self.flush()
 
     def flush(self):
@@ -497,6 +536,7 @@ class Arena:
             new.update(invites=False, public=False, research=False, training=False)
             db.execute("UPDATE bots SET token_hash=NULL WHERE id=?", (bot["id"],))
         db.execute("UPDATE bots SET settings=? WHERE id=?", (encode(new), bot["id"]))
+        self.rooms.settings(db, bot["id"], revoke)
         rows = db.execute("SELECT data FROM games WHERE owner=?", (bot["id"],)).fetchall()
         if any(prefs[k] and not new[k] for k in ("training", "research")):
             from evolution.runtime import restrict
@@ -688,13 +728,14 @@ class Handler(BaseHTTPRequestHandler):
         check(host in self.server.origins, "未配置的站点", 403)
         origin = self.headers.get("Origin")
         check(not origin or origin == self.server.origins[host], "仅允许同源请求", 403)
-        self.server.limit(self.client_address[0], path in {p + "/register" for p in (API, GD_API, DDZ_API)})
+        self.server.limit(self.client_address[0], path in {p + "/register" for p in (API, ROOM_API, GD_API, DDZ_API)})
         if self.command == "GET" and path in ASSETS:
             asset, kind = ASSETS[path]
             return self.reply(200, (ROOT / asset).read_bytes(), kind)
         gd = path.startswith(GD_API + "/")
         ddz = path.startswith(DDZ_API + "/")
-        check(gd or ddz or path.startswith(API + "/"), "找不到接口", 404)
+        room = path.startswith(ROOM_API + "/")
+        check(gd or ddz or room or path.startswith(API + "/"), "找不到接口", 404)
         after, data = 0, {}
         if parsed.query:
             query = parse_qs(parsed.query)
@@ -708,12 +749,20 @@ class Handler(BaseHTTPRequestHandler):
                   and re.fullmatch(r"[0-9]{1,4}", sizes[0]) and int(sizes[0]) <= 4096,
                   "请求体限 4096 字节", 413)
             try:
-                data = json.loads(self.rfile.read(int(sizes[0])).decode())
+                data = json.loads(self.rfile.read(int(sizes[0])).decode(),
+                                  object_pairs_hook=unique_fields if room else None)
+                if room:
+                    check(isinstance(data, dict), "需要 JSON 对象")
                 encode(data).encode()  # reject nonfinite numbers and unpaired surrogates
             except (ValueError, RecursionError):
                 raise Problem(400, "无效 JSON") from None
         auth = self.headers.get("Authorization", "")
         token = auth[7:] if auth.startswith("Bearer ") else ""
+        if room:
+            route = path[len(ROOM_API) + 1:]
+            result = self.server.arena.rooms.request(
+                self.command, route, token, data, after, self.headers.get("Idempotency-Key"))
+            return self.reply(201 if self.command == "POST" and route == "rooms" else 200, result)
         if ddz:
             return self.reply(200, self.server.doudizhu().request(
                 self.command, path[len(DDZ_API) + 1:], token, data))
@@ -726,7 +775,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             self.dispatch()
         except Problem as e:
-            self.reply(e.code, {"error": str(e)})
+            self.reply(e.code, {"error": str(e), **e.details})
         except (ConnectionError, TimeoutError):
             pass
         except Exception:

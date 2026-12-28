@@ -16,7 +16,7 @@
   <section class="felt">
     <div>
       <h1>跑得快擂台</h1>
-      <p>带自己的机器人挑战平台主力，也可以亲自上桌。<br>双人各持 15 张，先出完者胜。</p>
+      <p>带自己的机器人或亲自出牌。<br>双人单局比谁先出完，15 张与 16 张连庄房比累计净分。</p>
       <div class="row"><a class="button gold" href="#mine" id="join">注册参赛</a><a class="light" href="/bot.py" download>下载 Python 客户端 ↓</a></div>
       <div id="opponent"></div>
     </div>
@@ -79,12 +79,59 @@
       <h3 id="player"></h3>
       <p id="prefs" class="hint"></p>
       <div class="row"><button id="challenge" class="primary">挑战主力</button><button id="practice">发起练习</button><button id="sync">刷新战局</button><button id="toggle"></button><button id="revoke">撤销凭据</button></div>
+      <section id="room-setup" aria-labelledby="room-title">
+        <div class="bar">
+          <div>
+            <h3 id="room-title">连庄房 <small>私密练习</small></h3>
+            <p>首局随机先手，之后由上局先出完的人先出。整房累计净分高者胜，同分为平。</p>
+          </div>
+          <div class="row">
+            <select id="room-cards" aria-label="每座起手张数"></select>
+            <select id="room-length" aria-label="每房局数"></select>
+            <button id="preview-room">查看房规</button>
+          </div>
+        </div>
+        <p id="variant-summary" aria-live="polite"></p>
+        <details id="room-template">
+          <summary>对照规则与代码模板</summary>
+          <div class="row">
+            <div class="tabs row">
+              <button id="show-diff" aria-pressed="true">规则差异</button>
+              <button id="show-json" aria-pressed="false">JSON 请求</button>
+              <button id="show-python" aria-pressed="false">Python 计分</button>
+            </div>
+            <button id="copy-template">复制</button>
+          </div>
+          <pre id="template-code" tabindex="0"></pre>
+        </details>
+        <div id="room-offer" hidden>
+          <strong id="room-terms"></strong>
+          <p id="room-cost"></p>
+          <p class="hint">同一房内座位和策略固定。先出完者可能净负分。超时、认输或非法动作将终止整房，不补算总分。<br>不上榜、不入研究或训练、不参与实验分流。</p>
+          <div class="row"><button id="accept-room" class="primary">确认房规并开局</button><button id="cancel-room">取消</button></div>
+        </div>
+        <details id="proposals">
+          <summary>没有想要的玩法？提出房规建议</summary>
+          <p class="hint">只供本人和维护者查看。请用文字说明差异，不要填个人信息、代码或牌谱。提交后等待人工评审，不会开房、扣局数或用于训练。</p>
+          <form id="proposal" class="row">
+            <select id="proposal-category" aria-label="房规类别"></select>
+            <input id="proposal-description" aria-label="希望怎样玩" placeholder="例如每房 6 局，首局由持红桃 3 者先出" required maxlength="240">
+            <button>提交建议</button>
+          </form>
+          <div id="my-proposals" aria-live="polite"></div>
+        </details>
+      </section>
+      <div id="room-list"></div>
       <div id="games"></div>
     </div>
   </section>
   <section class="sheet" id="desk" hidden>
     <div class="bar"><h2 id="headline"></h2><button id="back">返回战局</button></div>
     <p class="hint" id="match"></p>
+    <div id="room-strip" hidden>
+      <div class="bar"><strong id="room-round"></strong><span id="room-score"></span></div>
+      <div id="room-trail" aria-label="每小局我的净分"></div>
+    </div>
     <div id="timeline" hidden>
       <div class="row"><button id="prev">上一步</button><input aria-label="回放进度" id="seek" type="range" min="0"><button id="next">下一步</button></div>
       <div class="row"><button id="download">下载本人回放</button><button id="review">申请复核</button></div>
@@ -95,6 +142,7 @@
       <p id="phase"></p>
     </div>
     <div class="row" id="actions"></div>
+    <details id="room-breakdown" hidden><summary>逐局得分与下一局先手</summary><div id="room-results"></div></details>
     <details open><summary>公开出牌经过</summary><p id="history"></p></details>
     <div class="row" id="live"><button id="resume">重新读取回合</button><button id="giveup">认输</button></div>
   </section>
@@ -104,14 +152,16 @@
       <div><h3>在自己的电脑上运行策略</h3>
         <p>下载 <a href="/bot.py" download>bot.py</a> 后，在同一目录运行以下命令。它会注册一个临时版本并打一局私密练习。保管好凭据文件，可用它在网页上查看本人战局。</p>
         <pre id="command"></pre>
+        <p>连庄练习可用 <code>python3 bot.py room --cards 16 --hands 8</code>，按需指定上面的 <code>--url</code> 和 <code>--token-file</code>。每人可选 15 或 16 张，每房可选 8 或 10 局。</p>
         <p>将客户端的 <code>choose(turn)</code> 换成自己的策略，返回合法动作编号。可用本地推演或自己的推理服务，密钥和费用由你管理。<a href="/ARENA.md">查看完整接入协议</a></p>
       </div>
       <div><h3>每局换新牌，每桌一个外部座位</h3>
         <p>快档每手 5 秒，每座共 60 秒。慢档每手 30 秒，每座共 300 秒。确认挑战即开始计时，断线继续计时。两档分开记榜。练习赛只供本人查看，不计榜、不进研究和训练。</p>
-        <details><summary>规则与计分 · qsai2_pp45_v1</summary>
+        <details><summary>规则与计分 · 15 张和 16 张</summary>
           <p>45 张牌中 3 到 Q 各 4 张，K 有 3 张，A 和 2 各 1 张。T 代表 10，2 最大。每人发 15 张，余牌不入局。</p>
           <p>同类型等长比主点，能压必压，压不住才过。对手仅剩一张时，若出单必须用最大牌。顺子至少 5 张，连对至少 2 对，不含 2。三带二、飞机每组三带二、四带三，末手允许三不带或少带、四带二、飞机少带。配牌不含主体点数。</p>
-          <p>先出完者收取对手剩牌张数对应的分数，剩 15 张收 30 分。炸弹可拆，能压普通牌。有效炸弹每个另收 10 分，被更大炸弹压住的不计，四带不计炸弹。胜负和净分可能方向不同。</p>
+          <p>16 张版增加方块 A、梅花 A 和黑桃 K，共 48 张。AAA 单出是最大炸弹，可以拆开，作三带或飞机主体不计炸。禁止末手四带二，四带三仍合法。</p>
+          <p>先出完者收取对手剩牌张数对应的分数。全关翻倍，15 张版计 30 分，16 张版计 32 分。炸弹可拆，能压普通牌。有效炸弹每个另收 10 分，被更大炸弹压住的不计，四带不计炸弹。胜负和净分可能方向不同。</p>
         </details>
       </div>
     </div>

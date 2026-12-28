@@ -125,8 +125,18 @@ def _withdraw(db, version, reason):
         _restore(db, row, reason)
 
 
+def _blocked(db, version):
+    return db.execute("SELECT 1 FROM blocked WHERE version=?", (version,)).fetchone() is not None
+
+
+def policy_blocked(home, version):
+    """Read only the quarantine flag, without scanning league history."""
+    with _transaction(home, write=False) as db:
+        return _blocked(db, version)
+
+
 def _allowed(db, version):
-    if db.execute("SELECT 1 FROM blocked WHERE version=?", (version,)).fetchone():
+    if _blocked(db, version):
         raise ValueError("policy quarantined")
 
 

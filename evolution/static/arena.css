@@ -90,3 +90,30 @@ pre,#issued{background:var(--fog);padding:14px;border-radius:10px;white-space:pr
 #league small{display:block;color:var(--mute);font-weight:400;margin-top:3px}
 #league strong{color:var(--jade)}
 #lab h2{margin:0}
+#room-setup,#room-strip{background:#f1f6f3;border:1px solid var(--line);border-radius:13px;padding:16px 18px;margin:18px 0}
+#room-setup h3{margin:0}
+#room-title small{color:var(--jade);font-size:13px;margin-left:6px}
+#room-setup p{font-size:14px;margin:4px 0}
+#room-setup #variant-summary{color:var(--jade);font-weight:600;margin-top:10px}
+#room-template{margin-top:10px}
+#room-template>.row{justify-content:space-between;margin:10px 0}
+#room-template .tabs{gap:14px}
+#room-template button{font-size:14px}
+#template-code{background:white;max-height:300px;overflow:auto;margin:0}
+#room-offer{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+#room-offer .row{margin-top:12px}
+#proposals{margin-top:12px}
+#proposal{margin:10px 0}
+#proposal-description{flex:1 1 250px;min-width:0}
+#room-trail{display:flex;gap:5px;margin-top:10px}
+#room-trail span{flex:1;background:white;text-align:center;border-radius:6px;line-height:2.1;font-size:14px;color:var(--mute);border:1px solid var(--line)}
+#room-trail .gain{color:var(--jade);font-weight:700}
+#room-trail .loss{color:#9c3346}
+#room-trail .current{background:var(--jade);color:white;border-color:var(--jade)}
+#room-breakdown{margin:15px 0}
+@media(max-width:570px){
+ #room-setup,#room-strip{padding:12px}
+ #room-trail{gap:2px}
+ #room-trail span{font-size:12px}
+ #room-round,#room-score{font-size:14px}
+}

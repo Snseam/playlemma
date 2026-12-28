@@ -15,26 +15,35 @@ const node = (tag, value) => {
 };
 const statusName = {playing:"进行中", pending:"待确认", expired:"已过期", declined:"已拒绝",
   cancelled:"已取消", invalid:"非法动作判负", timeout:"超时判负", forfeit:"认输",
-  platform_error:"平台中止", platform_invalid:"平台动作无效", disputed:"计时争议", complete:"已完赛"};
+  platform_error:"平台中止", platform_invalid:"平台动作无效", disputed:"待核查", complete:"已完赛"};
 const kindName = {single:"单", pair:"对", triple:"三带", straight:"顺", pairs:"连对",
   plane:"飞机", four:"四带", bomb:"炸", pass:"过"};
 const clock = s => s === "fast" ? "快档" : "慢档";
 const fmt = t => new Date(t * 1000).toLocaleString("zh-CN", {month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"});
 const signed = n => n == null ? "—" : n > 0 ? "+" + n : String(n);
-const outcome = g => g.status === "complete" ? (g.win ? "先出完" : "负") : statusName[g.status];
+function outcome(g) {
+  if (g.status !== "complete") return statusName[g.status];
+  if (g.room_id) return g.net === 0 ? "整房平局" : g.net > 0 ? "整房胜" : "整房负";
+  return g.win ? "先出完" : "负";
+}
 const short = v => v.length > 16 ? v.slice(0, 12) + "…" : v;
 const move = a => kindName[a.kind] + (a.cards ? " " + a.cards : "") +
   (["plane","triple","four"].includes(a.kind) ? "（主点 " + a.rank + "）" : "");
 let board, showReports = false, token = "", me, busy = false, mid, replay, timer;
-async function request(path, data, key = token) {
+let inRoom = false, roomOffer, catalog, templates, pendingRoom = false, codeTab = "diff";
+async function request(path, data, key = token, api = "v1", idem) {
   const headers = {};
   if (key) headers.Authorization = "Bearer " + key;
+  if (idem) headers["Idempotency-Key"] = idem;
   if (data) headers["Content-Type"] = "application/json";
-  const response = await fetch("/arena/v1/" + path, {method:data ? "POST" : "GET", headers, body:JSON.stringify(data)});
+  const response = await fetch("/arena/" + api + "/" + path, {method:data ? "POST" : "GET", headers, body:JSON.stringify(data)});
   const result = await response.json();
   if (!response.ok) throw new Error(result.error || "请求失败，请刷新重试");
   return result;
 }
+const roomApi = (path, data, idem) => request(path, data, token, "v2", idem);
+const deskApi = (suffix="", data) => inRoom ? roomApi("rooms/" + mid + suffix, data) :
+                                            request("matches/" + mid + suffix, data);
 async function run(fn) {
   if (busy) return;
   busy = true;
@@ -129,6 +138,173 @@ $("reports").onclick = () => { showReports = true; renderBoard(); };
 $("speed").onchange = renderBoard;
 text("command", "python3 bot.py play --url " + location.origin + " --practice --token-file player.key");
 
+function practiceSpec(hands) {
+  return {schema:"room-request/1", game:catalog.game, client_version:me.version,
+    template:catalog.template, changes:catalog.changes, dealer:catalog.dealer,
+    format:{...catalog.format, hands}, objective:catalog.objective,
+    budget:"pp." + me.settings.speed + "@1", mode:"practice",
+    opponent:{selection:"compatible_baseline"}, consent:catalog.consent};
+}
+function drawTemplate() {
+  const hands = Number($("room-length").value);
+  const change = catalog.aaa_bomb ? "AAA 最大，末手禁止四带二" : "四张同点为炸弹，末手可以四带二";
+  text("variant-summary", catalog.deck_codes.length + " 张牌 · " + change + " · 全关 " +
+       (catalog.cards_per_seat + catalog.changes.shutout_extra) + " 分");
+  const diff = [
+    "当前模板  " + catalog.template + " · " + hands + " 局",
+    "15 张  K × 3，A × 1。末手可四带二，最大炸弹为 QQQQ。",
+    "16 张  K × 4，A × 3。新增方块 A（1）、梅花 A（2）、黑桃 K（52）。",
+    "       AAA 单出可压 KKKK，拆开或带牌不算炸。四带三保留，末手禁四带二。",
+    "全关   按对方余牌翻倍，分别计 30 分和 32 分。有效炸弹另计 10 分。",
+    "判例   先出完，对手余 7 张且多一个有效炸弹。我得 −3 分，下局仍由我先出。"
+  ].join("\n");
+  text("template-code", codeTab === "json" ? JSON.stringify(practiceSpec(hands), null, 2) :
+       codeTab === "python" ? catalog.python_example : diff);
+  text("copy-template", "复制");
+  for (const tab of ["diff","json","python"]) $("show-" + tab).setAttribute("aria-pressed", tab === codeTab);
+}
+function selectTemplate(id, hands) {
+  const next = templates.find(t => t.template === id);
+  if (!next) throw new Error("该房规当前无法使用");
+  catalog = next;
+  $("room-cards").value = id;
+  $("room-length").replaceChildren(...catalog.hands.map(n => new Option(n + " 局", n)));
+  $("room-length").value = catalog.hands.includes(hands) ? hands : catalog.hands[0];
+  drawTemplate();
+}
+for (const tab of ["diff","json","python"]) $("show-" + tab).onclick = () => {
+  codeTab = tab;
+  drawTemplate();
+};
+$("copy-template").onclick = () => run(async () => {
+  await navigator.clipboard.writeText($("template-code").textContent);
+  text("copy-template", "已复制");
+});
+function sameTerms(a, b) {
+  if (!a || !b || typeof a !== "object" || typeof b !== "object") return a === b;
+  const keys = Object.keys(a);
+  return keys.length === Object.keys(b).length && keys.every(k => sameTerms(a[k], b[k]));
+}
+function showOffer(offer, id=null) {
+  const req = offer.request;
+  const hands = id ? req.format.hands : Number($("room-length").value);
+  if (!catalog.hands.includes(hands) || offer.units !== hands || offer.version !== catalog.version ||
+      offer.cards_per_seat !== catalog.cards_per_seat || offer.rules !== catalog.rules ||
+      !sameTerms(req, practiceSpec(hands)) || Object.values(req.consent).some(Boolean)) {
+    throw new Error("确认单与私密练习不符，请重新查看房规");
+  }
+  roomOffer = {offer, id, key:crypto.randomUUID()};
+  $("room-length").value = req.format.hands;
+  $("room-cards").disabled = $("room-length").disabled = !!id;
+  text("room-terms", req.format.hands + " 局 · 均匀发牌 · 每人 " + catalog.cards_per_seat + " 张 · 能管必管 · 全关另加 " +
+       req.changes.shutout_extra + " 分 · 每个有效炸弹 " + req.changes.effective_bomb_points + " 分");
+  text("room-cost", "基础陪练 " + offer.version + "（整房强度待验），每手 " + offer.step_seconds +
+       " 秒，每座每局累计 " + offer.seat_seconds_per_hand + " 秒。" + (id ? "已预留 " : "确认后预留 ") +
+       offer.units + " 局额度。" + fmt(offer.expires) + " 前有效。版本 " + short(offer.binding_id));
+  text("cancel-room", id ? "拒绝开局" : "取消");
+  $("room-offer").hidden = false;
+}
+function clearOffer() {
+  roomOffer = null;
+  $("room-offer").hidden = true;
+}
+$("room-length").onchange = () => { clearOffer(); drawTemplate(); };
+$("room-cards").onchange = () => {
+  clearOffer();
+  selectTemplate($("room-cards").value, Number($("room-length").value));
+};
+$("preview-room").onclick = () => run(async () => {
+  clearOffer();
+  const spec = practiceSpec(Number($("room-length").value));
+  const result = await roomApi("rooms/preview", spec);
+  if (result.status !== "READY") throw new Error(result.issues[0].message);
+  showOffer(result);
+});
+$("cancel-room").onclick = () => run(async () => {
+  if (roomOffer?.id) {
+    await roomApi("rooms/" + roomOffer.id + "/decline", {});
+    await loadMe();
+  }
+  clearOffer();
+});
+$("accept-room").onclick = () => run(async () => {
+  if (!roomOffer) return;
+  const {offer, key} = roomOffer;
+  const confirmation = {contract_hash:offer.contract_hash, client_version:me.version};
+  $("room-cards").disabled = $("room-length").disabled = $("preview-room").disabled = true;
+  try {
+    if (!roomOffer.id) {
+      const created = await roomApi("rooms", {...confirmation, offer_id:offer.offer_id}, key);
+      if (created.contract_hash !== offer.contract_hash) throw new Error("确认单已变，请刷新战局");
+      roomOffer.id = created.room_id;
+      pendingRoom = true;
+      text("cancel-room", "拒绝开局");
+    }
+    const receipt = await roomApi("rooms/" + roomOffer.id + "/accept", confirmation);
+    if (receipt.binding_id !== offer.binding_id) throw new Error("版本不符，请刷新战局");
+  } catch (error) {
+    if (!roomOffer.id) $("room-cards").disabled = $("room-length").disabled = $("preview-room").disabled = false;
+    throw error;
+  }
+  pendingRoom = false;
+  $("challenge").disabled = $("practice").disabled = true;
+  mid = roomOffer.id;
+  inRoom = true;
+  clearOffer();
+  await readTurn();
+});
+
+function showProposals(items) {
+  $("my-proposals").replaceChildren(...items.map(item => node("p",
+    "已登记 · " + item.template + " · " + catalog.proposal_categories[item.category] + " · " + item.description)));
+}
+$("proposal").onsubmit = event => {
+  event.preventDefault();
+  return run(async () => {
+    await roomApi("proposals", {client_version:me.version, template:catalog.template,
+      category:$("proposal-category").value, description:$("proposal-description").value});
+    $("proposal-description").value = "";
+    showProposals((await roomApi("me")).proposals);
+  });
+};
+async function loadRooms(open) {
+  clearOffer();
+  if (!templates) {
+    templates = (await roomApi("games/pp45/rule-catalog")).templates;
+    $("room-cards").replaceChildren(...templates.map(t => new Option(t.cards_per_seat + " 张", t.template)));
+    selectTemplate(templates[0].template, 8);
+    $("proposal-category").replaceChildren(...Object.entries(catalog.proposal_categories)
+      .map(([key, label]) => new Option(label, key)));
+  }
+  const {rooms, proposals} = await roomApi("me");
+  showProposals(proposals);
+  pendingRoom = rooms.some(r => r.status === "pending");
+  const activeRoom = rooms.find(r => ["pending","playing"].includes(r.status));
+  if (activeRoom) selectTemplate(activeRoom.template, activeRoom.hands);
+  open ||= !!activeRoom;
+  for (const id of ["room-cards","room-length","preview-room","practice","challenge"]) $(id).disabled = open;
+  const root = $("room-list");
+  root.replaceChildren();
+  if (!rooms.length) return;
+  table(root, ["房规", "发起时间", "陪练", "已结算", "房间结果", "净分", "操作"], rooms.map(r => {
+    const pending = r.status === "pending", active = r.status === "playing";
+    const action = button(pending ? "确认房规" : active ? "继续出牌" : "整房复盘", async () => {
+      if (pending) {
+        const current = await roomApi("rooms/" + r.room_id);
+        if (current.status !== "pending") return loadMe();
+        showOffer(current.contract, r.room_id);
+        $("room-setup").scrollIntoView();
+        return;
+      }
+      inRoom = true;
+      mid = r.room_id;
+      if (active) await readTurn();
+      else await openReplay(mid);
+    });
+    return [r.cards_per_seat + " 张 · " + r.hands + " 局", fmt(r.created), r.version, r.settlements.length + " / " + r.hands,
+      outcome(r), signed(r.net), active || pending || r.hand_no ? [action] : []];
+  }));
+}
 async function loadMe() {
   me = await request("me");
   const p = me.settings;
@@ -144,13 +320,21 @@ async function loadMe() {
   root.replaceChildren();
   const open = me.games.some(g => ["playing", "pending"].includes(g.status));
   $("practice").disabled = $("challenge").disabled = open;
+  try {
+    await loadRooms(open);
+    $("room-setup").hidden = false;
+  } catch (error) {
+    $("room-setup").hidden = true;
+    text("room-list", "连庄房暂不可用，请稍后刷新。");
+  }
   if (!me.games.length) {
-    root.append(node("p", "暂无战局。发起挑战后，确认开局才会发牌和计时。"));
+    root.append(node("p", "暂无单局比赛。发起挑战后，确认开局才会发牌和计时。"));
     return;
   }
   table(root, ["来源","发起时间","平台版本","结果","净分","操作"], me.games.map(g => {
     const actions = [];
     const enter = async () => {
+      inRoom = false;
       if (g.status === "pending") {
         const accepted = await request("challenges/" + g.id + "/accept", {rules:g.rules, version:me.version});
         mid = accepted.match_id;
@@ -163,7 +347,7 @@ async function loadMe() {
         await loadMe();
       }));
     } else if (g.status === "playing") actions.push(button("继续出牌", enter));
-    else if (g.match_id) actions.push(button("逐手回放", () => openReplay(g.id)));
+    else if (g.match_id) actions.push(button("逐手回放", () => { inRoom = false; return openReplay(g.id); }));
     return [g.practice ? "练习" : g.source === "platform" ? "平台邀请" : "自主挑战", fmt(g.created),
       g.version ? short(g.version) : "接受时锁定", g.status === "pending" ? fmt(g.expires) + " 前确认" : outcome(g),
       signed(g.net), actions];
@@ -209,7 +393,8 @@ $("revoke").onclick = () => run(async () => {
   location.reload();
 });
 $("toggle").onclick = () => run(async () => {
-  if (me.games.some(g => g.status === "pending") && !confirm("修改报名设置会取消待确认的挑战，继续吗？")) return;
+  if ((pendingRoom || me.games.some(g => g.status === "pending")) &&
+      !confirm("修改报名设置会取消待确认的挑战或连庄房，继续吗？")) return;
   await request("settings", {invites:!me.settings.invites});
   await loadMe();
 });
@@ -219,25 +404,59 @@ for (const id of ["challenge", "practice"]) {
     await loadMe();
   });
 }
+function drawRoom(f, game) {
+  const mine = game.seat, room = f.room;
+  const who = seat => seat === mine ? "我" : "对手";
+  const current = game.settlements[f.hand_no - 1];
+  const net = room.scores_before[mine] + (f.actor == null && current ? current.net[mine] : 0);
+  text("match", game.cards_per_seat + " 张 · 基础陪练 " + game.version + "　" + clock(game.speed) +
+       "　整房锁定 " + short(game.binding_id) + "　私密练习");
+  text("room-round", "第 " + f.hand_no + " / " + room.hands + " 局　" + who(room.leader) + "先手");
+  text("room-score", "我的累计净分 " + signed(net));
+  const trail = $("room-trail");
+  trail.replaceChildren();
+  for (let i = 0; i < room.hands; i++) {
+    const n = game.settlements[i]?.net[mine];
+    const el = node("span", n == null ? "·" : signed(n));
+    el.className = i + 1 === f.hand_no ? "current" : n > 0 ? "gain" : n < 0 ? "loss" : "";
+    el.title = "第 " + (i + 1) + " 局" + (n == null ? "未结算" : " 净分 " + signed(n));
+    trail.append(el);
+  }
+  $("room-results").replaceChildren();
+  $("room-breakdown").hidden = !game.settlements.length;
+  if (game.settlements.length) {
+    table($("room-results"), ["局次","先手","先出完","余牌分","全关","炸弹","我的净分","下局先手"],
+      game.settlements.map(s => [s.hand_no, who(s.leader), who(s.finisher),
+        signed(s.remaining[mine]), signed(s.shutout[mine]), signed(s.bomb_points[mine]),
+        signed(s.net[mine]), s.hand_no === room.hands ? "—" : who(s.finisher)]));
+  }
+}
 function draw(f, game) {
   const view = f.view, mine = f.seat, target = view.target;
   text("target", "对手剩 " + view.counts[1 - mine] + " 张　有效炸弹 " + view.bombs_by_seat[mine] +
     " ∶ " + view.bombs_by_seat[1 - mine] + "　" + (target ? "桌面 " + move(target) : ""));
-  $("hand").replaceChildren(...[...view.hand].map(card => node("i", card)));
+  $("hand").replaceChildren(...[...view.hand].map((card, i) => {
+    const el = node("i", card);
+    const id = view.hand_codes?.[i];
+    if (id) el.title = ["方块","梅花","红桃","黑桃"][(id - 1) % 4] + card + "（" + id + "）";
+    return el;
+  }));
   text("history", view.history.map(([p, kind, cards, rank]) =>
     (p === mine ? "我 " : "对手 ") + move({kind,cards,rank})).join("　›　") || "尚未出牌");
-  text("match", "平台版本 " + game.version + "　" + clock(game.speed) + "　" +
-    (game.seat === game.first ? "我先手" : "对手先手") + "　局号 " + mid);
+  $("room-strip").hidden = $("room-breakdown").hidden = !inRoom;
+  if (inRoom) drawRoom(f, game);
+  else text("match", "平台版本 " + game.version + "　" + clock(game.speed) + "　" +
+       (game.seat === game.first ? "我先手" : "对手先手") + "　局号 " + mid);
   $("actions").replaceChildren();
   $("desk").hidden = false;
 }
 async function readTurn() {
   clearInterval(timer);
-  const turn = await request("matches/" + mid);
+  const turn = await deskApi();
   if (turn.type === "result") {
     await openReplay(mid);
     await loadMe();
-    await refresh();
+    if (!inRoom) await refresh();
     return;
   }
   $("timeline").hidden = true;
@@ -257,7 +476,8 @@ async function readTurn() {
   timer = setInterval(tick, 100);
   for (const a of turn.actions) {
     $("actions").append(button(move(a), async () => {
-      await request("matches/" + mid + "/actions", {turn_id:turn.turn_id, revision:turn.revision, index:a.index});
+      await deskApi("/actions", {turn_id:turn.turn_id, revision:turn.revision, index:a.index,
+        ...(inRoom ? {hand_id:turn.hand_id, legal_hash:turn.legal_hash} : {})});
       await readTurn();
     }));
   }
@@ -269,8 +489,10 @@ function seek(i) {
   $("seek").value = i;
   $("prev").disabled = i === 0;
   $("next").disabled = i === last;
-  text("phase", "第 " + i + " / " + last + " 手　" +
-    (i === last ? outcome(g) : f.actor === f.seat ? "我将出 " + move(f.actions[f.choice]) : "对手行动"));
+  const finished = inRoom && f.actor == null;
+  const phase = i === last ? outcome(g) : finished ? "本局结算" :
+    f.actor === f.seat ? "我将出 " + move(f.actions[f.choice]) : "对手行动";
+  text("phase", (inRoom ? "本局第 " + f.revision : "第 " + i + " / " + last) + " 手　" + phase);
   for (const a of f.actions) {
     const item = node("span", (a.index === f.choice ? "✓ " : "") + move(a));
     $("actions").append(item);
@@ -279,9 +501,9 @@ function seek(i) {
 async function openReplay(id) {
   clearInterval(timer);
   mid = id;
-  replay = await request("matches/" + mid + "/replay");
+  replay = await deskApi("/replay");
   const g = replay.result;
-  text("headline", outcome(g) + (g.net == null ? " · 无自然净分" :
+  text("headline", outcome(g) + (g.net == null ? " · 无自然净分" : inRoom ? "　整房净分 " + signed(g.net) :
     "　净分 " + signed(g.net) + "（余牌 " + signed(g.base_points) + "，炸弹 " + signed(g.bomb_points) + "）"));
   $("seek").max = replay.frames.length - 1;
   $("timeline").hidden = false;
@@ -302,19 +524,19 @@ $("back").onclick = () => run(async () => {
 });
 $("resume").onclick = () => run(readTurn);
 $("giveup").onclick = () => run(async () => {
-  if (!confirm("认输将记一次判负，确定认输？")) return;
-  await request("matches/" + mid + "/forfeit", {});
+  if (!confirm(inRoom ? "认输会结束整房且不计整房净分，确定认输？" : "认输将记一次判负，确定认输？")) return;
+  await deskApi("/forfeit", {});
   await readTurn();
 });
 $("review").onclick = () => run(async () => {
-  await request("matches/" + mid + "/review", {});
+  await deskApi("/review", {});
   $("review").disabled = true;
   text("review", "已申请复核");
 });
 $("download").onclick = () => {
   const link = node("a");
   link.href = URL.createObjectURL(new Blob([JSON.stringify(replay)], {type:"application/json"}));
-  link.download = "pp45-" + mid + ".json";
+  link.download = (replay.result.game || "pp45") + "-" + mid + ".json";
   link.click();
   setTimeout(() => URL.revokeObjectURL(link.href), 1000);
 };

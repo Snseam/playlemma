@@ -2,7 +2,7 @@
 
 | 游戏 | 擂台与接入 | 训练和验收 | 私有目录 |
 |---|---|---|---|
-| 双人跑得快 | [PP45](ARENA.md) · `/` | [阶段重排](PP_POLICY.md) · [主力发布](RUNTIME.md) | 站点目录 |
+| 双人跑得快 | [PP45 单局](ARENA.md#arena-v1) · [连庄私密练习](ARENA.md#arena-v2) · `/` | [阶段重排](PP_POLICY.md) · [主力发布](RUNTIME.md) | 站点目录 |
 | 四人掼蛋 | [GD108](GD_ARENA.md) · `/guandan/` | [组队训练](GD_POLICY.md) · [整副验收](GD_GATE.md) | `guandan/` |
 | 三人斗地主 | [DDZ54](DDZ_ARENA.md) · `/doudizhu/` | [角色训练](DDZ_POLICY.md) · [三座验收](DDZ_GATE.md) | `doudizhu/` |
 
