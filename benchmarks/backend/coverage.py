@@ -23,6 +23,7 @@ from benchmarks.backend import (
     initiative,
     initiative_trial,
     linear,
+    pass_trial,
     phase2,
     ranking,
     root_trial,
@@ -842,6 +843,25 @@ def summary(folder=RESULTS):
     verify_asset(path, v7_trial.MODEL)
     rows[key]["evidence"].extend(names)
     rows[key]["status"] = "shortlist_scores"
+    rows[key]["timing_gate"] = "pass" if decision == "local_trial" else "hold"
+
+    key = pass_trial.POLICY
+    check(
+        rows[key] == {"status": "unchanged", "evidence": ["phase2.json"]}
+        and hashes["phase2.json"] == pass_trial.HISTORY,
+        "pass-search baseline",
+    )
+    names = ("pp45-pass-control.json", "pp45-pass-trial.json")
+    for name in names:
+        hashes[name] = pass_trial.sha(folder / name)
+    check(
+        hashes[names[0]] == pass_trial.CONTROL
+        and hashes[names[1]] == "e0a8f32482ad208e8bccd6dd4e820c8f4ae48a62b8aa68218438f7aa361ddf88",
+        "pass-search archive",
+    )
+    decision = pass_trial.joint(json.loads((folder / names[1]).read_bytes()), folder)
+    rows[key]["evidence"].extend(names)
+    rows[key]["status"] = "pass_search_returns"
     rows[key]["timing_gate"] = "pass" if decision == "local_trial" else "hold"
 
     services = {

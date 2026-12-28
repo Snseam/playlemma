@@ -1,0 +1,891 @@
+{
+  "identity": {
+    "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+    "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+    "machine": "arm64",
+    "python": "3.12.12"
+  },
+  "schema": "playlemma.pass-search/v1",
+  "sources": {
+    "belief.py": "754b81adc7424a69f96227b0c2e9f5ea45ace61dd26aff0d7a91c766e3dd02c3",
+    "engine.py": "364b660c5373469aa642756b72e13eaea057afd7182427708d08ef57777e19db",
+    "forecast.py": "361cde4186818bfe592776a141d07367419a6ade90c46738b8813202b4c17c4a",
+    "late.py": "9f9c65c27da2907f711425a53f3d7e7610eebbd34b5f2acad6aa1530d9b2e36e",
+    "oracle.py": "eb688cb718eea591694fbb80d1d399a1a14aad52fc0371be6d4dc1d8e9627cea",
+    "pass_replay.py": "409f8560a5429328a65c5ac2c8aaa0036731e65ca5e6cdefac987ae72969ddfc",
+    "pass_score.py": "d5895ab3742dbe89f675835d4f8103d9a5327074756c25616d46cb7c850619f1",
+    "pass_trial.py": "c9ca71dd9b52b4e7445cc47bf32f833a3ed9a8397961b8b8e7f0c71ed84d7fbb",
+    "player.py": "6b52e46eb20d848ee26cff25b44e96bd1cdc32e6fa1ed3c619a9a20028e0bb6d",
+    "strategy.py": "c73f7f14437a04cd4611149f365a9923e063d3c484794c15cc73462a3b93ae35",
+    "stronger.py": "80a2c98f376694a4aa455acd074f11252479cb97559aa81ab9b20c6c3dbed53f"
+  },
+  "workers": [
+    {
+      "audit": true,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 3933136041,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 0,
+      "peak_rss_bytes": 105054208,
+      "python": "3.12.12",
+      "result": {
+        "calls": 1802,
+        "decisions": 21,
+        "final_sha256": "a585f83c0a47424cb88ce207de86bb51e7127a92c732a26fe96fc97ced0413a0",
+        "first": 92006001,
+        "games": [
+          {
+            "scores": [
+              -20,
+              20
+            ],
+            "seed": 92006001,
+            "steps": 17
+          },
+          {
+            "scores": [
+              1,
+              -1
+            ],
+            "seed": 92006002,
+            "steps": 26
+          }
+        ],
+        "inner_sha256": "5104a10bfc568c8837beb75b9582e8360f5db17b5b412b7971f6efacabde060b",
+        "mixed": 688,
+        "modes": {
+          "forced": 22,
+          "one": 2,
+          "pass-search": 19
+        },
+        "passed": 32152,
+        "samples": 58821,
+        "scores": 389,
+        "ties": 7,
+        "trace_sha256": "2793e5ddfa5d54640508e5bac9a99a5ead8cc6c7a7ab1fe8b6f317f9ade7a5bc"
+      },
+      "setup_ns": 24042,
+      "side": "original"
+    },
+    {
+      "audit": true,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 2991762209,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 0,
+      "peak_rss_bytes": 104202240,
+      "python": "3.12.12",
+      "result": {
+        "calls": 1686,
+        "decisions": 10,
+        "final_sha256": "8ea45ab6d763ea056b9620420777e7b0b911d1a96caeee73921ba16c784eb888",
+        "first": 92039001,
+        "games": [
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92039001,
+            "steps": 13
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92039002,
+            "steps": 6
+          }
+        ],
+        "inner_sha256": "6026077c6ea454a8ce34371f805d8fd74750ee694910ec53653113702c6907f4",
+        "mixed": 823,
+        "modes": {
+          "forced": 9,
+          "pass-search": 10
+        },
+        "passed": 30282,
+        "samples": 55945,
+        "scores": 330,
+        "ties": 3,
+        "trace_sha256": "d07b1ea788a1d3e4d4a1bc95050c9cc081f9edfad3ab80e08bf931cf9cc3d5a0"
+      },
+      "setup_ns": 30333,
+      "side": "original"
+    },
+    {
+      "audit": true,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 2589912291,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 0,
+      "peak_rss_bytes": 103284736,
+      "python": "3.12.12",
+      "result": {
+        "calls": 859,
+        "decisions": 10,
+        "final_sha256": "e23be5850760a4b3ed512b4a074557f2eea9a026e8ad892d7853e9908162b318",
+        "first": 92040001,
+        "games": [
+          {
+            "scores": [
+              8,
+              -8
+            ],
+            "seed": 92040001,
+            "steps": 12
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92040002,
+            "steps": 7
+          }
+        ],
+        "inner_sha256": "7d800b2503cde72d5bff3c719356e6e191080337e45d8d5a2c0bff693546c633",
+        "mixed": 486,
+        "modes": {
+          "forced": 9,
+          "pass-search": 10
+        },
+        "passed": 9567,
+        "samples": 30637,
+        "scores": 239,
+        "ties": 2,
+        "trace_sha256": "675b8214de0d5d27849171d9e410d9686484414ed281403edefa6b46e38691da"
+      },
+      "setup_ns": 25041,
+      "side": "original"
+    },
+    {
+      "audit": true,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 3982401834,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 1802,
+      "peak_rss_bytes": 105152512,
+      "python": "3.12.12",
+      "result": {
+        "calls": 1802,
+        "decisions": 21,
+        "final_sha256": "a585f83c0a47424cb88ce207de86bb51e7127a92c732a26fe96fc97ced0413a0",
+        "first": 92006001,
+        "games": [
+          {
+            "scores": [
+              -20,
+              20
+            ],
+            "seed": 92006001,
+            "steps": 17
+          },
+          {
+            "scores": [
+              1,
+              -1
+            ],
+            "seed": 92006002,
+            "steps": 26
+          }
+        ],
+        "inner_sha256": "5104a10bfc568c8837beb75b9582e8360f5db17b5b412b7971f6efacabde060b",
+        "mixed": 688,
+        "modes": {
+          "forced": 22,
+          "one": 2,
+          "pass-search": 19
+        },
+        "passed": 32152,
+        "samples": 58821,
+        "scores": 389,
+        "ties": 7,
+        "trace_sha256": "2793e5ddfa5d54640508e5bac9a99a5ead8cc6c7a7ab1fe8b6f317f9ade7a5bc"
+      },
+      "setup_ns": 33417,
+      "side": "candidate"
+    },
+    {
+      "audit": true,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 3145590333,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 1686,
+      "peak_rss_bytes": 99287040,
+      "python": "3.12.12",
+      "result": {
+        "calls": 1686,
+        "decisions": 10,
+        "final_sha256": "8ea45ab6d763ea056b9620420777e7b0b911d1a96caeee73921ba16c784eb888",
+        "first": 92039001,
+        "games": [
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92039001,
+            "steps": 13
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92039002,
+            "steps": 6
+          }
+        ],
+        "inner_sha256": "6026077c6ea454a8ce34371f805d8fd74750ee694910ec53653113702c6907f4",
+        "mixed": 823,
+        "modes": {
+          "forced": 9,
+          "pass-search": 10
+        },
+        "passed": 30282,
+        "samples": 55945,
+        "scores": 330,
+        "ties": 3,
+        "trace_sha256": "d07b1ea788a1d3e4d4a1bc95050c9cc081f9edfad3ab80e08bf931cf9cc3d5a0"
+      },
+      "setup_ns": 34333,
+      "side": "candidate"
+    },
+    {
+      "audit": true,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 2756721084,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 859,
+      "peak_rss_bytes": 103366656,
+      "python": "3.12.12",
+      "result": {
+        "calls": 859,
+        "decisions": 10,
+        "final_sha256": "e23be5850760a4b3ed512b4a074557f2eea9a026e8ad892d7853e9908162b318",
+        "first": 92040001,
+        "games": [
+          {
+            "scores": [
+              8,
+              -8
+            ],
+            "seed": 92040001,
+            "steps": 12
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92040002,
+            "steps": 7
+          }
+        ],
+        "inner_sha256": "7d800b2503cde72d5bff3c719356e6e191080337e45d8d5a2c0bff693546c633",
+        "mixed": 486,
+        "modes": {
+          "forced": 9,
+          "pass-search": 10
+        },
+        "passed": 9567,
+        "samples": 30637,
+        "scores": 239,
+        "ties": 2,
+        "trace_sha256": "675b8214de0d5d27849171d9e410d9686484414ed281403edefa6b46e38691da"
+      },
+      "setup_ns": 36917,
+      "side": "candidate"
+    },
+    {
+      "audit": true,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 4172893125,
+      "fallbacks": 1802,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 0,
+      "peak_rss_bytes": 105086976,
+      "python": "3.12.12",
+      "result": {
+        "calls": 1802,
+        "decisions": 21,
+        "final_sha256": "a585f83c0a47424cb88ce207de86bb51e7127a92c732a26fe96fc97ced0413a0",
+        "first": 92006001,
+        "games": [
+          {
+            "scores": [
+              -20,
+              20
+            ],
+            "seed": 92006001,
+            "steps": 17
+          },
+          {
+            "scores": [
+              1,
+              -1
+            ],
+            "seed": 92006002,
+            "steps": 26
+          }
+        ],
+        "inner_sha256": "5104a10bfc568c8837beb75b9582e8360f5db17b5b412b7971f6efacabde060b",
+        "mixed": 688,
+        "modes": {
+          "forced": 22,
+          "one": 2,
+          "pass-search": 19
+        },
+        "passed": 32152,
+        "samples": 58821,
+        "scores": 389,
+        "ties": 7,
+        "trace_sha256": "2793e5ddfa5d54640508e5bac9a99a5ead8cc6c7a7ab1fe8b6f317f9ade7a5bc"
+      },
+      "setup_ns": 33250,
+      "side": "missing"
+    },
+    {
+      "audit": false,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 3002870125,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 0,
+      "peak_rss_bytes": 104136704,
+      "python": "3.12.12",
+      "result": {
+        "first": 92039001,
+        "games": [
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92039001,
+            "steps": 13
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92039002,
+            "steps": 6
+          }
+        ],
+        "modes": {
+          "forced": 9,
+          "pass-search": 10
+        },
+        "timing": {
+          "p50_ns": 15256250,
+          "p95_ns": 797850083,
+          "p99_ns": 797850083,
+          "samples_ns": [
+            736742625,
+            136317542,
+            238869375,
+            12625,
+            460579208,
+            18375,
+            11417,
+            7416,
+            214931250,
+            15042,
+            33461500,
+            8417,
+            4917,
+            797850083,
+            270891083,
+            15083,
+            96505500,
+            9541,
+            15256250
+          ],
+          "total_ns": 3001507249
+        },
+        "trace_sha256": "d07b1ea788a1d3e4d4a1bc95050c9cc081f9edfad3ab80e08bf931cf9cc3d5a0"
+      },
+      "setup_ns": 7750,
+      "side": "original"
+    },
+    {
+      "audit": false,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 3071660166,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 1686,
+      "peak_rss_bytes": 104267776,
+      "python": "3.12.12",
+      "result": {
+        "first": 92039001,
+        "games": [
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92039001,
+            "steps": 13
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92039002,
+            "steps": 6
+          }
+        ],
+        "modes": {
+          "forced": 9,
+          "pass-search": 10
+        },
+        "timing": {
+          "p50_ns": 15691167,
+          "p95_ns": 806955792,
+          "p99_ns": 806955792,
+          "samples_ns": [
+            755318541,
+            140911916,
+            248034917,
+            11875,
+            459151166,
+            12209,
+            11000,
+            7000,
+            216395458,
+            14833,
+            34068708,
+            8167,
+            4042,
+            806955792,
+            290738417,
+            19541,
+            103022708,
+            7791,
+            15691167
+          ],
+          "total_ns": 3070385248
+        },
+        "trace_sha256": "d07b1ea788a1d3e4d4a1bc95050c9cc081f9edfad3ab80e08bf931cf9cc3d5a0"
+      },
+      "setup_ns": 25500,
+      "side": "candidate"
+    },
+    {
+      "audit": false,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 2719537292,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 859,
+      "peak_rss_bytes": 103464960,
+      "python": "3.12.12",
+      "result": {
+        "first": 92040001,
+        "games": [
+          {
+            "scores": [
+              8,
+              -8
+            ],
+            "seed": 92040001,
+            "steps": 12
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92040002,
+            "steps": 7
+          }
+        ],
+        "modes": {
+          "forced": 9,
+          "pass-search": 10
+        },
+        "timing": {
+          "p50_ns": 3209541,
+          "p95_ns": 1472033917,
+          "p99_ns": 1472033917,
+          "samples_ns": [
+            723732958,
+            253020584,
+            13708,
+            82366000,
+            34313709,
+            46355750,
+            10125,
+            6417,
+            5542,
+            26235208,
+            8792,
+            3209541,
+            1472033917,
+            22917,
+            58062625,
+            20875,
+            18783792,
+            7875,
+            3917
+          ],
+          "total_ns": 2718214252
+        },
+        "trace_sha256": "675b8214de0d5d27849171d9e410d9686484414ed281403edefa6b46e38691da"
+      },
+      "setup_ns": 27583,
+      "side": "candidate"
+    },
+    {
+      "audit": false,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 2660563417,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 0,
+      "peak_rss_bytes": 103317504,
+      "python": "3.12.12",
+      "result": {
+        "first": 92040001,
+        "games": [
+          {
+            "scores": [
+              8,
+              -8
+            ],
+            "seed": 92040001,
+            "steps": 12
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92040002,
+            "steps": 7
+          }
+        ],
+        "modes": {
+          "forced": 9,
+          "pass-search": 10
+        },
+        "timing": {
+          "p50_ns": 2680625,
+          "p95_ns": 1446397459,
+          "p99_ns": 1446397459,
+          "samples_ns": [
+            711784584,
+            247671000,
+            17708,
+            78639125,
+            33349708,
+            42982792,
+            9583,
+            6708,
+            5584,
+            23544458,
+            7667,
+            2680625,
+            1446397459,
+            16459,
+            54635208,
+            15875,
+            17633750,
+            8500,
+            3958
+          ],
+          "total_ns": 2659410751
+        },
+        "trace_sha256": "675b8214de0d5d27849171d9e410d9686484414ed281403edefa6b46e38691da"
+      },
+      "setup_ns": 6292,
+      "side": "original"
+    },
+    {
+      "audit": false,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 2674009042,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 0,
+      "peak_rss_bytes": 103104512,
+      "python": "3.12.12",
+      "result": {
+        "first": 92040001,
+        "games": [
+          {
+            "scores": [
+              8,
+              -8
+            ],
+            "seed": 92040001,
+            "steps": 12
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92040002,
+            "steps": 7
+          }
+        ],
+        "modes": {
+          "forced": 9,
+          "pass-search": 10
+        },
+        "timing": {
+          "p50_ns": 2777208,
+          "p95_ns": 1482356292,
+          "p99_ns": 1482356292,
+          "samples_ns": [
+            683109125,
+            244007667,
+            16834,
+            81981583,
+            36160500,
+            45711667,
+            11083,
+            6417,
+            5667,
+            24465292,
+            8750,
+            2777208,
+            1482356292,
+            18167,
+            54467833,
+            15958,
+            17723125,
+            8583,
+            3875
+          ],
+          "total_ns": 2672855626
+        },
+        "trace_sha256": "675b8214de0d5d27849171d9e410d9686484414ed281403edefa6b46e38691da"
+      },
+      "setup_ns": 8500,
+      "side": "original"
+    },
+    {
+      "audit": false,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 2710912542,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 859,
+      "peak_rss_bytes": 103546880,
+      "python": "3.12.12",
+      "result": {
+        "first": 92040001,
+        "games": [
+          {
+            "scores": [
+              8,
+              -8
+            ],
+            "seed": 92040001,
+            "steps": 12
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92040002,
+            "steps": 7
+          }
+        ],
+        "modes": {
+          "forced": 9,
+          "pass-search": 10
+        },
+        "timing": {
+          "p50_ns": 2838833,
+          "p95_ns": 1483107375,
+          "p99_ns": 1483107375,
+          "samples_ns": [
+            705953792,
+            253917292,
+            11625,
+            82911708,
+            37251875,
+            46683458,
+            9916,
+            6209,
+            5541,
+            24674166,
+            9916,
+            2838833,
+            1483107375,
+            18458,
+            54627125,
+            14459,
+            17730458,
+            7958,
+            3875
+          ],
+          "total_ns": 2709784039
+        },
+        "trace_sha256": "675b8214de0d5d27849171d9e410d9686484414ed281403edefa6b46e38691da"
+      },
+      "setup_ns": 28125,
+      "side": "candidate"
+    },
+    {
+      "audit": false,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 2996657541,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 1686,
+      "peak_rss_bytes": 104267776,
+      "python": "3.12.12",
+      "result": {
+        "first": 92039001,
+        "games": [
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92039001,
+            "steps": 13
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92039002,
+            "steps": 6
+          }
+        ],
+        "modes": {
+          "forced": 9,
+          "pass-search": 10
+        },
+        "timing": {
+          "p50_ns": 15940833,
+          "p95_ns": 806304167,
+          "p99_ns": 806304167,
+          "samples_ns": [
+            739630625,
+            135820792,
+            235895375,
+            11041,
+            441399958,
+            14792,
+            7792,
+            7334,
+            210788958,
+            12250,
+            33095917,
+            7833,
+            4292,
+            806304167,
+            275410500,
+            21500,
+            100903917,
+            8625,
+            15940833
+          ],
+          "total_ns": 2995286501
+        },
+        "trace_sha256": "d07b1ea788a1d3e4d4a1bc95050c9cc081f9edfad3ab80e08bf931cf9cc3d5a0"
+      },
+      "setup_ns": 28542,
+      "side": "candidate"
+    },
+    {
+      "audit": false,
+      "backend_sha256": "f3eec1a17734c25fc6da8570c2779b8563bc9a5da95f290bbec1cf827d63fb6c",
+      "elapsed_ns": 2983191833,
+      "fallbacks": 0,
+      "library_sha256": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+      "machine": "arm64",
+      "native_calls": 0,
+      "peak_rss_bytes": 104153088,
+      "python": "3.12.12",
+      "result": {
+        "first": 92039001,
+        "games": [
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92039001,
+            "steps": 13
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92039002,
+            "steps": 6
+          }
+        ],
+        "modes": {
+          "forced": 9,
+          "pass-search": 10
+        },
+        "timing": {
+          "p50_ns": 16115625,
+          "p95_ns": 802215125,
+          "p99_ns": 802215125,
+          "samples_ns": [
+            733648000,
+            132801791,
+            237138542,
+            11875,
+            438450500,
+            11584,
+            8875,
+            7417,
+            210426125,
+            12125,
+            33615208,
+            7959,
+            4083,
+            802215125,
+            272298334,
+            18334,
+            105051791,
+            10667,
+            16115625
+          ],
+          "total_ns": 2981853960
+        },
+        "trace_sha256": "d07b1ea788a1d3e4d4a1bc95050c9cc081f9edfad3ab80e08bf931cf9cc3d5a0"
+      },
+      "setup_ns": 6083,
+      "side": "original"
+    }
+  ]
+}
