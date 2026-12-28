@@ -1,0 +1,177 @@
+{
+  "hashes": {
+    "research/pp45/successor.py": "0ff1ff99d255cdfc9ce04262172415aaad16c0b662723698dccc2754c8dd7b39",
+    "benchmarks/pp45_successor/design.py": "766b45052bd2cec23399604c19615013f2eb185d01fa4ecf98521e2e8ce7eeaa",
+    "benchmarks/pp45_successor/train.py": "1d97acd66bd9964e83e44d6b19354d1c111702b0b8d24e757db4863a91f291c0",
+    "benchmarks/pp45_unseen/lock.json": "b58a66f2685851bbaab43cffbfcf26c8a56e4ec64eba342d0fd873ddd8315fb2",
+    "benchmarks/pp45_unseen/results.json": "0d163e45200a07751f7ea2e152d3a3cd4b470f6d32680afba2bbf59907f95cb4",
+    "benchmarks/pp45_unseen/replication_protocol.json": "6e21a5a378a278d08776561b8f22594d2249ec4b0cc95d9b70e9eeb6bc9f8488",
+    "benchmarks/pp45_unseen/feasibility_protocol.json": "d7551521340d6c86046773f400c0c68325d69ed4ac628dd8c0ed362f8ab7085c",
+    "benchmarks/pp45_unseen/trial.py": "e9b1fd0c73f9eeaa080b3c85c2b7f61cb84e558090f43db82b89e770daae3221",
+    "benchmarks/pp45_unseen/design.py": "183053b5dbcd9476100c0122c69174ae2a1e534d31befc1cab2664529ee33b87",
+    "benchmarks/pp45_unseen/arena.py": "e5ebd433a0502317133da5cc6a85ee5e3bd2780a53b6ba1c98105fbbaff7ef25"
+  },
+  "source": {
+    "bomb": 10,
+    "extra": 15
+  },
+  "source_deals": [
+    1200000001,
+    8192
+  ],
+  "config": {
+    "seed": 187114,
+    "width": 64,
+    "epochs": 40,
+    "batch": 256,
+    "rate": 0.003
+  },
+  "rules": [
+    "b5_s15",
+    "b10_s0",
+    "b5_s0",
+    "b5_s30",
+    "b7_s0",
+    "b3_s25"
+  ],
+  "new_pairs": [
+    "b7_s0",
+    "b3_s25"
+  ],
+  "training_seeds": [
+    1210000001,
+    1211000001,
+    1212000001,
+    1213000001,
+    1214000001,
+    1215000001,
+    1216000001,
+    1217000001
+  ],
+  "budgets": [
+    256,
+    1024
+  ],
+  "modes": [
+    "focus",
+    "all",
+    "free"
+  ],
+  "batch": 256,
+  "mixture": 0.5,
+  "tv": 0.1,
+  "betas": [
+    2,
+    0
+  ],
+  "audit": [
+    1231000001,
+    1024
+  ],
+  "timing": [
+    1232000001,
+    256
+  ],
+  "test": [
+    [
+      1233000001,
+      131072
+    ],
+    [
+      1234000001,
+      131072
+    ]
+  ],
+  "pairs": [
+    [
+      "mix",
+      "scratch8192"
+    ],
+    [
+      "mix",
+      "kl4096"
+    ],
+    [
+      "focus256",
+      "scratch8192"
+    ],
+    [
+      "focus256",
+      "kl4096"
+    ],
+    [
+      "focus1024",
+      "scratch8192"
+    ],
+    [
+      "focus1024",
+      "kl4096"
+    ],
+    [
+      "mix",
+      "oldzero"
+    ],
+    [
+      "sf",
+      "oldzero"
+    ],
+    [
+      "mix",
+      "sf"
+    ],
+    [
+      "focus1024",
+      "old1024"
+    ],
+    [
+      "focus1024",
+      "mix"
+    ],
+    [
+      "focus1024",
+      "free1024"
+    ],
+    [
+      "focus1024",
+      "all1024"
+    ],
+    [
+      "all1024",
+      "old1024"
+    ],
+    [
+      "all1024",
+      "mix"
+    ],
+    [
+      "all1024",
+      "scratch8192"
+    ],
+    [
+      "all1024",
+      "kl4096"
+    ],
+    [
+      "old1024",
+      "scratch8192"
+    ],
+    [
+      "old1024",
+      "kl4096"
+    ],
+    [
+      "oldzero",
+      "scratch8192"
+    ]
+  ],
+  "margins": {
+    "net": 0.002,
+    "win": 0.0005
+  },
+  "draws": 12000,
+  "rng": 741296,
+  "learning": "Old (10,15) counterfactual labels only. Predict signed advantages for cards, bombs and shutout plus absolute win probability. Equal mix of net advantage and prior hyper + event. Focused branches only if top move changes or TV>=0.10, plus all decisions on every fifth training deal. No test tuning.",
+  "controls": "Reuse eight paired training streams and frozen previous baselines, refit prior methods on the two additional rules. Focus and free have the same filter. All uses every branch. Greedy public actions at evaluation.",
+  "primary": "Focused 1024 vs previous 1024: require one-sided 95% paired bootstrap net lower bound >0 on EACH of (10,0),(5,0), and >=-0.002 on all other rules; win lower bound >=49.95% on all six. Intersection-union. Two batches pooled. No claim for individual rule superiority from this joint test.",
+  "benchmark": "Separately apply prior .05/3 lower bounds at zero/256/1024 against BOTH references on ALL six rules. Other contrasts descriptive two-sided 95%. Resample deals and downstream groups with their crossing intact."
+}

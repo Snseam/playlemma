@@ -1,0 +1,222 @@
+{
+  "hashes": {
+    "benchmarks/pp45_unseen/design.py": "183053b5dbcd9476100c0122c69174ae2a1e534d31befc1cab2664529ee33b87",
+    "benchmarks/pp45_unseen/train.py": "cc4a4e5ad16445768ec3655cb9f5720e9fe0bd1d4acb3c586596a21a22555c99",
+    "benchmarks/pp45_transfer/models.json": "03133aaec4beaa6a498e2e222add9a6c3322ded0870150e8d5bcc0e186da8174",
+    "benchmarks/pp45_transfer/duel_protocol.json": "7af593605f65aa8dbe124cb5920ae28e2a488567c868424ef236932d0c7ce5bf",
+    "research/pp45/unseen.py": "cfef6f90defe4fef51bddd054a4ad8ef2f4da9d3f9710c2de52a082ece767406",
+    "research/pp45/anchored.py": "d8869b37b9699b35a1a735fee60aea87be7610fdad6e4cb0d619add511c71282",
+    "research/pp45/adapt.py": "fb874f46b018ff43c726dd60b7510c9da4df4e7f6a39907964d21d58d05ab924",
+    "benchmarks/pp45_adapt/train.py": "b77a0849f4e92044ba5762ab5dcba6b461bee6c7bf4cc8e01639a710ff079767",
+    "benchmarks/pp45_adapt/calibrate.py": "651f58d46bda6c1faa5d8bb41e2207ada902860ad2eb392b5fb1223b736dd6bd",
+    "benchmarks/pp45_target_kl/split.py": "bfab9aa9a33d18e07d7d469aa9eb1b09b333b20e540e86c5f1316afccaee09cf",
+    "benchmarks/pp45_kl/train.py": "1e959df39c71f5cd15ef53ce795f1545a748bb95b50921ff87f9b32b4f098374"
+  },
+  "rules": [
+    {
+      "bomb": 5,
+      "extra": 15
+    },
+    {
+      "bomb": 10,
+      "extra": 0
+    },
+    {
+      "bomb": 5,
+      "extra": 0
+    },
+    {
+      "bomb": 5,
+      "extra": 30
+    }
+  ],
+  "source": {
+    "bomb": 10,
+    "extra": 15
+  },
+  "training": [
+    1210000001,
+    1211000001,
+    1212000001,
+    1213000001,
+    1214000001,
+    1215000001,
+    1216000001,
+    1217000001
+  ],
+  "event": [
+    1200000001,
+    8192
+  ],
+  "ridge": 100,
+  "batch": 256,
+  "scratch": [
+    256,
+    1024,
+    4096,
+    8192
+  ],
+  "kl": [
+    256,
+    1024,
+    4096
+  ],
+  "profile": [
+    1220000001,
+    256
+  ],
+  "holdouts": [
+    [
+      1221000001,
+      131072
+    ],
+    [
+      1222000001,
+      131072
+    ]
+  ],
+  "pairs": [
+    [
+      "zero",
+      "scratch8192"
+    ],
+    [
+      "zero",
+      "kl4096"
+    ],
+    [
+      "kl256",
+      "scratch8192"
+    ],
+    [
+      "kl256",
+      "kl4096"
+    ],
+    [
+      "kl1024",
+      "scratch8192"
+    ],
+    [
+      "kl1024",
+      "kl4096"
+    ],
+    [
+      "old",
+      "scratch8192"
+    ],
+    [
+      "old",
+      "kl4096"
+    ],
+    [
+      "direct",
+      "scratch8192"
+    ],
+    [
+      "direct",
+      "kl4096"
+    ],
+    [
+      "hyper",
+      "scratch8192"
+    ],
+    [
+      "hyper",
+      "kl4096"
+    ],
+    [
+      "free1024",
+      "scratch8192"
+    ],
+    [
+      "free1024",
+      "kl4096"
+    ],
+    [
+      "scratch256",
+      "scratch8192"
+    ],
+    [
+      "scratch256",
+      "kl4096"
+    ],
+    [
+      "scratch1024",
+      "scratch8192"
+    ],
+    [
+      "scratch1024",
+      "kl4096"
+    ],
+    [
+      "scratch4096",
+      "scratch8192"
+    ],
+    [
+      "scratch4096",
+      "kl4096"
+    ],
+    [
+      "zero",
+      "old"
+    ],
+    [
+      "zero",
+      "hyper"
+    ],
+    [
+      "hyper",
+      "old"
+    ],
+    [
+      "hyper",
+      "direct"
+    ],
+    [
+      "kl256",
+      "zero"
+    ],
+    [
+      "kl1024",
+      "zero"
+    ],
+    [
+      "kl1024",
+      "free1024"
+    ],
+    [
+      "kl4096",
+      "scratch8192"
+    ],
+    [
+      "scratch8192",
+      "scratch4096"
+    ],
+    [
+      "kl256",
+      "scratch256"
+    ],
+    [
+      "kl1024",
+      "scratch1024"
+    ]
+  ],
+  "fast": [
+    "zero",
+    "kl256",
+    "kl1024"
+  ],
+  "references": [
+    "scratch8192",
+    "kl4096"
+  ],
+  "margins": {
+    "net": 0.002,
+    "win": 0.0005
+  },
+  "draws": 12000,
+  "rng": 741296,
+  "training_design": "One source-only signed shutout event predictor. Frozen E7 and existing rule heads. Eight fresh paired downstream fits. All training uses initial quads, same prefixes per group. No tuning on held-out rules. Scratch is a fresh ranker, not a new E7. Direct/hyper read only bomb points. Old uses 10 even at endings. All others use the correct exact ending solver.",
+  "primary": "Earliest of zero/256/1024 independently clearing both fixed references on EVERY rule in pooled natural deals: net >= -0.002 per game and win rate >= 49.95%, using one-sided bootstrap lower bounds (alpha .05/3 per budget, intersection-union within budget). No averaging away a failing rule. Margins are study tolerances, not a promotion or optimality claim.",
+  "secondary": "Report paired two-sided 95% descriptive intervals, score components, worst rule, matched seed variation and isolated latency. Crossed resampling of whole deals and training groups. Rule pairs and both seats stay together. No new opponent or stage selected after play."
+}

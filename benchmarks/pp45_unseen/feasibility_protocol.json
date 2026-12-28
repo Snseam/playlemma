@@ -1,0 +1,32 @@
+{
+  "replication": "357f70ef233543c8dfe6252fd29f3550477d920d474866027fa51cf3f546dd19",
+  "code": "5aa91c1fd012a5df94e3d12914af1a3884df1582a32732f9a99f402ce999c663",
+  "split": {
+    "first": 1226000001,
+    "stop": 1226131087,
+    "count": 131072,
+    "exclude": [
+      1226010688,
+      1226016166,
+      1226026630,
+      1226030056,
+      1226034023,
+      1226042393,
+      1226046081,
+      1226047939,
+      1226048007,
+      1226063179,
+      1226083416,
+      1226090444,
+      1226113441,
+      1226127980
+    ],
+    "quad": false
+  },
+  "rules": [
+    "b10_s0",
+    "b5_s0",
+    "b5_s30"
+  ],
+  "aim": "Post-main diagnostic. Zero-shot vs identical zero-shot with the shutout offset disabled whenever both players have already shed cards. Masked side scored first. Three two-sided 98.333% paired intervals on net. Do not change primary gate, weights, or rules. No winner selection."
+}

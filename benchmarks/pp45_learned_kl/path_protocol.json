@@ -1,0 +1,55 @@
+{
+  "main": "444c6d92c40e09045f5a59fb68db8e10e9696848aaa977a6f2546c92ea652839",
+  "source": "ad8de0ce2d49bffbbb51b7a1a189ab0422a548bec34e732fb05438906dfb93ba",
+  "sessions": [
+    1130000001,
+    1131000001,
+    1132000001,
+    1133000001,
+    1134000001,
+    1135000001,
+    1136000001,
+    1137000001,
+    1138000001,
+    1139000001,
+    1140000001,
+    1141000001
+  ],
+  "candidates": [
+    "dynamic",
+    "stage",
+    "last_dynamic",
+    "last_stage",
+    "rule",
+    "fixed"
+  ],
+  "pairs": [
+    [
+      "dynamic",
+      "last_dynamic"
+    ],
+    [
+      "stage",
+      "last_stage"
+    ],
+    [
+      "dynamic",
+      "last_stage"
+    ],
+    [
+      "last_stage",
+      "rule"
+    ],
+    [
+      "last_stage",
+      "fixed"
+    ]
+  ],
+  "span": [
+    1167000001,
+    262144
+  ],
+  "rng": 621729,
+  "draws": 10000,
+  "design": "Exploratory, fresh deals, same 12 training seeds. Refit from zero with the realized last target held constant. Last_dynamic uses hindsight on training only and is not deployable. Compare each varying schedule to its own constant-final control with crossed 97.5% intervals. Other comparisons report descriptive 95% intervals. No pooling."
+}

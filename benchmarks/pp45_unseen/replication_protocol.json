@@ -1,0 +1,59 @@
+{
+  "main": "0d163e45200a07751f7ea2e152d3a3cd4b470f6d32680afba2bbf59907f95cb4",
+  "code": "239134cb986136f36ad73898ce339dd9e9b6d9a62268b7d39d738b00a375402a",
+  "matches": [
+    [
+      "zero",
+      "scratch8192"
+    ],
+    [
+      "zero",
+      "kl4096"
+    ],
+    [
+      "kl256",
+      "scratch8192"
+    ],
+    [
+      "kl256",
+      "kl4096"
+    ],
+    [
+      "kl1024",
+      "scratch8192"
+    ],
+    [
+      "kl1024",
+      "kl4096"
+    ]
+  ],
+  "split": {
+    "first": 1224000001,
+    "stop": 1224262165,
+    "count": 262144,
+    "exclude": [
+      1224006457,
+      1224043893,
+      1224049209,
+      1224051016,
+      1224061802,
+      1224075008,
+      1224093776,
+      1224103031,
+      1224103959,
+      1224145622,
+      1224163370,
+      1224166153,
+      1224196044,
+      1224209948,
+      1224211689,
+      1224217093,
+      1224244475,
+      1224249086,
+      1224252676,
+      1224258503
+    ],
+    "quad": false
+  },
+  "aim": "A marginal KL1024 versus KL4096 lower bound in the main test motivates a new natural-deal replication. Keep all three gates and both references, same thresholds and resampling. Also record consistency of the zero-shot pattern and KL1024 vs KL4096 on all four rules. Same eight trained groups. Descriptive confirmation only. No change to the primary verdict."
+}
