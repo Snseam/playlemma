@@ -25,6 +25,7 @@ from benchmarks.backend import (
     linear,
     phase2,
     ranking,
+    root_trial,
     student,
     value_trial,
 )
@@ -789,6 +790,30 @@ def summary(folder=RESULTS):
         len(confirm["trials"]) == len(value_trial.NETWORKS) * len(value_trial.SEEDS),
         name,
     )
+    # The pure policies never entered the earlier reduction paths. Keep that
+    # evidence and require a complete, independently frozen score replay.
+    names = ("pp45-root-trial.json", "pp45-root-repeat.json")
+    reports = [load(name) for name in names]
+    decisions = root_trial.joint(reports)
+    check(
+        [hashes[name] for name in names]
+        == [
+            "a164b3e4ae98043a7d3e0a16f0474bcbf2fab26bb28902828ca72d94857202f4",
+            "63016ab11c0fe774d90401fad387bff7c99df846fe3c1631aaa128ff03e27dd3",
+        ],
+        "PP45 root trial drift",
+    )
+    for audit in reports[0]["audits"]:
+        case, ref = audit["id"], audit["reference"]
+        key = "pp45/" + case
+        check(rows[key]["status"] == "unchanged" and rows[key]["evidence"], key)
+        check(set(ref["assets"]) == set(policies[key]["assets"]), key)
+        for path, pin in ref["assets"].items():
+            verify_asset(path, pin)
+        rows[key]["evidence"].extend(names)
+        rows[key]["status"] = "root_scores"
+        rows[key]["timing_gate"] = "pass" if decisions[case] == "local_trial" else "hold"
+
     services = {
         key
         for registry, values in census["registries"].items()
