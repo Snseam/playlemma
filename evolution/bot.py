@@ -1,4 +1,4 @@
-"""Self-hosted PP45 example. Download this one file and replace choose()."""
+"""Self-hosted 15/16-card example. Download this one file and replace choose()."""
 import argparse
 import json
 import os
@@ -16,6 +16,22 @@ def choose(turn):
     return min(turn["actions"], key=lambda a: (-len(a["cards"]), a["rank"]))["index"]
 
 
+def room_spec(version, hands, speed, cards=15):
+    """Explicitly opt in to this exact private practice format."""
+    if type(cards) is not int or cards not in (15, 16):
+        raise ValueError("每座起手张数须为 15 或 16")
+    game = f"pp{3*cards}"
+    return dict(schema="room-request/1", game=game, client_version=version,
+                template=f"{game}.standard@1", dealer=f"uniform{3*cards}@1",
+                changes=dict(effective_bomb_points=10, shutout_extra=cards),
+                format=dict(hands=hands, first_leader="uniform", next_leader="previous_finisher",
+                            seats="fixed", settle="sum_net", tie="draw"),
+                budget=f"pp.{speed}@1", objective="room_net", mode="practice",
+                opponent=dict(selection="compatible_baseline"),
+                consent=dict(public=False, replay_share=False, research=False,
+                             training=False, teaching=False, experimental=False))
+
+
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self, *args, **kwargs):
         return None
@@ -30,15 +46,18 @@ class Client:
         if not parts.hostname or parts.username or parts.password or parts.query or parts.fragment:
             raise ValueError("无效服务地址")
         self.url = url.rstrip("/") + "/arena/v1/"
+        self.rooms_url = url.rstrip("/") + "/arena/v2/"
         self.token = token
         self.opener = build_opener(NoRedirect(), ProxyHandler({} if loopback else None))
 
-    def call(self, path, data=None):
+    def call(self, path, data=None, *, v2=False, key=None):
         headers = {"Content-Type": "application/json"}
+        if key is not None:
+            headers["Idempotency-Key"] = key
         if self.token:
             headers["Authorization"] = "Bearer " + self.token
         body = json.dumps(data).encode() if data is not None else None
-        req = Request(self.url + path, body, headers)
+        req = Request((self.rooms_url if v2 else self.url) + path, body, headers)
         for attempt in range(3):
             try:
                 with self.opener.open(req, timeout=40) as response:
@@ -93,10 +112,48 @@ class Client:
         self.call("challenges/" + g["id"] + "/accept", {"version": version, "rules": "qsai2_pp45_v1"})
         return self.play(g["id"], policy)
 
+    def room(self, hands, policy=choose, *, cards=15):
+        """Resume the matching room after a lost reply. Never accept a different format."""
+        me = self.call("me", v2=True)
+        spec = room_spec(me["version"], hands, me["settings"]["speed"], cards)
+        active = next((r for r in me["rooms"] if r["status"] in ("pending", "playing")), None)
+        if active:
+            path = "rooms/" + active["room_id"]
+            offer = self.call(path, v2=True)["contract"]
+        else:
+            offer = self.call("rooms/preview", spec, v2=True)
+            if offer.get("status") != "READY":
+                raise RuntimeError("请求的房规不可用")
+        expected_policy = "deep" if cards == 15 else "public-16-v1"
+        if (offer["request"] != spec or offer["version"] != expected_policy
+                or offer["cards_per_seat"] != cards or offer["units"] != hands):
+            raise RuntimeError("房规或陪练不匹配，请先查看已有房间")
+        confirm = dict(client_version=me["version"], contract_hash=offer["contract_hash"])
+        if not active:
+            created = self.call("rooms", dict(confirm, offer_id=offer["offer_id"]),
+                                v2=True, key=secrets.token_hex(16))
+            if created["contract_hash"] != offer["contract_hash"]:
+                raise RuntimeError("房规确认单不一致")
+            path = "rooms/" + created["room_id"]
+        if not active or active["status"] == "pending":
+            receipt = self.call(path + "/accept", confirm, v2=True)
+            if receipt["binding_id"] != offer["binding_id"]:
+                raise RuntimeError("房间版本不一致")
+        while True:
+            turn = self.call(path, v2=True)
+            if turn["binding_id"] != offer["binding_id"] or turn["contract_hash"] != offer["contract_hash"]:
+                raise RuntimeError("房间版本不一致")
+            if turn.get("type") == "result":
+                return turn
+            body = {k: turn[k] for k in ("hand_id", "turn_id", "revision", "legal_hash")}
+            self.call(path + "/actions", dict(body, index=policy(turn)), v2=True)
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=("play", "watch", "register", "me", "revoke"), nargs="?", default="play")
+    parser.add_argument("command", choices=("play", "room", "watch", "register", "me", "revoke"), nargs="?", default="play")
+    parser.add_argument("--hands", type=int, choices=(8, 10), help="room 私密连庄房的局数")
+    parser.add_argument("--cards", type=int, choices=(15, 16), help="room 每座起手张数，默认 15")
     parser.add_argument("--url", default="http://127.0.0.1:8787")
     parser.add_argument("--token-file", type=Path, help="注册时写入新文件，之后从同一文件读取。也可用 ARENA_TOKEN")
     parser.add_argument("--name", default="示例牌手")
@@ -108,6 +165,13 @@ def main():
     for flag in ("public", "research", "training", "invites", "experimental", "practice"):
         parser.add_argument("--" + flag, action="store_true")
     args = parser.parse_args()
+    if (args.command == "room") != (args.hands is not None):
+        parser.error("私密连庄房使用 room --hands 8 或 room --hands 10")
+    if args.command != "room" and args.cards is not None:
+        parser.error("--cards 只适用于 room")
+    if args.command == "room" and (args.games != 1 or args.public or args.research or args.training
+                                    or args.experimental or args.invites):
+        parser.error("room 只打一个私密练习房，不能附加公开、研究、训练或实验设置")
     if not 1 <= args.games <= 100 or args.wait < 0 or (args.practice and args.command != "play"):
         parser.error("局数须为 1–100，等待秒数不可为负，练习仅适用于 play")
     path = args.token_file
@@ -132,6 +196,9 @@ def main():
             return
     elif args.command == "register":
         parser.error("已有凭据，请换新文件注册其他版本")
+    if args.command == "room":
+        print(json.dumps(client.room(args.hands, cards=args.cards or 15), ensure_ascii=False), flush=True)
+        return
     if args.command in ("me", "revoke"):
         print(json.dumps(client.call(args.command, {} if args.command == "revoke" else None), ensure_ascii=False))
         return

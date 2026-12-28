@@ -51,7 +51,7 @@ server {
         client_max_body_size 16k;
         proxy_pass http://127.0.0.1:8765/;
     }
-    location ~ ^/arena/((gd|ddz)/)?v1/register$ {
+    location ~ ^/arena/(((gd|ddz)/)?v1|v2)/register$ {
         limit_req zone=pp45_signup burst=3 nodelay;
         proxy_pass http://127.0.0.1:8787;
     }

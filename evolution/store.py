@@ -77,7 +77,7 @@ def signature(seed):
     return digest(sorted(deal(seed).hands))
 
 
-def reserve(home, tag, n, supplied=None):
+def reserve(home, tag, n, supplied=None, *, signature_for=signature):
     """An allocated block cannot be replaced even following an interrupted run."""
     if n <= 0 or (supplied is not None and len(supplied) != n):
         raise ValueError("invalid allocation")
@@ -96,7 +96,7 @@ def reserve(home, tag, n, supplied=None):
                 raise ValueError("historical deal overlap")
         try:
             db.executemany("INSERT INTO draws VALUES(?,?,?,?)",
-                           ((s, signature(s), tag, i) for i, s in enumerate(seeds)))
+                           ((s, signature_for(s), tag, i) for i, s in enumerate(seeds)))
         except sqlite3.IntegrityError:
             raise ValueError("duplicate seed or initial hands") from None
         return seeds
@@ -108,8 +108,8 @@ def spend(home, lock):
         return db.execute("SELECT id FROM attempts WHERE lock=?", (lock,)).fetchone()[0]
 
 
-def assert_allocation(home, tag, seeds):
+def assert_allocation(home, tag, seeds, *, signature_for=signature):
     with registry(home) as db:
         rows = db.execute("SELECT seed,hands FROM draws WHERE tag=? ORDER BY idx", (tag,)).fetchall()
-    if rows != [(s, signature(s)) for s in seeds]:
+    if rows != [(s, signature_for(s)) for s in seeds]:
         raise ValueError("deal ledger mismatch")

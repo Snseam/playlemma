@@ -55,7 +55,8 @@ def export(home, target):
     store.save(target/"lab.json", list(reversed(rows)))
     # Preserve spent attempts and block reuse of synthetic deals in the new installation.
     with sqlite3.connect((home/"league.sqlite3").resolve().as_uri()+"?mode=ro",uri=True) as db:
-        seeds = [s for s, in db.execute("SELECT seed FROM draws WHERE tag NOT LIKE 'arena:%' ORDER BY seed")]
+        seeds = [s for s, in db.execute("SELECT seed FROM draws WHERE tag NOT LIKE 'arena:%' "
+                                        "AND tag NOT LIKE 'room-private:%' ORDER BY seed")]
         locks = list(db.execute("SELECT id,lock FROM attempts ORDER BY id"))
     store.save(target/"spent.json", dict(seeds=seeds, attempts=locks))
 
