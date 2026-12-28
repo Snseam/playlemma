@@ -29,7 +29,9 @@ def parser():
         cmd.add_argument("--window", type=int, default=200)
         cmd.add_argument("--excess", type=float, default=.05)
         cmd.add_argument("--online", action="store_true", help="按资料源的水位查新")
-        cmd.add_argument("--auto-stage", action="store_true", help="全项通过并复核后允许 5%% 实验分流")
+        publication = cmd.add_mutually_exclusive_group()
+        publication.add_argument("--auto-stage", action="store_true", help="全项通过并复核后允许 5%% 实验分流")
+        publication.add_argument("--auto-promote", action="store_true", help="最新轮完整通过并复核后直接切换新局主力")
         for key, count in cycle.COUNTS.items():
             cmd.add_argument("--"+key, type=int, default=count, help="独立牌数")
         if name == "watch":
@@ -61,6 +63,13 @@ def parser():
 
 def schedule(a, home):
     watch = a.command == "watch"
+    def reconcile():
+        from .pp_publish import publish
+        promoted = verify.promote_latest(home)
+        publish(home)  # Repair a snapshot after an interrupted release.
+        if promoted:
+            show(dict(promoted=promoted["champion"], previous=promoted["previous"],
+                      release=promoted["release"], report=promoted["report_id"]))
     if not (1 <= a.seconds <= 86400 and 1 <= a.rounds <= 100):
         raise ValueError("轮数须在 1–100 内，时间上限 86400 秒")
     if watch and (a.poll < 1 or a.interval < 1 or not 0 <= a.invites <= 100):
@@ -70,14 +79,33 @@ def schedule(a, home):
     while remaining and monotonic() < deadline and not (home/"STOP").exists():
         if watch and a.invites:
             show(dict(invited=arena.invite(home, a.invites)["count"]))
-        runs = cycle.run(home, n=1 if watch else remaining, jobs=a.jobs,
-                         seconds=deadline-monotonic(), auto_stage=a.auto_stage, online=a.online,
-                         counts={k:getattr(a, k) for k in cycle.COUNTS},
-                         reason="scheduled" if watch else "active", interval=a.interval if watch else 0,
-                         thresholds=dict(volume=a.volume, window=a.window, excess=a.excess))
+        try:
+            if a.auto_promote:
+                reconcile()
+            budget = deadline - monotonic()
+            if budget <= 0:
+                break
+            runs = cycle.run(home, n=1 if watch or a.auto_promote else remaining, jobs=a.jobs,
+                             seconds=budget, auto_stage=a.auto_stage, online=a.online,
+                             counts={k:getattr(a, k) for k in cycle.COUNTS},
+                             reason="scheduled" if watch else "active", interval=a.interval if watch else 0,
+                             thresholds=dict(volume=a.volume, window=a.window, excess=a.excess))
+            if a.auto_promote and runs:
+                reconcile()
+        except InterruptedError as error:
+            # A planned checkpoint ends this timer tick cleanly. Real I/O and policy errors still fail.
+            stopped = (home / "STOP").exists()
+            if not watch or error.errno is not None or (not stopped and monotonic() < deadline):
+                raise
+            show(dict(paused="STOP" if stopped else "budget"))
+            return
         show(dict(completed=[status.summary(r) for r in runs], champion=runtime.status(home)["champion"]))
         remaining -= len(runs)
-        if not watch or a.once or not remaining:
+        if not watch:
+            if runs and remaining:
+                continue
+            break
+        if a.once or not remaining:
             break
         wake = min(deadline, monotonic()+a.poll)
         while monotonic() < wake and not (home/"STOP").exists():

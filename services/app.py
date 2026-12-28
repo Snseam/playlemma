@@ -3,13 +3,27 @@ from contextlib import closing
 from importlib import import_module
 from pathlib import Path
 from threading import RLock
+from typing import NamedTuple
 import json
+import os
 import secrets
 import sqlite3
 import time
 
 
-GAMES = ("pp45", "guandan", "doudizhu")
+class PolicyConfig(NamedTuple):
+    env: str
+    table: str
+    analysis: str
+
+
+# Only these fixed identifiers enter SQL. Keep existing GD tables and their pins in place.
+POLICIES = {
+    "pp45": PolicyConfig("PLAYLEMMA_PP_CHAMPION", "pp_policies", "V12 多目标基线"),
+    "guandan": PolicyConfig("PLAYLEMMA_GD_CHAMPION", "gd_policies", "V2 基线"),
+    "doudizhu": PolicyConfig("PLAYLEMMA_DDZ_CHAMPION", "ddz_policies", "V4.1 教学基线"),
+}
+GAMES = tuple(POLICIES)
 MODES = ("engine", "academy", "full")
 LOCKS = {key: RLock() for key in GAMES}
 SCHEMA = """
@@ -23,7 +37,10 @@ CREATE TABLE IF NOT EXISTS attempts(
   owner TEXT, game TEXT, lesson TEXT, objective TEXT, choice INTEGER, reason TEXT,
   feedback TEXT, updated INTEGER, component TEXT);
 CREATE INDEX IF NOT EXISTS by_student ON attempts(owner, game, objective, updated DESC);
-"""
+""" + "".join(f"""
+CREATE TABLE IF NOT EXISTS {config.table}(
+  id TEXT PRIMARY KEY, version TEXT NOT NULL, model TEXT NOT NULL);
+""" for config in POLICIES.values())
 
 
 class Problem(Exception):
@@ -48,8 +65,29 @@ def encode(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
 
 
-def checked_choice(game, state, profile):
-    choice = game.choose(state, profile)
+def champion(game, *, path=None, row=None):
+    """Read the publication for the catalog/new tables, or restore a table's own model."""
+    try:
+        if row is None:
+            return game.read_champion(path) if path else None
+        if row["policy_version"] is None:
+            return None
+        if row["game"] != game.info()["id"] or row["profile"] != "standard":
+            raise ValueError("策略与牌桌不匹配")
+        return game.validate_champion(dict(rules=row["rules"], version=row["policy_version"],
+                                           model=json.loads(row["policy_model"])))
+    except (ImportError, OSError, TypeError, ValueError, RecursionError, OverflowError) as exc:
+        raise Problem(f'{game.info()["name"]}标准陪练策略不可用，请检查策略快照和运行环境', 503) from exc
+
+
+def choose(game, state, profile, pin):
+    if pin is not None:
+        return game.choose_champion(state, pin["model"])
+    return game.choose(state, profile)
+
+
+def checked_choice(game, state, profile, pin=None):
+    choice = choose(game, state, profile, pin)
     return index(choice, len(game.actions(state)))
 
 
@@ -67,7 +105,7 @@ def replay(game, row, trace):
     return state
 
 
-def advance(game, state, trace, seat, profile, action=None):
+def advance(game, state, trace, seat, profile, action=None, *, pin=None):
     """Append one human action if supplied, then play up to the next human decision."""
     while (actor := game.turn(state)) is not None:
         if actor == seat:
@@ -76,7 +114,7 @@ def advance(game, state, trace, seat, profile, action=None):
             i = action
             action = None
         else:
-            i = game.choose(state, profile)
+            i = choose(game, state, profile, pin)
         if len(trace) >= 1024:
             raise Problem("本局超出允许的行动步数", 500)
         legal = game.actions(state)
@@ -88,13 +126,17 @@ def advance(game, state, trace, seat, profile, action=None):
 def snapshot(game, row, state, trace):
     seat = row["seat"]
     active = game.turn(state) is not None
-    return dict(id=row["id"], game=row["game"], seat=seat, profile=row["profile"],
-                component=row["component"], revision=len(trace), view=game.view(state, seat),
-                actions=game.actions(state) if active else [],
-                result=None if active else game.result(state),
-                can_continue=not active and hasattr(game, "next_context") and game.next_context(state) is not None,
-                decisions=[dict(step=k, index=i, label=m["label"])
-                           for k, (s, i, m) in enumerate(trace) if s == seat])
+    result = dict(id=row["id"], game=row["game"], seat=seat, profile=row["profile"],
+                  component=row["component"], revision=len(trace), view=game.view(state, seat),
+                  actions=game.actions(state) if active else [],
+                  result=None if active else game.result(state),
+                  can_continue=not active and hasattr(game, "next_context") and game.next_context(state) is not None,
+                  decisions=[dict(step=k, index=i, label=m["label"])
+                             for k, (s, i, m) in enumerate(trace) if s == seat])
+    if row["policy_version"] is not None:
+        result["policy_version"] = row["policy_version"]
+        result["view"]["prompt"] += f' 陪练版本 {row["policy_version"][:12]}。'
+    return result
 
 
 class App:
@@ -109,8 +151,11 @@ class App:
         data_dir = Path(data_dir)
         data_dir.mkdir(mode=0o700, parents=True, exist_ok=True)
         self.db = data_dir / "playlemma.db"
+        self.policy_paths = {key: os.environ.get(POLICIES[key].env) for key in self.games}
         with closing(self.connect()) as db:
             db.executescript(SCHEMA)
+            self.pinned_games = {key for key in self.games if db.execute(
+                f"SELECT 1 FROM {POLICIES[key].table} LIMIT 1").fetchone()}
         self.banks = {}
         if self.mode != "engine":
             for key, game in self.games.items():
@@ -131,16 +176,33 @@ class App:
     def lookup(db, owner, key, mid):
         if not isinstance(mid, str):
             raise Problem("缺少对局编号")
-        row = db.execute("SELECT matches.*,rounds.context FROM matches LEFT JOIN rounds USING(id) "
+        row = db.execute("SELECT matches.*,rounds.context,p.version AS policy_version,"
+                         "p.model AS policy_model FROM matches LEFT JOIN rounds USING(id) "
+                         f"LEFT JOIN {POLICIES[key].table} AS p USING(id) "
                          "WHERE owner=? AND game=? AND matches.id=?", (owner, key, mid)).fetchone()
         if not row:
             raise Problem("找不到这局牌", 404)
         return row
 
     def catalog(self):
-        return dict(mode=self.mode, release=self.release.get("release", "local"),
-                    games=[dict(g.info(), component=self.component(k),
-                                lesson_count=len(self.banks.get(k, {}))) for k, g in self.games.items()])
+        games = []
+        for key, game in self.games.items():
+            info = dict(game.info(), component=self.component(key),
+                        lesson_count=len(self.banks.get(key, {})))
+            path = self.policy_paths[key]
+            if self.mode != "academy" and (path or key in self.pinned_games):
+                # The same profile label is also used for historical tables.
+                info["profile_names"]["standard"] = "标准陪练"
+                info["description"] += f"标准陪练开桌时固定版本。复盘沿用 {POLICIES[key].analysis}，练习按原题库判分。"
+                try:
+                    pin = champion(game, path=path)
+                except Problem:
+                    info.update(policy_status="unavailable", policy_version=None)
+                else:
+                    info.update(policy_status="champion" if pin else "baseline",
+                                policy_version=pin["version"] if pin else None)
+            games.append(info)
+        return dict(mode=self.mode, release=self.release.get("release", "local"), games=games)
 
     def smoke(self):
         # Check the real database first. In-memory practice alone would mask a
@@ -148,6 +210,7 @@ class App:
         with closing(self.connect()) as db:
             for table, fields in (("matches", "id,owner,game,rules,seed,seat,profile,trace,result,component,updated"),
                                   ("rounds", "id,previous,context"),
+                                  *((c.table, "id,version,model") for c in POLICIES.values()),
                                   ("attempts", "owner,game,lesson,objective,choice,reason,feedback,component,updated")):
                 try:
                     db.execute(f"SELECT {fields} FROM {table} LIMIT 0")
@@ -226,9 +289,16 @@ class App:
                 return self.practice(db, owner, game, route, data)
             if route == "history":
                 rows = db.execute(
-                    "SELECT id,seat,profile,result,updated,component FROM matches "
+                    "SELECT matches.id,seat,profile,result,updated,component,p.version AS policy_version "
+                    f"FROM matches LEFT JOIN {POLICIES[key].table} AS p USING(id) "
                     "WHERE owner=? AND game=? ORDER BY updated DESC LIMIT 100", (owner, key))
-                return dict(matches=[dict(r, result=json.loads(r["result"])) for r in rows])
+                matches = []
+                for row in rows:
+                    item = dict(row, result=json.loads(row["result"]))
+                    if item["policy_version"] is None:
+                        del item["policy_version"]
+                    matches.append(item)
+                return dict(matches=matches)
             if route == "start":
                 return self.start(db, owner, game, data)
             row = self.lookup(db, owner, key, data.get("id"))
@@ -241,6 +311,7 @@ class App:
             seed = secrets.randbits(62)
         seat = index(data.get("seat", 0), info["seats"])
         previous = data.get("previous")
+        pin = None
         if previous is not None:
             prior = self.lookup(db, owner, info["id"], previous)
             if not hasattr(game, "next_context") or json.loads(prior["result"]) is None:
@@ -254,17 +325,23 @@ class App:
             if context is None:
                 raise Problem("本场已经结束，请开始新对局")
             seat, profile = prior["seat"], prior["profile"]
+            pin = champion(game, row=prior)
             state = game.continue_game(seed, context)
         else:
+            if profile == "standard":
+                pin = champion(game, path=self.policy_paths[info["id"]])
             state = game.new_game(seed)
         trace = []
-        state = advance(game, state, trace, seat, profile)
+        state = advance(game, state, trace, seat, profile, pin=pin)
         row = dict(id=secrets.token_hex(16), game=info["id"], seat=seat, profile=profile,
-                   component=self.component(info["id"]))
+                   component=self.component(info["id"]), policy_version=pin["version"] if pin else None)
         response = snapshot(game, row, state, trace)
         db.execute("INSERT INTO matches VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                    (row["id"], owner, row["game"], info["rules"], row["component"], seed, seat,
                     profile, encode(trace), encode(response["result"]), time.time_ns()))
+        if pin is not None:
+            db.execute(f"INSERT INTO {POLICIES[row['game']].table} VALUES (?,?,?)",
+                       (row["id"], pin["version"], encode(pin["model"])))
         if previous is not None:
             db.execute("INSERT INTO rounds VALUES (?,?,?)", (row["id"], previous, encode(context)))
         return response
@@ -294,7 +371,8 @@ class App:
             raise Problem("当前无法操作这局牌", 409)
         if route == "play":
             action = index(selected, len(game.actions(state)))
-            state = advance(game, state, trace, row["seat"], row["profile"], action)
+            state = advance(game, state, trace, row["seat"], row["profile"], action,
+                            pin=champion(game, row=row))
             response = snapshot(game, row, state, trace)
             cursor = db.execute("UPDATE matches SET trace=?,result=?,updated=? WHERE id=? AND trace=?",
                                 (encode(trace), encode(response["result"]), time.time_ns(),
@@ -303,8 +381,12 @@ class App:
                 raise Problem("牌局已更新，请刷新后再试", 409)
             return response
         if route == "choose":
-            return dict(choice=checked_choice(game, state, row["profile"]), revision=rev,
-                        profile=row["profile"])
+            pin = champion(game, row=row)
+            result = dict(choice=checked_choice(game, state, row["profile"], pin),
+                          revision=rev, profile=row["profile"])
+            if pin is not None:
+                result["policy_version"] = pin["version"]
+            return result
         if route not in ("review", "analyze"):
             raise Problem("未知功能", 404)
         if selected is not None:
@@ -312,6 +394,9 @@ class App:
         goals = game.info()["objectives"]
         objective = option(data.get("objective", goals[0]), goals)
         report = game.analyze(state, objective, include=selected)
+        if row["policy_version"] is not None:
+            analysis = POLICIES[row["game"]].analysis
+            report["note"] = f"分析使用 {analysis}，建议可能与本桌陪练的选择不同。" + report["note"]
         return dict(position=snapshot(game, row, state, trace), report=report,
                     objective=objective, selected=selected, analyzed_by=self.component(row["game"]))
 

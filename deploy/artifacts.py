@@ -17,7 +17,15 @@ DEPLOY = Path(__file__).resolve().parent
 ROOT = DEPLOY.parent
 GAMES = ("pp45", "guandan", "doudizhu")
 LOCK = DEPLOY / "requirements.lock"
+GD_LOCK = "deploy/gd_inference.json"
+GD_INPUTS = json.loads((ROOT / GD_LOCK).read_bytes())
 PP45 = "projects/pp45/"
+PP_INFERENCE = ("evolution/__init__.py", "evolution/store.py", "evolution/policies.py",
+                "evolution/pp_publish.py", "evolution/publication.py", "evolution/pp_policy.py")
+PP_EXTRA = (
+    "v12_data/formal-strict/protocol.json", "v12_data/formal-pure/protocol.json",
+    "v13_data/weights.json", "v13_data/fast/report.json", "v13_data/fast/best.npz",
+)
 PP45_DATA = (
     "compact_data/small-5.bin", "compact_data/v8-6.bin",
     "v11_data/selected/filter.npz", "v11_data/selected/player.json",
@@ -66,6 +74,12 @@ def group(name):
         return None
     if name in ("Makefile", "requirements.txt", "LICENSE", "THIRD_PARTY_NOTICES.md"):
         return "common"
+    if name in PP_INFERENCE:
+        return "pp45"
+    if name == "evolution/ddz_policy.py":
+        return "doudizhu"
+    if name in ("evolution/gd_policy.py", "evolution/gd_native.py", GD_LOCK) or name in GD_INPUTS:
+        return "guandan"
     if parts[0] == "wheels" and len(parts) == 2 and re.fullmatch(
             r"numpy-2\.3\.5-cp312-cp312-[\w.]+\.whl", path.name):
         return "common"
@@ -75,7 +89,7 @@ def group(name):
         leaf = name[len(PP45):]
         if name.endswith(NATIVE) and not parts[2].startswith("v14") and "cache" not in parts:
             return "pp45"
-        return "pp45" if leaf in PP45_DATA else None
+        return "pp45" if leaf in PP45_DATA + PP_EXTRA else None
     if any(p in SKIP for p in parts):
         return None
     if path.name.startswith(("test_", "experiment.")) or path.name.endswith("_test.py"):
@@ -112,8 +126,15 @@ def validate(root, key, files):
             raise ValueError(f"缺少 projects/{key}/ 下的游戏源码")
         if key == "pp45":
             required += [PP45 + n for n in PP45_DATA]
+            if files.keys() & set(PP_INFERENCE) or any(PP45 + n in files for n in PP_EXTRA):
+                required += list(PP_INFERENCE) + [PP45 + n for n in PP_EXTRA]
             required += ["academy/pp45/data/" + leaf for leaf in
                          ("manifest.json", "answers.jsonl", "questions.jsonl")]
+        if key == "guandan" and (GD_LOCK in files or files.keys() & GD_INPUTS.keys()):
+            if files.get(GD_LOCK) != sha(ROOT / GD_LOCK) or any(
+                    files.get(name) != expected for name, expected in GD_INPUTS.items()):
+                raise ValueError("掼蛋推理清单不完整或与冻结版本不符")
+            required += ["evolution/gd_policy.py", "evolution/gd_native.py"]
     missing = [name for name in required if name not in files]
     if missing:
         raise ValueError("缺少 " + "、".join(missing))
@@ -151,6 +172,11 @@ def from_tree(key):
                 name = (Path(current) / leaf).relative_to(ROOT).as_posix()
                 if group(name) == key:
                     files[name] = check_file(ROOT, name)
+    inference = {"guandan": ("evolution/gd_policy.py", "evolution/gd_native.py"),
+                 "doudizhu": ("evolution/ddz_policy.py",)}
+    if key in inference:
+        for name in inference[key]:
+            files[name] = check_file(ROOT, name)
     if key == "common":
         for name in ("Makefile", "requirements.txt", "LICENSE", "THIRD_PARTY_NOTICES.md"):
             if name in ("Makefile", "requirements.txt") or (ROOT / name).is_file():
@@ -206,6 +232,23 @@ def assemble(parts, root):
 
 def pack(args, games, temp):
     parts = {key: from_tree(key) for key in ["common", *games]}
+    if args.with_pp_inference:
+        if "pp45" not in parts:
+            raise ValueError("--with-pp-inference 需要包含 pp45")
+        files = parts["pp45"][1]
+        archive = read(ROOT / PP45 / "SHA256SUMS.json")
+        for name in PP_INFERENCE:
+            files[name] = check_file(ROOT, name)
+        for name in PP_EXTRA:
+            files[PP45 + name] = check_file(ROOT, PP45 + name, archive[name])
+        validate(ROOT, "pp45", files)
+    if args.with_gd_inference:
+        if "guandan" not in parts:
+            raise ValueError("--with-gd-inference 需要包含 guandan")
+        files = parts["guandan"][1]
+        files[GD_LOCK] = check_file(ROOT, GD_LOCK)
+        for name, expected in GD_INPUTS.items():
+            files[name] = check_file(ROOT, name, expected)
     root = temp / "app"
     assemble(parts, root)
     if args.with_wheels or args.wheel_dir:

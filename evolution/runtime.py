@@ -2,6 +2,7 @@
 from contextlib import closing, contextmanager
 import json
 import math
+import os
 from pathlib import Path
 import re
 import secrets
@@ -11,7 +12,7 @@ from time import perf_counter, time as _now
 from pp45.engine import deal
 from pp45.player import View
 
-from . import RULES
+from . import RULES, absolute
 from .store import digest, encoded
 
 
@@ -49,7 +50,7 @@ COMMIT;
 
 
 @contextmanager
-def _transaction(home, *, write=True):
+def _transaction(home, *, write=True, mirror=True):
     home = Path(home)
     home.mkdir(mode=0o700, parents=True, exist_ok=True)
     path = home / "runtime.sqlite3"
@@ -60,7 +61,13 @@ def _transaction(home, *, write=True):
         if db.execute("PRAGMA user_version").fetchone()[0] < 2:
             db.executescript(SCHEMA)
         db.execute("BEGIN IMMEDIATE" if write else "BEGIN")
+        watch = write and mirror and os.environ.get("PLAYLEMMA_PP_CHAMPION")
+        before = _current(db)["champion"] if watch else None
         yield db
+        changed = watch and before != _current(db)["champion"]
+    if changed:
+        from .pp_publish import publish
+        publish(home)
 
 
 def _text(value):
@@ -145,22 +152,37 @@ def load_policy(home, version):
     return guarded
 
 
+def _used(db, report_id):
+    # Include older phased releases. Restoring an earlier champion never unspends a report.
+    return db.execute("SELECT 1 FROM releases WHERE report_id=? AND reason IN ('stage','promote')",
+                      (report_id,)).fetchone() is not None
+
+
+def released(home, report_id):
+    with _transaction(home, write=False) as db:
+        return _used(db, report_id)
+
+
 def _eligible(db, expected, report_id):
     row = _current(db)
     if row["champion"] != expected or row["canary"] is not None:
         raise ValueError("champion changed or rollout already active")
-    if db.execute("SELECT 1 FROM releases WHERE reason='stage' AND report_id=?", (report_id,)).fetchone():
+    if _used(db, report_id):
         raise ValueError("report already used")
     return row
 
 
-def stage(home, *, candidate, expected, report_id, passed):
+def stage(home, *, candidate, expected, report_id, passed, direct=False, expected_release=None):
     """Internal verifier boundary. Verify approval and the artifact before changing traffic."""
-    if (passed is not True or not SHA.fullmatch(_text(report_id))
+    if (passed is not True or type(direct) is not bool
+            or (direct and type(expected_release) is not int)
+            or not SHA.fullmatch(_text(report_id))
             or _version(candidate) == _version(expected)):
         raise ValueError("invalid release approval")
     with _transaction(home, write=False) as db:
         before = _eligible(db, expected, report_id)
+        if direct and before["id"] != expected_release:
+            raise ValueError("release changed during verification")
         _allowed(db, candidate)
 
     # Public 8JJ example in docs/evolution/replay.md reaches the late-game policy.
@@ -181,8 +203,13 @@ def stage(home, *, candidate, expected, report_id, passed):
             _allowed(db, version)
             load_policy(home, version)
         config = db.execute("SELECT limits FROM settings WHERE id=1").fetchone()
-        _change(db, row, "stage", restore=row["id"], report_id=report_id,
-                canary=candidate, percent=PERCENTAGES[0], limits=config[0] if config else None)
+        fields = dict(restore=row["id"], report_id=report_id, limits=config[0] if config else None)
+        if direct:
+            if (Path(home) / "STOP").exists():
+                raise InterruptedError("promotion paused")
+            _change(db, row, "promote", champion=candidate, canary=None, percent=0, **fields)
+        else:
+            _change(db, row, "stage", canary=candidate, percent=PERCENTAGES[0], **fields)
 
 
 def rollback(home):
@@ -393,12 +420,20 @@ def restrict(home, ids, research):
         for mid in ids:
             db.execute("""INSERT INTO withdrawals VALUES(?,?) ON CONFLICT(id)
                           DO UPDATE SET research=min(research,excluded.research)""", (mid,research))
-            old = db.execute("SELECT payload,sample FROM events WHERE id=?", (mid,)).fetchone()
+            old = db.execute("SELECT seq,payload,sample FROM events WHERE id=?", (mid,)).fetchone()
             if old:
                 e = json.loads(old["payload"])
                 _redact(e, research)
                 db.execute("UPDATE events SET payload=?,sample=? WHERE id=?",
                            (encoded(e).decode(), old["sample"] if research else None, mid))
+                if old["sample"] and not research:
+                    # Withdrawal can realign every absolute block after this sample.
+                    # Keep the id for a late ack, without charging a cutoff or cooldown.
+                    scope = digest(["rematch", e["version"], e["speed"], e["opponent"]])
+                    db.execute("""UPDATE signals SET scope=NULL,acked=?,payload=NULL
+                        WHERE scope=? AND acked IS NULL
+                          AND ? BETWEEN json_extract(payload,'$.first_seq') AND cutoff""",
+                               (_now(), scope, old["seq"]))
 
 
 def observe(home, event):
@@ -469,17 +504,21 @@ def examples(home, limit=100):
             ORDER BY seq DESC LIMIT ?""", (limit,))]
 
 
+def _outcomes(db, pair, cutoff=0):
+    return db.execute("""
+        SELECT seq, json_extract(payload,'$.win'), json_extract(payload,'$.net')
+        FROM events WHERE sample IS NOT NULL AND version=? AND speed=? AND opponent=?
+          AND research=1 AND status='complete' AND seq>?
+        ORDER BY seq""", (*pair, cutoff))
+
+
 def _windows(db, pair, cutoff, window, excess):
     # Freeze the first complete block per exact matchup. Neither it nor a consumed
     # block may be one of the two concerned windows.
-    rows = db.execute("""
-        SELECT seq, json_extract(payload,'$.win'), json_extract(payload,'$.net')
-        FROM events WHERE sample IS NOT NULL AND version=? AND speed=? AND opponent=?
-        ORDER BY seq""", pair)
     ref = None
     previous = set()
     count = losses = score = 0
-    for seq, win, net in rows:
+    for seq, win, net in _outcomes(db, pair):
         if ref is not None and seq <= cutoff:
             continue
         count += 1
@@ -524,15 +563,21 @@ def _problems(db, volume, window, excess):
             yield scope, dict(reason="anomaly", version=v, speed=speed, opponent=opponent,
                               status=problem, cutoff=end)
 
-    for pair in db.execute("""
-            SELECT version,speed,opponent FROM events WHERE sample IS NOT NULL
-            GROUP BY version,speed,opponent HAVING count(*)>=? ORDER BY min(seq)""", (3 * window,)):
+    for v, speed, opponent, n in db.execute("""
+            SELECT version,speed,opponent,count(*) FROM events WHERE sample IS NOT NULL
+            GROUP BY version,speed,opponent HAVING count(*)>=? ORDER BY min(seq)""",
+            (min(3 * window, absolute.WINDOW),)):
+        pair = v, speed, opponent
+        # Share the rematch watermark. An existing relative signal takes precedence.
         scope = digest(["rematch", *pair])
         cutoff = since(scope)
-        if cutoff is not None:
-            evidence = _windows(db, pair, cutoff, window, excess)
-            if evidence:
-                yield scope, dict(evidence, **dict(pair))
+        if cutoff is None:
+            continue
+        evidence = _windows(db, pair, cutoff, window, excess) if n >= 3 * window else None
+        if not evidence and n >= absolute.WINDOW:
+            evidence = absolute.detect(_outcomes(db, pair, cutoff))
+        if evidence:
+            yield scope, dict(evidence, version=v, speed=speed, opponent=opponent)
 
     for v, speed in db.execute("""
             SELECT version,speed FROM events WHERE sample IS NOT NULL
@@ -556,7 +601,11 @@ def trigger(home, *, volume=2000, window=200, excess=0.05):
         if pending:
             return json.loads(pending[0])
         for scope, request in _problems(db, volume, window, excess):
-            key = request["id"] = digest([scope, request["cutoff"]])
+            identity = [scope, request["cutoff"]]
+            if "scanned" in request:
+                # Removing a whole block can leave the same cutoff but a new snapshot.
+                identity.append(request["scanned"])
+            key = request["id"] = digest(identity)
             db.execute("INSERT INTO signals VALUES(?,?,?,?,NULL)",
                        (key, scope, request["cutoff"], encoded(request).decode()))
             return request

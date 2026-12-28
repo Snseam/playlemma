@@ -1,0 +1,62 @@
+limit_req_zone $binary_remote_addr zone=pp45_by_ip:5m rate=12r/s;
+limit_req_zone $binary_remote_addr zone=pp45_signup:1m rate=6r/m;
+limit_req_zone $binary_remote_addr zone=playlemma_tables:2m rate=5r/s;
+limit_conn_zone $binary_remote_addr zone=pp45_connections:1m;
+server {
+    listen 80 default_server;
+    server_name __PUBLIC_IP__;
+    server_tokens off;
+    access_log off;
+    location ^~ /.well-known/acme-challenge/ {
+        root /var/www/playlemma-acme;
+        try_files $uri =404;
+    }
+    location / {
+        if ($host != "__PUBLIC_IP__") { return 404; }
+        if ($request_method != GET) { return 403; }
+        return 308 https://__PUBLIC_IP__:8443$request_uri;
+    }
+}
+server {
+    listen 8443 ssl default_server;
+    server_name __PUBLIC_IP__;
+    ssl_certificate /etc/letsencrypt/live/playlemma-ip/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/playlemma-ip/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_session_cache shared:PP45TLS:5m;
+    ssl_session_tickets off;
+    if ($http_host != "__PUBLIC_IP__:8443") { return 403; }
+    server_tokens off;
+    access_log off;
+    error_log /var/log/nginx/playlemma-error.log crit;
+    client_max_body_size 4096;
+    client_body_timeout 8s;
+    client_header_timeout 8s;
+    keepalive_timeout 20s;
+    limit_req_status 429;
+    limit_conn_status 429;
+    limit_conn pp45_connections 12;
+    proxy_set_header Host $http_host;
+    proxy_set_header Connection close;
+    proxy_set_header X-Forwarded-For "";
+    proxy_set_header X-Real-IP "";
+    proxy_set_header Forwarded "";
+    proxy_connect_timeout 3s;
+    proxy_read_timeout 42s;
+    proxy_hide_header Server;
+    location = /play { return 308 /play/$is_args$args; }
+    location = /play/api/smoke { return 404; }
+    location ^~ /play/ {
+        limit_req zone=playlemma_tables burst=18 nodelay;
+        client_max_body_size 16k;
+        proxy_pass http://127.0.0.1:8765/;
+    }
+    location ~ ^/arena/((gd|ddz)/)?v1/register$ {
+        limit_req zone=pp45_signup burst=3 nodelay;
+        proxy_pass http://127.0.0.1:8787;
+    }
+    location / {
+        limit_req zone=pp45_by_ip burst=60 nodelay;
+        proxy_pass http://127.0.0.1:8787;
+    }
+}

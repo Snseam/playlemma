@@ -96,7 +96,9 @@ class LoopTests(TestCase):
         self.assertEqual(stats["delta_win"]["ci95"], [0., 0.])
 
     def test_real_iterations_resume_and_verify(self):
-        opts = dict(jobs=2, seconds=300, counts=dict(train=96, dev=4, batch=3, timing=2))
+        # Both rounds now include paired phase training. Allow slower CPU-only hosts
+        # enough wall time without relaxing the policy deadlines or promotion limits.
+        opts = dict(jobs=2, seconds=1800, counts=dict(train=96, dev=4, batch=3, timing=2))
         draws = iter(range(781100000100, 781100001000))
         with patch.object(store.secrets, "randbits", side_effect=lambda _:next(draws)):
             # Simulate a crash immediately after freezing and debiting the attempt.

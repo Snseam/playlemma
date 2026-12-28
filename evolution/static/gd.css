@@ -1,0 +1,33 @@
+/* Reuse the arena's felt, card fan and table styles. */
+.fan i:last-child{color:#b1293e}
+#opponent{overflow-wrap:anywhere}
+#opponent code{color:white}
+#scope{margin-bottom:0}
+.scroll{border-radius:8px}
+.scroll:focus-visible{outline-offset:1px}
+td:first-child,td.reason{white-space:normal;overflow-wrap:anywhere;min-width:7em;max-width:20em}
+td.reason,th.reason{text-align:left}
+td small{display:block;color:var(--mute);font-size:13px;font-weight:400}
+td.positive{color:var(--jade);font-weight:650}
+td.negative{color:#a53542}
+#guide{margin-bottom:14px}
+code{font: .93em Menlo,Consolas,monospace}
+pre{user-select:all;overflow-wrap:anywhere}
+footer{padding:0 5px 36px;font-size:14px}
+@media(max-width:900px){
+  .felt p{max-width:25em}
+  .fan{margin-right:10%}
+}
+@media(max-width:760px){
+  .fan{margin-right:4%}
+  .felt>div:first-child{z-index:1}
+  td,th{padding:10px 8px}
+}
+@media(max-width:570px){
+  .felt p{max-width:none}
+  #refresh{font-size:14px;padding:6px 11px}
+  .tabs{gap:14px}
+  .tabs button{font-size:17px}
+  #guide h3{margin-top:12px}
+  .scroll,.empty{margin:13px 0}
+}

@@ -9,7 +9,7 @@ from types import ModuleType
 import unittest
 from unittest.mock import patch
 
-from evolution import runtime as rt
+from evolution import absolute, runtime as rt
 from pp45.engine import deal
 from pp45.player import View
 
@@ -33,6 +33,35 @@ def replay(mid, seed, seat=0):
         moves.append(0)
         s = s.play(s.actions()[0])
     return result(mid, seed=seed, seat=seat, moves=moves, win=s.winner == seat, net=s.scores[seat])
+
+
+class AbsoluteTests(unittest.TestCase):
+    def test_wilson_boundary_and_first_consumed_cutoff(self):
+        # A two-sided 95% Wilson lower bound crosses 50% at 27 losses in 40.
+        rows = [(2*i, int(i >= 26), 0) for i in range(40)]
+        self.assertIsNone(absolute.detect(rows))
+        rows.extend((2*i, i >= 67, 0) for i in range(40, 81))
+        self.assertIsNone(absolute.detect(rows[:79]))
+        stream = iter(rows)
+        evidence = absolute.detect(stream)
+        self.assertEqual(evidence["reason"], "absolute_loss")
+        self.assertEqual((evidence["window"], evidence["losses"]), (40, 27))
+        self.assertAlmostEqual(evidence["loss_lower95"], .52017, places=4)
+        self.assertEqual(evidence["cutoff"], 158)
+        self.assertEqual(next(stream)[0], 160)
+        self.assertEqual(evidence, json.loads(json.dumps(evidence, allow_nan=False)))
+
+    def test_net_needs_consecutive_disjoint_windows_below_the_line(self):
+        # Each block is 20 wins and 20 losses. Exactly -0.5 resets the run.
+        rows = [(i, i % 2, 1 if i % 2 else loss)
+                for block, loss in enumerate((-3, -2, -3, -4))
+                for i in range(block*40, (block+1)*40)]
+        self.assertIsNone(absolute.detect(rows[:-1]))
+        evidence = absolute.detect(iter(rows))
+        self.assertEqual(evidence["reason"], "absolute_net")
+        self.assertEqual(evidence["cutoff"], 159)
+        self.assertEqual(evidence["previous_mean_net"], -1)
+        self.assertEqual(evidence["mean_net"], -1.5)
 
 
 class RuntimeTests(unittest.TestCase):
@@ -333,6 +362,89 @@ class RuntimeTests(unittest.TestCase):
         for i in range(2, 4):
             rt.observe(self.home, result("fresh" + str(i), win=False))
         self.assertNotEqual(rt.trigger(self.home, window=2)["id"], pending["id"])
+
+    def test_absolute_loss_pending_and_fresh_windows_after_ack(self):
+        for i in range(40):
+            event = result(str(i), win=False, net=-1)
+            rt.observe(self.home, event)
+            rt.observe(self.home, event)
+        pending = rt.trigger(self.home)
+        self.assertEqual((pending["reason"], pending["cutoff"]), ("absolute_loss", 40))
+        for i in range(40, 80):
+            rt.observe(self.home, result(str(i), win=False, net=-1))
+        self.assertEqual(rt.trigger(self.home), pending)
+        rt.ack(self.home, pending["id"])
+        self.clock.return_value += rt.DAY - 1
+        self.assertIsNone(rt.trigger(self.home))
+        rt.ack(self.home, pending["id"])
+        self.clock.return_value += 1
+        fresh = rt.trigger(self.home)
+        self.assertEqual(fresh["cutoff"], 80)
+        self.assertNotEqual(fresh["id"], pending["id"])
+        rt.ack(self.home, fresh["id"])
+        self.clock.return_value += rt.DAY
+        self.assertIsNone(rt.trigger(self.home))
+        self.assertEqual(self.state()["champion"], "deep")
+
+    def test_absolute_net_and_relative_rematch_share_watermark(self):
+        for i in range(80):
+            rt.observe(self.home, result(str(i), win=bool(i % 2), net=1 if i % 2 else -3))
+        pending = rt.trigger(self.home)
+        self.assertEqual((pending["reason"], pending["cutoff"]), ("absolute_net", 80))
+        rt.ack(self.home, pending["id"])
+        for i in range(80, 120):
+            rt.observe(self.home, result(str(i), win=False, net=-2))
+        self.assertIsNone(rt.trigger(self.home, window=20))
+        self.clock.return_value += rt.DAY
+        # Both tests now fire. Preserve the existing relative signal and consume once.
+        relative = rt.trigger(self.home, window=20)
+        self.assertEqual((relative["reason"], relative["cutoff"]), ("loss", 120))
+        rt.ack(self.home, relative["id"])
+        self.clock.return_value += rt.DAY
+        self.assertIsNone(rt.trigger(self.home))
+
+    def test_absolute_pair_isolation_and_permissions(self):
+        for i in range(39):
+            rt.observe(self.home, result(str(i), win=False, net=-3))
+        for i, args in enumerate((dict(speed="fast"), dict(opponent="op/2"),
+                                  dict(version="specialist"), dict(practice=True),
+                                  dict(research=False))):
+            rt.observe(self.home, result(f"other-{i}", win=False, net=-3, **args))
+        rt.observe(self.home, result("fault", status="timeout"))
+        incident = rt.trigger(self.home)
+        self.assertEqual(incident["reason"], "anomaly")
+        rt.ack(self.home, incident["id"])
+        rt.restrict(self.home, ["before", "0"], False)
+        for mid in ("before", "0", "new"):
+            rt.observe(self.home, result(mid, win=False, net=-3))
+        self.assertIsNone(rt.trigger(self.home))
+        rt.observe(self.home, result("last", win=False, net=-3))
+        pending = rt.trigger(self.home)
+        self.assertEqual((pending["version"], pending["speed"], pending["opponent"]),
+                         ("deep", "standard", "op/1"))
+        rt.restrict(self.home, ["last"], True)  # Training only.
+        rt.restrict(self.home, ["other-0"], False)
+        self.assertEqual(rt.trigger(self.home), pending)
+        rt.restrict(self.home, ["last"], False)
+        self.assertIsNone(rt.trigger(self.home))
+        rt.observe(self.home, result("replacement", win=False, net=-3))
+        fresh = rt.trigger(self.home)
+        self.assertNotEqual(fresh["id"], pending["id"])
+        rt.ack(self.home, pending["id"])  # A frozen plan may finish after withdrawal.
+        self.assertEqual(rt.trigger(self.home), fresh)
+
+    def test_withdrawn_block_can_leave_the_same_absolute_cutoff(self):
+        for i in range(80):
+            rt.observe(self.home, result(str(i), win=i < 40, net=1 if i < 40 else -1))
+        pending = rt.trigger(self.home)
+        self.assertEqual((pending["first_seq"], pending["scanned"]), (1, 80))
+        rt.restrict(self.home, map(str, range(40)), False)
+        fresh = rt.trigger(self.home)
+        self.assertEqual((fresh["first_seq"], fresh["scanned"]), (41, 40))
+        self.assertEqual(fresh["cutoff"], pending["cutoff"])
+        self.assertNotEqual(fresh["id"], pending["id"])
+        rt.ack(self.home, pending["id"])
+        self.assertEqual(rt.trigger(self.home), fresh)
 
     def test_anomaly_net_and_different_scopes(self):
         rt.observe(self.home, result("unlicensed", status="timeout", research=False))

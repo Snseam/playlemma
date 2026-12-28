@@ -1,4 +1,8 @@
 """JSON boundary for a GD108 deal. Never pass State to an engine or a lesson."""
+import hashlib
+import json
+from pathlib import Path
+
 from academy.guandan import practice
 from engines.guandan import policy
 from projects.guandan.cards import FACES, RANKS, show
@@ -89,6 +93,40 @@ def play(state, index):
 
 def choose(state, profile):
     return policy.choose(state.observe(), profile)
+
+
+def _unique_fields(pairs):
+    fields = dict(pairs)
+    if len(fields) != len(pairs):
+        raise ValueError("策略快照有重复字段")
+    return fields
+
+
+def read_champion(path):
+    try:
+        raw = Path(path).read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return None
+    return validate_champion(json.loads(raw, object_pairs_hook=_unique_fields))
+
+
+def validate_champion(data):
+    if (type(data) is not dict or set(data) != {"rules", "version", "model"}
+            or data["rules"] != RULES or type(data["model"]) is not dict):
+        raise ValueError("策略快照格式或规则无效")
+    encoded = json.dumps(data["model"], ensure_ascii=False, sort_keys=True,
+                         separators=(",", ":"), allow_nan=False).encode()
+    if hashlib.sha256(encoded).hexdigest() != data["version"]:
+        raise ValueError("策略快照摘要不匹配")
+    # Standalone releases carry the V2 engine only.
+    from evolution.gd_policy import validate
+    validate(data["model"])
+    return data
+
+
+def choose_champion(state, model):
+    from evolution.gd_policy import choose
+    return choose(state.observe(), model)
 
 
 def analyze(state, objective, include=None):

@@ -1,5 +1,12 @@
 "use strict";
 const $ = id => document.getElementById(id);
+if (location.protocol === "https:") {
+  fetch("/play/healthz", {credentials:"omit"}).then(r => r.ok ? r.json() : null).then(info => {
+    if (info?.ok && ["pp45","guandan","doudizhu"].every(id => info.games?.includes(id))) {
+      $("tables").hidden = false;
+    }
+  }).catch(() => {}); // A standalone arena also works without the teaching service.
+}
 const text = (id, value) => { $(id).textContent = value; };
 const node = (tag, value) => {
   const el = document.createElement(tag);
@@ -102,7 +109,7 @@ function renderLeague() {
     return [node("strong", values[0]), node("small", "（" + values.slice(1).join(" 至 ") + "）")];
   }
   table(root, ["轮次 / 候选","对照版本","新牌（副）","胜率","胜率增量（百分点）","每局净分增量","复验"], rounds.map(r => [
-    [node("span", r.round + " · " + method[r.method]), node("small", short(r.candidate))],
+    [node("span", (r.archived ? "实验室 " : "") + r.round + " · " + method[r.method]), node("small", short(r.candidate))],
     short(r.control), r.deals.toLocaleString("zh-CN"), (100*r.win.mean).toFixed(2)+"%",
     delta(r.delta_win,100,2), delta(r.delta_net,1,4),
     [node("strong", r.passed ? "通过" : "未通过"),

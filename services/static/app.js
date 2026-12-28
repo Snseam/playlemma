@@ -24,9 +24,10 @@ function notify(message) {
   noticeTimer = setTimeout(() => $("notice").hidden = true, 4000);
 }
 async function api(route, data) {
-  const response = await fetch("/api/" + route, data ? {
+  const response = await fetch("./api/" + route, data ? {
     method:"POST", headers:{"Content-Type":"application/json"},
     body:JSON.stringify({game:game.id,...data})} : {});
+  if (response.status === 429 || response.status === 503) throw new Error("牌桌繁忙，请稍后重试");
   const result = await response.json();
   if (!response.ok) throw new Error(result.error || "服务不可用");
   return result;
@@ -81,11 +82,11 @@ function cards(row, playable=false) {
   return rows.map((group,n) => `<div class="hand" style="--n:${Math.max(1,group.length)}">${group.map((r,i)=>card(r, playable ? i+(n ? rows[0].length : 0) : undefined)).join("")}</div>`).join("");
 }
 function engineStatus() {
-  dialog("本机服务",`<p>${label(catalog.mode)}　·　版本 ${esc(catalog.release.slice(0,12))}</p>
+  dialog(catalog.proxy ? "服务信息" : "本机服务",`<p>${label(catalog.mode)}　·　版本 ${esc(catalog.release.slice(0,12))}</p>
     ${catalog.games.map(g=>`<article><strong>${esc(g.name)}　${esc(g.rules)}</strong>
     <p>${esc(g.description)}</p><small>${esc(g.component.slice(0,12))}　${g.lesson_count ? g.lesson_count+" 道练习" : ""}</small></article>`).join("")}
     <p>对局和答题记录保存在当前服务，使用本浏览器的会话继续访问。</p>
-    ${buttons("smoke","检测已启用的服务","","primary")}<p id="check"></p>`);
+    ${catalog.proxy ? "" : buttons("smoke","检测已启用的服务","","primary") + '<p id="check"></p>'}`);
 }
 function resetSelection() { picked=[]; chosen=-1; hint=null; }
 const pos = () => ({id:match.id, revision:match.revision});
@@ -99,6 +100,12 @@ async function openPage(target, gameId=game.id, opts={}) {
   if (values.includes(saved)) goal = saved;
   save("game",game.id);
   save("page",page);
+  const url = new URL(window.location.href);
+  if (catalog.proxy || url.searchParams.has("game")) {
+    if (page === "play") url.searchParams.set("game",game.id);
+    else url.searchParams.delete("game");
+    window.history.replaceState(null,"",url);
+  }
   resetSelection();
   replay = null;
   if (page === "learn") await loadPractice();
@@ -143,7 +150,7 @@ function stage(m) {
     <strong>${esc(m.view.prompt)}</strong></div>`;
 }
 function teacher(text) {
-  return `<div class="coach"><img src="/prof.svg" alt="" width="58" height="58"><div><h2>G 教授</h2><small>PlayLemma 教练</small></div></div><p>${esc(text)}</p>`;
+  return `<div class="coach"><img src="./prof.svg" alt="" width="58" height="58"><div><h2>G 教授</h2><small>PlayLemma 教练</small></div></div><p>${esc(text)}</p>`;
 }
 function analysis(data) {
   const r = data.report, m = data.position, my = data.selected;
@@ -348,8 +355,11 @@ function syllabus() {
 }
 async function init() {
   catalog=await api("catalog");
-  const id=local("game",catalog.games[0].id);
-  const pref=local("page","play");
+  $("arena").hidden=!catalog.proxy;
+  const requested=new URL(window.location.href).searchParams.get("game");
+  const linked=catalog.games.find(g=>g.id===requested);
+  const id=linked?.id || local("game",catalog.games[0].id);
+  const pref=linked ? "play" : local("page","play");
   const page=catalog.mode==="academy"?"learn":catalog.mode==="engine" && pref==="learn"?"play":pref;
   await openPage(page,id);
 }

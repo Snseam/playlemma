@@ -10,7 +10,7 @@
 <body>
 <header><div class="wrap bar">
   <a class="brand" href="#top">♠ 弈算经 <small>PlayLemma</small></a>
-  <nav><a href="#board">战绩</a><a href="#lab">模型迭代</a><a href="#mine">我的比赛</a></nav>
+  <nav><a href="/guandan/">掼蛋擂台</a><a href="/doudizhu/">斗地主擂台</a><a href="#board">战绩</a><a href="#lab">模型迭代</a><a href="#mine">我的比赛</a></nav>
 </div></header>
 <main class="wrap" id="top">
   <section class="felt">
@@ -22,6 +22,12 @@
     </div>
     <div class="fan" aria-hidden="true"><i>9<span>♣</span></i><i>10<span>♥</span></i><i>J<span>♠</span></i><i>Q<span>♦</span></i><i>K<span>♠</span></i></div>
   </section>
+  <nav id="tables" aria-label="牌桌与练习" hidden>
+    <strong>牌桌与练习</strong>
+    <a href="/play/?game=pp45">跑得快</a>
+    <a href="/play/?game=guandan">掼蛋</a>
+    <a href="/play/?game=doudizhu">斗地主</a>
+  </nav>
   <p id="notice" role="status"></p>
   <section id="board" class="sheet">
     <div class="bar">
@@ -41,7 +47,7 @@
     <div id="league"></div>
     <details><summary>怎样读这些结果？</summary>
       <p>每轮只送一份冻结候选，表中展示两批新牌的合计。增量指候选减现任，括号内是按整副牌重采样的 95% 区间。正值说明样本均值有提高，若区间跨零，差异可能来自发牌波动。</p>
-      <p>两批直面对手的胜率和净分、共同对手下的收益和退化限制，以及同机计时都须通过。独立复验通过后才可进入实验分流。挑战时的实际版本以该局记录为准。</p>
+      <p>两批直面对手的胜率和净分、共同对手下的收益和退化限制，以及同机计时都须通过。线上擂台会在重新训练核验、复算牌谱和试走通过后自动切换新局主力。已开局的比赛继续使用原版本。标为“实验室”的历史结果只供查阅。</p>
     </details>
   </section>
   <section class="sheet" id="mine">

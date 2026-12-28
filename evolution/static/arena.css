@@ -12,6 +12,10 @@ nav{gap:30px}nav a,.brand,.button{text-decoration:none;font-weight:650}
 nav a:hover{text-decoration:underline}
 .brand{color:var(--field);font:bold 23px "Songti SC",STSong,serif}
 .brand small{font:600 16px Georgia,serif}
+#tables{margin:-7px 0 22px;flex-wrap:wrap;gap:8px 25px;padding:0 5%}
+#tables strong{font-size:14px;color:var(--mute);border-right:1px solid #bed2c9;padding-right:20px}
+#tables a{display:inline-flex;align-items:center;min-height:38px}
+#tables a::after{content:"↗";font-size:13px;margin-left:5px}
 .felt{background:var(--field);border-radius:22px;color:white;padding:35px 5%;margin:24px 0;overflow:hidden;isolation:isolate}
 .felt p{color:#daeee5;margin:11px 0 23px}
 .light{color:white;font-size:14px}
@@ -75,6 +79,8 @@ pre,#issued{background:var(--fog);padding:14px;border-radius:10px;white-space:pr
  .felt{padding:25px 5%;margin:15px 0}
 }
 @media(max-width:570px){
+ #tables{font-size:14px;gap:0 14px;padding:0 4px;margin:-7px 0 13px}
+ #tables strong{border:0;padding-right:0;font-size:13px}
  .fan{display:none}header .bar{min-height:60px}
  .brand{font-size:18px}nav{font-size:13px;gap:11px}
  .sheet{padding:16px;border-radius:14px}.row{gap:8px}

@@ -26,4 +26,7 @@ def public(home, limit=12):
                 break
         elif (folder/"plan.json").exists():
             pending = int(folder.name)
+    lab = home / "lab.json"
+    if lab.is_file() and len(done) < limit:
+        done.extend(dict(r, archived=True) for r in read(lab)[:limit-len(done)])
     return dict(rounds=done, pending=pending)

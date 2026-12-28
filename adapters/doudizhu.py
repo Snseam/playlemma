@@ -1,11 +1,15 @@
 """Single JSON boundary for the three-seat DDZ54 game."""
+import hashlib
+import json
+from pathlib import Path
+
 from academy.doudizhu.lessons import grade, lessons
 from engines.doudizhu import coaching, endplay
 from engines.doudizhu.player import OBJECTIVES, PROFILES, choose as select
 from projects.doudizhu.rules import VERSION, State, cards, deal, settle
 
 __all__ = ("info", "new_game", "turn", "view", "actions", "play", "choose", "analyze",
-           "result", "lessons", "grade")
+           "result", "lessons", "grade", "read_champion", "validate_champion", "choose_champion")
 
 
 def info() -> dict:
@@ -81,3 +85,36 @@ def analyze(state: State, objective: str, include: int | None = None) -> dict:
 
 def result(state: State) -> dict:
     return settle(state)
+
+
+def _unique_fields(pairs):
+    fields = dict(pairs)
+    if len(fields) != len(pairs):
+        raise ValueError("策略快照有重复字段")
+    return fields
+
+
+def read_champion(path):
+    try:
+        raw = Path(path).read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return None
+    return validate_champion(json.loads(raw, object_pairs_hook=_unique_fields))
+
+
+def validate_champion(data):
+    if (type(data) is not dict or set(data) != {"rules", "version", "model"}
+            or data["rules"] != VERSION or type(data["model"]) is not dict):
+        raise ValueError("策略快照格式或规则无效")
+    encoded = json.dumps(data["model"], ensure_ascii=False, sort_keys=True,
+                         separators=(",", ":"), allow_nan=False).encode()
+    if hashlib.sha256(encoded).hexdigest() != data["version"]:
+        raise ValueError("策略快照摘要不匹配")
+    from evolution.ddz_policy import validate
+    validate(data["model"])
+    return data
+
+
+def choose_champion(state: State, model: dict) -> int:
+    from evolution.ddz_policy import choose
+    return choose(state.actor(), model)

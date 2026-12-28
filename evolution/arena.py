@@ -21,6 +21,8 @@ from .store import reserve
 
 ROOT = Path(__file__).parent
 API = "/arena/v1"
+GD_API = "/arena/gd/v1"
+DDZ_API = "/arena/ddz/v1"
 CLOCKS = {"fast": (5, 60), "slow": (30, 300)}  # step and cumulative seconds per seat
 DAY = 86400
 TTL = 300
@@ -30,6 +32,16 @@ MAX_GAMES = 2000  # server-wide rolling day
 PENALTIES = ("timeout", "invalid", "forfeit")
 ACTIVE = ("pending", "playing")
 ASSETS = {"/": ("static/index.html", "text/html"),
+          "/doudizhu/": ("static/ddz.html", "text/html"),
+          "/doudizhu/ddz.css": ("static/ddz.css", "text/css"),
+          "/doudizhu/ddz.js": ("static/ddz.js", "text/javascript"),
+          "/doudizhu/guide": ("DDZ_ARENA.md", "text/plain"),
+          "/doudizhu/bot.py": ("ddz_bot.py", "text/plain"),
+          "/guandan/": ("static/gd.html", "text/html"),
+          "/guandan/gd.css": ("static/gd.css", "text/css"),
+          "/guandan/gd.js": ("static/gd.js", "text/javascript"),
+          "/guandan/guide": ("GD_ARENA.md", "text/plain"),
+          "/guandan/bot.py": ("gd_bot.py", "text/plain"),
           "/arena.css": ("static/arena.css", "text/css"),
           "/arena.js": ("static/arena.js", "text/javascript"),
           "/bot.py": ("bot.py", "text/plain"), "/ARENA.md": ("ARENA.md", "text/plain")}
@@ -676,11 +688,13 @@ class Handler(BaseHTTPRequestHandler):
         check(host in self.server.origins, "未配置的站点", 403)
         origin = self.headers.get("Origin")
         check(not origin or origin == self.server.origins[host], "仅允许同源请求", 403)
-        self.server.limit(self.client_address[0], path == API + "/register")
+        self.server.limit(self.client_address[0], path in {p + "/register" for p in (API, GD_API, DDZ_API)})
         if self.command == "GET" and path in ASSETS:
             asset, kind = ASSETS[path]
             return self.reply(200, (ROOT / asset).read_bytes(), kind)
-        check(path.startswith(API + "/"), "找不到接口", 404)
+        gd = path.startswith(GD_API + "/")
+        ddz = path.startswith(DDZ_API + "/")
+        check(gd or ddz or path.startswith(API + "/"), "找不到接口", 404)
         after, data = 0, {}
         if parsed.query:
             query = parse_qs(parsed.query)
@@ -700,6 +714,12 @@ class Handler(BaseHTTPRequestHandler):
                 raise Problem(400, "无效 JSON") from None
         auth = self.headers.get("Authorization", "")
         token = auth[7:] if auth.startswith("Bearer ") else ""
+        if ddz:
+            return self.reply(200, self.server.doudizhu().request(
+                self.command, path[len(DDZ_API) + 1:], token, data))
+        if gd:
+            return self.reply(200, self.server.guandan().request(
+                self.command, path[len(GD_API) + 1:], token, data))
         self.reply(200, self.server.arena.request(self.command, path[len(API) + 1:], token, data, after))
 
     def do_GET(self):
@@ -740,6 +760,20 @@ class Server(ThreadingHTTPServer):
         self.origins = {h + suffix:"http://" + h + suffix for h in ("127.0.0.1", "localhost", "[::1]")}
         if origin:
             self.origins[urlsplit(origin).netloc] = origin
+
+    def guandan(self):
+        from .gd_arena import Arena as Guandan
+        with self.guard:
+            if not hasattr(self, "_gd"):
+                self._gd = Guandan(self.arena.home / "guandan")
+            return self._gd
+
+    def doudizhu(self):
+        from .ddz_arena import Arena as Doudizhu
+        with self.guard:
+            if not hasattr(self, "_ddz"):
+                self._ddz = Doudizhu(self.arena.home / "doudizhu")
+            return self._ddz
 
     def limit(self, ip, register):
         with self.guard:
