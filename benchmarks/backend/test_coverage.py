@@ -42,7 +42,14 @@ class EvidenceTests(unittest.TestCase):
                 report["policies"]["pp45/v14/" + case],
                 {
                     "status": "v14_root_scores",
-                    "evidence": ["history.json", "pp45-v14-control.json", "pp45-v14-trial.json"],
+                    "evidence": [
+                        "history.json",
+                        "pp45-v14-control.json",
+                        "pp45-v14-trial.json",
+                        "pp45-v14-columns-control.json",
+                        "pp45-v14-columns-trial.json",
+                    ],
+                    "column_timing_gate": "hold",
                     "timing_gate": "hold",
                 },
             )

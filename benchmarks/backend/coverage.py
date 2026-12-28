@@ -29,6 +29,7 @@ from benchmarks.backend import (
     root_trial,
     student,
     v7_trial,
+    v14_column_trial,
     v14_trial,
     value_trial,
 )
@@ -880,6 +881,20 @@ def summary(folder=RESULTS):
         rows[key]["evidence"].extend(names)
         rows[key]["status"] = "v14_root_scores"
         rows[key]["timing_gate"] = "pass" if decision == "local_trial" else "hold"
+
+    names = ("pp45-v14-columns-control.json", "pp45-v14-columns-trial.json")
+    for name in names:
+        hashes[name] = v14_trial.sha(folder / name)
+    check(
+        hashes[names[0]] == v14_column_trial.CONTROL
+        and hashes[names[1]] == "1ce658dfeecd8c123c3804c8d31537fe4aeb5d5c9deee5acb530e8266dc882d7",
+        "V14 column archive",
+    )
+    dispatch = v14_column_trial.joint(json.loads((folder / names[1]).read_bytes()), folder)
+    for case, decision in dispatch.items():
+        row = rows["pp45/v14/" + case]
+        row["evidence"].extend(names)
+        row["column_timing_gate"] = "pass" if decision == "local_trial" else "hold"
 
     services = {
         key
