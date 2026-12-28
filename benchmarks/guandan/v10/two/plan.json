@@ -1,0 +1,128 @@
+{
+  "utc": "2026-12-27T14:38:12.700138+00:00",
+  "seed": 101400002,
+  "epochs": 16,
+  "train": {
+    "utc": "2026-12-27T14:29:54.630947+00:00",
+    "seed": 101200001,
+    "deals": 10240,
+    "suite": -1,
+    "sources": {
+      "../v8/cards.hpp": "074879a0f5a943ca0055108b30fbbc350918a7a160e4b70247025d084bce533d",
+      "../v8/policy.hpp": "71442e1ef4f4d5f4cc3ab6e73f7f907f41d189bf528084df1a7a4f79499eb0f0",
+      "../v8/belief.hpp": "88294ab37963fc41effcd6345570e3557687210b1b4e3cad037d09151be276fc",
+      "../v8/counter.hpp": "1814abb5a6b650fbbce51437a58f17f5c6c3889b62d80f9dd81086361e3b4525",
+      "../v8/value.hpp": "78a7b9b0085dbca48ffdd003d50c48101f436444cc55a480084c5a536e2329ee",
+      "../v9/student.cpp": "9099bb3dc9ba67d74a6c6f413c62e19ce0f9a7f22b7e1f69aca8f891f83098bd",
+      "../v9/features.hpp": "7134753fbb603042274d1c07b6caef4d8982cbae1dd40f442d5e13e7085dc141",
+      "../v9/records.hpp": "a4c9d4b07c464b56ec5cd42252d95d7c76c29507857dc7f714f23b012f8d1c3f",
+      "shared.hpp": "5ab0100678fccffb46e7519aedafb0944f93e6e5959c7ac9f410b9f6e1151d0d",
+      "collect.cpp": "23381a4a3695c234f3eb98953650c7d43a5530cdcead2164a36c54b8c8907860",
+      "sample.hpp": "f337a2984cad0433f67fcd11b57cd706b3a246b51a442315278e3551a4493a54"
+    },
+    "builder": "3459449f27cf43e507c2687f79881eecde92a1d61e393c5a1b882e9351e85b76",
+    "width": 418,
+    "weights": {
+      "benchmarks/guandan/v9/policy.bin": "5e7109ac81a79208e19432b9853f43f6eaeb89e9547fef52ed75fef3277402dd",
+      "benchmarks/guandan/v9/s2/net-11.bin": "4b7321f6d745283e87cc35e9a460d1ba6bebd0d3b52bb8cd616207683e876cc9"
+    },
+    "generator": "9f1fa1978f600e7d05fa24b8223a39d3a86f9abf39473627353105b19fa42eaf",
+    "seconds": 465.42196604190394,
+    "sha256": "4b0e4c89cf97b24b2937dc53b65aae89717dc7da38e6448a04f0e9c9ad61304d",
+    "pairs": 357999,
+    "deals_by_style": [
+      1320,
+      1252,
+      1229,
+      1303,
+      1271,
+      1316,
+      1280,
+      1269
+    ],
+    "pairs_by_style": [
+      51328,
+      47980,
+      47732,
+      50488,
+      46970,
+      51994,
+      25059,
+      36448
+    ],
+    "different_returns": 146565,
+    "different_winner": 48861,
+    "different_control": 171236
+  },
+  "valid": {
+    "utc": "2026-12-27T14:28:57.156369+00:00",
+    "seed": 101300001,
+    "deals": 1280,
+    "suite": -1,
+    "sources": {
+      "../v8/cards.hpp": "074879a0f5a943ca0055108b30fbbc350918a7a160e4b70247025d084bce533d",
+      "../v8/policy.hpp": "71442e1ef4f4d5f4cc3ab6e73f7f907f41d189bf528084df1a7a4f79499eb0f0",
+      "../v8/belief.hpp": "88294ab37963fc41effcd6345570e3557687210b1b4e3cad037d09151be276fc",
+      "../v8/counter.hpp": "1814abb5a6b650fbbce51437a58f17f5c6c3889b62d80f9dd81086361e3b4525",
+      "../v8/value.hpp": "78a7b9b0085dbca48ffdd003d50c48101f436444cc55a480084c5a536e2329ee",
+      "../v9/student.cpp": "9099bb3dc9ba67d74a6c6f413c62e19ce0f9a7f22b7e1f69aca8f891f83098bd",
+      "../v9/features.hpp": "7134753fbb603042274d1c07b6caef4d8982cbae1dd40f442d5e13e7085dc141",
+      "../v9/records.hpp": "a4c9d4b07c464b56ec5cd42252d95d7c76c29507857dc7f714f23b012f8d1c3f",
+      "shared.hpp": "5ab0100678fccffb46e7519aedafb0944f93e6e5959c7ac9f410b9f6e1151d0d",
+      "collect.cpp": "23381a4a3695c234f3eb98953650c7d43a5530cdcead2164a36c54b8c8907860",
+      "sample.hpp": "f337a2984cad0433f67fcd11b57cd706b3a246b51a442315278e3551a4493a54"
+    },
+    "builder": "3459449f27cf43e507c2687f79881eecde92a1d61e393c5a1b882e9351e85b76",
+    "width": 418,
+    "weights": {
+      "benchmarks/guandan/v9/policy.bin": "5e7109ac81a79208e19432b9853f43f6eaeb89e9547fef52ed75fef3277402dd",
+      "benchmarks/guandan/v9/s2/net-11.bin": "4b7321f6d745283e87cc35e9a460d1ba6bebd0d3b52bb8cd616207683e876cc9"
+    },
+    "generator": "9f1fa1978f600e7d05fa24b8223a39d3a86f9abf39473627353105b19fa42eaf",
+    "seconds": 57.35702745895833,
+    "sha256": "2adc97d85352756cf3eb2bb232f01f105a98f7ef9575edd71a81895e488c77ec",
+    "pairs": 44489,
+    "deals_by_style": [
+      145,
+      167,
+      157,
+      164,
+      152,
+      151,
+      180,
+      164
+    ],
+    "pairs_by_style": [
+      5700,
+      6603,
+      6068,
+      6416,
+      5568,
+      5984,
+      3538,
+      4612
+    ],
+    "different_returns": 18360,
+    "different_winner": 6006,
+    "different_control": 21420
+  },
+  "torch": "2.7.1",
+  "numpy": "2.3.0",
+  "trainer": "6f6c82345eb3b9c91c0ed02d06addb135d56e2814289b984280c4c8431060eb5",
+  "loader": "0b33398808b3bb4d14e0d64efd6b427c72c291bb15cb5a665781e7b57f5408fa",
+  "encoder": {
+    "../v8/cards.hpp": "074879a0f5a943ca0055108b30fbbc350918a7a160e4b70247025d084bce533d",
+    "../v8/policy.hpp": "71442e1ef4f4d5f4cc3ab6e73f7f907f41d189bf528084df1a7a4f79499eb0f0",
+    "../v8/belief.hpp": "88294ab37963fc41effcd6345570e3557687210b1b4e3cad037d09151be276fc",
+    "../v8/counter.hpp": "1814abb5a6b650fbbce51437a58f17f5c6c3889b62d80f9dd81086361e3b4525",
+    "../v8/value.hpp": "78a7b9b0085dbca48ffdd003d50c48101f436444cc55a480084c5a536e2329ee",
+    "../v9/student.cpp": "9099bb3dc9ba67d74a6c6f413c62e19ce0f9a7f22b7e1f69aca8f891f83098bd",
+    "../v9/features.hpp": "7134753fbb603042274d1c07b6caef4d8982cbae1dd40f442d5e13e7085dc141",
+    "../v9/records.hpp": "a4c9d4b07c464b56ec5cd42252d95d7c76c29507857dc7f714f23b012f8d1c3f",
+    "shared.hpp": "5ab0100678fccffb46e7519aedafb0944f93e6e5959c7ac9f410b9f6e1151d0d",
+    "extract.cpp": "8b592ce95500ac6fd3f75eb0546cce86d38eaf1ec353a8f74c20d52626cf5ad4",
+    "sample.hpp": "f337a2984cad0433f67fcd11b57cd706b3a246b51a442315278e3551a4493a54",
+    "encode.hpp": "7c5e89fbe58cd6d761ca1eb8b125b773b2f5c27abd2a2e4e09361a280d88812a"
+  },
+  "precision": "fp16 cache, fp32 model"
+}

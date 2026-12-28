@@ -1,0 +1,7 @@
+{
+  "name": "team",
+  "parameters": [0.55, 2.0, 0.12, 0.01],
+  "members": ["one", "two"],
+  "selection": "Best team first-out rate and mean signed levels on the same 780 development deals. No new training after selection.",
+  "columns": ["prior", "win_bonus", "disagreement", "threshold"]
+}
