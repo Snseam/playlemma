@@ -20,7 +20,13 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(
             pure["evidence"], ["arena.json", "pp45-root-trial.json", "pp45-root-repeat.json"]
         )
-        self.assertEqual(report["policies"]["pp45/v7/default"]["status"], "unchanged")
+        v7 = report["policies"]["pp45/v7/default"]
+        self.assertEqual(report["counts"]["shortlist_scores"], 1)
+        self.assertEqual(v7["status"], "shortlist_scores")
+        self.assertEqual(v7["timing_gate"], "hold")
+        self.assertEqual(
+            v7["evidence"], ["student.json", "pp45-v7-trial.json", "pp45-v7-repeat.json"]
+        )
         self.assertGreater(report["counts"]["untested"], 0)
 
     def test_downgrade_cannot_count_as_a_replacement(self):

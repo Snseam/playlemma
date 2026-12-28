@@ -27,6 +27,7 @@ from benchmarks.backend import (
     ranking,
     root_trial,
     student,
+    v7_trial,
     value_trial,
 )
 from benchmarks.backend.doudizhu import timing
@@ -813,6 +814,35 @@ def summary(folder=RESULTS):
         rows[key]["evidence"].extend(names)
         rows[key]["status"] = "root_scores"
         rows[key]["timing_gate"] = "pass" if decisions[case] == "local_trial" else "hold"
+
+    # V7 never used the integer reducer. Preserve that result and admit the
+    # independent pre-sort replacement only after both full replay checks.
+    key = "pp45/" + student.V7
+    check(
+        rows[key] == {"status": "unchanged", "evidence": ["student.json"]}
+        and hashes["student.json"] == v7_trial.HISTORY,
+        "V7 baseline",
+    )
+    names = ("pp45-v7-trial.json", "pp45-v7-repeat.json")
+    reports = []
+    for name in names:
+        raw = (folder / name).read_bytes()
+        hashes[name] = sha256(raw).hexdigest()
+        reports.append(json.loads(raw))
+    decision = v7_trial.joint(reports)
+    check(
+        [hashes[name] for name in names]
+        == [
+            "caadc0866f5a7c918a1bdd2b58862ee472ffe4056b9da2ee3bd9d405d00fd37b",
+            "328c6def18c8f7be633fa2f508a08510dc041aba6ef601efbdab498bccf7622d",
+        ],
+        "V7 trial drift",
+    )
+    (path,) = policies[key]["assets"]
+    verify_asset(path, v7_trial.MODEL)
+    rows[key]["evidence"].extend(names)
+    rows[key]["status"] = "shortlist_scores"
+    rows[key]["timing_gate"] = "pass" if decision == "local_trial" else "hold"
 
     services = {
         key
