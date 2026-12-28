@@ -44,6 +44,7 @@ lesson:
 	cd $(PP45) && "$(PYTHON)" -B -m pp45.review
 build:
 	cd $(PP45) && "$(PYTHON)" -B -c "from v12.player import build; build()"
+	if [ -f engines/doudizhu/v9.py ] && [ -f engines/doudizhu/v9_weights.bin ]; then "$(PYTHON)" -B -c "from engines.doudizhu.v9 import build; build()"; fi
 demo: build
 	"$(PYTHON)" -B arena/pp45_match.py $(ARGS)
 test:
