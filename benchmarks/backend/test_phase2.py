@@ -5,7 +5,7 @@ import math
 import unittest
 from copy import deepcopy
 from types import SimpleNamespace
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 from benchmarks.backend import phase2, value_trial
 from benchmarks.backend.coverage import RESULTS
@@ -38,6 +38,27 @@ class ProbeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "parameters changed"):
             probe.softmax([[1]], [2.0])
 
+    def test_failed_optional_batch_recomputes_from_original_view(self):
+        # The native buffer is damaged. Its rows cannot feed the reference.
+        def broken(rows):
+            rows.clear()
+
+        backend = Mock()
+        backend.predict.side_effect = broken
+        backend.failure = "ValueError"
+        model = {"hidden": [[1.0]], "bias": [0.0], "out": [1.0]}
+        with (
+            patch.object(phase2.value, "predictions", return_value=(0.5, -0.5)) as reference,
+            patch.object(phase2.value, "load", return_value=model),
+            patch.object(phase2.value, "encode", return_value=(1.0,)),
+            patch.object(phase2, "legal", return_value=(0, 1)),
+        ):
+            probe = phase2.Probe(lambda *_: backend, None)
+            with probe.instrument():
+                self.assertEqual(phase2.strategy.predictions((3, 4), 1, None, 1), (0.5, -0.5))
+            reference.assert_called_once_with((3, 4), 1, None, 1)
+            self.assertEqual((probe.fallbacks, probe.calls["value"], probe.checks), (1, 0, []))
+
     def test_no_partial_or_nonfinite_scores(self):
         for bad in ([], [math.nan], [math.inf], [1], [0.0, 0.0]):
             with self.assertRaises(ValueError):
@@ -54,6 +75,7 @@ class ConfirmationTests(unittest.TestCase):
         for field, invalid in (
             ("trajectory_sha256", "different"),
             ("native_calls", 0),
+            ("fallbacks", 1),
             ("verified_scores", 0),
             ("steps", 1),
             ("model_sha256", "wrong"),

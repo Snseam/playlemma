@@ -19,21 +19,23 @@ from benchmarks.backend.doudizhu import require, timing
 from benchmarks.backend.phase2 import Probe, model_hashes
 
 SEEDS = (92008001, 92009001)
+CONFIRMATION = (92121001, 92122001)
 DEALS = 16
 NETWORKS = ("net1", "net2")
+
+
+def value_probe(library):
+    from chalkstub.dense import OptionalTanh
+
+    return Probe(partial(OptionalTanh, library), None)
 
 
 def worker(name, seed, library):
     from contextlib import nullcontext
 
-    require(seed in SEEDS and name in NETWORKS, "unregistered trial")
+    require(seed in SEEDS + CONFIRMATION and name in NETWORKS, "unregistered trial")
     pins = model_hashes()
-    probe = None
-    if library is not None:
-        from chalkstub.dense import NativeTanh
-
-        # Only the selected value model can run. Any other scoring path fails.
-        probe = Probe(partial(NativeTanh, library), None)
+    probe = value_probe(library) if library is not None else None
     samples, trajectory, audits = [], sha256(), []
     choices = 0
     with probe.instrument() if probe else nullcontext():
@@ -57,6 +59,7 @@ def worker(name, seed, library):
     cache = (probe.cached if probe else value.predictions).cache_info()
     require(cache.misses + cache.hits == choices, "decision did not reach the scorer")
     if probe:
+        require(not probe.fallbacks, "fallback cannot qualify as a native measurement")
         require(cache.misses == len(audits), "unverified prediction")
         for checks, view in audits:
             probe.checks = checks
@@ -74,6 +77,7 @@ def worker(name, seed, library):
         "timing": timing(samples),
         "model_sha256": pins[f"phase2_data/value_{name[-1]}.json"],
         "native_calls": len(audits),
+        "fallbacks": probe.fallbacks if probe else 0,
         "verified_scores": probe.rows["value"] if probe else 0,
         "peak_rss_bytes": rss if sys.platform == "darwin" else rss * 1024,
     }
@@ -83,7 +87,8 @@ def evaluate_pair(original, candidate):
     for key in ("name", "seed", "deals", "steps", "choices", "trajectory_sha256", "model_sha256"):
         require(original[key] == candidate[key], f"{key} mismatch")
     require(
-        original["native_calls"] == 0
+        original.get("fallbacks", 0) == candidate.get("fallbacks", 0) == 0
+        and original["native_calls"] == 0
         and 0 < candidate["native_calls"] <= candidate["choices"]
         and candidate["verified_scores"] >= 2 * candidate["native_calls"],
         "missing score audit",
@@ -104,17 +109,19 @@ def evaluate_pair(original, candidate):
     }
 
 
-def run(library):
+def run(library, *, confirmation=False):
+    seeds = CONFIRMATION if confirmation else SEEDS
     digest = sha256(library.read_bytes()).hexdigest()
     trials = []
+    processes = []
     for name in NETWORKS:
-        for seed in SEEDS:
+        for seed in seeds:
             results = {}
             order = ("original", "candidate")
-            for path in order if seed == SEEDS[0] else reversed(order):
+            for path in order if seed == seeds[0] else reversed(order):
                 command = [
                     sys.executable,
-                    "-B",
+                    "-BS",
                     "-m",
                     "benchmarks.backend.value_trial",
                     "--worker",
@@ -124,7 +131,16 @@ def run(library):
                 ]
                 if path == "candidate":
                     command += ["--library", str(library)]
+                start = perf_counter_ns()
                 results[path] = json.loads(subprocess.check_output(command, timeout=180))
+                processes.append(
+                    {
+                        "name": name,
+                        "seed": seed,
+                        "side": path,
+                        "wall_ns": perf_counter_ns() - start,
+                    }
+                )
             trials.append(evaluate_pair(**results))
     require(sha256(library.read_bytes()).hexdigest() == digest, "library drift")
     return {
@@ -135,6 +151,9 @@ def run(library):
         "machine": platform.machine(),
         "library_sha256": digest,
         "trials": trials,
+        "processes": processes,
+        "parent_peak_rss_bytes": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+        * (1 if sys.platform == "darwin" else 1024),
     }
 
 
@@ -142,12 +161,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--library", type=Path)
     parser.add_argument("--worker", choices=NETWORKS)
-    parser.add_argument("--seed", type=int, choices=SEEDS)
+    parser.add_argument("--confirmation", action="store_true")
+    parser.add_argument("--seed", type=int, choices=SEEDS + CONFIRMATION)
     args = parser.parse_args()
     if args.worker:
         data = worker(args.worker, args.seed, args.library)
     else:
         if not args.library:
             parser.error("a trusted --library is required for replay")
-        data = run(args.library)
+        data = run(args.library, confirmation=args.confirmation)
     print(json.dumps(data, allow_nan=False, sort_keys=True))

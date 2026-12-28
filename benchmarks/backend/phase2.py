@@ -67,6 +67,8 @@ class Probe:
         self.rows = Counter(value=0, behavior=0)
         self.cached = lru_cache(maxsize=20000)(self.predict)
         self.original_softmax = opponent._softmax
+        self.original_predictions = value.predictions
+        self.fallbacks = 0
 
     def predict(self, hand, count, target, stage=2):
         moves = legal(hand, count, target)
@@ -76,7 +78,12 @@ class Probe:
         if stage not in self.value_models:
             self.value_models[stage] = self.tanh(net["hidden"], net["bias"], net["out"])
         rows = [value.encode(hand, count, target, m) for m in moves]
-        raw = self.value_models[stage].predict(rows)
+        scorer = self.value_models[stage]
+        raw = scorer.predict(rows)
+        if raw is None and getattr(scorer, "failure", None):
+            # Re-encode the public view with the untouched Python policy.
+            self.fallbacks += 1
+            return self.original_predictions(hand, count, target, stage)
         self.record("value", rows, raw, net)
         mean = sum(raw) / len(raw)
         return tuple(v - mean for v in raw)
