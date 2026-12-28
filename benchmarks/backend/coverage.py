@@ -14,6 +14,7 @@ from benchmarks.backend import (
     dz_choice,
     endings,
     external_audit,
+    gd_lookup_trial,
     gd_policy,
     gd_safe,
     gd_trial,
@@ -482,6 +483,25 @@ def summary(folder=RESULTS):
             scope = "unchanged"
             check(trial["scope"] not in ("certificate_choice", "ensemble_mean"), key)
         record(key, name, scope)
+
+    # Preserve the earlier negative result for native scoring. These six
+    # policies now use the shared lookup only for the selected declaration.
+    names = ("gd-lookup-trial.json", "gd-lookup-repeat.json")
+    decisions = gd_lookup_trial.joint([load(name) for name in names])
+    check(
+        [hashes[name] for name in names]
+        == [
+            "348331502bfb52f13e596d148afffe945a60a0cb9797036fbff50f24f1c84d8b",
+            "5f273a46fdd72e2172f294659298081000c28c47c0739e020c789d60b78ff3eb",
+        ],
+        "GD108 lookup drift",
+    )
+    for key, decision in decisions.items():
+        row = rows[key]
+        check(row["status"] == "unchanged" and row["evidence"] == ["gd-policy.json"], key)
+        row["evidence"].extend(names)
+        row["action_trials"] = {"lookup": decision}
+        row["status"] = "declaration_lookup"
 
     groups, pins = external_audit.declarations()
     for report, module, cases in (
