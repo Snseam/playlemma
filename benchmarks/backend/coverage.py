@@ -29,6 +29,7 @@ from benchmarks.backend import (
     root_trial,
     student,
     v7_trial,
+    v14_trial,
     value_trial,
 )
 from benchmarks.backend.doudizhu import timing
@@ -863,6 +864,22 @@ def summary(folder=RESULTS):
     rows[key]["evidence"].extend(names)
     rows[key]["status"] = "pass_search_returns"
     rows[key]["timing_gate"] = "pass" if decision == "local_trial" else "hold"
+
+    names = ("pp45-v14-control.json", "pp45-v14-trial.json")
+    for name in names:
+        hashes[name] = v14_trial.sha(folder / name)
+    check(
+        hashes[names[0]] == v14_trial.CONTROL
+        and hashes[names[1]] == "c45c83134daba97bc34d11b4b2c0cd0eb6b70eebc2c60dac640d439e94a8f59b",
+        "V14 archive",
+    )
+    decisions = v14_trial.joint(json.loads((folder / names[1]).read_bytes()), folder)
+    for case, decision in decisions.items():
+        key = "pp45/v14/" + case
+        check(rows[key] == {"status": "unchanged", "evidence": ["history.json"]}, key)
+        rows[key]["evidence"].extend(names)
+        rows[key]["status"] = "v14_root_scores"
+        rows[key]["timing_gate"] = "pass" if decision == "local_trial" else "hold"
 
     services = {
         key

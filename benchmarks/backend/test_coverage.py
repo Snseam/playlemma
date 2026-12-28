@@ -36,7 +36,18 @@ class EvidenceTests(unittest.TestCase):
                 "timing_gate": "hold",
             },
         )
-        self.assertGreater(report["counts"]["untested"], 0)
+        self.assertEqual(report["counts"]["v14_root_scores"], 2)
+        for case in ("dev6", "dev6-packed"):
+            self.assertEqual(
+                report["policies"]["pp45/v14/" + case],
+                {
+                    "status": "v14_root_scores",
+                    "evidence": ["history.json", "pp45-v14-control.json", "pp45-v14-trial.json"],
+                    "timing_gate": "hold",
+                },
+            )
+        self.assertNotIn("unchanged", report["counts"])
+        self.assertEqual(report["counts"]["untested"], 13)
 
     def test_downgrade_cannot_count_as_a_replacement(self):
         with TemporaryDirectory() as tmp:
