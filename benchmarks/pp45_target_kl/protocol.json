@@ -1,0 +1,134 @@
+{
+  "hashes": {
+    "benchmarks/pp45_target_kl/train.py": "47b94cadac998a7673ea7c46532d8821e01baa2467f285f17ef632055f43910d",
+    "research/pp45/target_kl.py": "53910d520270735c3aa0d887da7343a2c0bd515817d9f7cc6b99c56894dd92db",
+    "benchmarks/pp45_dynamic/matched_protocol.json": "4b44281b07c101f91d9d0d194a97c1d3359d4eab667dff184fb92b71da572844",
+    "benchmarks/pp45_dynamic/protocol.json": "aca0571e934514bdda46933976ec1e6b7200379a32835cc21c8b98028e2a1260",
+    "benchmarks/pp45_dynamic/probe.json": "d973c57851f4284dc7e10026ce47e9c0a6d8052995966cff6cba3980b48c91bc",
+    "benchmarks/pp45_adapt/breakdown.py": "aecdbbce458ed28e1316a9ca98f5b0d27af8cd9a3693ce1aaf1eec7750829fce"
+  },
+  "training_seeds": [
+    1040000001,
+    1041000001,
+    1042000001,
+    1043000001,
+    1044000001,
+    1045000001,
+    1046000001,
+    1047000001,
+    1048000001,
+    1049000001,
+    1050000001,
+    1051000001
+  ],
+  "span": 100000,
+  "bonuses": [
+    1,
+    2,
+    6,
+    9
+  ],
+  "scales": {
+    "fixed": null,
+    "target": 1.0,
+    "state": 1.0,
+    "half": 0.5,
+    "double": 2.0
+  },
+  "targets": {
+    "1": 0.019,
+    "2": 0.02,
+    "6": 0.016,
+    "9": 0.012
+  },
+  "initial_beta": 2.0,
+  "limits": [
+    0.03125,
+    64.0
+  ],
+  "attempts": 10,
+  "tolerance": 0.03,
+  "rounds": 4,
+  "deals": 256,
+  "rate": 0.012,
+  "steps": 16,
+  "control": "Retry the same batch from its incoming weights. Adjust beta in log space to hit mean KL to the frozen rule policy. Keep the closest. State uses the prior dynamic schedule normalized to mean one. Posthoc rescales only the final fixed residual on its last batch.",
+  "sanity": [
+    1053000001,
+    8192
+  ],
+  "audit": [
+    1055000001,
+    16384
+  ],
+  "holdouts": [
+    [
+      1057000001,
+      262144
+    ],
+    [
+      1059000001,
+      262144
+    ]
+  ],
+  "pairs": [
+    [
+      "target",
+      "fixed"
+    ],
+    [
+      "target",
+      "reference"
+    ],
+    [
+      "fixed",
+      "reference"
+    ],
+    [
+      "target",
+      "posthoc"
+    ],
+    [
+      "posthoc",
+      "fixed"
+    ],
+    [
+      "state",
+      "target"
+    ],
+    [
+      "half",
+      "target"
+    ],
+    [
+      "double",
+      "target"
+    ],
+    [
+      "state",
+      "fixed"
+    ],
+    [
+      "half",
+      "fixed"
+    ],
+    [
+      "double",
+      "fixed"
+    ]
+  ],
+  "primary": [
+    [
+      "target",
+      "fixed"
+    ],
+    [
+      "target",
+      "reference"
+    ]
+  ],
+  "draws": 10000,
+  "rng": 513019,
+  "tracking": "On independent reference decisions, target must have lower mean absolute relative KL error than fixed and at least 75% of the 48 policies within 20% of their rule target. Equal policy weights.",
+  "strength": "No selection. Target vs fixed and vs reference must both have positive lower bounds on net. Paired whole deals crossed with training groups, equal weights for seats, bonuses, seeds and deals. 97.5% two-sided percentile intervals, Bonferroni 95% family. All other comparisons, wins, components and splits descriptive."
+}
