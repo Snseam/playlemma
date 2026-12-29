@@ -1,7 +1,7 @@
 """Single JSON boundary for the three-seat DDZ54 game."""
 from academy.doudizhu.lessons import grade, lessons
-from engines.doudizhu import coaching, endplay
-from engines.doudizhu.player import OBJECTIVES, PROFILES, choose as select
+from engines.doudizhu import v9
+from engines.doudizhu.player import OBJECTIVES, PROFILES
 from projects.doudizhu.rules import VERSION, State, cards, deal, settle
 
 __all__ = ("info", "new_game", "turn", "view", "actions", "play", "choose", "analyze",
@@ -9,10 +9,13 @@ __all__ = ("info", "new_game", "turn", "view", "actions", "play", "choose", "ana
 
 
 def info() -> dict:
+    native = v9.configured()
     return {
         "id": "doudizhu", "name": "斗地主", "rules": VERSION, "seats": 3,
+        "engine_version": "DDZ54-V9.0" if native else "DDZ54-V4.1",
         "profiles": list(PROFILES), "objectives": list(OBJECTIVES),
-        "profile_names": {"standard": "V4.1 蒸馏与残局", "fast": "V1 牌型优先"},
+        "profile_names": {"standard": "V9 神经网络与信念搜索", "fast": "V9 神经网络快棋"} if native else
+                         {"standard": "V4.1 蒸馏与残局", "fast": "V1 牌型优先"},
         "description": "三人一副牌，无癞子。递增叫分，公开三张底牌，两个农民合作对抗地主。",
     }
 
@@ -65,18 +68,14 @@ def play(state: State, index: int) -> State:
 def choose(state: State, profile: str) -> int:
     if profile not in PROFILES:
         raise ValueError("未知策略")
-    actor = state.actor()
-    return endplay.choose(actor) if profile == "standard" else select(actor, PROFILES[profile])
+    return v9.choose(state.actor(), profile)
 
 
 def analyze(state: State, objective: str, include: int | None = None) -> dict:
     actor = state.actor()
     if include is not None and (type(include) is not int or not 0 <= include < len(actor.actions)):
         raise ValueError("待分析的动作编号无效")
-    bounds = endplay.bounded(actor) if objective == "win" else None
-    if bounds and bounds["closed"]:
-        return endplay.explain(actor, bounds)
-    return coaching.analyze(actor, objective)
+    return v9.analyze(actor, objective)
 
 
 def result(state: State) -> dict:

@@ -10,8 +10,8 @@ from pp45.player import View, label
 
 def info():
     return dict(id="pp45", name="跑得快", rules="qsai2_pp45_v1", seats=2,
-                profiles=["standard", "fast", "net", "win", "balanced"],
-                profile_names={"standard": "V12 deep", "fast": "V11 快速",
+                profiles=["standard", "p3", "fast", "net", "win", "balanced"],
+                profile_names={"standard": "V12 deep", "p3": "P3 条件应对（慢）", "fast": "V11 快速",
                                "net": "净分策略", "win": "胜率策略", "balanced": "综合策略"},
                 objectives=list(train.OBJECTIVES), lesson_objectives=list(train.OBJECTIVES),
                 description="双人 45 张，每人 15 张。能管必管，对手报单时出单须出最大牌。有效炸弹另计 10 分。")
@@ -52,6 +52,8 @@ def choose(state, profile):
     v = View.from_state(state)
     if profile == "standard":
         from v12.deep import choose as actor
+    elif profile == "p3":
+        from engines.pp45.p3 import choose as actor
     elif profile == "fast":
         from v11.player import choose as actor
     else:

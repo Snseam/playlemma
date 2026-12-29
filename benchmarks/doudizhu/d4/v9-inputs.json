@@ -1,0 +1,11 @@
+{
+  "engines/doudizhu/ddz_core.hpp": "2025d0f141c4b4119ec3322a4edba00a29f68abcf80851ae1d06a2dee3ecd0f8",
+  "engines/doudizhu/ddz_endgame.hpp": "aad4484a5ce775c96e44168154a08bc6290b7e042b6e700bb3734b7e21d6d021",
+  "engines/doudizhu/ddz_features.hpp": "4ae6a34111f755f470f0e50a149630b5c101991d5e325ef612f683cdd6c71efb",
+  "engines/doudizhu/ddz_net.hpp": "6ae39e44e287e3fd71a0b900d46bb1c1f8a25fb6ebf4fe49e9799151e44bac89",
+  "engines/doudizhu/ddz_search.hpp": "8241ccd82c063c437d353882f28dc78cbe195c1207a66c71d65177403af0a854",
+  "engines/doudizhu/ddz_v9.cpp": "306c15eb26f8c01c16fe25e7abb519ae3fb9517ee4c2e2a973e0cbcd1b02bbb3",
+  "engines/doudizhu/v9.py": "45126803e0be43e242d07d2b77d7b7fdec493dea320ac8ec2377d6d5d92bc15a",
+  "engines/doudizhu/v9_config.json": "b8962ce46d067dda6dca59ea7fd2220e40ab9c01af20e01b334a140e5fc4bdbc",
+  "engines/doudizhu/v9_weights.bin": "5307adb5f64d34615b468d9ff925d340e80e504e34a86c518f01021239f61d00"
+}

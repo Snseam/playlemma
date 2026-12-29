@@ -10,5 +10,5 @@ RUN python -m pip install --no-cache-dir --only-binary=:all: --no-deps --require
     -r /tmp/requirements.lock
 WORKDIR /app
 COPY app/ ./
-RUN if [ -d projects/pp45 ]; then make -j1 build PYTHON=python; fi && chmod -R a+rX /app
+RUN make -j1 build PYTHON=python && chmod -R a+rX /app
 ENTRYPOINT ["python", "-B", "-m", "services.server"]

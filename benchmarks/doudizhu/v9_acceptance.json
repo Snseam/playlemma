@@ -1,0 +1,283 @@
+{
+  "version": "DDZ54-V9.0",
+  "rules": "DDZ54-call-v1",
+  "weights_sha256": "5307adb5f64d34615b468d9ff925d340e80e504e34a86c518f01021239f61d00",
+  "weights_bytes": 2367564,
+  "config": {
+    "version": "DDZ54-V9.0",
+    "prior_win_w": 0.0,
+    "prior_net_w": 0.4,
+    "skip_prob": 0.82,
+    "cand_gap": 1.8,
+    "max_cands": 3,
+    "endgame_cards": 22,
+    "endgame_worlds": 32,
+    "dd_node_budget": 22000,
+    "midgame_worlds": 20,
+    "early_worlds": 0,
+    "max_rollout_plies": 48,
+    "crn_prior_w": 0.85,
+    "crn_win_w": 1.6,
+    "crn_net_w": 0.55,
+    "se_penalty": 0.85,
+    "switch_bias": 0.06,
+    "end_prior_w": 0.1,
+    "end_win_w": 2.2,
+    "end_net_w": 0.85,
+    "end_se_penalty": 0.35,
+    "proof_budget": 1800,
+    "bid_qnet_w": 0.0,
+    "bid_qwin_w": 0.0,
+    "mid_ply1_worlds": 0,
+    "mid_ply1_w": 0.0
+  },
+  "seed_partition": {
+    "train_stage1": "200000001..200024576 (24,576 games)",
+    "train_dagger": "200030001..200038192, 200050001..200058192 (16,384 games)",
+    "train_bid_cf": "200040001..200043072 (3,072 deals x 16 CRN worlds)",
+    "validation": "210000001..210001024 (1,024 games)",
+    "dev_tuning": "220000001..220000512 (512 deals)",
+    "held_out_acceptance": "230000001..230000512 (512 deals = 1,024 games)"
+  },
+  "elapsed_sec": 258.34,
+  "matchups": {
+    "v9_std_vs_v41_swap512": {
+      "matchup": "v9-standard vs v4.1 (bid=a)",
+      "effective_deals": 510,
+      "draws": 2,
+      "total_games": 1020,
+      "win_rate": 0.7509803921568627,
+      "win_ci95": [
+        0.7281003243416838,
+        0.7738604599720417
+      ],
+      "mean_net": 4.288235294117647,
+      "net_ci95": [
+        3.8215584320277642,
+        4.75491215620753
+      ],
+      "total_net": 4374,
+      "paired_ww_split_ll": [
+        263,
+        240,
+        7
+      ],
+      "sign_test_p": 2.0778696108291358e-68,
+      "ms_per_step_a": 3.5167495245276386,
+      "ms_per_step_b": 1.2764187986525057,
+      "tag": "v9_std_vs_v41_swap512"
+    },
+    "v9_fast_vs_v1_swap512": {
+      "matchup": "v9-fast vs v1 (bid=a)",
+      "effective_deals": 510,
+      "draws": 2,
+      "total_games": 1020,
+      "win_rate": 0.9147058823529411,
+      "win_ci95": [
+        0.8983668317269168,
+        0.9310449329789655
+      ],
+      "mean_net": 6.635294117647059,
+      "net_ci95": [
+        6.3203130651636705,
+        6.950275170130448
+      ],
+      "total_net": 6768,
+      "paired_ww_split_ll": [
+        423,
+        87,
+        0
+      ],
+      "sign_test_p": 9.232978617785736e-128,
+      "ms_per_step_a": 0.7202822524792643,
+      "ms_per_step_b": 0.022273840247469433,
+      "tag": "v9_fast_vs_v1_swap512"
+    },
+    "v9_fast_vs_v41_swap512": {
+      "matchup": "v9-fast vs v4.1 (bid=a)",
+      "effective_deals": 510,
+      "draws": 2,
+      "total_games": 1020,
+      "win_rate": 0.7480392156862745,
+      "win_ci95": [
+        0.7253219011470947,
+        0.7707565302254543
+      ],
+      "mean_net": 4.223529411764706,
+      "net_ci95": [
+        3.7602598214304344,
+        4.686799002098978
+      ],
+      "total_net": 4308,
+      "paired_ww_split_ll": [
+        259,
+        245,
+        6
+      ],
+      "sign_test_p": 1.5688020717005037e-68,
+      "ms_per_step_a": 0.6949803788123797,
+      "ms_per_step_b": 1.4583746782454416,
+      "tag": "v9_fast_vs_v41_swap512"
+    },
+    "v9_std_vs_v9_fast_swap512": {
+      "matchup": "v9-standard vs v9-fast (bid=a)",
+      "effective_deals": 510,
+      "draws": 2,
+      "total_games": 1020,
+      "win_rate": 0.5078431372549019,
+      "win_ci95": [
+        0.500179547323372,
+        0.5155067271864319
+      ],
+      "mean_net": -0.013725490196078431,
+      "net_ci95": [
+        -0.24121110668507822,
+        0.21376012629292135
+      ],
+      "total_net": -14,
+      "paired_ww_split_ll": [
+        12,
+        494,
+        4
+      ],
+      "sign_test_p": 0.076812744140625,
+      "ms_per_step_a": 2.749374026261896,
+      "ms_per_step_b": 0.592653530679577,
+      "tag": "v9_std_vs_v9_fast_swap512"
+    },
+    "v9_std_vs_v41_full3_128": {
+      "matchup": "FullBid-3Seat: v9-standard vs v4.1",
+      "deals": 128,
+      "total_games": 768,
+      "a_seat_wr": 0.65625,
+      "b_seat_wr": 0.2916666666666667,
+      "wr_diff_pp": 36.45833333333333,
+      "wr_diff_ci95": [
+        30.37635405894097,
+        42.540312607725696
+      ],
+      "a_seat_net": 2.6276041666666665,
+      "b_seat_net": -1.7473958333333333,
+      "net_diff": 4.375,
+      "net_diff_ci95": [
+        3.6189731218931778,
+        5.131026878106822
+      ],
+      "a_draws": 2,
+      "b_draws": 2,
+      "seat_pairs_win_tie_loss": [
+        157,
+        212,
+        15
+      ],
+      "sign_test_p": 5.133059143524423e-31,
+      "ms_per_step_a": 2.8922408451201003,
+      "ms_per_step_b": 1.0162385912120504,
+      "tag": "v9_std_vs_v41_full3_128"
+    },
+    "v9_std_vs_hd_swap512": {
+      "matchup": "v9-standard vs hd-bid123 (bid=hd-bid123)",
+      "effective_deals": 510,
+      "draws": 2,
+      "total_games": 1020,
+      "win_rate": 0.44607843137254904,
+      "win_ci95": [
+        0.4277229198366625,
+        0.4644339429084356
+      ],
+      "mean_net": -1.268627450980392,
+      "net_ci95": [
+        -1.6862644430462803,
+        -0.8509904589145039
+      ],
+      "total_net": -1294,
+      "paired_ww_split_ll": [
+        21,
+        413,
+        76
+      ],
+      "sign_test_p": 1.7194329935998185e-08,
+      "ms_per_step_a": 2.5000215365818295,
+      "ms_per_step_b": 9.855785616411922,
+      "tag": "v9_std_vs_hd_swap512"
+    },
+    "v9_fast_vs_hd_swap512": {
+      "matchup": "v9-fast vs hd-bid123 (bid=hd-bid123)",
+      "effective_deals": 510,
+      "draws": 2,
+      "total_games": 1020,
+      "win_rate": 0.4411764705882353,
+      "win_ci95": [
+        0.4222383778263612,
+        0.46011456335010936
+      ],
+      "mean_net": -1.3098039215686275,
+      "net_ci95": [
+        -1.7012646616464586,
+        -0.9183431814907963
+      ],
+      "total_net": -1336,
+      "paired_ww_split_ll": [
+        22,
+        406,
+        82
+      ],
+      "sign_test_p": 2.568301969799616e-09,
+      "ms_per_step_a": 0.593184600059304,
+      "ms_per_step_b": 10.072934749936827,
+      "tag": "v9_fast_vs_hd_swap512"
+    },
+    "v9_std_vs_resnet_swap256": {
+      "matchup": "v9-standard vs resnet (bid=a)",
+      "effective_deals": 254,
+      "draws": 2,
+      "total_games": 508,
+      "win_rate": 0.48031496062992124,
+      "win_ci95": [
+        0.45046834889201454,
+        0.5101615723678279
+      ],
+      "mean_net": -0.031496062992125984,
+      "net_ci95": [
+        -0.6550310199992428,
+        0.5920388940149908
+      ],
+      "total_net": -16,
+      "paired_ww_split_ll": [
+        25,
+        194,
+        35
+      ],
+      "sign_test_p": 0.2450608330229457,
+      "ms_per_step_a": 3.285956972199429,
+      "ms_per_step_b": 4.485700319335152,
+      "tag": "v9_std_vs_resnet_swap256"
+    },
+    "v9_std_vs_fpdou_swap256": {
+      "matchup": "v9-standard vs fpdou-score (bid=a)",
+      "effective_deals": 254,
+      "draws": 2,
+      "total_games": 508,
+      "win_rate": 0.5216535433070866,
+      "win_ci95": [
+        0.4920792377751207,
+        0.5512278488390524
+      ],
+      "mean_net": 0.7125984251968503,
+      "net_ci95": [
+        0.05680846527132288,
+        1.368388385122378
+      ],
+      "total_net": 362,
+      "paired_ww_split_ll": [
+        35,
+        195,
+        24
+      ],
+      "sign_test_p": 0.19252645776146274,
+      "ms_per_step_a": 3.4526046630208787,
+      "ms_per_step_b": 11.782870950341174,
+      "tag": "v9_std_vs_fpdou_swap256"
+    }
+  }
+}

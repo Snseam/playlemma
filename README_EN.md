@@ -15,12 +15,15 @@ PlayLemma studies decision-making in board and card games. We derive mathematica
   <img alt="PlayLemma benchmark performance versus per-move latency" src="docs/assets/benchmarks-en-light.png" width="100%">
 </picture>
 
+[Paired comparison and profile limits](benchmarks/paired-release.md) · PP45 P3, GD108 V12 Omni, DDZ54 V9, V8.1 and D4.
+
 | Game | Engine | Opponent / Metric | Games | Win / 1st-Out | Net / Level | Latency |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | PP45 | **V12 deep** *(online)* | K48 baseline | 12,288 | **52.14%** | **+0.204** | 15.5 ms |
-| DDZ54 | **V4.1** *(online)* | V2 / RLCard V1 | 384 | **73.2% / 75.0%** | **+2.74 / +1.54** | 0.92 ms |
+| DDZ54 | **[V9](benchmarks/doudizhu/v9_acceptance.json)** | V4.1 | 1,020 | **75.10%** | **+4.288** | 3.52 ms |
+| DDZ54 | **V4.1** *(legacy)* | V2 / RLCard V1 | 384 | **73.2% / 75.0%** | **+2.74 / +1.54** | 0.92 ms |
 | DDZ54 | **V8.1** *(offline)* | PerfectDou / FPDou / ResNet | 16,384 | **51.8%–56.9%** | **+0.17–+0.44** | 5.1 ms |
-| GD108 | **V2** *(online)* | V1 / reserve | 520 | **63.7% / 76.7%** | **+0.78 / +1.43** | 75 µs |
+| GD108 | **V2** *(standard)* | V1 / reserve | 520 | **63.7% / 76.7%** | **+0.78 / +1.43** | 75 µs |
 | GD108 | **V5** *(offline)* | 317 common endgames | 317 | **100.0%** *(0 errors)* | — | 168 µs |
 
 All evaluations use paired seat-swap or team-swap deals with SHA-256 verification. Full protocols and additional versions (`V11`, `V13`, `V5/V6`, `V3`, etc.) live in [benchmarks/](benchmarks/).
@@ -41,9 +44,9 @@ Pass a single game name to launch just one table, or `--offline` when using cach
 
 | Game & Rules | Engines | Try at the Table |
 | --- | --- | --- |
-| [Paodekuai · PP45](projects/pp45/) | [V12 deep, V11 & three objectives](engines/pp45/) | Compare win-first vs. net-score play across [101 one-card drills](academy/) |
-| [GuanDan · GD108](projects/guandan/) | [V2 remaining-card search & V1](engines/guandan/) | Wildcard combos, passing lead to partner, and [13 drills](academy/guandan/) |
-| [DouDizhu · DDZ54](projects/doudizhu/) | [V4.1 distilled endgame & V1](engines/doudizhu/) | From bidding to peasant coordination across [18 drills](academy/doudizhu/) |
+| [Paodekuai · PP45](projects/pp45/) | [V12 deep, P3, V11 & three objectives](engines/pp45/) | Compare win-first vs. net-score play across [101 one-card drills](academy/) |
+| [GuanDan · GD108](projects/guandan/) | [V12 Omni, V2 remaining-card search & V1](engines/guandan/) | Wildcard combos, passing lead to partner, and [13 drills](academy/guandan/) |
+| [DouDizhu · DDZ54](projects/doudizhu/) | [V9 belief search and fast play](engines/doudizhu/) | From bidding to peasant coordination across [18 drills](academy/doudizhu/) |
 
 [Web UI & HTTP API](services/) · [Deployment & Offline Bundles](deploy/) · [Reproducible Benchmarks](benchmarks/)
 
