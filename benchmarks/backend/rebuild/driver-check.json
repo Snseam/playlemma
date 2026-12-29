@@ -1,0 +1,153 @@
+{
+  "ai7": "order_only",
+  "commands": {
+    "ai7": {
+      "command_peak_rss_bytes": 39157760,
+      "report_sha256": "f2ac658c99747192719daf6e87b41483ea52de85f1630df5a6ce471492dacc9d",
+      "wall_ns": 2299219250
+    },
+    "coverage-after": {
+      "command_peak_rss_bytes": 46170112,
+      "report_sha256": "c77325b19080b048a72c2d2fc40f76f4cea90ed0671cadff00c7b35defb76245",
+      "wall_ns": 878855375
+    },
+    "coverage-before": {
+      "command_peak_rss_bytes": 47185920,
+      "report_sha256": "06e007c4c16198e87b6edb182e3088ca340aacb69665942850a870104b9db836",
+      "wall_ns": 1359504917
+    },
+    "ddz-v4-92001001": {
+      "command_peak_rss_bytes": 33341440,
+      "report_sha256": "00cafb0b223eb8b9d8d4f033d56044de0601fe17b1f39989e1a9fe17fc14239d",
+      "slowest_step_ns": {
+        "candidate": 5019167,
+        "original": 40051792
+      },
+      "wall_ns": 1752420209
+    },
+    "ddz-v4-92002001": {
+      "command_peak_rss_bytes": 32505856,
+      "report_sha256": "cfc451407eeafc3498980ac0cba754176f3b9ca19d80ebd07cefb583c8047b09",
+      "slowest_step_ns": {
+        "candidate": 5013667,
+        "original": 26928791
+      },
+      "wall_ns": 1656026042
+    },
+    "ddz-v4-92003001": {
+      "command_peak_rss_bytes": 33390592,
+      "report_sha256": "e06465df5f01639b25f50eb9a5080b894bb42177d6ffc36238fa39c7d980b87e",
+      "slowest_step_ns": {
+        "candidate": 4042334,
+        "original": 21266750
+      },
+      "wall_ns": 2426143333
+    },
+    "ddz-v4.1-92001001": {
+      "command_peak_rss_bytes": 32948224,
+      "report_sha256": "5ea1c7c25f452e1c2ea0a7e878671fb3e64ed0028ffd460db9340d3a9bce6946",
+      "slowest_step_ns": {
+        "candidate": 4699667,
+        "original": 19454959
+      },
+      "wall_ns": 1614790292
+    },
+    "ddz-v4.1-92002001": {
+      "command_peak_rss_bytes": 33751040,
+      "report_sha256": "ebef6249bd616a2070eb8e31f8a1f059dd80134fb861a47c3379b842d4ad64ad",
+      "slowest_step_ns": {
+        "candidate": 5193583,
+        "original": 29655041
+      },
+      "wall_ns": 1679871458
+    },
+    "ddz-v4.1-92003001": {
+      "command_peak_rss_bytes": 33357824,
+      "report_sha256": "ce48445c4a8d56a13489a93501d8b22615eeff4f517a0c72f1fb8bb22fe1c645",
+      "slowest_step_ns": {
+        "candidate": 5809625,
+        "original": 30000500
+      },
+      "wall_ns": 2370388792
+    },
+    "fault-fixed": {
+      "command_peak_rss_bytes": 39387136,
+      "report_sha256": "2641b2a70d657868e92996a916af6a2ad8d8852a13dccdd7278528b2872c7377",
+      "wall_ns": 595489084
+    },
+    "fault-old": {
+      "command_peak_rss_bytes": 38748160,
+      "report_sha256": "d3af84296ad53bba2420fafbf7ddfd6a3c62aeaa994b00be1a2d6832ef493249",
+      "wall_ns": 292601542
+    },
+    "gd-lookup-1": {
+      "base0_lookup_over_tuple": {
+        "92029001": 0.5332213708747515,
+        "92030001": 0.6986289867267785
+      },
+      "command_peak_rss_bytes": 126337024,
+      "report_sha256": "a8c680d47c7807deb74bb954617e087337fbc7d64cf3e40ee17a48380c0df115",
+      "slowest_step_ns": {
+        "lookup": 3494375,
+        "original": 13009541,
+        "tuple": 7213292
+      },
+      "wall_ns": 29018512666
+    },
+    "gd-lookup-2": {
+      "base0_lookup_over_tuple": {
+        "92029001": 0.6852543595185728,
+        "92030001": 0.5598080782869318
+      },
+      "command_peak_rss_bytes": 125517824,
+      "report_sha256": "5d80e7430670d43df4c959799b46403898169bebc9a59beed46cff1b6a68d378",
+      "slowest_step_ns": {
+        "lookup": 2242042,
+        "original": 9423875,
+        "tuple": 5232791
+      },
+      "wall_ns": 28926244042
+    },
+    "gd-pairs": {
+      "command_peak_rss_bytes": 118390784,
+      "report_sha256": "47bc56181aa29af4291afdfdad705a916d0d35297eb84f741d0f8c19d52b439d",
+      "wall_ns": 2909338209
+    },
+    "pp-pairs": {
+      "command_peak_rss_bytes": 67567616,
+      "report_sha256": "082304c46f864c2c1e5fb5863fc024492f677a30fcb4c21a9508431861dcc186",
+      "wall_ns": 3759457958
+    },
+    "value": {
+      "command_peak_rss_bytes": 49561600,
+      "report_sha256": "b8619cad51ae4618782b6ebdc63ee563b558797a1bcf89128ebdfe025b5ed934",
+      "slowest_step_ns": {
+        "candidate": 17081500,
+        "original": 32712500
+      },
+      "wall_ns": 4074455250
+    },
+    "value-fixed": {
+      "command_peak_rss_bytes": 49496064,
+      "report_sha256": "750db54418a7776d5daa3d8609adb5fe298eb75fccba167e5e9495a6867925b9",
+      "slowest_step_ns": {
+        "candidate": 17374042,
+        "original": 25154542
+      },
+      "wall_ns": 4016733417
+    }
+  },
+  "confirmation": "not_run",
+  "incomplete_attempt": {
+    "error": "ModuleNotFoundError: phase2",
+    "phase": "gd-pairs",
+    "resolution": "Add the archived projects/pp45 to the isolated process path. Start with empty build directories."
+  },
+  "libraries": {
+    "cpu": "6847d83102b67e9ab6a0bc0f5b685fd3b256cb1550d4509835a86ab0beb97881",
+    "dense": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+    "dense_fixed": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+    "gd": "22203988ce6c03fa908a11ffb2d5542fd1cfb850ce2bf57c6a536eee5985980c"
+  },
+  "purpose": "Driver verification only, no trial promotion. PP45 confirmation deliberately omitted."
+}

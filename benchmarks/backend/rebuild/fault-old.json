@@ -1,0 +1,14 @@
+{
+  "net1": {
+    "control": 0,
+    "damaged": {
+      "action": null,
+      "error": "ValueError"
+    },
+    "missing": {
+      "action": null,
+      "error": "DenseUnavailable"
+    },
+    "restored": true
+  }
+}

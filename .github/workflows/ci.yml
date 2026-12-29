@@ -35,6 +35,9 @@ jobs:
         run: |
           python -m pip install --only-binary=:all: --no-deps --require-hashes -r deploy/requirements.lock
 
+      - name: Check offline backend controls and policy coverage
+        run: PYTHONPATH=projects/pp45 python -B -S -m unittest discover -s benchmarks/backend -t .
+
       - name: Verify PP45 core archive integrity
         run: python -B benchmarks/check_archive.py --core
 

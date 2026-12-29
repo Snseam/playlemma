@@ -1,0 +1,58 @@
+{
+  "net1": {
+    "control": 0,
+    "damaged": {
+      "action": 0,
+      "fallbacks": 1,
+      "native_calls": 0
+    },
+    "missing": {
+      "action": 0,
+      "fallbacks": 1,
+      "native_calls": 0
+    },
+    "restored": true
+  },
+  "net2": {
+    "control": 0,
+    "damaged": {
+      "action": 0,
+      "fallbacks": 1,
+      "native_calls": 0
+    },
+    "missing": {
+      "action": 0,
+      "fallbacks": 1,
+      "native_calls": 0
+    },
+    "restored": true
+  },
+  "v4": {
+    "control": 67,
+    "damaged": {
+      "action": 67,
+      "fallbacks": 1,
+      "native_calls": 0
+    },
+    "missing": {
+      "action": 67,
+      "fallbacks": 1,
+      "native_calls": 0
+    },
+    "restored": true
+  },
+  "v4.1": {
+    "control": 67,
+    "damaged": {
+      "action": 67,
+      "fallbacks": 1,
+      "native_calls": 0
+    },
+    "missing": {
+      "action": 67,
+      "fallbacks": 1,
+      "native_calls": 0
+    },
+    "restored": true
+  }
+}

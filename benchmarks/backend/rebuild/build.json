@@ -1,0 +1,21 @@
+{
+  "ai7_application": "7e0d94f4237216db54115bec09e857e481fa09a0",
+  "application": "acc08ee5e6ebcd1492fccb138c838929f22f83eb",
+  "cmake": "4.5.2",
+  "compiler": "AppleClang 21.0.0.21000503",
+  "fixed_application": "ed061c2e12f6b3070924777de4b766280403e552",
+  "fixed_framework": "2f275963507fc5d3cdd269c82a69b7f4c4f1ec97",
+  "framework": "5dea9a1e12c0449554836da78ec132c62c0241c7",
+  "gd_python": "3.12.11",
+  "libraries": {
+    "cpu": "6847d83102b67e9ab6a0bc0f5b685fd3b256cb1550d4509835a86ab0beb97881",
+    "dense": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+    "dense_fixed": "0e16a8165ae8e315155fdd74235907effe0ec771f75e9b6601d276491203c7c1",
+    "gd": "04cf47db58e8bc89d79583b6c2c0bd2b6e0fa583f1dfec88acdccee1da4b2a57"
+  },
+  "machine": "arm64",
+  "numpy": "2.3.0",
+  "original_application": "1e5f4327406391d44ef840477f5fdccaa73ffd73",
+  "original_framework": "1e6c292959833e784bd725fca3f29f3844550db1",
+  "python": "3.12.12"
+}

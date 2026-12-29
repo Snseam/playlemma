@@ -1,0 +1,5625 @@
+{
+  "library_sha256": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+  "schema": "playlemma.v14/v1",
+  "sources": {
+    "benchmarks/backend/history.py": "798482b5f999f6dfd1bf199da7ed699755865d5d12368cfe57abb559bb5c32ff",
+    "benchmarks/backend/root_score.cpp": "644a68965a066ad5b24a45a80fa4631d62ed10587f77145fdf889e4886675038",
+    "benchmarks/backend/root_score.py": "a66c49a7c096a711aecb32c9f21cec2f21ce785dc197804e747481291493ae1c",
+    "benchmarks/backend/v14_replay.py": "34e3f886b88cd0d859b454e44d91a5baf805bdd2d82b92cb4e8c336128966fa4",
+    "benchmarks/backend/v14_support.py": "6b723163c751f518f97424c295033348f1225422c7ff21413c25048c8cfd63ca",
+    "benchmarks/backend/v14_trace.py": "ae3a8e0256ad723ce6606fd34482d9e03ead9eabe55fe35a61f2965fb387e2d4",
+    "benchmarks/backend/v14_trial.py": "e4a0427be3602b1522545ee641fe1ae0e81afbfb6fc5161c1887ae18e74f7fc7",
+    "projects/pp45/challenge/encode.hpp": "cacafddf6743f36449125c9a0198410744425ac68aea33e526695eca2e638db0",
+    "projects/pp45/challenge/rules.hpp": "bdafa82ff92ad34807bdd25c95100d4ec595bf36185fd4a65740a63b0252214e",
+    "projects/pp45/challenge/student.cpp": "eb4ab6bfc684f8e7d171fa291448a037686965d13a530c76ae9f0381a6af7cfa",
+    "projects/pp45/challenge/student.py": "af3a74d98a9222343cc003a91b5082ad87f4eae8ac84163fa03c142e80f8e59d",
+    "projects/pp45/compact/fast.cpp": "442f1cbc2a8b4f0e94b1362598bc9724abad1fd05c6708785f06bd0e25288189",
+    "projects/pp45/compact/nine.py": "52d835c1e63b521c02f83455a39762681e1f1897208bf3339b0facbcf2eadb56",
+    "projects/pp45/compact/policy.py": "97a390fc26b087e095f7866603a67cb6813c5232cb873878eb96b3223723ee60",
+    "projects/pp45/gpu/sample_fast.py": "d7957520876e4aa62feffc85f6a35ef5e0349b9044e1e5ff24827e72a87adf86",
+    "projects/pp45/pp45/belief.py": "754b81adc7424a69f96227b0c2e9f5ea45ace61dd26aff0d7a91c766e3dd02c3",
+    "projects/pp45/pp45/engine.py": "364b660c5373469aa642756b72e13eaea057afd7182427708d08ef57777e19db",
+    "projects/pp45/pp45/player.py": "6b52e46eb20d848ee26cff25b44e96bd1cdc32e6fa1ed3c619a9a20028e0bb6d",
+    "projects/pp45/v11/ending.cpp": "372597e3bb6d2d1419fe382a3f79399ca8a253dc5bada3d4af9856a2e4a96cfd",
+    "projects/pp45/v11/ending.py": "1aa5bd3abe7c2ad385b59b0d22687db566fb59258934265f5ce8ef76f4358b8b",
+    "projects/pp45/v11/filter.py": "d7feebdccf430267eb707abdcfdb2414596a04e7fa60891e9af4760a23b8bcb2",
+    "projects/pp45/v11/policy.py": "f084decd1547b86a1925c0b31ee64b915c7eb6ca1816ed0b304c949addc47152",
+    "projects/pp45/v11/posterior.py": "bd68fc457508804f4fe06d9072d54bb3b694d715dc7345cb993ddc19b0942168",
+    "projects/pp45/v12/accelerator.cpp": "541ee8a6355afd07260c19f422595f9e85b07c73b904010b1d37e6910bc0459d",
+    "projects/pp45/v12/accelerator.py": "012bb234d81ceb54c5ee51fdfb51a07465f24b5af91f97b38657d5824a8964d8",
+    "projects/pp45/v12/deep.py": "ee53c3b77d63519665aa61b3951725b01617c3e33da86d26ee42bd01cbd64045",
+    "projects/pp45/v13/evidence.py": "8d23af23de34a465e1864d17165a578b1189b0914947206c26cc339dcb49cf57",
+    "projects/pp45/v13/features.cpp": "0abbcd444b14e451ac12662699790435bb4ff3b018c0f060592474f7d6aa423e",
+    "projects/pp45/v14/focused.py": "e3fdfc1fc99b0ffa37c954200fba8de6677ab72f1f70b96426cd490b5bd8f7c6",
+    "projects/pp45/v14/history.cpp": "056e5c2ae9a94cc9d411f088bd11bbcf1cdc6f5ab28350eedb870c9bc30daa9b",
+    "projects/pp45/v14/inputs.py": "60db6d79367d88ce577e459b68b4612cee9abc733d939b002753e7a84d2da1ee",
+    "projects/pp45/v14/packed.py": "6d9424b51cb38841367eaaf6a29d40e593353d4d81303e3cee0b83f821240b98",
+    "projects/pp45/v14/player.py": "b9ed3676515abe66c1c8ca3f169ba025ed0fcf7d65acbe450ea37c3431102749"
+  },
+  "workers": [
+    {
+      "calls": 0,
+      "elapsed_ns": 807390125,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 106823680,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6",
+        "first": 92005001,
+        "games": [
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92005001,
+            "steps": 23
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92005002,
+            "steps": 14
+          },
+          {
+            "scores": [
+              1,
+              -1
+            ],
+            "seed": 92005003,
+            "steps": 18
+          },
+          {
+            "scores": [
+              6,
+              -6
+            ],
+            "seed": 92005004,
+            "steps": 15
+          }
+        ],
+        "rollouts": 49952,
+        "stop": 6,
+        "trace": "49ac8050aadcba2d332906c71b58bad853908e944fd36b5b262fd4017f2e8bc6"
+      },
+      "scores": 0,
+      "side": "plain"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1494403417,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 115539968,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 0,
+      "side": "plain"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1222151500,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 110673920,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 0,
+      "side": "plain"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 657759333,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 103235584,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6-packed",
+        "first": 92005001,
+        "games": [
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92005001,
+            "steps": 23
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92005002,
+            "steps": 14
+          },
+          {
+            "scores": [
+              1,
+              -1
+            ],
+            "seed": 92005003,
+            "steps": 18
+          },
+          {
+            "scores": [
+              6,
+              -6
+            ],
+            "seed": 92005004,
+            "steps": 15
+          }
+        ],
+        "rollouts": 49952,
+        "stop": 6,
+        "trace": "49ac8050aadcba2d332906c71b58bad853908e944fd36b5b262fd4017f2e8bc6"
+      },
+      "scores": 0,
+      "side": "plain"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1817908208,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 110657536,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6-packed",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 0,
+      "side": "plain"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1045324750,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 105332736,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6-packed",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 0,
+      "side": "plain"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1578844625,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 107397120,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 30,
+            "copies": 377,
+            "exact": 3,
+            "exact_cells": 768,
+            "exact_worlds": 168,
+            "finish": 3,
+            "forced": 34,
+            "full": 20,
+            "sample_cells": 49952,
+            "sample_worlds": 14432,
+            "scores": 455,
+            "single": 3,
+            "steps": 70,
+            "stop": 6,
+            "unique": 1
+          },
+          "sha256": {
+            "branches": "1078efd8ae143a4e1e16cb65d9d273e50246f981f45aa3942171489b9da63858",
+            "matrices": "8b9621efcfff57515ca9b98d59eacba582fe2a9d468146f5ceb747256f4eec52",
+            "posterior": "039e1dbd7268203124b0261d893837e2a78e43527424ce0273a155aebb188cc4",
+            "root": "896d3ea049d750f8b7f5586477d7237a817dd72c95c992b83056b33e9e2e5363",
+            "worlds": "49eeb4220d21a09ff08b7d9ea6c214cb5424453f704718f17156274ca95858be"
+          }
+        },
+        "case": "dev6",
+        "first": 92005001,
+        "games": [
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92005001,
+            "steps": 23
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92005002,
+            "steps": 14
+          },
+          {
+            "scores": [
+              1,
+              -1
+            ],
+            "seed": 92005003,
+            "steps": 18
+          },
+          {
+            "scores": [
+              6,
+              -6
+            ],
+            "seed": 92005004,
+            "steps": 15
+          }
+        ],
+        "rollouts": 49952,
+        "stop": 6,
+        "trace": "49ac8050aadcba2d332906c71b58bad853908e944fd36b5b262fd4017f2e8bc6"
+      },
+      "scores": 0,
+      "side": "reference"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 2254158125,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 133873664,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 53,
+            "copies": 1571,
+            "exact": 11,
+            "exact_cells": 2096,
+            "exact_worlds": 495,
+            "finish": 3,
+            "forced": 58,
+            "full": 32,
+            "sample_cells": 76928,
+            "sample_worlds": 20672,
+            "scores": 816,
+            "steps": 114,
+            "stop": 5,
+            "unique": 5
+          },
+          "sha256": {
+            "branches": "96609c59ed90afde1bf5aee7b4f13e08f97cef6413f0586ec1d349b9b92dbca2",
+            "matrices": "ab84fc70222fd9cd24f428dd8f8a1efaaf3fb299035d3d56f71e5a4e30bcdd11",
+            "posterior": "c7192871d7238071a7d96e69af435c2709982a68e465c4adca397df9e4f00d12",
+            "root": "54f2f69d993cf4c62dc0acb2d5e37ed555dfd322150790537d309847c9dcf0d3",
+            "worlds": "8fa89c63a41529d2edd08610c05ea850bcb779fec32417c6ea0738a50b2becb0"
+          }
+        },
+        "case": "dev6",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 0,
+      "side": "reference"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1492660250,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 121044992,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 47,
+            "copies": 920,
+            "exact": 2,
+            "exact_cells": 968,
+            "exact_worlds": 258,
+            "finish": 6,
+            "forced": 40,
+            "full": 21,
+            "sample_cells": 60928,
+            "sample_worlds": 20544,
+            "scores": 715,
+            "steps": 93,
+            "stop": 16,
+            "unique": 8
+          },
+          "sha256": {
+            "branches": "7a2b7dbb6acfab426cf3780d714f525b6aa39c1edc0cbbd935cfac0bc865231f",
+            "matrices": "152bd354a8091d1ce56b24b5275ce17c3431452c95e351ec9891303ffae21b3d",
+            "posterior": "b4fc40212fc4f914da0c21bb237af24be971dd42925dd54edca766fbef4691d5",
+            "root": "12535f5aeac77434370f59075cbf2302f1e3ec04e9d6cf61eb8c288bf41236e6",
+            "worlds": "fea5ff69430c7c137d2e32f523fc53df06554e0fd51a68ef015c0807ce562c17"
+          }
+        },
+        "case": "dev6",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 0,
+      "side": "reference"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 918511750,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 112427008,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 30,
+            "copies": 377,
+            "exact": 3,
+            "exact_cells": 768,
+            "exact_worlds": 168,
+            "finish": 3,
+            "forced": 34,
+            "full": 20,
+            "sample_cells": 49952,
+            "sample_worlds": 14432,
+            "scores": 455,
+            "single": 3,
+            "steps": 70,
+            "stop": 6,
+            "unique": 1
+          },
+          "sha256": {
+            "branches": "1078efd8ae143a4e1e16cb65d9d273e50246f981f45aa3942171489b9da63858",
+            "matrices": "8b9621efcfff57515ca9b98d59eacba582fe2a9d468146f5ceb747256f4eec52",
+            "posterior": "039e1dbd7268203124b0261d893837e2a78e43527424ce0273a155aebb188cc4",
+            "root": "896d3ea049d750f8b7f5586477d7237a817dd72c95c992b83056b33e9e2e5363",
+            "worlds": "49eeb4220d21a09ff08b7d9ea6c214cb5424453f704718f17156274ca95858be"
+          }
+        },
+        "case": "dev6-packed",
+        "first": 92005001,
+        "games": [
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92005001,
+            "steps": 23
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92005002,
+            "steps": 14
+          },
+          {
+            "scores": [
+              1,
+              -1
+            ],
+            "seed": 92005003,
+            "steps": 18
+          },
+          {
+            "scores": [
+              6,
+              -6
+            ],
+            "seed": 92005004,
+            "steps": 15
+          }
+        ],
+        "rollouts": 49952,
+        "stop": 6,
+        "trace": "49ac8050aadcba2d332906c71b58bad853908e944fd36b5b262fd4017f2e8bc6"
+      },
+      "scores": 0,
+      "side": "reference"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 2300258958,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 119767040,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 53,
+            "copies": 1571,
+            "exact": 11,
+            "exact_cells": 2096,
+            "exact_worlds": 495,
+            "finish": 3,
+            "forced": 58,
+            "full": 32,
+            "sample_cells": 76928,
+            "sample_worlds": 20672,
+            "scores": 816,
+            "steps": 114,
+            "stop": 5,
+            "unique": 5
+          },
+          "sha256": {
+            "branches": "96609c59ed90afde1bf5aee7b4f13e08f97cef6413f0586ec1d349b9b92dbca2",
+            "matrices": "ab84fc70222fd9cd24f428dd8f8a1efaaf3fb299035d3d56f71e5a4e30bcdd11",
+            "posterior": "c7192871d7238071a7d96e69af435c2709982a68e465c4adca397df9e4f00d12",
+            "root": "54f2f69d993cf4c62dc0acb2d5e37ed555dfd322150790537d309847c9dcf0d3",
+            "worlds": "8fa89c63a41529d2edd08610c05ea850bcb779fec32417c6ea0738a50b2becb0"
+          }
+        },
+        "case": "dev6-packed",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 0,
+      "side": "reference"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1439784333,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 114720768,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 47,
+            "copies": 920,
+            "exact": 2,
+            "exact_cells": 968,
+            "exact_worlds": 258,
+            "finish": 6,
+            "forced": 40,
+            "full": 21,
+            "sample_cells": 60928,
+            "sample_worlds": 20544,
+            "scores": 715,
+            "steps": 93,
+            "stop": 16,
+            "unique": 8
+          },
+          "sha256": {
+            "branches": "7a2b7dbb6acfab426cf3780d714f525b6aa39c1edc0cbbd935cfac0bc865231f",
+            "matrices": "152bd354a8091d1ce56b24b5275ce17c3431452c95e351ec9891303ffae21b3d",
+            "posterior": "b4fc40212fc4f914da0c21bb237af24be971dd42925dd54edca766fbef4691d5",
+            "root": "12535f5aeac77434370f59075cbf2302f1e3ec04e9d6cf61eb8c288bf41236e6",
+            "worlds": "fea5ff69430c7c137d2e32f523fc53df06554e0fd51a68ef015c0807ce562c17"
+          }
+        },
+        "case": "dev6-packed",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 0,
+      "side": "reference"
+    },
+    {
+      "calls": 30,
+      "elapsed_ns": 1522355708,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 115507200,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 30,
+            "copies": 377,
+            "exact": 3,
+            "exact_cells": 768,
+            "exact_worlds": 168,
+            "finish": 3,
+            "forced": 34,
+            "full": 20,
+            "sample_cells": 49952,
+            "sample_worlds": 14432,
+            "scores": 455,
+            "single": 3,
+            "steps": 70,
+            "stop": 6,
+            "unique": 1
+          },
+          "sha256": {
+            "branches": "1078efd8ae143a4e1e16cb65d9d273e50246f981f45aa3942171489b9da63858",
+            "matrices": "8b9621efcfff57515ca9b98d59eacba582fe2a9d468146f5ceb747256f4eec52",
+            "posterior": "039e1dbd7268203124b0261d893837e2a78e43527424ce0273a155aebb188cc4",
+            "root": "896d3ea049d750f8b7f5586477d7237a817dd72c95c992b83056b33e9e2e5363",
+            "worlds": "49eeb4220d21a09ff08b7d9ea6c214cb5424453f704718f17156274ca95858be"
+          }
+        },
+        "case": "dev6",
+        "first": 92005001,
+        "games": [
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92005001,
+            "steps": 23
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92005002,
+            "steps": 14
+          },
+          {
+            "scores": [
+              1,
+              -1
+            ],
+            "seed": 92005003,
+            "steps": 18
+          },
+          {
+            "scores": [
+              6,
+              -6
+            ],
+            "seed": 92005004,
+            "steps": 15
+          }
+        ],
+        "rollouts": 49952,
+        "stop": 6,
+        "trace": "49ac8050aadcba2d332906c71b58bad853908e944fd36b5b262fd4017f2e8bc6"
+      },
+      "scores": 455,
+      "side": "review"
+    },
+    {
+      "calls": 53,
+      "elapsed_ns": 1899580666,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 133824512,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 53,
+            "copies": 1571,
+            "exact": 11,
+            "exact_cells": 2096,
+            "exact_worlds": 495,
+            "finish": 3,
+            "forced": 58,
+            "full": 32,
+            "sample_cells": 76928,
+            "sample_worlds": 20672,
+            "scores": 816,
+            "steps": 114,
+            "stop": 5,
+            "unique": 5
+          },
+          "sha256": {
+            "branches": "96609c59ed90afde1bf5aee7b4f13e08f97cef6413f0586ec1d349b9b92dbca2",
+            "matrices": "ab84fc70222fd9cd24f428dd8f8a1efaaf3fb299035d3d56f71e5a4e30bcdd11",
+            "posterior": "c7192871d7238071a7d96e69af435c2709982a68e465c4adca397df9e4f00d12",
+            "root": "54f2f69d993cf4c62dc0acb2d5e37ed555dfd322150790537d309847c9dcf0d3",
+            "worlds": "8fa89c63a41529d2edd08610c05ea850bcb779fec32417c6ea0738a50b2becb0"
+          }
+        },
+        "case": "dev6",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 816,
+      "side": "review"
+    },
+    {
+      "calls": 47,
+      "elapsed_ns": 1311075750,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 121323520,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 47,
+            "copies": 920,
+            "exact": 2,
+            "exact_cells": 968,
+            "exact_worlds": 258,
+            "finish": 6,
+            "forced": 40,
+            "full": 21,
+            "sample_cells": 60928,
+            "sample_worlds": 20544,
+            "scores": 715,
+            "steps": 93,
+            "stop": 16,
+            "unique": 8
+          },
+          "sha256": {
+            "branches": "7a2b7dbb6acfab426cf3780d714f525b6aa39c1edc0cbbd935cfac0bc865231f",
+            "matrices": "152bd354a8091d1ce56b24b5275ce17c3431452c95e351ec9891303ffae21b3d",
+            "posterior": "b4fc40212fc4f914da0c21bb237af24be971dd42925dd54edca766fbef4691d5",
+            "root": "12535f5aeac77434370f59075cbf2302f1e3ec04e9d6cf61eb8c288bf41236e6",
+            "worlds": "fea5ff69430c7c137d2e32f523fc53df06554e0fd51a68ef015c0807ce562c17"
+          }
+        },
+        "case": "dev6",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 715,
+      "side": "review"
+    },
+    {
+      "calls": 30,
+      "elapsed_ns": 935216167,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 112459776,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 30,
+            "copies": 377,
+            "exact": 3,
+            "exact_cells": 768,
+            "exact_worlds": 168,
+            "finish": 3,
+            "forced": 34,
+            "full": 20,
+            "sample_cells": 49952,
+            "sample_worlds": 14432,
+            "scores": 455,
+            "single": 3,
+            "steps": 70,
+            "stop": 6,
+            "unique": 1
+          },
+          "sha256": {
+            "branches": "1078efd8ae143a4e1e16cb65d9d273e50246f981f45aa3942171489b9da63858",
+            "matrices": "8b9621efcfff57515ca9b98d59eacba582fe2a9d468146f5ceb747256f4eec52",
+            "posterior": "039e1dbd7268203124b0261d893837e2a78e43527424ce0273a155aebb188cc4",
+            "root": "896d3ea049d750f8b7f5586477d7237a817dd72c95c992b83056b33e9e2e5363",
+            "worlds": "49eeb4220d21a09ff08b7d9ea6c214cb5424453f704718f17156274ca95858be"
+          }
+        },
+        "case": "dev6-packed",
+        "first": 92005001,
+        "games": [
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92005001,
+            "steps": 23
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92005002,
+            "steps": 14
+          },
+          {
+            "scores": [
+              1,
+              -1
+            ],
+            "seed": 92005003,
+            "steps": 18
+          },
+          {
+            "scores": [
+              6,
+              -6
+            ],
+            "seed": 92005004,
+            "steps": 15
+          }
+        ],
+        "rollouts": 49952,
+        "stop": 6,
+        "trace": "49ac8050aadcba2d332906c71b58bad853908e944fd36b5b262fd4017f2e8bc6"
+      },
+      "scores": 455,
+      "side": "review"
+    },
+    {
+      "calls": 53,
+      "elapsed_ns": 1672490125,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 129417216,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 53,
+            "copies": 1571,
+            "exact": 11,
+            "exact_cells": 2096,
+            "exact_worlds": 495,
+            "finish": 3,
+            "forced": 58,
+            "full": 32,
+            "sample_cells": 76928,
+            "sample_worlds": 20672,
+            "scores": 816,
+            "steps": 114,
+            "stop": 5,
+            "unique": 5
+          },
+          "sha256": {
+            "branches": "96609c59ed90afde1bf5aee7b4f13e08f97cef6413f0586ec1d349b9b92dbca2",
+            "matrices": "ab84fc70222fd9cd24f428dd8f8a1efaaf3fb299035d3d56f71e5a4e30bcdd11",
+            "posterior": "c7192871d7238071a7d96e69af435c2709982a68e465c4adca397df9e4f00d12",
+            "root": "54f2f69d993cf4c62dc0acb2d5e37ed555dfd322150790537d309847c9dcf0d3",
+            "worlds": "8fa89c63a41529d2edd08610c05ea850bcb779fec32417c6ea0738a50b2becb0"
+          }
+        },
+        "case": "dev6-packed",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 816,
+      "side": "review"
+    },
+    {
+      "calls": 47,
+      "elapsed_ns": 1154534208,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 114606080,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 47,
+            "copies": 920,
+            "exact": 2,
+            "exact_cells": 968,
+            "exact_worlds": 258,
+            "finish": 6,
+            "forced": 40,
+            "full": 21,
+            "sample_cells": 60928,
+            "sample_worlds": 20544,
+            "scores": 715,
+            "steps": 93,
+            "stop": 16,
+            "unique": 8
+          },
+          "sha256": {
+            "branches": "7a2b7dbb6acfab426cf3780d714f525b6aa39c1edc0cbbd935cfac0bc865231f",
+            "matrices": "152bd354a8091d1ce56b24b5275ce17c3431452c95e351ec9891303ffae21b3d",
+            "posterior": "b4fc40212fc4f914da0c21bb237af24be971dd42925dd54edca766fbef4691d5",
+            "root": "12535f5aeac77434370f59075cbf2302f1e3ec04e9d6cf61eb8c288bf41236e6",
+            "worlds": "fea5ff69430c7c137d2e32f523fc53df06554e0fd51a68ef015c0807ce562c17"
+          }
+        },
+        "case": "dev6-packed",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 715,
+      "side": "review"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1788334292,
+      "fallbacks": 53,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 133693440,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 53,
+            "copies": 1571,
+            "exact": 11,
+            "exact_cells": 2096,
+            "exact_worlds": 495,
+            "finish": 3,
+            "forced": 58,
+            "full": 32,
+            "sample_cells": 76928,
+            "sample_worlds": 20672,
+            "scores": 816,
+            "steps": 114,
+            "stop": 5,
+            "unique": 5
+          },
+          "sha256": {
+            "branches": "96609c59ed90afde1bf5aee7b4f13e08f97cef6413f0586ec1d349b9b92dbca2",
+            "matrices": "ab84fc70222fd9cd24f428dd8f8a1efaaf3fb299035d3d56f71e5a4e30bcdd11",
+            "posterior": "c7192871d7238071a7d96e69af435c2709982a68e465c4adca397df9e4f00d12",
+            "root": "54f2f69d993cf4c62dc0acb2d5e37ed555dfd322150790537d309847c9dcf0d3",
+            "worlds": "8fa89c63a41529d2edd08610c05ea850bcb779fec32417c6ea0738a50b2becb0"
+          }
+        },
+        "case": "dev6",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 0,
+      "side": "capacity"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 2255496250,
+      "fallbacks": 53,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 133824512,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 53,
+            "copies": 1571,
+            "exact": 11,
+            "exact_cells": 2096,
+            "exact_worlds": 495,
+            "finish": 3,
+            "forced": 58,
+            "full": 32,
+            "sample_cells": 76928,
+            "sample_worlds": 20672,
+            "scores": 816,
+            "steps": 114,
+            "stop": 5,
+            "unique": 5
+          },
+          "sha256": {
+            "branches": "96609c59ed90afde1bf5aee7b4f13e08f97cef6413f0586ec1d349b9b92dbca2",
+            "matrices": "ab84fc70222fd9cd24f428dd8f8a1efaaf3fb299035d3d56f71e5a4e30bcdd11",
+            "posterior": "c7192871d7238071a7d96e69af435c2709982a68e465c4adca397df9e4f00d12",
+            "root": "54f2f69d993cf4c62dc0acb2d5e37ed555dfd322150790537d309847c9dcf0d3",
+            "worlds": "8fa89c63a41529d2edd08610c05ea850bcb779fec32417c6ea0738a50b2becb0"
+          }
+        },
+        "case": "dev6",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 0,
+      "side": "missing"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1618838584,
+      "fallbacks": 53,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 128843776,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 53,
+            "copies": 1571,
+            "exact": 11,
+            "exact_cells": 2096,
+            "exact_worlds": 495,
+            "finish": 3,
+            "forced": 58,
+            "full": 32,
+            "sample_cells": 76928,
+            "sample_worlds": 20672,
+            "scores": 816,
+            "steps": 114,
+            "stop": 5,
+            "unique": 5
+          },
+          "sha256": {
+            "branches": "96609c59ed90afde1bf5aee7b4f13e08f97cef6413f0586ec1d349b9b92dbca2",
+            "matrices": "ab84fc70222fd9cd24f428dd8f8a1efaaf3fb299035d3d56f71e5a4e30bcdd11",
+            "posterior": "c7192871d7238071a7d96e69af435c2709982a68e465c4adca397df9e4f00d12",
+            "root": "54f2f69d993cf4c62dc0acb2d5e37ed555dfd322150790537d309847c9dcf0d3",
+            "worlds": "8fa89c63a41529d2edd08610c05ea850bcb779fec32417c6ea0738a50b2becb0"
+          }
+        },
+        "case": "dev6-packed",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 0,
+      "side": "capacity"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1727348833,
+      "fallbacks": 53,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 129286144,
+      "python": "3.12.12",
+      "result": {
+        "audit": {
+          "counts": {
+            "calls": 53,
+            "copies": 1571,
+            "exact": 11,
+            "exact_cells": 2096,
+            "exact_worlds": 495,
+            "finish": 3,
+            "forced": 58,
+            "full": 32,
+            "sample_cells": 76928,
+            "sample_worlds": 20672,
+            "scores": 816,
+            "steps": 114,
+            "stop": 5,
+            "unique": 5
+          },
+          "sha256": {
+            "branches": "96609c59ed90afde1bf5aee7b4f13e08f97cef6413f0586ec1d349b9b92dbca2",
+            "matrices": "ab84fc70222fd9cd24f428dd8f8a1efaaf3fb299035d3d56f71e5a4e30bcdd11",
+            "posterior": "c7192871d7238071a7d96e69af435c2709982a68e465c4adca397df9e4f00d12",
+            "root": "54f2f69d993cf4c62dc0acb2d5e37ed555dfd322150790537d309847c9dcf0d3",
+            "worlds": "8fa89c63a41529d2edd08610c05ea850bcb779fec32417c6ea0738a50b2becb0"
+          }
+        },
+        "case": "dev6-packed",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 0,
+      "side": "missing"
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1337557375,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 115261440,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 0,
+      "setup_ns": 10667709,
+      "side": "original",
+      "timing": {
+        "p50_ns": 32583,
+        "p95_ns": 79639709,
+        "p99_ns": 102130291,
+        "samples_ns": [
+          36856791,
+          69288458,
+          21032125,
+          20673334,
+          5768666,
+          26333,
+          13292,
+          12250,
+          14779750,
+          33708,
+          13281292,
+          25292,
+          10000,
+          6885083,
+          9216167,
+          16167,
+          8958,
+          14455417,
+          17625,
+          6470083,
+          7917,
+          273417,
+          5167,
+          300417,
+          4625,
+          208459,
+          6584,
+          7041,
+          105994750,
+          71966375,
+          27750,
+          11166,
+          80179709,
+          35333,
+          79639709,
+          6250500,
+          17416,
+          4653542,
+          15750,
+          3070083,
+          9417,
+          3190792,
+          13666,
+          7250,
+          9542,
+          4208,
+          62014250,
+          27667,
+          21922458,
+          10000,
+          103208,
+          884083,
+          9542,
+          8709,
+          7042,
+          65373000,
+          34166,
+          159042,
+          13000,
+          92292,
+          7666,
+          10375,
+          13136417,
+          19000,
+          2172833,
+          16334,
+          15750,
+          102130291,
+          32583,
+          78799458,
+          7495666,
+          39480833,
+          5014708,
+          21250,
+          4992667,
+          9792,
+          13417,
+          5500,
+          11899916,
+          24542,
+          13190875,
+          11584,
+          530792,
+          5875,
+          279500,
+          5208,
+          288125,
+          6042,
+          3959,
+          84438625,
+          23936625,
+          54625,
+          99632708,
+          31583,
+          40079041,
+          22680875,
+          31000,
+          13750,
+          5885084,
+          10904250,
+          21875,
+          13125,
+          106292,
+          7334,
+          8875,
+          16500,
+          10333,
+          9183625,
+          20375,
+          2724917,
+          7000,
+          73417,
+          15208,
+          7958
+        ],
+        "total_ns": 1304965793
+      }
+    },
+    {
+      "calls": 53,
+      "elapsed_ns": 1432805500,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 115523584,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 816,
+      "setup_ns": 11508250,
+      "side": "candidate",
+      "timing": {
+        "p50_ns": 30042,
+        "p95_ns": 89761083,
+        "p99_ns": 106080584,
+        "samples_ns": [
+          40481875,
+          89761083,
+          22397625,
+          21237250,
+          4559750,
+          23167,
+          13583,
+          13083,
+          13957625,
+          32167,
+          10438375,
+          20542,
+          9792,
+          7022958,
+          9370583,
+          15167,
+          8958,
+          35141458,
+          23333,
+          6960208,
+          9833,
+          299833,
+          5667,
+          261958,
+          5041,
+          220541,
+          7125,
+          7333,
+          131241625,
+          74115083,
+          30042,
+          11958,
+          104302958,
+          38625,
+          97760500,
+          3759292,
+          14459,
+          4881375,
+          18375,
+          3450875,
+          10917,
+          3613125,
+          16292,
+          8500,
+          11084,
+          5125,
+          66430042,
+          24542,
+          22712542,
+          10042,
+          104917,
+          929834,
+          10292,
+          9417,
+          7750,
+          68236333,
+          35375,
+          160417,
+          12792,
+          148000,
+          8583,
+          11625,
+          27751875,
+          25834,
+          2410834,
+          18875,
+          18458,
+          106080584,
+          32708,
+          98431792,
+          7869041,
+          32400125,
+          4876500,
+          14458,
+          4569417,
+          8917,
+          12667,
+          5458,
+          6265291,
+          8708,
+          10914000,
+          9292,
+          517958,
+          5917,
+          275875,
+          5250,
+          274666,
+          6084,
+          3792,
+          63888583,
+          14754542,
+          21416,
+          69471500,
+          29167,
+          25869208,
+          27965500,
+          26250,
+          13583,
+          10699708,
+          19508209,
+          19291,
+          12916,
+          84500,
+          7041,
+          8084,
+          9292,
+          9958,
+          9207333,
+          20958,
+          2682208,
+          6667,
+          56917,
+          13791,
+          6917
+        ],
+        "total_ns": 1391656541
+      }
+    },
+    {
+      "calls": 47,
+      "elapsed_ns": 903042459,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 110936064,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 715,
+      "setup_ns": 17544792,
+      "side": "candidate",
+      "timing": {
+        "p50_ns": 57250,
+        "p95_ns": 67859958,
+        "p99_ns": 79450333,
+        "samples_ns": [
+          74305584,
+          28075625,
+          32458,
+          18708,
+          14120291,
+          6272333,
+          15041,
+          8266458,
+          5722167,
+          3419750,
+          15208,
+          2821167,
+          12000,
+          519125,
+          7292,
+          50542,
+          5125,
+          6583,
+          6725667,
+          74416,
+          12459,
+          8375,
+          19353042,
+          29083,
+          11875,
+          11542,
+          29416,
+          9988083,
+          26791,
+          3314750,
+          10667,
+          126291,
+          14667,
+          11166,
+          72346083,
+          22668750,
+          33500,
+          13583,
+          28156459,
+          15282500,
+          8947000,
+          21875,
+          4933667,
+          9770250,
+          3496250,
+          16875,
+          3702208,
+          9375,
+          16792,
+          23178125,
+          29041,
+          4376125,
+          13000,
+          65833,
+          42017834,
+          18791,
+          14250,
+          13541,
+          76017500,
+          33416,
+          14833,
+          79450333,
+          170625,
+          13208,
+          5216292,
+          16291,
+          3730750,
+          19375,
+          69166,
+          8333,
+          7916,
+          285125,
+          52349167,
+          12951042,
+          18750375,
+          5052292,
+          17250,
+          10459,
+          8833,
+          116625,
+          7375,
+          7709,
+          57886417,
+          67859958,
+          19872291,
+          23833,
+          23281125,
+          57250,
+          9027834,
+          23583,
+          8445834,
+          12791,
+          32250
+        ],
+        "total_ns": 863422910
+      }
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1008189375,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 110772224,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 0,
+      "setup_ns": 10670916,
+      "side": "original",
+      "timing": {
+        "p50_ns": 67208,
+        "p95_ns": 65475500,
+        "p99_ns": 90702958,
+        "samples_ns": [
+          73326708,
+          28058250,
+          30292,
+          18125,
+          13657375,
+          6323208,
+          15000,
+          8209625,
+          5669625,
+          3398416,
+          13583,
+          2785791,
+          12584,
+          531750,
+          7584,
+          67208,
+          5375,
+          6500,
+          17471042,
+          422292,
+          38083,
+          24292,
+          16569208,
+          30291,
+          12750,
+          12000,
+          26541,
+          19599208,
+          29459,
+          3455542,
+          12167,
+          86292,
+          15250,
+          11084,
+          90702958,
+          18336334,
+          29709,
+          13041,
+          39968584,
+          15879125,
+          9099084,
+          17917,
+          4879792,
+          14959208,
+          5408541,
+          21500,
+          3538083,
+          9167,
+          16333,
+          22826208,
+          25000,
+          4368459,
+          15500,
+          87334,
+          65475500,
+          49083,
+          37334,
+          33333,
+          80836500,
+          39708,
+          15041,
+          85575208,
+          151666,
+          12541,
+          5211542,
+          16459,
+          3772542,
+          18791,
+          77250,
+          7208,
+          7209,
+          256416,
+          47032209,
+          20094167,
+          19663584,
+          5052584,
+          16417,
+          10291,
+          8958,
+          129250,
+          7708,
+          7792,
+          64150875,
+          63910792,
+          19399167,
+          23291,
+          24816084,
+          33000,
+          21742416,
+          32292,
+          17593958,
+          13208,
+          30458
+        ],
+        "total_ns": 975516209
+      }
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1221276667,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 110804992,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6-packed",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 0,
+      "setup_ns": 18710791,
+      "side": "original",
+      "timing": {
+        "p50_ns": 31458,
+        "p95_ns": 70294042,
+        "p99_ns": 102419000,
+        "samples_ns": [
+          39988209,
+          85454833,
+          16171875,
+          19252125,
+          2737709,
+          19541,
+          13333,
+          12709,
+          12265500,
+          35042,
+          7635083,
+          20458,
+          9250,
+          5997709,
+          8523292,
+          20458,
+          9375,
+          16938583,
+          19916,
+          14441500,
+          22250,
+          5396541,
+          10375,
+          318250,
+          6500,
+          244625,
+          10500,
+          9333,
+          107900541,
+          62124958,
+          24667,
+          10791,
+          83045750,
+          37250,
+          81011209,
+          2257875,
+          13459,
+          2743167,
+          12584,
+          1787833,
+          10292,
+          1765125,
+          15459,
+          7750,
+          10333,
+          4833,
+          61137875,
+          24209,
+          20877917,
+          10375,
+          100875,
+          936791,
+          10625,
+          12458,
+          7708,
+          64410125,
+          83292,
+          412583,
+          31458,
+          228709,
+          26500,
+          54417,
+          16893333,
+          24625,
+          1001375,
+          18291,
+          18083,
+          102419000,
+          26667,
+          67904375,
+          11943917,
+          29143291,
+          5334167,
+          18500,
+          2914958,
+          8709,
+          13083,
+          5500,
+          6355709,
+          7125,
+          10158209,
+          8917,
+          517459,
+          6708,
+          295000,
+          5584,
+          284042,
+          7167,
+          4667,
+          59728375,
+          12517292,
+          18166,
+          70294042,
+          27792,
+          22266125,
+          13257417,
+          19792,
+          12291,
+          3708917,
+          6142209,
+          16625,
+          12125,
+          58208,
+          8083,
+          7750,
+          9292,
+          9417,
+          7321375,
+          17958,
+          1204292,
+          6458,
+          47250,
+          15125,
+          6708
+        ],
+        "total_ns": 1178806212
+      }
+    },
+    {
+      "calls": 53,
+      "elapsed_ns": 1278501500,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 110886912,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6-packed",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 816,
+      "setup_ns": 11456291,
+      "side": "candidate",
+      "timing": {
+        "p50_ns": 30417,
+        "p95_ns": 78876417,
+        "p99_ns": 118606208,
+        "samples_ns": [
+          32448625,
+          78876417,
+          18272500,
+          34908125,
+          2783625,
+          19417,
+          17125,
+          33750,
+          15795333,
+          31083,
+          7776334,
+          21250,
+          9292,
+          11046542,
+          9786042,
+          21583,
+          9083,
+          19963416,
+          19083,
+          6976250,
+          9042,
+          300041,
+          6458,
+          264375,
+          5750,
+          212792,
+          11042,
+          8000,
+          119825041,
+          82691500,
+          29417,
+          11916,
+          81843333,
+          37083,
+          118606208,
+          2287333,
+          13417,
+          2799709,
+          12667,
+          1816667,
+          14375,
+          1791792,
+          16083,
+          8000,
+          10833,
+          5125,
+          56587375,
+          22375,
+          20516458,
+          9000,
+          91041,
+          941833,
+          9167,
+          10833,
+          7416,
+          66401542,
+          36750,
+          153583,
+          12542,
+          85208,
+          9000,
+          10792,
+          11447958,
+          19292,
+          958959,
+          16833,
+          16416,
+          115053333,
+          30417,
+          75001458,
+          5816875,
+          24525291,
+          3239083,
+          14458,
+          2870250,
+          8333,
+          12417,
+          5250,
+          6073917,
+          7958,
+          18104750,
+          10583,
+          508000,
+          7042,
+          351000,
+          6375,
+          284666,
+          7250,
+          4750,
+          54297500,
+          12526042,
+          17542,
+          58052041,
+          24000,
+          21168500,
+          19352667,
+          22584,
+          12959,
+          3719208,
+          6115458,
+          17459,
+          13000,
+          57000,
+          7917,
+          8250,
+          10000,
+          9834,
+          7308333,
+          15750,
+          1189167,
+          6625,
+          45542,
+          15666,
+          7292
+        ],
+        "total_ns": 1244781039
+      }
+    },
+    {
+      "calls": 47,
+      "elapsed_ns": 821094667,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 105545728,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6-packed",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 715,
+      "setup_ns": 11119083,
+      "side": "candidate",
+      "timing": {
+        "p50_ns": 41084,
+        "p95_ns": 62156708,
+        "p99_ns": 81090875,
+        "samples_ns": [
+          66825542,
+          25734458,
+          26541,
+          15500,
+          11447250,
+          4578542,
+          14541,
+          6387916,
+          4476000,
+          2003042,
+          13750,
+          1536000,
+          10667,
+          497292,
+          8417,
+          51209,
+          6334,
+          7416,
+          5056625,
+          58500,
+          11833,
+          8125,
+          8837000,
+          20375,
+          9541,
+          10208,
+          21541,
+          16374000,
+          26250,
+          2029042,
+          11834,
+          56375,
+          15375,
+          10458,
+          72937583,
+          12175750,
+          21958,
+          11125,
+          36857958,
+          13304958,
+          6931500,
+          20250,
+          3197583,
+          7600916,
+          1580167,
+          15000,
+          1893500,
+          9750,
+          14750,
+          21193459,
+          20917,
+          2918917,
+          12375,
+          60750,
+          47149917,
+          19792,
+          16416,
+          14166,
+          67981125,
+          30625,
+          15166,
+          81090875,
+          137417,
+          13834,
+          3701000,
+          18500,
+          2209792,
+          19125,
+          41084,
+          9875,
+          7500,
+          265333,
+          49362042,
+          10629791,
+          16573792,
+          3239875,
+          16625,
+          9708,
+          8250,
+          122583,
+          8875,
+          7709,
+          62156708,
+          61995167,
+          22561458,
+          22625,
+          15093125,
+          22916,
+          5739000,
+          20292,
+          1833209,
+          9416,
+          23125
+        ],
+        "total_ns": 789174498
+      }
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 820910250,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 105086976,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6-packed",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 0,
+      "setup_ns": 10336916,
+      "side": "original",
+      "timing": {
+        "p50_ns": 47666,
+        "p95_ns": 59804958,
+        "p99_ns": 86274500,
+        "samples_ns": [
+          59804958,
+          28280084,
+          27709,
+          15834,
+          11433083,
+          4381042,
+          13209,
+          6145875,
+          3727333,
+          1946125,
+          11875,
+          1519334,
+          11042,
+          512167,
+          8708,
+          68917,
+          6833,
+          7416,
+          5302584,
+          69125,
+          12000,
+          8375,
+          8838083,
+          19459,
+          9125,
+          9709,
+          21208,
+          7710708,
+          24208,
+          1947125,
+          10791,
+          58375,
+          14208,
+          9667,
+          77122584,
+          13583291,
+          62667,
+          31500,
+          30561333,
+          13153208,
+          7324250,
+          23333,
+          3263875,
+          7588917,
+          1598208,
+          15750,
+          1879792,
+          8625,
+          13500,
+          20758625,
+          23625,
+          2928625,
+          11916,
+          47666,
+          54771708,
+          21042,
+          15792,
+          13917,
+          74972375,
+          31375,
+          15333,
+          86274500,
+          130125,
+          12541,
+          3479584,
+          16500,
+          2049833,
+          16833,
+          40833,
+          9000,
+          7125,
+          251709,
+          52149375,
+          10872583,
+          16712500,
+          3317250,
+          15875,
+          10000,
+          8333,
+          179666,
+          8084,
+          8333,
+          61266875,
+          47042125,
+          26550209,
+          22584,
+          15051125,
+          22917,
+          5738167,
+          20375,
+          1823458,
+          9833,
+          22833
+        ],
+        "total_ns": 784970209
+      }
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 839066208,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 105365504,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6-packed",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 0,
+      "setup_ns": 10165834,
+      "side": "original",
+      "timing": {
+        "p50_ns": 63875,
+        "p95_ns": 66080417,
+        "p99_ns": 80047250,
+        "samples_ns": [
+          66080417,
+          24787250,
+          28500,
+          15667,
+          11516916,
+          4507958,
+          14791,
+          6467458,
+          3903917,
+          1987959,
+          12375,
+          1561833,
+          12167,
+          516209,
+          8834,
+          68375,
+          7083,
+          7292,
+          5385208,
+          71916,
+          12417,
+          8542,
+          9239042,
+          20209,
+          9833,
+          10042,
+          22417,
+          15478167,
+          32083,
+          2094625,
+          13166,
+          66625,
+          15708,
+          11041,
+          80047250,
+          11722625,
+          22000,
+          10708,
+          24541417,
+          12817708,
+          6746250,
+          17042,
+          4957916,
+          21013667,
+          1684042,
+          16709,
+          1903208,
+          9041,
+          14167,
+          21337209,
+          24375,
+          2965167,
+          13542,
+          52042,
+          47227375,
+          17958,
+          15542,
+          13459,
+          72983125,
+          75417,
+          36959,
+          77200250,
+          128333,
+          12084,
+          6328750,
+          24583,
+          2119458,
+          17833,
+          42875,
+          9458,
+          7125,
+          253208,
+          49205208,
+          10582291,
+          16508500,
+          3180792,
+          13708,
+          9834,
+          8000,
+          170000,
+          8125,
+          7625,
+          68564750,
+          54636458,
+          25194375,
+          25125,
+          14792958,
+          21833,
+          7554583,
+          54583,
+          5159250,
+          25083,
+          63875
+        ],
+        "total_ns": 806212875
+      }
+    },
+    {
+      "calls": 47,
+      "elapsed_ns": 869168833,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 105545728,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6-packed",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 715,
+      "setup_ns": 16069583,
+      "side": "candidate",
+      "timing": {
+        "p50_ns": 56875,
+        "p95_ns": 67306375,
+        "p99_ns": 82714584,
+        "samples_ns": [
+          68240125,
+          21868584,
+          60959,
+          38542,
+          17417750,
+          5204542,
+          17000,
+          6524166,
+          4037625,
+          2010167,
+          15875,
+          1579084,
+          12250,
+          535291,
+          9000,
+          54542,
+          7125,
+          7333,
+          5424667,
+          69084,
+          12292,
+          8584,
+          9220625,
+          19333,
+          9250,
+          9709,
+          22041,
+          8011833,
+          25291,
+          2029750,
+          13333,
+          60834,
+          14791,
+          9791,
+          76727375,
+          12043666,
+          22292,
+          11000,
+          39991625,
+          13134167,
+          10570584,
+          25042,
+          3353125,
+          7873750,
+          1629792,
+          16500,
+          1919666,
+          8542,
+          13625,
+          21508500,
+          24250,
+          2982208,
+          12416,
+          56875,
+          39935292,
+          19875,
+          15292,
+          13167,
+          74915875,
+          32958,
+          15042,
+          82714584,
+          124291,
+          12250,
+          3466625,
+          18792,
+          2107708,
+          19125,
+          40167,
+          9375,
+          6834,
+          249125,
+          62394375,
+          16038667,
+          18316750,
+          3353125,
+          18625,
+          10250,
+          21542,
+          159459,
+          9375,
+          10292,
+          67306375,
+          48245666,
+          25632125,
+          57500,
+          23013792,
+          28333,
+          5702875,
+          18750,
+          1800750,
+          9458,
+          22750
+        ],
+        "total_ns": 820413379
+      }
+    },
+    {
+      "calls": 53,
+      "elapsed_ns": 1248947750,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 110673920,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6-packed",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 816,
+      "setup_ns": 11310625,
+      "side": "candidate",
+      "timing": {
+        "p50_ns": 26875,
+        "p95_ns": 70244416,
+        "p99_ns": 110334125,
+        "samples_ns": [
+          31867333,
+          69985792,
+          18347625,
+          31582416,
+          2842250,
+          19250,
+          13291,
+          13000,
+          12553458,
+          32041,
+          7694625,
+          20250,
+          9250,
+          5310542,
+          7689750,
+          18250,
+          8667,
+          14928500,
+          18459,
+          6816084,
+          8250,
+          292500,
+          6416,
+          255500,
+          5667,
+          215458,
+          9750,
+          7667,
+          118987250,
+          57069625,
+          24667,
+          10917,
+          101592917,
+          83458,
+          106050667,
+          2277042,
+          12875,
+          2758625,
+          12667,
+          1815250,
+          11209,
+          1822917,
+          19625,
+          8042,
+          11042,
+          5084,
+          48206541,
+          25375,
+          21078625,
+          10166,
+          100666,
+          939583,
+          10167,
+          11792,
+          7417,
+          70244416,
+          38583,
+          158250,
+          12417,
+          85333,
+          8875,
+          11333,
+          11355583,
+          19459,
+          955458,
+          16917,
+          16459,
+          110334125,
+          31750,
+          87619625,
+          5778208,
+          24976291,
+          3333459,
+          12917,
+          2876000,
+          8042,
+          14125,
+          5125,
+          11122000,
+          20584,
+          11924625,
+          10208,
+          483584,
+          6834,
+          340542,
+          6209,
+          281083,
+          7416,
+          4250,
+          53782791,
+          12555500,
+          19167,
+          66066417,
+          26875,
+          24828125,
+          13265750,
+          20500,
+          12750,
+          3780125,
+          6156625,
+          16083,
+          12791,
+          54958,
+          8083,
+          8209,
+          10125,
+          9584,
+          7275125,
+          18375,
+          1196792,
+          6917,
+          44917,
+          15875,
+          7125
+        ],
+        "total_ns": 1204855921
+      }
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1203310042,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 110477312,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6-packed",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 0,
+      "setup_ns": 10188208,
+      "side": "original",
+      "timing": {
+        "p50_ns": 41083,
+        "p95_ns": 67798000,
+        "p99_ns": 105075375,
+        "samples_ns": [
+          30734208,
+          75053542,
+          23635583,
+          19390417,
+          6116208,
+          57917,
+          34958,
+          34333,
+          14237916,
+          32167,
+          7741917,
+          19875,
+          9459,
+          11941375,
+          11193250,
+          21959,
+          8542,
+          15058375,
+          20209,
+          6804917,
+          8625,
+          301625,
+          6334,
+          259583,
+          5417,
+          221083,
+          9209,
+          7542,
+          105075375,
+          63769167,
+          27833,
+          12000,
+          80205250,
+          31875,
+          82374000,
+          2292833,
+          12500,
+          2746208,
+          12083,
+          1796000,
+          10458,
+          1793375,
+          17584,
+          7917,
+          10209,
+          5083,
+          58255833,
+          49792,
+          25863958,
+          10542,
+          109250,
+          929250,
+          10209,
+          11125,
+          7875,
+          66168208,
+          35791,
+          158166,
+          12250,
+          88750,
+          8875,
+          11250,
+          11354167,
+          22333,
+          964958,
+          16709,
+          15750,
+          110748083,
+          28041,
+          67798000,
+          5750792,
+          31882625,
+          3466916,
+          16959,
+          2943500,
+          9042,
+          14167,
+          5125,
+          6149625,
+          7958,
+          10148084,
+          9375,
+          516625,
+          6458,
+          292208,
+          5958,
+          278583,
+          7041,
+          4416,
+          55050875,
+          19072792,
+          21292,
+          59295208,
+          74459,
+          26984042,
+          13299875,
+          19333,
+          11958,
+          3625958,
+          6106250,
+          16000,
+          12042,
+          58208,
+          7917,
+          7625,
+          9333,
+          9500,
+          11580750,
+          53916,
+          4121584,
+          21708,
+          172209,
+          41083,
+          20417
+        ],
+        "total_ns": 1167055251
+      }
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 935728291,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 110919680,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 0,
+      "setup_ns": 10631666,
+      "side": "original",
+      "timing": {
+        "p50_ns": 67666,
+        "p95_ns": 69401042,
+        "p99_ns": 91218291,
+        "samples_ns": [
+          69401042,
+          36327542,
+          32166,
+          16791,
+          13260750,
+          6406708,
+          16583,
+          8228792,
+          5678083,
+          3423375,
+          14709,
+          2814042,
+          12250,
+          544875,
+          7584,
+          67666,
+          5250,
+          6542,
+          6857292,
+          98958,
+          12542,
+          8292,
+          11429667,
+          23875,
+          9833,
+          10167,
+          21917,
+          9786583,
+          26375,
+          3427750,
+          11458,
+          80416,
+          14291,
+          10542,
+          79908250,
+          14604041,
+          27709,
+          12500,
+          42203917,
+          15400250,
+          8942542,
+          22333,
+          4909250,
+          9515875,
+          3198542,
+          16000,
+          9520125,
+          11709,
+          24125,
+          30224209,
+          26208,
+          4404791,
+          15334,
+          83458,
+          40085917,
+          19875,
+          14833,
+          14250,
+          91218291,
+          36041,
+          15208,
+          89956000,
+          155916,
+          12833,
+          5201250,
+          16958,
+          3717084,
+          17417,
+          76125,
+          7375,
+          7833,
+          258000,
+          52826042,
+          13181750,
+          18873583,
+          5099875,
+          18292,
+          10125,
+          8666,
+          137375,
+          8000,
+          7833,
+          73023834,
+          49756541,
+          19299792,
+          20500,
+          24278583,
+          24209,
+          7720042,
+          21000,
+          8177833,
+          11875,
+          28500
+        ],
+        "total_ns": 904531332
+      }
+    },
+    {
+      "calls": 47,
+      "elapsed_ns": 931293708,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 110739456,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6",
+        "first": 92042001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92042001,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -10,
+              10
+            ],
+            "seed": 92042002,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92042003,
+            "steps": 7
+          },
+          {
+            "scores": [
+              9,
+              -9
+            ],
+            "seed": 92042004,
+            "steps": 15
+          },
+          {
+            "scores": [
+              14,
+              -14
+            ],
+            "seed": 92042005,
+            "steps": 9
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92042006,
+            "steps": 13
+          },
+          {
+            "scores": [
+              -9,
+              9
+            ],
+            "seed": 92042007,
+            "steps": 11
+          },
+          {
+            "scores": [
+              -13,
+              13
+            ],
+            "seed": 92042008,
+            "steps": 11
+          }
+        ],
+        "rollouts": 60928,
+        "stop": 16,
+        "trace": "3a4052dcbf5109d4a0c79e10f487a739d1d5d1b92a6f8cfcd57b0f46113bb52f"
+      },
+      "scores": 715,
+      "setup_ns": 11232708,
+      "side": "candidate",
+      "timing": {
+        "p50_ns": 57125,
+        "p95_ns": 68473042,
+        "p99_ns": 91719291,
+        "samples_ns": [
+          76080125,
+          20546959,
+          26750,
+          17459,
+          13356792,
+          6347667,
+          18417,
+          8260584,
+          5710875,
+          3357209,
+          14041,
+          2814417,
+          13625,
+          504250,
+          7333,
+          57125,
+          4834,
+          6541,
+          6785208,
+          74541,
+          12125,
+          8583,
+          11447209,
+          21792,
+          10500,
+          10667,
+          22083,
+          9698625,
+          23958,
+          3304250,
+          10458,
+          118666,
+          14375,
+          10584,
+          91719291,
+          14223625,
+          24625,
+          13125,
+          27058417,
+          15194833,
+          8832417,
+          21750,
+          4954500,
+          19933667,
+          3348083,
+          18625,
+          3452042,
+          8625,
+          15125,
+          22962834,
+          24375,
+          4333625,
+          12916,
+          65375,
+          50141041,
+          18709,
+          14083,
+          13250,
+          70301584,
+          30292,
+          14042,
+          85124083,
+          128625,
+          12042,
+          5168417,
+          15125,
+          3684209,
+          17125,
+          61708,
+          7541,
+          7208,
+          277750,
+          45357708,
+          27334666,
+          35679625,
+          5300666,
+          19917,
+          11042,
+          8666,
+          128167,
+          7667,
+          8375,
+          68473042,
+          57290333,
+          26551458,
+          20708,
+          17286250,
+          25042,
+          7568375,
+          20917,
+          8196583,
+          11667,
+          29375
+        ],
+        "total_ns": 899303585
+      }
+    },
+    {
+      "calls": 53,
+      "elapsed_ns": 1321114125,
+      "fallbacks": 0,
+      "library": "cc511407a76c6f9664969cce7467c4fdd208ef719f2faea3bb52a2f3faf0d566",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 115671040,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 816,
+      "setup_ns": 11156125,
+      "side": "candidate",
+      "timing": {
+        "p50_ns": 41500,
+        "p95_ns": 77240042,
+        "p99_ns": 115650625,
+        "samples_ns": [
+          33371833,
+          87131291,
+          16152542,
+          29285792,
+          4619125,
+          23459,
+          14000,
+          12875,
+          15311042,
+          33959,
+          15169416,
+          23417,
+          10541,
+          7184625,
+          14286583,
+          46125,
+          74791,
+          19770375,
+          22708,
+          7253375,
+          10459,
+          311458,
+          5666,
+          264291,
+          5042,
+          221208,
+          7125,
+          7375,
+          120177584,
+          68998959,
+          27792,
+          11416,
+          77240042,
+          35541,
+          85101459,
+          3715958,
+          13834,
+          4421667,
+          16625,
+          3103375,
+          11125,
+          3230209,
+          16292,
+          7167,
+          9334,
+          4209,
+          60265250,
+          26625,
+          32453375,
+          15000,
+          139833,
+          1945667,
+          46375,
+          29875,
+          35375,
+          64676333,
+          41500,
+          184708,
+          13667,
+          154583,
+          8750,
+          12250,
+          13394125,
+          21166,
+          2378167,
+          17666,
+          17625,
+          115650625,
+          67417,
+          86861958,
+          7706083,
+          34811334,
+          4852042,
+          14917,
+          4593916,
+          9333,
+          12500,
+          5458,
+          5952583,
+          8458,
+          10271542,
+          9833,
+          516750,
+          6000,
+          274167,
+          4750,
+          274208,
+          5750,
+          4000,
+          61406375,
+          14681042,
+          20834,
+          67789292,
+          31583,
+          23313209,
+          29713042,
+          24500,
+          13166,
+          5598542,
+          7960875,
+          18958,
+          12833,
+          82959,
+          6833,
+          8042,
+          9125,
+          9916,
+          9080833,
+          16875,
+          2634917,
+          6000,
+          51708,
+          14750,
+          7209
+        ],
+        "total_ns": 1287078043
+      }
+    },
+    {
+      "calls": 0,
+      "elapsed_ns": 1305151750,
+      "fallbacks": 0,
+      "library": null,
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "originals": {
+        "compact/cache/player.so": "d9b1a35d8619e73961f163d3d52d2ea68dc0ec1549a1494f93ecdd935510ab55",
+        "gpu/cache/sample_fast.so": "ed101995b40d93f54c66d1757507c23527dec7cfde3fde9fc21186662435ef6e",
+        "v11/cache/ending.so": "52d984b79d42bedb8e2518abc29f2cdb0e2c61fbd5f890b8f7f0f51a6c4b485a",
+        "v11/cache/posterior-*.so": "446c938d97351a3769a7796198b6979a40d17297d7eb01534c8286ce55547437",
+        "v12/cache/accel-*.so": "3a8cd039617138fdfe3a95765e2cbe59d186f0caaeaf90f8179daed21184fc1c",
+        "v13/cache/features-*.so": "b39ca6c9e87d1b0eac27fd35a5be95103ece74b5c7aadf1a7757666582ad34b2",
+        "v14_data/cache/signal-*.so": "aa75b3aea8a7718e007520d775fc1378ce764ced8afd1ce635e4595706f65cb8"
+      },
+      "peak_rss_bytes": 115490816,
+      "python": "3.12.12",
+      "result": {
+        "case": "dev6",
+        "first": 92041001,
+        "games": [
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041001,
+            "steps": 28
+          },
+          {
+            "scores": [
+              2,
+              -2
+            ],
+            "seed": 92041002,
+            "steps": 18
+          },
+          {
+            "scores": [
+              13,
+              -13
+            ],
+            "seed": 92041003,
+            "steps": 9
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041004,
+            "steps": 7
+          },
+          {
+            "scores": [
+              30,
+              -30
+            ],
+            "seed": 92041005,
+            "steps": 5
+          },
+          {
+            "scores": [
+              -2,
+              2
+            ],
+            "seed": 92041006,
+            "steps": 22
+          },
+          {
+            "scores": [
+              10,
+              -10
+            ],
+            "seed": 92041007,
+            "steps": 18
+          },
+          {
+            "scores": [
+              -30,
+              30
+            ],
+            "seed": 92041008,
+            "steps": 7
+          }
+        ],
+        "rollouts": 76928,
+        "stop": 5,
+        "trace": "ba489632d8fb8688b32ec28b9da3d38cd1abd0e659a3ee688b30a2d2ad043ad4"
+      },
+      "scores": 0,
+      "setup_ns": 13474792,
+      "side": "original",
+      "timing": {
+        "p50_ns": 29708,
+        "p95_ns": 70003292,
+        "p99_ns": 104916542,
+        "samples_ns": [
+          38347916,
+          61438416,
+          13825083,
+          32343875,
+          4932041,
+          22458,
+          13333,
+          12458,
+          26127708,
+          42375,
+          9725167,
+          24458,
+          10334,
+          9587458,
+          9985458,
+          19125,
+          9875,
+          19025000,
+          29125,
+          6752625,
+          10042,
+          287333,
+          4917,
+          309709,
+          4833,
+          215250,
+          6959,
+          7292,
+          104916542,
+          68599292,
+          29708,
+          11667,
+          103681791,
+          34167,
+          89088333,
+          3649416,
+          13125,
+          4533959,
+          13042,
+          3129958,
+          9250,
+          3348208,
+          15583,
+          7834,
+          10333,
+          4583,
+          49222209,
+          22542,
+          29196791,
+          12291,
+          131667,
+          927541,
+          10709,
+          10417,
+          7709,
+          70003292,
+          38917,
+          182334,
+          13875,
+          103292,
+          8125,
+          11459,
+          13488375,
+          19917,
+          2335541,
+          18292,
+          17833,
+          110604833,
+          29500,
+          80241458,
+          7664542,
+          39136583,
+          4850167,
+          14875,
+          4905875,
+          9459,
+          12500,
+          5833,
+          6169500,
+          8958,
+          10264584,
+          10125,
+          518750,
+          5958,
+          279125,
+          5042,
+          284541,
+          6000,
+          3833,
+          59490250,
+          21267750,
+          24209,
+          67020875,
+          63917,
+          32851709,
+          15551542,
+          23250,
+          13125,
+          5661459,
+          7967375,
+          18042,
+          13166,
+          97041,
+          13208,
+          8125,
+          8875,
+          10500,
+          9065208,
+          18000,
+          2700542,
+          6166,
+          69833,
+          14208,
+          7083
+        ],
+        "total_ns": 1267018041
+      }
+    }
+  ]
+}

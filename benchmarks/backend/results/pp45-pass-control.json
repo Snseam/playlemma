@@ -1,0 +1,108 @@
+[
+  {
+    "calls": 1802,
+    "decisions": 21,
+    "final_sha256": "a585f83c0a47424cb88ce207de86bb51e7127a92c732a26fe96fc97ced0413a0",
+    "first": 92006001,
+    "games": [
+      {
+        "scores": [
+          -20,
+          20
+        ],
+        "seed": 92006001,
+        "steps": 17
+      },
+      {
+        "scores": [
+          1,
+          -1
+        ],
+        "seed": 92006002,
+        "steps": 26
+      }
+    ],
+    "inner_sha256": "5104a10bfc568c8837beb75b9582e8360f5db17b5b412b7971f6efacabde060b",
+    "mixed": 688,
+    "modes": {
+      "forced": 22,
+      "one": 2,
+      "pass-search": 19
+    },
+    "passed": 32152,
+    "samples": 58821,
+    "scores": 389,
+    "ties": 7,
+    "trace_sha256": "2793e5ddfa5d54640508e5bac9a99a5ead8cc6c7a7ab1fe8b6f317f9ade7a5bc"
+  },
+  {
+    "calls": 1686,
+    "decisions": 10,
+    "final_sha256": "8ea45ab6d763ea056b9620420777e7b0b911d1a96caeee73921ba16c784eb888",
+    "first": 92039001,
+    "games": [
+      {
+        "scores": [
+          13,
+          -13
+        ],
+        "seed": 92039001,
+        "steps": 13
+      },
+      {
+        "scores": [
+          10,
+          -10
+        ],
+        "seed": 92039002,
+        "steps": 6
+      }
+    ],
+    "inner_sha256": "6026077c6ea454a8ce34371f805d8fd74750ee694910ec53653113702c6907f4",
+    "mixed": 823,
+    "modes": {
+      "forced": 9,
+      "pass-search": 10
+    },
+    "passed": 30282,
+    "samples": 55945,
+    "scores": 330,
+    "ties": 3,
+    "trace_sha256": "d07b1ea788a1d3e4d4a1bc95050c9cc081f9edfad3ab80e08bf931cf9cc3d5a0"
+  },
+  {
+    "calls": 859,
+    "decisions": 10,
+    "final_sha256": "e23be5850760a4b3ed512b4a074557f2eea9a026e8ad892d7853e9908162b318",
+    "first": 92040001,
+    "games": [
+      {
+        "scores": [
+          8,
+          -8
+        ],
+        "seed": 92040001,
+        "steps": 12
+      },
+      {
+        "scores": [
+          -30,
+          30
+        ],
+        "seed": 92040002,
+        "steps": 7
+      }
+    ],
+    "inner_sha256": "7d800b2503cde72d5bff3c719356e6e191080337e45d8d5a2c0bff693546c633",
+    "mixed": 486,
+    "modes": {
+      "forced": 9,
+      "pass-search": 10
+    },
+    "passed": 9567,
+    "samples": 30637,
+    "scores": 239,
+    "ties": 2,
+    "trace_sha256": "675b8214de0d5d27849171d9e410d9686484414ed281403edefa6b46e38691da"
+  }
+]
