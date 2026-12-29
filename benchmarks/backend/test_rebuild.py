@@ -1,12 +1,11 @@
 """Keep the archived trial, resource gaps and actual dispatch distinct."""
 
-import json
 import signal
 import subprocess
 import sys
 import unittest
 from collections import Counter
-from hashlib import sha256
+from dataclasses import replace
 from types import SimpleNamespace
 from unittest.mock import patch
 
@@ -14,7 +13,8 @@ from adapters import doudizhu, guandan, pp45
 from arena import pp45_match
 from benchmarks.backend import rebuild_audit as audit
 from benchmarks.backend import rebuild_run
-from benchmarks.backend.rebuild_ledger import ledger
+from benchmarks.backend.inventory import inventory
+from benchmarks.backend.rebuild_ledger import check_release, frozen_ledger, ledger
 
 
 class RebuildTests(unittest.TestCase):
@@ -39,12 +39,7 @@ class RebuildTests(unittest.TestCase):
     def test_reproduces_ledger_without_weights_or_native_images(self):
         # The 950929f ledger is immutable. Compare the live routes and file set
         # here. The explicit rebuild_ledger --check also compares source bytes.
-        raw = (audit.HERE / "rebuild-ledger.json").read_bytes()
-        self.assertEqual(
-            sha256(raw).hexdigest(),
-            "13687c0cbe6d643526626fc2cc5d37ef55a5f6c0e8a2893317eda91bf44b932f",
-        )
-        current, frozen = self.data.copy(), json.loads(raw)
+        current, frozen = self.data.copy(), frozen_ledger()
         self.assertEqual(current.pop("source_sha256").keys(), frozen.pop("source_sha256").keys())
         self.assertEqual(current, frozen)
         policies = self.data["policies"]
@@ -68,6 +63,11 @@ class RebuildTests(unittest.TestCase):
             row = self.data["resources"][path]
             self.assertTrue(row["disposition"] and row["source"])
             self.assertIs(row["policy_credit"], False)
+
+    def test_release_check_rejects_an_unknown_adapter_even_with_matching_counts(self):
+        with patch.dict(self.data["source_sha256"], {"adapters/doudizhu.py": "0" * 64}):
+            with self.assertRaisesRegex(ValueError, "ledger drift"):
+                check_release(self.data)
 
     def test_pp_confirmation_and_pair_must_survive_recomputation(self):
         for fault in (
@@ -166,24 +166,44 @@ class RebuildTests(unittest.TestCase):
     def test_service_and_arena_routes_before_loading_policies(self):
         # Execute the dispatch, stub heavy factories only. No scoring credit.
         regs = self.data["registries"]
-        for mod in (doudizhu, guandan, pp45):
-            self.assertEqual(
-                set(mod.info()["profiles"]),
-                set(regs[mod.__name__.replace(".", "/") + ".py:profiles"]),
-            )
+        live = inventory()["current_service_profiles"]
+        with patch.object(guandan, "which", return_value="clang++"):
+            for mod in (doudizhu, guandan, pp45):
+                info = mod.info()
+                self.assertEqual(set(info["profiles"]), set(live[info["id"]]))
+        with patch.object(guandan, "which", return_value=None):
+            self.assertEqual(set(guandan.info()["profiles"]), {"standard", "fast"})
+        v9 = doudizhu.v9
+        state = doudizhu.new_game(55)
         with (
-            patch.object(doudizhu.endplay, "choose", return_value="v4.1"),
-            patch.object(doudizhu, "select", side_effect=lambda actor, v: v),
+            patch.object(v9, "available", return_value=True),
+            patch.object(v9, "_eval_view", return_value=(1, None)) as evaluate,
         ):
-            state = doudizhu.new_game(55)
+            for name in ("standard", "fast"):
+                self.assertEqual(doudizhu.choose(state, name), 1)
+                evaluate.assert_called_with(state.actor(), use_search=name == "standard", objective="win")
+        with (
+            patch.object(v9, "available", return_value=False),
+            patch.object(v9.endplay, "choose", return_value="v4.1"),
+            patch.object(v9.player, "choose", side_effect=lambda actor, v: v),
+        ):
             self.assertEqual(doudizhu.choose(state, "standard"), "v4.1")
             self.assertEqual(doudizhu.choose(state, "fast"), "v1")
-        with patch.object(guandan.policy, "choose", side_effect=lambda obs, profile: profile):
+        omni = SimpleNamespace(choose=lambda obs: "guandan/v12/omni")
+        with (
+            patch.dict(sys.modules, {"engines.guandan.omni": omni}),
+            patch.object(guandan.policy, "choose", side_effect=lambda obs, profile: profile),
+        ):
+            gd = guandan.new_game(55)
             for profile in ("fast", "standard"):
-                self.assertEqual(guandan.choose(guandan.new_game(55), profile), profile)
+                self.assertEqual(guandan.choose(gd, profile), profile)
+            self.assertEqual(guandan.choose(gd, "omni"), live["guandan"]["omni"])
+            for state in (replace(gd, resisted=True), replace(gd, tribute=(object(),))):
+                self.assertEqual(guandan.choose(state, "omni"), "standard")
         arena = regs["arena/pp45_match.py:PLAYERS"]
-        service = regs["adapters/pp45.py:profiles"]
+        service = live["pp45"]
         factories = {
+            "engines.pp45.p3": SimpleNamespace(choose=lambda v: "pp45/p3/default"),
             "v11.player": SimpleNamespace(choose=lambda v: "pp45/v11/selected"),
             "v12.deep": SimpleNamespace(choose=lambda v: "pp45/v12/deep"),
             "v12.player": SimpleNamespace(choose=lambda v, mode: "pp45/v12/" + mode),
@@ -213,4 +233,6 @@ class RebuildTests(unittest.TestCase):
                 self.assertEqual(target, arena[name])
             for name in service:
                 self.assertEqual(pp45.choose(pp45.new_game(55), name), service[name])
-            self.assertEqual(set(self.data["service_arena_overlap"]), set(service.values()))
+            self.assertEqual(
+                set(self.data["service_arena_overlap"]), set(service.values()) & set(arena.values())
+            )

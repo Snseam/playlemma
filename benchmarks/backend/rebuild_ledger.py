@@ -11,6 +11,30 @@ from benchmarks.backend.doudizhu import require
 from benchmarks.backend.inventory import GD, PP, ROOT, inventory
 from benchmarks.backend.rebuild_audit import HERE, REBUILD, archived, read
 
+# The 950929f ledger records the service routes used in the original trial.
+# PR #15 replaced just these three sources in the 123-file comparison.
+PAIRED_ADAPTERS = {
+    "adapters/doudizhu.py": "e3e1bc9bf741179bf6e32bb0ddcc341da90e60188e79cdbbd8cf7e0cdb844427",
+    "adapters/guandan.py": "65b43df4ec9987c9813ecc4483840ac67db10efe49d4b03c215cf906ba958145",
+    "adapters/pp45.py": "0cf17e3bf8e9b154a5334249b3d662b0736005ba910589202091b5b267849b96",
+}
+
+
+def frozen_ledger():
+    raw = (HERE / "rebuild-ledger.json").read_bytes()
+    require(
+        sha256(raw).hexdigest() == "13687c0cbe6d643526626fc2cc5d37ef55a5f6c0e8a2893317eda91bf44b932f",
+        "frozen ledger drift",
+    )
+    return json.loads(raw)
+
+
+def check_release(result):
+    expected = frozen_ledger()
+    expected["source_sha256"].update(PAIRED_ADAPTERS)
+    require(result == expected, "ledger drift")
+
+
 ROLES = {
     "pp45": "两座，仅见己方手牌、对手余牌数和公开历史，按规则决定先手",
     "guandan": "四座，0/2 与 1/3 两队，单副级牌",
@@ -373,7 +397,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     result = ledger()
     if args.check:
-        require(result == read(HERE / "rebuild-ledger.json"), "ledger drift")
+        check_release(result)
         print(
             len(result["policies"]),
             result["rebuild_counts"],

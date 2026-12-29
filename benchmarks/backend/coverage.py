@@ -917,6 +917,8 @@ def summary(folder=RESULTS):
         check(evidence.FROZEN[name] == digest, f"frozen report drift: {name}")
     counts = Counter(r["status"] for r in rows.values())
     return {
+        "registry_scope": census["registry_scope"],
+        "service_routes_outside_replay": census["service_routes_outside_replay"],
         "counts": dict(counts),
         "by_game": {
             game: dict(

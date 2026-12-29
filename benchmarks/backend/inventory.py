@@ -17,6 +17,14 @@ GD = "benchmarks/guandan/"
 DD = "benchmarks/doudizhu/"
 RULES = {"pp45": "qsai2_pp45_v1", "guandan": "GD108-v1", "doudizhu": "DDZ54-call-v1"}
 
+# The paired release came after the 135-policy replay. The DDZ profiles reuse
+# names, but their old implementations are now fallbacks when V9 is unavailable.
+RELEASE_ROUTES = {
+    "pp45": {"p3": "pp45/p3/default"},
+    "guandan": {"omni": "guandan/v12/omni"},
+    "doudizhu": {"standard": "doudizhu/v9/standard", "fast": "doudizhu/v9/fast"},
+}
+
 # External caches are deliberately outside the scan. These sources document
 # the expected material, not evidence of local availability or usage rights.
 EXTERNAL = {
@@ -451,8 +459,20 @@ def registry_names(root, path, field):
             fields = {kw.arg: kw.value for kw in result.keywords}
         profiles = fields["profiles"]
         if ast.unparse(profiles) == "list(PROFILES)":
-            # The service overrides the internal "standard" branch with V4.1.
             return list(registry_names(root, "engines/doudizhu/player.py", "PROFILES"))
+        if path == "adapters/guandan.py" and ast.unparse(profiles) == "profiles":
+            # Include the conditional Omni entry even on machines without clang++.
+            initial, guard, _ = info.body
+            if (
+                not isinstance(initial, ast.Assign)
+                or [ast.unparse(t) for t in initial.targets] != ["profiles"]
+                or not isinstance(guard, ast.If)
+                or ast.unparse(guard.test) != "which('clang++')"
+                or guard.orelse
+                or [ast.unparse(n) for n in guard.body] != ["profiles.insert(1, 'omni')"]
+            ):
+                raise ValueError("unknown conditional service profiles")
+            return names(initial.value) + ["omni"]
         return names(profiles)
     node = assignments[field]
     if field == "PROFILES":
@@ -501,6 +521,8 @@ def link_registries(root, rows):
             try:
                 declared = registry_names(root, path, field)
                 names = sorted(set(declared))
+                if field == "profiles" and not RELEASE_ROUTES[game].keys() <= set(names):
+                    raise ValueError("missing paired release profile")
                 if not names or not all(isinstance(n, str) and n for n in names):
                     raise ValueError("empty or unsupported registry")
             except (
@@ -520,6 +542,9 @@ def link_registries(root, rows):
             for name in names:
                 target = declared[name] if isinstance(declared, dict) else name
                 row = aliases.get((game, target))
+                if field == "profiles" and name in RELEASE_ROUTES[game] and not row:
+                    # Newly added entries have no historical policy or evidence.
+                    continue
                 registries[source][name] = row["id"] if row else None
                 if row:
                     row["registries"].append(source)
@@ -623,7 +648,16 @@ def inventory(root=ROOT):
             "backend_untested": len(rows),
         },
         "policies": rows,
+        "registry_scope": "Historical aliases at 1e5f432. See current_service_profiles for the paired release.",
         "registries": registries,
+        "current_service_profiles": {
+            game: {**registries[f"adapters/{game}.py:profiles"], **changes}
+            for game, changes in RELEASE_ROUTES.items()
+            if f"adapters/{game}.py:profiles" in registries
+        },
+        "service_routes_outside_replay": sorted(
+            target for changes in RELEASE_ROUTES.values() for target in changes.values()
+        ),
         "registry_gaps": gaps,
         "assets": assets,
         "bundles": bundles,

@@ -37,7 +37,7 @@ def dense_faults(library):
 
         def choose(game=game, state=state):
             if game == "ddz":
-                move = ddz.api.choose(state, "standard")
+                move = ddz.endplay.choose(state.actor())
                 return move, ddz.api.play(state, move)
             view = pp.View.from_state(state)
             move, mode = pp.strategy.choose(view, game)

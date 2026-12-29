@@ -32,6 +32,9 @@ class EvidenceTests(unittest.TestCase):
         report = summary()
         self.assertEqual(sum(report["counts"].values()), report["total"])
         self.assertEqual(report["production_replacements"], 0)
+        outside = report["service_routes_outside_replay"]
+        self.assertEqual(len(outside), 4)
+        self.assertTrue(set(outside).isdisjoint(report["policies"]))
         self.assertEqual(report["counts"]["compact_replay"], 2)
         self.assertEqual(report["counts"]["root_scores"], 9)
         pure = report["policies"]["pp45/v12/pure"]

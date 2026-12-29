@@ -49,6 +49,21 @@ class InventoryTests(unittest.TestCase):
             refs["engines/doudizhu/player.py:PROFILES"]["standard"], "doudizhu/v2/native"
         )
 
+    def test_new_service_routes_cannot_inherit_replay_evidence(self):
+        routes = self.data["current_service_profiles"]
+        self.assertEqual(routes["pp45"]["p3"], "pp45/p3/default")
+        self.assertEqual(routes["guandan"]["omni"], "guandan/v12/omni")
+        self.assertEqual(
+            routes["doudizhu"], {"standard": "doudizhu/v9/standard", "fast": "doudizhu/v9/fast"}
+        )
+        primary = {target for game in routes.values() for target in game.values()}
+        self.assertEqual(len(primary), 11)
+        untested = set(self.data["service_routes_outside_replay"])
+        self.assertEqual(len(untested), 4)
+        self.assertEqual(primary - self.rows.keys(), untested)
+        self.assertNotIn("p3", self.data["registries"]["adapters/pp45.py:profiles"])
+        self.assertNotIn("omni", self.data["registries"]["adapters/guandan.py:profiles"])
+
     def test_historical_bindings_and_archive_members(self):
         refs = self.data["registries"]
         self.assertEqual(

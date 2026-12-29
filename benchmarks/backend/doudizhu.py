@@ -79,9 +79,9 @@ def _choose(state, variant, scorer, times):
     # The frozen source manifests for legacy tournaments must remain reproducible.
     with patch.object(compact, "predict", scorer if variant == "candidate" else scorer.original):
         start = perf_counter_ns()
-        move = (
-            api.choose(state, "standard") if scorer.version == "v4.1" else compact.choose(state.actor())
-        )
+        # The service now selects V9. This experiment compares V4 and V4.1 only.
+        choose = endplay.choose if scorer.version == "v4.1" else compact.choose
+        move = choose(state.actor())
         after = api.play(state, move)
         times[variant].append(perf_counter_ns() - start)
     return move, after

@@ -78,7 +78,7 @@ def probe(library, fixed):
                 require(mode == name, "unreached policy")
                 return move, initial.play(view.actions[move])
             move = (
-                ddz.api.choose(initial, "standard")
+                ddz.endplay.choose(initial.actor())
                 if name == "v4.1"
                 else ddz.compact.choose(initial.actor())
             )

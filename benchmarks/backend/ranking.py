@@ -73,8 +73,8 @@ def compare(cpu, name, profile, *, first=92004001, count=8):
                 begin = perf_counter_ns()
                 if mode == "original":
                     index = (
-                        player.choose(state.actor(), profile)
-                        if profile in ("v2", "v2-pass")
+                        player.choose(state.actor(), "v1" if profile == "fast" else profile)
+                        if name == "doudizhu"
                         else api.choose(state, profile)
                     )
                 else:
