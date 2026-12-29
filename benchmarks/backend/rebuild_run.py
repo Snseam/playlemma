@@ -5,9 +5,11 @@ import json
 import os
 import platform
 import re
+import signal
 import subprocess
 import sys
 import tarfile
+from contextlib import suppress
 from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
@@ -17,7 +19,7 @@ from time import perf_counter_ns
 from benchmarks.backend import doudizhu, gd_policy
 from benchmarks.backend.doudizhu import require
 from benchmarks.backend.inventory import PP, ROOT, inspect_asset
-from benchmarks.backend.rebuild_audit import HERE, REBUILD, read, verify
+from benchmarks.backend.rebuild_audit import HERE, pinned, read, verify
 
 THREADS = (
     "OMP_NUM_THREADS",
@@ -54,8 +56,21 @@ def stage_pp(app, assets):
             file.write(data)
 
 
+def run_group(cmd, *, timeout, input=None, **kwargs):
+    # Killing /usr/bin/time alone leaves its Python workers writing into the replay.
+    stdin = subprocess.PIPE if input is not None else None
+    with subprocess.Popen(cmd, stdin=stdin, start_new_session=True, **kwargs) as child:
+        try:
+            stdout, stderr = child.communicate(input=input, timeout=timeout)
+        except BaseException:
+            with suppress(ProcessLookupError):
+                os.killpg(child.pid, signal.SIGKILL)
+            raise
+        return subprocess.CompletedProcess(cmd, child.returncode, stdout, stderr)
+
+
 def run(args, tmp):
-    meta = read(REBUILD / "build.json")
+    meta = pinned("build.json")
     require(
         (platform.system(), platform.machine(), platform.python_version())
         == ("Darwin", "arm64", "3.12.12"),
@@ -98,7 +113,7 @@ def run(args, tmp):
         path = str(tree / PP) if gd else f"{tree / PP}{os.pathsep}{framework}"
         start = perf_counter_ns()
         with (out / (name + ".json")).open("xb") as log:
-            result = subprocess.run(
+            result = run_group(
                 [
                     "/usr/bin/time",
                     "-l",
@@ -113,7 +128,6 @@ def run(args, tmp):
                 env=dict(env, PYTHONPATH=path),
                 input=(HERE / "rebuild_controls.py").read_bytes() if control else None,
                 timeout=timeout,
-                check=False,
             )
         wall = perf_counter_ns() - start
         errors = result.stderr.decode()
@@ -133,7 +147,7 @@ def run(args, tmp):
     build, corrected = tmp / "build", tmp / "corrected"
 
     def command(*cmd):
-        subprocess.run(cmd, cwd=tmp, env=env, check=True, timeout=180)
+        run_group(cmd, cwd=tmp, env=env, timeout=180).check_returncode()
 
     for src, dest in ((cs, build), (cs_fixed, corrected)):
         command(

@@ -1,14 +1,19 @@
 """Keep the archived trial, resource gaps and actual dispatch distinct."""
 
+import json
+import signal
+import subprocess
 import sys
 import unittest
 from collections import Counter
+from hashlib import sha256
 from types import SimpleNamespace
 from unittest.mock import patch
 
 from adapters import doudizhu, guandan, pp45
 from arena import pp45_match
 from benchmarks.backend import rebuild_audit as audit
+from benchmarks.backend import rebuild_run
 from benchmarks.backend.rebuild_ledger import ledger
 
 
@@ -18,8 +23,30 @@ class RebuildTests(unittest.TestCase):
         cls.data = ledger()
         cls.pins = audit.read(audit.REBUILD / "build.json")["libraries"]
 
+    def test_timeout_stops_the_whole_measurement_group(self):
+        cmd = ["/usr/bin/time", "-l", sys.executable, "-"]
+        with (
+            patch.object(subprocess, "Popen") as start,
+            patch.object(rebuild_run.os, "killpg") as kill,
+        ):
+            child = start.return_value.__enter__.return_value
+            child.communicate.side_effect = subprocess.TimeoutExpired(cmd, 1)
+            with self.assertRaises(subprocess.TimeoutExpired):
+                rebuild_run.run_group(cmd, timeout=1, input=b"pass")
+            self.assertIs(start.call_args.kwargs["start_new_session"], True)
+            kill.assert_called_once_with(child.pid, signal.SIGKILL)
+
     def test_reproduces_ledger_without_weights_or_native_images(self):
-        self.assertEqual(self.data, audit.read(audit.HERE / "rebuild-ledger.json"))
+        # The 950929f ledger is immutable. Compare the live routes and file set
+        # here. The explicit rebuild_ledger --check also compares source bytes.
+        raw = (audit.HERE / "rebuild-ledger.json").read_bytes()
+        self.assertEqual(
+            sha256(raw).hexdigest(),
+            "13687c0cbe6d643526626fc2cc5d37ef55a5f6c0e8a2893317eda91bf44b932f",
+        )
+        current, frozen = self.data.copy(), json.loads(raw)
+        self.assertEqual(current.pop("source_sha256").keys(), frozen.pop("source_sha256").keys())
+        self.assertEqual(current, frozen)
         policies = self.data["policies"]
         self.assertEqual(len(policies), 135)
         trials = [row for row in policies.values() if row["previous_local_trial"]]
@@ -43,7 +70,18 @@ class RebuildTests(unittest.TestCase):
             self.assertIs(row["policy_credit"], False)
 
     def test_pp_confirmation_and_pair_must_survive_recomputation(self):
-        for fault in ("empty", "wall", "score", "used", "fallback", "sample"):
+        for fault in (
+            "empty",
+            "wall",
+            "short_wall",
+            "score",
+            "balanced_score",
+            "trace",
+            "used",
+            "fallback",
+            "sample",
+            "missing_pairs",
+        ):
             record = audit.read(audit.REBUILD / "value-confirm.json")
             pairs = audit.read(audit.REBUILD / "pp-confirm.json")
             candidate = record["trials"][0]["candidate"]
@@ -52,8 +90,18 @@ class RebuildTests(unittest.TestCase):
                 record["trials"].clear()
             elif fault == "wall":
                 record["processes"][0]["wall_ns"] = 180 * 10**9 + 1
+            elif fault == "short_wall":
+                record["processes"][0]["wall_ns"] = 1
             elif fault == "score":
                 side["net"][0] += 1
+            elif fault == "balanced_score":
+                for seat, result in enumerate(pairs["pairs"][0]["sides"]):
+                    result["net"][0] = (1, -1)[seat] * 1000000
+            elif fault == "trace":
+                for row in (record["trials"][0]["original"], candidate, *pairs["pairs"][0]["sides"]):
+                    row["trajectory_sha256"] = "0" * 64
+            elif fault == "missing_pairs":
+                pairs = None
             elif fault == "used":
                 side["used"] = 0
             elif fault == "fallback":
@@ -64,6 +112,46 @@ class RebuildTests(unittest.TestCase):
                 audit.verify_value(
                     record, audit.pp.CONFIRMATION, self.pins["dense_fixed"], pairs=pairs
                 )
+
+    def test_relabelled_regression_cannot_count_as_confirmation(self):
+        record = audit.read(audit.REBUILD / "value-fixed.json")
+        pairs = audit.read(audit.REBUILD / "pp-pairs.json")
+        replacements = dict(zip(audit.pp.SEEDS, audit.pp.CONFIRMATION, strict=True))
+        for process in record["processes"]:
+            process["seed"] = replacements[process["seed"]]
+        for pair, proof in zip(record["trials"], pairs["pairs"], strict=True):
+            proof["first"] = replacements[proof["first"]]
+            for side in ("original", "candidate"):
+                pair[side]["seed"] = proof["first"]
+        with self.assertRaises(ValueError):
+            audit.verify_value(record, audit.pp.CONFIRMATION, self.pins["dense_fixed"], pairs=pairs)
+
+    def test_skipping_confirmation_preserves_failed_regression(self):
+        record = audit.read(audit.REBUILD / "value-fixed.json")
+        pair = record["trials"][0]
+        pair["candidate"]["peak_rss_bytes"] = audit.LIMIT + 1
+        record["trials"][0] = audit.pp.evaluate_pair(pair["original"], pair["candidate"])
+        read = audit.read
+
+        def changed(path):
+            return record if path.name == "value-fixed.json" else read(path)
+
+        with patch.object(audit, "read", changed):
+            decisions = audit.verify(audit.REBUILD, self.pins, confirmation=False)
+        self.assertEqual(decisions["pp45/phase2/net1"], "retain_original")
+        self.assertEqual(decisions["pp45/phase2/net2"], "confirmation_not_run")
+
+    def test_ai7_rejects_replaced_games_and_impossible_elapsed_time(self):
+        for fault in ("trace", "scores", "wall"):
+            report = audit.read(audit.REBUILD / "ai7.json")
+            if fault == "trace":
+                report["trials"][0]["games"][0]["trace_sha256"] = "0" * 64
+            elif fault == "scores":
+                report["trials"][0]["games"][0]["scores"] = []
+            else:
+                report["elapsed_ns"] = 1
+            with self.subTest(fault=fault), self.assertRaises(ValueError):
+                audit.verify_ai7(report, self.pins["cpu"])
 
     def test_reject_missing_ai7_evidence_and_false_fault_hits(self):
         report = audit.read(audit.REBUILD / "ai7.json")

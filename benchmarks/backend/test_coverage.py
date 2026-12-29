@@ -94,6 +94,7 @@ class EvidenceTests(unittest.TestCase):
             lambda r: r.update(peak_rss_bytes=0),
             lambda r: r.update(peak_rss_bytes=512 * 1024**2 + 1),
             lambda r: r.update(elapsed_s=181),
+            lambda r: r.update(elapsed_s=1e-9),
             lambda r: r.update(elapsed_s=float("nan")),
             lambda r: r["games"].pop(),
             lambda r: r["games"][1].update(candidate_net=99),

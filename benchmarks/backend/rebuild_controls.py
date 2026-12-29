@@ -111,6 +111,8 @@ def probe(library, fixed):
                 require(not fixed and type(exc).__name__ == expected, "unexpected failure")
                 rows[fault] = {"error": expected, "action": None}
             else:
+                pending = scorer.checks if model is NativeTanh else scorer.pending
+                require(not pending, "pending scores after fallback")
                 hits = scorer.calls["value"] if model is NativeTanh else scorer.calls
                 require(
                     fixed and result == baseline and scorer.fallbacks == 1 and hits == 0,

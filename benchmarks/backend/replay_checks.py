@@ -60,6 +60,8 @@ def dense_faults(library):
             fault = patch.object(model, "predict", damage(model.predict))
             with instrument, fault if case == "damaged" else nullcontext():
                 require(choose() == baseline, "fallback changed the action or successor")
+            pending = probe.pending if game == "ddz" else probe.checks
+            require(not pending, "pending scores after fallback")
             hits = probe.calls if game == "ddz" else probe.calls["value"]
             require(probe.fallbacks == 1 and hits == 0 and choose() == baseline, "fault isolation")
             rows[case] = {"fallbacks": probe.fallbacks, "native_calls": hits, "action": baseline[0]}

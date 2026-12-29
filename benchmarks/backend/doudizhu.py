@@ -58,17 +58,16 @@ class Scorer:
             self.fallbacks += 1
             return self.original(view)
         self.pending.append(tuple(scores))  # Before proof and finishing bonuses.
-        self.calls += 1
-        self.rows += len(scores)
         return scores
 
     def verify(self, view, where):
         require(not self.fallbacks, f"fallback at {where}")
         if self.pending:
             require(len(self.pending) == 1, f"unexpected call count at {where}")
-            require(
-                bits(self.pending.pop()) == bits(self.original(view)), f"raw score mismatch at {where}"
-            )
+            raw = self.pending.pop()
+            require(bits(raw) == bits(self.original(view)), f"raw score mismatch at {where}")
+            self.calls += 1
+            self.rows += len(raw)
 
 
 def control(model):

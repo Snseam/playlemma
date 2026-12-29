@@ -50,6 +50,7 @@ class ScoringTests(unittest.TestCase):
         scorer(self.view)
         with self.assertRaisesRegex(ValueError, "score mismatch"):
             scorer.verify(self.view, "fixture")
+        self.assertEqual((scorer.calls, scorer.rows), (0, 0))
 
     def test_no_hidden_hand_or_stale_model(self):
         hands = list(self.state.hands)

@@ -10,6 +10,12 @@
 | [GD108 AI7 两档](rebuild/ai7.json) | 各 13 副、1,221 步、867 次原生选优。safe 进入纠正条件 8 次，改选 0 次。保留原启发式、同分顺序及残局求解 | 只有最终选优命中，没有加速资格。未观测到实际改选 |
 | 其余配置 | 13 项本轮阻塞，包括此前实测的 2 个 DanZero 与仍未测的 11 项。其余 110 项只沿用历史证据，逐项列明命中的计算 | 不计作本轮通过。默认替换 0 项 |
 
+## PR 复审回归
+
+上表的 9 个局部试用来自原始重建。复审时另做两次回归，均跳过独立确认和 AI7 外部源码执行。两次的 PP45、GD108 换边、故障输入与五项报告变异结果逐字节符合留档。DDZ 六批均达标。GD108 V8 a1-2000-actor 的 92030001 组在正序测试中，含装载的查找耗时第一次为整表还原的 169.28%（209.02 对 123.48 毫秒），第二次为 48.58%（35.18 对 72.42 毫秒）。第一轮未达到相对耗时门槛。该档与 V9 base-0 均继续使用原路径，不以复测覆盖较差的结果。
+
+复跑时，非计时结果须与冻结的对照、换边和逐局轨迹一致。只改种子编号无法将回归集作为确认集。串行计时之和不能超过实际墙钟。跳过独立确认时，已失败的回归仍标为 `retain_original`。AI7 另按完赛顺序核算四座积分。新版 DDZ 驱动仅在逐位核对成功后累计命中。历史耗时复现仍使用清单里的原提交和源文件摘要。
+
 ## 复算留档，不加载权重
 
 从本仓库根目录执行。第一条命令核实原始 [47 份报告](results/)与[独立摘要](results.sha256.json)，第二条复核[本轮报告](rebuild/)和[留档摘要](rebuild.sha256.json)。第三条从注册表、源文件、资产观察和报告重算[逐项清单](rebuild-ledger.json)。标准库检查只能证明留档一致。实跑还需要下一节的数据和工具链。
@@ -26,10 +32,13 @@ python3.12 -BS -m unittest discover -s benchmarks/backend -t .
 - [PP45 预登记](replay-protocol.md)固定于 `c715d6a`。应用 `acc08ee` 和框架 `5dea9a1` 在 92008001 第一次决策有 63 个动作。原版选 0，旧实验[缺库及末行 NaN 均中断](rebuild/fault-old.json)。框架 `2f27596` 令失效的 OptionalTanh 返回 None 并隔离实例，应用 `ed061c2` 从未修改的观察重新编码整批。[两网及 DDZ 两版](rebuild/fault-fixed.json)均恢复原动作和后继，缺库与损坏各一次回退、零命中。GD108 损坏首个手牌字节或移除库时也恢复原动作和后继。退出作用域后再次调用原策略。
 - [驱动验证](rebuild/driver-check.json)另记命令墙钟、峰值、极值与输出摘要。首次整套运行在 GD 换边处缺少归档内的 PP45 模块路径，修正后从空目录重新运行。此次没有重用确认牌。V9 base-0 在驱动验证时快于整表还原，首次失败仍保留。驱动验证不更改试用资格。
 - 本机干净归档的应用测试共 206 项。仅标准库时跳过 9 项。带本轮原生库和 NumPy 后 202 项通过，4 项跳过，涉及其他 PP45 root 和 V7 实验库。PP45 核心归档 327 个文件校验通过。
+- 日常 CI 核对留档清单摘要、注册表、实际路由与源码路径集合。单独运行 `rebuild_ledger --check` 还会逐字节核对 123 个来源文件。对照原始版本时应使用包含清单所列提交的完整 Git 历史。
 
 ## 用本机已获授权的数据重新测量
 
-使用保留历史的两个 Git 检出。[Chalkstub 交付](https://github.com/Snseam/Chalkstub/tree/a5ff63124dede5c9d37369fa44fab74c0558c211)包含从 `1e6c292` 起的全部框架提交。应用使用当前实验分支，含 [950929f](https://github.com/Snseam/playlemma/tree/950929f166bfefa7127eb9b340769156b2960e69)。在[版本清单](rebuild/build.json)中可核对完整提交、编译器以及当次本地库摘要。每次运行从指定提交导出到新的临时目录，构建新库并记录本次摘要。构建路径可改变动态库的字节。身份按当次编译产物、源文件和冻结行为核对。
+使用保留历史的两个 Git 检出。[Chalkstub 交付](https://github.com/Snseam/Chalkstub/tree/a5ff63124dede5c9d37369fa44fab74c0558c211)包含从 `1e6c292` 起的全部框架提交。应用需保留 [950929f](https://github.com/Snseam/playlemma/tree/950929f166bfefa7127eb9b340769156b2960e69) 及其祖先。在[版本清单](rebuild/build.json)中可核对完整提交、编译器以及当次本地库摘要。每次运行从指定提交导出到新的临时目录，构建新库并记录本次摘要。构建路径可改变动态库的字节。身份按当次编译产物、源文件和冻结行为核对。
+
+复跑驱动为每次构建和计时创建独立进程组，超时会终止这一组。手动运行旧版掼蛋、跑得快原生适配器时，仅传入本地可信构建的库路径。Python 3.12 遇到循环符号链接时可能在路径解析阶段终止，普通文件缺失的回退结论不覆盖这种情况。
 
 - 计时环境为 macOS arm64、Apple Clang 21、CMake 4.5.2、Python 3.12.12。掼蛋原策略对照另用 Python 3.12.11 与 NumPy 2.3.0。需要 Git、C++20、系统 time。驱动强制单线程、隔离 Python 路径。不同平台可复核报告，不能套用此计时结论。
 - 数据根目录与源码目录分开。DDZ 模型由应用归档提供。PP45 从归档数据的 `projects/pp45/phase2_data/` 读取 `value_1.json`、`value_2.json`、`opponent_model.json`，与 [SHA256SUMS](../../projects/pp45/SHA256SUMS.json) 比对。这三份可从已有本地 Git 历史 `3423c6852c3e395366f1842d8a0ce27b101a7cb9` 取得。
@@ -67,4 +76,4 @@ GD 两批各 13 副，起点 92029001、92030001，覆盖 2 至 A。两次轮换
 3. 掼蛋 DanLM default、safe、plus 与 V6 belief 缺原模型、编码器、网络定义和许可。需核对非商用研究约束与参考样例。PerfectDou 缺三角色 ONNX、字典、Linux x86_64 CPython 3.7 编解码环境和握手。以上是本地授权范围的缺口，不推断其他位置是否有文件。
 4. 动态部分按[实际协议](rebuild_inputs.py)核对。V12 strict 需 e11，adaptive 选 safe，V9 mean-7 需两头，V14 dev6 还核对采样与计时配置。V10 另三个 wide 权重缺失且不在正式工厂内。V14 dev1 至 dev5、按摘要生成的进化策略及规则变体需分别冻结参数与引擎后另测。未穷举生成空间。
 
-旧实验见[原基线索引](https://github.com/Snseam/playlemma/blob/1e5f4327406391d44ef840477f5fdccaa73ffd73/benchmarks/backend/README.md)。[框架后续验收](https://github.com/Snseam/Chalkstub/blob/a5ff63124dede5c9d37369fa44fab74c0558c211/docs/audits/2026-12-29-playlemma.md)独立跟踪。保留 [Issue 2](https://github.com/Snseam/playlemma/issues/2) 和[草稿 PR 3](https://github.com/Snseam/playlemma/pull/3)。
+旧实验见[原基线索引](https://github.com/Snseam/playlemma/blob/1e5f4327406391d44ef840477f5fdccaa73ffd73/benchmarks/backend/README.md)。[框架后续验收](https://github.com/Snseam/Chalkstub/blob/a5ff63124dede5c9d37369fa44fab74c0558c211/docs/audits/2026-12-29-playlemma.md)独立跟踪。[PR 3](https://github.com/Snseam/playlemma/pull/3) 交付离线实验，未验收项继续由 [Issue 2](https://github.com/Snseam/playlemma/issues/2) 跟踪。

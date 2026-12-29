@@ -111,7 +111,7 @@ def _ddz(d, version, seed, library):
     old, new = d["timing"]["original"], d["timing"]["candidate"]
     require(
         type(d["elapsed_s"]) in (float, int)
-        and 0 < d["elapsed_s"] < float("inf")
+        and (old["total_ns"] + new["total_ns"]) / 1e9 <= d["elapsed_s"] < float("inf")
         and d["peak_rss_bytes"] > 0,
         "resources",
     )

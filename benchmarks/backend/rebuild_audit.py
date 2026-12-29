@@ -18,6 +18,18 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
+def pinned(name):
+    data = (REBUILD / name).read_bytes()
+    digest = read(HERE / "rebuild.sha256.json")[name]
+    require(sha256(data).hexdigest() == digest, "rebuild drift " + name)
+    return json.loads(data)
+
+
+def check_fixed(name, report):
+    # Only deterministic outputs are frozen. Timings and image hashes may change.
+    require(gd.fingerprint(report) == gd.fingerprint(pinned(name)), "replay drift " + name)
+
+
 def faults(rows):
     require(set(rows) == {"missing", "damaged"}, "fault coverage")
     for row in rows.values():
@@ -33,6 +45,8 @@ def faults(rows):
 
 def verify_controls(folder):
     before, after = (read(folder / f"coverage-{name}.json") for name in ("before", "after"))
+    check_fixed("coverage-before.json", before)
+    check_fixed("coverage-after.json", after)
     require(
         set(before) == set(after) == {"missing_sample", "p99", "limits", "model", "games"},
         "incomplete mutation set",
@@ -46,6 +60,7 @@ def verify_controls(folder):
         )
     require(len({r["sha256"] for r in before.values()}) == 5, "duplicate fixture")
     old = read(folder / "fault-old.json")
+    check_fixed("fault-old.json", old)
     require(
         old
         == {
@@ -59,6 +74,7 @@ def verify_controls(folder):
         "lost original failure",
     )
     fixed = read(folder / "fault-fixed.json")
+    check_fixed("fault-fixed.json", fixed)
     require(set(fixed) == {"net1", "net2", "v4", "v4.1"}, "fault coverage")
     for key, row in fixed.items():
         faults({k: row[k] for k in ("missing", "damaged")})
@@ -69,8 +85,17 @@ def verify_controls(folder):
         )
 
 
-def verify_value(record, seeds, pin, *, pairs=None):
-    frozen = read(coverage.RESULTS / "value.json")["trials"]
+def verify_value(record, seeds, pin, *, pairs=None, legacy=False):
+    require(seeds in (pp.SEEDS, pp.CONFIRMATION), "PP seed set")
+    if legacy:
+        require(seeds == pp.SEEDS and pairs is None and "processes" not in record, "PP legacy")
+    else:
+        require(pairs is not None, "PP pairs")
+    frozen = (
+        pinned("value-confirm.json")
+        if seeds == pp.CONFIRMATION
+        else read(coverage.RESULTS / "value.json")
+    )["trials"]
     require(
         record["schema"] == "playlemma.pp45-value/v1"
         and record["library_sha256"] == pin
@@ -79,12 +104,18 @@ def verify_value(record, seeds, pin, *, pairs=None):
         "value identity",
     )
     expected = [(net, first) for net in pp.NETWORKS for first in seeds]
+    walls = {}
     if pairs is not None:
+        check_fixed("pp-confirm.json" if seeds == pp.CONFIRMATION else "pp-pairs.json", pairs)
         require(set(pairs["faults"]) == {"ddz", *pp.NETWORKS}, "fault scope")
         for rows in pairs["faults"].values():
             faults(rows)
         require(len(pairs["pairs"]) == len(expected), "pair count")
-        require(0 < record["parent_peak_rss_bytes"] <= LIMIT, "PP parent RSS")
+        require(
+            type(record["parent_peak_rss_bytes"]) is int
+            and 0 < record["parent_peak_rss_bytes"] <= LIMIT,
+            "PP parent RSS",
+        )
         processes = [
             (net, first, side)
             for net, first in expected
@@ -95,9 +126,11 @@ def verify_value(record, seeds, pin, *, pairs=None):
         for meta, process in zip(processes, record["processes"], strict=True):
             require(
                 meta == (process["name"], process["seed"], process["side"])
+                and type(process["wall_ns"]) is int
                 and 0 < process["wall_ns"] <= 180 * 10**9,
                 "process coverage",
             )
+            walls[meta] = process["wall_ns"]
     decisions = {net: "local_trial" for net in pp.NETWORKS}
     for i, ((net, first), pair) in enumerate(zip(expected, record["trials"], strict=True)):
         original, candidate = pair["original"], pair["candidate"]
@@ -128,19 +161,13 @@ def verify_value(record, seeds, pin, *, pairs=None):
                 net,
             )
             if pairs is not None:
+                require(row["timing"]["total_ns"] <= walls[net, first, side], "PP wall time")
                 require(
                     type(row["fallbacks"]) is int and row["fallbacks"] == 0,
                     "PP fallback",
                 )
-            if seeds == pp.SEEDS:
-                for field in (
-                    "choices",
-                    "steps",
-                    "trajectory_sha256",
-                    "native_calls",
-                    "verified_scores",
-                ):
-                    require(row[field] == frozen[i][side][field], f"PP frozen {field}")
+            for field in ("choices", "steps", "trajectory_sha256", "native_calls", "verified_scores"):
+                require(row[field] == frozen[i][side][field], f"PP frozen {field}")
         if pairs is not None:
             block = pairs["pairs"][i]
             require((block["name"], block["first"]) == (net, first), "PP pair identity")
@@ -181,11 +208,14 @@ def verify_ai7(report, pin):
         and report["library_sha256"] == pin
         and report["scope"] == "final_argmax_only"
         and report["schema"] == "playlemma.ai7-order/v1"
+        and type(report["elapsed_ns"]) is type(report["peak_rss_bytes"]) is int
         and 0 < report["elapsed_ns"] <= 180 * 10**9
         and 0 < report["peak_rss_bytes"] <= LIMIT,
         "AI7 identity",
     )
-    for mode, row in zip(("default", "safe"), report["trials"], strict=True):
+    elapsed = 0
+    frozen = pinned("ai7.json")["trials"]
+    for mode, row, baseline in zip(("default", "safe"), report["trials"], frozen, strict=True):
         games = row["games"]
         require(
             row["id"] == "guandan/AI7/" + mode
@@ -196,19 +226,31 @@ def verify_ai7(report, pin):
             "AI7 counts",
         )
         for i, game in enumerate(games):
+            order = game["order"]
             require(
                 game["seed"] == ai7_trial.FIRST + i
                 and game["level"] == i + 2
                 and 0 < game["native_calls"] <= game["steps"] <= 440
                 and 0 <= game["guard_changes"] <= game["guard_eligible"] <= game["steps"]
                 and (mode == "safe" or not game["guard_eligible"])
-                and sorted(game["order"]) == list(range(4))
-                and sum(game["scores"]) == 0
+                and sorted(order) == list(range(4))
+                and all(type(n) is int for n in order + game["scores"])
                 and all(len(game[k]) == 64 for k in ("trace_sha256", "scores_sha256")),
                 "AI7 game",
             )
+            points = 4 - order.index(order[0] ^ 2)
+            require(
+                game["scores"] == [points if seat % 2 == order[0] % 2 else -points for seat in range(4)],
+                "AI7 settlement",
+            )
+        require(
+            gd.fingerprint(dict(row, timing=None)) == gd.fingerprint(dict(baseline, timing=None)),
+            "AI7 replay drift",
+        )
         for side in ("original", "candidate"):
             evidence.samples(row["timing"][side], sum(g["steps"] for g in games), row["id"])
+            elapsed += row["timing"][side]["total_ns"]
+    require(elapsed <= report["elapsed_ns"], "AI7 wall time")
 
 
 def verify(folder, libraries, *, confirmation=True, ai7=True):
@@ -243,14 +285,16 @@ def verify(folder, libraries, *, confirmation=True, ai7=True):
                 require(report[field] == baseline[field], f"{name} {field}")
             if report["verdict"] != "pass":
                 decisions[key] = "retain_original"
-    verify_value(read(folder / "value.json"), pp.SEEDS, libraries["dense"])
+    verify_value(read(folder / "value.json"), pp.SEEDS, libraries["dense"], legacy=True)
     for name, pairs, seeds in (
         ("value-fixed", "pp-pairs", pp.SEEDS),
         ("value-confirm", "pp-confirm", pp.CONFIRMATION),
     ):
         if not confirmation and seeds == pp.CONFIRMATION:
             for net in pp.NETWORKS:
-                decisions["pp45/phase2/" + net] = "confirmation_not_run"
+                key = "pp45/phase2/" + net
+                if decisions[key] == "local_trial":
+                    decisions[key] = "confirmation_not_run"
             continue
         trial = verify_value(
             read(folder / (name + ".json")),
@@ -266,6 +310,7 @@ def verify(folder, libraries, *, confirmation=True, ai7=True):
     require(reports[0]["library_sha256"] == libraries["gd"], "GD image")
     decisions.update(gd.joint(reports))
     paired = read(folder / "gd-pairs.json")
+    check_fixed("gd-pairs.json", paired)
     faults(paired["faults"])
     require(paired["id"] == gd.CASES[0], "paired GD policy")
     games = reports[0]["audit"]["cases"][paired["id"]]
