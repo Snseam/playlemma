@@ -1,6 +1,6 @@
 # 斗地主 · DDZ54-call-v1
 
-三人无癞子叫分局。对局和教学使用 Python 3.12 标准库。默认对手为 V4.1，快速档为 V1。标准档沿用 V2 叫分，出牌使用蒸馏策略和短残局搜索。选择净分分析时使用 V2 的倍数评分。可从[服务适配器](../../adapters/doudizhu.py)开局，或先看[实战课](../../academy/doudizhu/)。
+三人无癞子叫分局。对局和教学使用 Python 3.12 标准库与原生 C++17 推理库。默认标准档为 **V9（`DDZ54-V9.0` 神经网络与贝叶斯信念/双明牌残局搜索）**，快速档为 **V9 神经网络快棋**；同时保留 V4.1/V1 历史基线用于复核对照。可从[服务适配器](../../adapters/doudizhu.py)开局，或先看[实战课](../../academy/doudizhu/)。
 
 ```sh
 python3.12 -B -m unittest projects.doudizhu.test_game

@@ -287,8 +287,12 @@ class Deployment(unittest.TestCase):
             names = set(archive.getnames())
             self.assertTrue({"services/static/style.css", "services/static/app.js",
                              "services/static/index.html", "services/static/prof.svg"} <= names)
-            self.assertFalse(any("v14" in n or "cache/" in n or "benchmarks/" in n for n in names))
-            inputs = [n for n in names if n.startswith(artifacts.PP45) and not n.endswith(artifacts.NATIVE)]
+            self.assertFalse(any("cache/" in n or "benchmarks/" in n for n in names))
+            extra = {artifacts.PP45 + n for n in artifacts.P3_FILES}
+            self.assertTrue(extra <= names)
+            self.assertFalse(any("/v14" in n and n not in extra for n in names))
+            self.assertIn("engines/pp45/p3/p3.bin", names)
+            inputs = [n for n in names - extra if n.startswith(artifacts.PP45) and not n.endswith(artifacts.NATIVE)]
             self.assertEqual(sorted(inputs), sorted(artifacts.PP45 + n for n in artifacts.PP45_DATA))
             self.assertEqual(sum(archive.getmember(n).size for n in inputs), 749032)
         self.call("install", "--bundle", bundle, "--sha256", "1" * 64, code=1)

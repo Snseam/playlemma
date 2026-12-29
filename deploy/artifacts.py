@@ -24,6 +24,17 @@ PP45_DATA = (
     "v12_data/imit/e7.bin", "v12_data/paired-k48/protocol.json",
     "v12_data/roller/e11.bin",
 )
+P3_FILES = {
+    "v13_data/fast/best.npz": "3ce184f32fe6a9c7c6b2b4ea7870172766216dada7f7352e9611d07315046075",
+    "v13_data/fast/report.json": "46d20dbcbf0c6e08811b63a5ed38e5a726eb1313c98c4d4a8e3681b7ba131012",
+    "v13_data/weights.json": "e44538500fef16246fe40d548e346eea0e0d91fe7c3badf93e00d7774446655f",
+    "v14_data/learn/net0.npz": "91a4f99d1db835e4ec21d88fb615771ead613142a0ec03f3706db5cfe5e15315",
+    "v14_data/learn/report.json": "153f60a5b33804cd3f6fb27bec58256a4774a143acc7aaec56c03cfa85d52a20",
+    "v14/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "v14/player.py": "b9ed3676515abe66c1c8ca3f169ba025ed0fcf7d65acbe450ea37c3431102749",
+    "v14/inputs.py": "60db6d79367d88ce577e459b68b4612cee9abc733d939b002753e7a84d2da1ee",
+    "v14/history.cpp": "056e5c2ae9a94cc9d411f088bd11bbcf1cdc6f5ab28350eedb870c9bc30daa9b",
+}
 NATIVE = (".py", ".cpp", ".hpp")
 STATIC = (".js", ".mjs", ".html", ".css", ".svg", ".webp", ".png", ".ico",
           ".jpg", ".jpeg", ".woff2", ".woff", ".webmanifest")
@@ -73,6 +84,8 @@ def group(name):
         return None
     if name.startswith(PP45):
         leaf = name[len(PP45):]
+        if leaf in P3_FILES:
+            return "pp45"
         if name.endswith(NATIVE) and not parts[2].startswith("v14") and "cache" not in parts:
             return "pp45"
         return "pp45" if leaf in PP45_DATA else None
@@ -112,6 +125,8 @@ def validate(root, key, files):
             raise ValueError(f"缺少 projects/{key}/ 下的游戏源码")
         if key == "pp45":
             required += [PP45 + n for n in PP45_DATA]
+            if "engines/pp45/p3/__init__.py" in files:
+                required += [PP45 + n for n in P3_FILES] + ["engines/pp45/p3/p3.bin"]
             required += ["academy/pp45/data/" + leaf for leaf in
                          ("manifest.json", "answers.jsonl", "questions.jsonl")]
     missing = [name for name in required if name not in files]
@@ -156,6 +171,8 @@ def from_tree(key):
             if name in ("Makefile", "requirements.txt") or (ROOT / name).is_file():
                 files[name] = check_file(ROOT, name)
     if key == "pp45":
+        for name, expected in P3_FILES.items():
+            files[PP45 + name] = check_file(ROOT, PP45 + name, expected)
         archive = read(ROOT / PP45 / "SHA256SUMS.json")
         for name in sorted(set(PP45_DATA) | {n for n in archive if n.endswith(NATIVE)}):
             if group(PP45 + name) != key or not DIGEST.fullmatch(archive.get(name, "")):

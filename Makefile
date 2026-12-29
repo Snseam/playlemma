@@ -19,7 +19,7 @@ help:
 	@echo 'reproduce-stage1  从头重算第一阶段全部数据并比对，耗时较长'
 	@echo 'lesson   跑得快第一课，先炸还是直接走完'
 	@echo 'demo     同牌换座对弈，可指定 ARGS="--a deep --b safe --seed 751500001 --moves"'
-	@echo 'build    构建 PP45 本地推理库'
+	@echo 'build    构建已安装游戏的本地推理库'
 	@echo 'test     验证第一期裁判、牌谱与换座逻辑'
 	@echo 'verify   检查归档文件完整性'
 	@echo 'audit    复核 V11 到 League13 主赛与补充实验，耗时较长'
@@ -28,7 +28,7 @@ up:
 down:
 	./playlemma down $(ARGS)
 test-services: build
-	"$(PYTHON)" -B -m unittest services.test_service manager.test_manager projects.guandan.test_guandan projects.doudizhu.test_game deploy.test_deploy
+	"$(PYTHON)" -B -m unittest services.test_service manager.test_manager projects.guandan.test_guandan projects.doudizhu.test_game engines.doudizhu.test_v9 engines.guandan.test_omni deploy.test_deploy
 check-games:
 	"$(PYTHON)" -B -m benchmarks.guandan.run check
 	"$(PYTHON)" -B -m benchmarks.guandan.learn check
@@ -43,7 +43,10 @@ practice:
 lesson:
 	cd $(PP45) && "$(PYTHON)" -B -m pp45.review
 build:
-	cd $(PP45) && "$(PYTHON)" -B -c "from v12.player import build; build()"
+	if [ -d $(PP45) ]; then (cd $(PP45) && "$(PYTHON)" -B -c "from v12.player import build; build()"); fi
+	if [ -f engines/guandan/omni/weights.json ]; then "$(PYTHON)" -B -c "from engines.guandan.omni import prepare; prepare()"; fi
+	if [ -f engines/pp45/p3/p3.bin ]; then PYTHONPATH=$(PP45) "$(PYTHON)" -B -c "from engines.pp45.p3 import prepare; prepare()"; fi
+	if [ -f engines/doudizhu/v9.py ] && [ -f engines/doudizhu/v9_weights.bin ]; then "$(PYTHON)" -B -c "from engines.doudizhu.v9 import build; build()"; fi
 demo: build
 	"$(PYTHON)" -B arena/pp45_match.py $(ARGS)
 test:

@@ -1,4 +1,6 @@
 """JSON boundary for a GD108 deal. Never pass State to an engine or a lesson."""
+from shutil import which
+
 from academy.guandan import practice
 from engines.guandan import policy
 from projects.guandan.cards import FACES, RANKS, show
@@ -6,9 +8,13 @@ from projects.guandan.game import RULES, State, deal, next_deal
 
 
 def info():
+    profiles = ["standard", "fast"]
+    if which("clang++"):
+        profiles.insert(1, "omni")
     return dict(id="guandan", name="掼蛋", rules=RULES, seats=4,
-                profiles=["standard", "fast"],
-                profile_names={"standard": "V2 余牌搜索", "fast": "V1 快速配合"},
+                profiles=profiles,
+                profile_names={"standard": "V2 余牌搜索", "fast": "V1 快速配合",
+                               "omni": "V12 Omni（进贡或抗贡时用 V2）"},
                 objectives=list(policy.OBJECTIVES),
                 description="四人两副牌，对家组队。从 2 起打，红桃级牌可配普通牌。"
                             "头游一方按对家名次升 3、2 或 1 级。")
@@ -88,7 +94,14 @@ def play(state, index):
 
 
 def choose(state, profile):
-    return policy.choose(state.observe(), profile)
+    view = state.observe()
+    if profile == "omni":
+        if view.tribute or view.resisted:
+            return policy.choose(view, "standard")
+        from engines.guandan.omni import choose as select
+
+        return select(view)
+    return policy.choose(view, profile)
 
 
 def analyze(state, objective, include=None):

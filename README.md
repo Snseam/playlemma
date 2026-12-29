@@ -15,12 +15,15 @@ PlayLemma 研究棋类与牌类游戏中的决策。我们从规则推导数学�
   <img alt="PlayLemma 三款棋牌模型表现与单步耗时对照" src="docs/assets/benchmarks-zh-light.png" width="100%">
 </picture>
 
+[三项同牌换座对照与适用范围](benchmarks/paired-release.md)涵盖跑得快 P3、掼蛋 V12 Omni，以及斗地主 V9、V8.1 和 D4。
+
 | 游戏 | 引擎 | 对照 | 局数 | 胜率 / 头游率 | 净分 / 级分 | 耗时 |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | PP45 | **V12 deep** *(线上)* | K48 基线 | 12,288 | **52.14%** | **+0.204** | 15.5 ms |
-| DDZ54 | **V4.1** *(线上)* | V2 / RLCard V1 | 384 | **73.2% / 75.0%** | **+2.74 / +1.54** | 0.92 ms |
+| DDZ54 | **[V9](benchmarks/doudizhu/v9_acceptance.json)** | V4.1 | 1,020 | **75.10%** | **+4.288** | 3.52 ms |
+| DDZ54 | **V4.1** *(历史)* | V2 / RLCard V1 | 384 | **73.2% / 75.0%** | **+2.74 / +1.54** | 0.92 ms |
 | DDZ54 | **V8.1** *(离线)* | PerfectDou / FPDou / ResNet | 16,384 | **51.8%–56.9%** | **+0.17–+0.44** | 5.1 ms |
-| GD108 | **V2** *(线上)* | V1 / reserve | 520 | **63.7% / 76.7%** | **+0.78 / +1.43** | 75 µs |
+| GD108 | **V2** *(标准档)* | V1 / reserve | 520 | **63.7% / 76.7%** | **+0.78 / +1.43** | 75 µs |
 | GD108 | **V5** *(离线)* | 317 共同残局 | 317 | **100.0%** *(0 失误)* | — | 168 µs |
 
 全部评测采用同牌换座或整队换边并附 SHA-256 校验，完整协议与更多版本（V11、V13、V5/V6、V3 等）见 [benchmarks/](benchmarks/)。
@@ -41,9 +44,9 @@ macOS 双击 [manage.command](manage.command)，勾选游戏，点击「一键�
 
 | 游戏与规则 | 陪练 | 在牌桌上试一试 |
 | --- | --- | --- |
-| [跑得快 · PP45](projects/pp45/) | [V12 deep、V11 和三种目标](engines/pp45/) | 比较先出完和多得分，练习 [101 道报单决策](academy/) |
-| [掼蛋 · GD108](projects/guandan/) | [V2 余牌搜索、V1 快速配合](engines/guandan/) | 识别配牌、给对家让牌、升级续局，做 [13 道练习](academy/guandan/) |
-| [斗地主 · DDZ54](projects/doudizhu/) | [V4.1 蒸馏与残局、V1 牌型优先](engines/doudizhu/) | 从叫分到结算，复盘农民配合，做 [18 道练习](academy/doudizhu/) |
+| [跑得快 · PP45](projects/pp45/) | [V12 deep、P3、V11 和三种目标](engines/pp45/) | 比较先出完和多得分，练习 [101 道报单决策](academy/) |
+| [掼蛋 · GD108](projects/guandan/) | [V12 Omni、V2 余牌搜索、V1 快速配合](engines/guandan/) | 识别配牌、给对家让牌、升级续局，做 [13 道练习](academy/guandan/) |
+| [斗地主 · DDZ54](projects/doudizhu/) | [V9 信念搜索与快棋](engines/doudizhu/) | 从叫分到结算，复盘农民配合，做 [18 道练习](academy/doudizhu/) |
 
 [玩法、数据与 HTTP 接口](services/) · [部署、离线包和回滚](deploy/) · [评测与可复算牌谱](benchmarks/)
 
