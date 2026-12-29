@@ -1,4 +1,5 @@
 """Integration tests for native inference, packaging and the fallback path."""
+from concurrent.futures import ThreadPoolExecutor
 import json
 import unittest
 from unittest.mock import patch
@@ -29,6 +30,20 @@ class ChampionTest(unittest.TestCase):
                 s = s.step(i)
             self.assertIsNotNone(s.landlord)
             self.assertEqual(sum(adapter.result(s)["scores"]), 0)
+
+    def test_independent_worlds(self):
+        # Synthetic continuation at 22 cards. Exercise search even when
+        # concurrent callers have different thread-local cache histories.
+        s = adapter.new_game(2)
+        for i in (0, 2, 1, 21, 1, 6, 1, 1, 0, 0, 0, 7, 1, 2, 0, 0,
+                  14, 0, 0, 7, 0, 0, 0, 0, 4, 0, 0, 29, 0, 1, 0, 0):
+            s = s.step(i)
+        view = s.actor()
+        reference = v9._eval_view(view, True)
+        self.assertEqual(reference[-1][3], 32)
+        with ThreadPoolExecutor(2) as pool:
+            for result in pool.map(lambda _: v9._eval_view(view, True), range(4)):
+                self.assertEqual(reference, result)
 
     @patch.object(v9, "CONFIG", v9.HERE / "missing-config.json")
     def test_missing_config(self):

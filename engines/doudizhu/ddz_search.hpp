@@ -4,6 +4,8 @@
 
 #include "ddz_endgame.hpp"
 #include <algorithm>
+#include <atomic>
+#include <future>
 #include <cmath>
 #include <cstdint>
 #include <vector>
@@ -685,29 +687,49 @@ inline DecisionDetail decide_play_v9(
     int dd_solved = 0;
     bool use_ply1 = (!is_endgame && cfg.mid_ply1_worlds > 0 && cfg.mid_ply1_w > 0.0f);
     int ply1_cap = std::min(W, cfg.mid_ply1_worlds);
-    for (int w = 0; w < W; ++w) {
-        for (int c = 0; c < M; ++c) {
-            const Move& mv = legal[cands[c]];
-            int t_score = 0;
-            bool exact_ok = false;
-            if (is_endgame) {
-                exact_ok = dd_solver.solve_after_move(worlds[w].gs, mv, ps.seat, cfg.dd_node_budget, t_score);
-                if (exact_ok) dd_solved++;
+    // Independent worlds write disjoint cells. Keep sampling and the
+    // floating-point reduction serial, in the original world order.
+    std::atomic<int> next_world{0};
+    auto evaluate = [&](MinLeadsCache& ml_cache, DoubleDummySolver& dd_solver) {
+        int solved = 0;
+        for (;;) {
+            const int w = next_world.fetch_add(1, std::memory_order_relaxed);
+            if (w >= W) return solved;
+            for (int c = 0; c < M; ++c) {
+                const Move& mv = legal[cands[c]];
+                int t_score = 0;
+                bool exact_ok = false;
+                if (is_endgame) {
+                    exact_ok = dd_solver.solve_after_move(worlds[w].gs, mv, ps.seat, cfg.dd_node_budget, t_score);
+                    if (exact_ok) solved++;
+                }
+                if (!exact_ok) {
+                    t_score = rollout_after_move(
+                        weights, ps, worlds[w].gs, mv, ps.seat, cfg.max_rollout_plies, ml_cache, dd_solver
+                    );
+                }
+                float win_i = (t_score > 0) ? 1.0f : 0.0f;
+                float net_i = std::max(-6.0f, std::min(6.0f, t_score * bid_norm));
+                float val = u_win_w * win_i + u_net_w * net_i;
+                if (use_ply1 && w < ply1_cap) {
+                    float p1 = eval_ply1_playnet(weights, ps, worlds[w].gs, mv, ps.seat, u_win_w, u_net_w, ml_cache);
+                    val = (1.0f - cfg.mid_ply1_w) * val + cfg.mid_ply1_w * p1;
+                }
+                u_val[c][w] = val;
             }
-            if (!exact_ok) {
-                t_score = rollout_after_move(
-                    weights, ps, worlds[w].gs, mv, ps.seat, cfg.max_rollout_plies, ml_cache, dd_solver
-                );
-            }
-            float win_i = (t_score > 0) ? 1.0f : 0.0f;
-            float net_i = std::max(-6.0f, std::min(6.0f, t_score * bid_norm));
-            float val = u_win_w * win_i + u_net_w * net_i;
-            if (use_ply1 && w < ply1_cap) {
-                float p1 = eval_ply1_playnet(weights, ps, worlds[w].gs, mv, ps.seat, u_win_w, u_net_w, ml_cache);
-                val = (1.0f - cfg.mid_ply1_w) * val + cfg.mid_ply1_w * p1;
-            }
-            u_val[c][w] = val;
         }
+    };
+    if (is_endgame && W > 1) {
+        // Allow deferred execution on hosts that cannot start another thread.
+        auto helper = std::async(std::launch::async | std::launch::deferred, [&] {
+            thread_local MinLeadsCache local_cache;
+            thread_local DoubleDummySolver local_solver;
+            return evaluate(local_cache, local_solver);
+        });
+        dd_solved = evaluate(ml_cache, dd_solver);
+        dd_solved += helper.get();
+    } else {
+        dd_solved = evaluate(ml_cache, dd_solver);
     }
 
     // 6. Variance-Safe Paired CRN Fusion vs Reference #1 (cands[0])
