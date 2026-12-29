@@ -14,6 +14,7 @@ from unittest.mock import patch
 from benchmarks.backend import history, v14_columns, v14_replay, v14_trial
 from benchmarks.backend.danzero_trial import digest, positive
 from benchmarks.backend.doudizhu import require
+from benchmarks.backend.evidence import archived_sources
 from benchmarks.backend.v14_replay import CASES, RESULTS, sha
 from benchmarks.backend.v14_trial import canonical
 
@@ -155,12 +156,13 @@ def check(item, task, refs, images):
         return times[0] + close, times[1], cpu
 
 
-def joint(report, folder=RESULTS):
+def joint(report, folder=RESULTS, *, archived=False):
     refs, original = controls(folder)
+    expected = archived_sources("pp45-v14-columns-trial.json") if archived else sources()
     require(
         set(report) == {"schema", "sources", "engine", "workers"}
         and report["schema"] == "playlemma.v14-columns/v1"
-        and report["sources"] == sources()
+        and report["sources"] == expected
         and report["engine"] == v14_columns.ENGINE,
         "column sources",
     )

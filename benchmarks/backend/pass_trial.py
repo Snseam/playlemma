@@ -13,6 +13,7 @@ from time import perf_counter_ns as clock
 from benchmarks.backend import pass_replay, pass_score
 from benchmarks.backend.danzero_trial import digest, peak, positive, verify_times
 from benchmarks.backend.doudizhu import require
+from benchmarks.backend.evidence import archived_sources
 from benchmarks.backend.inventory import PP, ROOT
 from benchmarks.backend.pass_replay import STARTS, play
 
@@ -147,12 +148,13 @@ def gate(original, candidate):
     return 10 * candidate[0] <= 9 * original[0] and 10 * candidate[1] <= 11 * original[1]
 
 
-def joint(report, folder=RESULTS):
+def joint(report, folder=RESULTS, *, archived=False):
     frozen = controls(folder)
+    expected = archived_sources("pp45-pass-trial.json") if archived else sources()
     require(
         set(report) == {"schema", "sources", "identity", "workers"}
         and report["schema"] == "playlemma.pass-search/v1"
-        and report["sources"] == sources(),
+        and report["sources"] == expected,
         "pass-search sources",
     )
     identity = report["identity"]

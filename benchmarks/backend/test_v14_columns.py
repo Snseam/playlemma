@@ -87,7 +87,9 @@ class EvidenceTests(unittest.TestCase):
         self.rows = self.report["workers"]
 
     def test_two_encodings_have_independent_gates(self):
-        self.assertEqual(trial.joint(self.report), dict.fromkeys(trial.CASES, "retain_original"))
+        self.assertEqual(
+            trial.joint(self.report, archived=True), dict.fromkeys(trial.CASES, "retain_original")
+        )
         for index, item in enumerate(self.rows):
             row = item["row"]
             if row["result"]["case"] == "dev6" and item["mode"] == "pair":
@@ -97,13 +99,14 @@ class EvidenceTests(unittest.TestCase):
                 )
                 item.update(close_ns=1, cpu_ns=1)
         self.assertEqual(
-            trial.joint(self.report), {"dev6": "local_trial", "dev6-packed": "retain_original"}
+            trial.joint(self.report, archived=True),
+            {"dev6": "local_trial", "dev6-packed": "retain_original"},
         )
         solo = self.rows[-1]
         original = solo["row"]["setup_ns"] + solo["row"]["timing"]["total_ns"] + solo["close_ns"]
         for key, value in (("close_ns", original), ("cpu_ns", 2 * solo["cpu_ns"])):
             with patch.dict(self.rows[-2], {key: value}):
-                self.assertEqual(trial.joint(self.report)["dev6"], "retain_original")
+                self.assertEqual(trial.joint(self.report, archived=True)["dev6"], "retain_original")
 
     def test_hidden_fallback_and_incomplete_replication(self):
         for index, key, value in (
@@ -125,18 +128,18 @@ class EvidenceTests(unittest.TestCase):
                 patch.dict(self.rows[index], {key: value}),
                 self.assertRaises(ValueError),
             ):
-                trial.joint(self.report)
+                trial.joint(self.report, archived=True)
 
     def test_one_card_audit_and_sample_counts(self):
         for i in (6, 14, 20):
             c = self.rows[i]["row"]["result"]["audit"]["counts"]
             self.assertEqual(c["singleton_cells"], 84)
             with patch.dict(c, {"singleton_cells": 0}), self.assertRaises(ValueError):
-                trial.joint(self.report)
+                trial.joint(self.report, archived=True)
         pins = self.rows[16]["row"]["result"]["audit"]["sha256"]
         for key in pins:
             with patch.dict(pins, {key: "a" * 64}), self.assertRaises(ValueError):
-                trial.joint(self.report)
+                trial.joint(self.report, archived=True)
 
     def test_duplicate_and_reordered_times_rejected(self):
         for field, value in (
@@ -146,7 +149,7 @@ class EvidenceTests(unittest.TestCase):
             ("workers", self.rows[:-2] + self.rows[-2:][::-1]),
         ):
             with patch.dict(self.report, {field: value}), self.assertRaises(ValueError):
-                trial.joint(self.report)
+                trial.joint(self.report, archived=True)
         self.rows[-1]["row"]["timing"] = self.rows[28]["row"]["timing"]
         with self.assertRaisesRegex(ValueError, "reused"):
-            trial.joint(self.report)
+            trial.joint(self.report, archived=True)

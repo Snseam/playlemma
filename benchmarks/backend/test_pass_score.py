@@ -112,7 +112,7 @@ class PassReportTests(unittest.TestCase):
                 patch.dict(obj, {key: value}),
                 self.assertRaises(ValueError),
             ):
-                trial.joint(report)
+                trial.joint(report, archived=True)
 
     def test_faster_timing_cannot_disguise_a_fallback(self):
         report = json.loads((trial.RESULTS / "pp45-pass-trial.json").read_bytes())
@@ -121,10 +121,10 @@ class PassReportTests(unittest.TestCase):
             samples = row["result"]["timing"]["samples_ns"]
             row["setup_ns"] = 1
             row["result"]["timing"] = timing([100 if original else 80] * len(samples))
-        self.assertEqual(trial.joint(report), "local_trial")
+        self.assertEqual(trial.joint(report, archived=True), "local_trial")
         for row in report["workers"][7:]:
             if row["side"] == "candidate":
                 with patch.dict(row, fallbacks=1), self.assertRaises(ValueError):
-                    trial.joint(report)
+                    trial.joint(report, archived=True)
                 with patch.dict(row, setup_ns=1000):
-                    self.assertEqual(trial.joint(report), "retain_original")
+                    self.assertEqual(trial.joint(report, archived=True), "retain_original")

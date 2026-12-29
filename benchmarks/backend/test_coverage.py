@@ -3,12 +3,31 @@ import unittest
 from pathlib import Path
 from shutil import copytree
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
-from benchmarks.backend import evidence
+from benchmarks.backend import evidence, pass_trial, v14_column_trial, v14_trial
 from benchmarks.backend.coverage import RESULTS, summary
 
 
 class EvidenceTests(unittest.TestCase):
+    def test_historical_and_live_trials_require_their_own_sources(self):
+        for module, name in (
+            (pass_trial, "pp45-pass-trial.json"),
+            (v14_trial, "pp45-v14-trial.json"),
+            (v14_column_trial, "pp45-v14-columns-trial.json"),
+        ):
+            report = json.loads((RESULTS / name).read_bytes())
+            current = module.sources()
+            current[next(iter(current))] = "a" * 64
+            with self.subTest(name=name), patch.object(module, "sources", return_value=current):
+                with self.assertRaisesRegex(ValueError, "sources"):
+                    module.joint(report)
+                archived = module.joint(report, archived=True)
+                report["sources"] = current
+                self.assertEqual(module.joint(report), archived)
+                with self.assertRaisesRegex(ValueError, "sources"):
+                    module.joint(report, archived=True)
+
     def test_all_registrations_have_an_explicit_disposition(self):
         report = summary()
         self.assertEqual(sum(report["counts"].values()), report["total"])

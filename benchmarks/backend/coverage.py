@@ -858,7 +858,7 @@ def summary(folder=RESULTS):
         and hashes[names[1]] == "e0a8f32482ad208e8bccd6dd4e820c8f4ae48a62b8aa68218438f7aa361ddf88",
         "pass-search archive",
     )
-    decision = pass_trial.joint(json.loads((folder / names[1]).read_bytes()), folder)
+    decision = pass_trial.joint(json.loads((folder / names[1]).read_bytes()), folder, archived=True)
     rows[key]["evidence"].extend(names)
     rows[key]["status"] = "pass_search_returns"
     rows[key]["timing_gate"] = "pass" if decision == "local_trial" else "hold"
@@ -871,7 +871,7 @@ def summary(folder=RESULTS):
         and hashes[names[1]] == "c45c83134daba97bc34d11b4b2c0cd0eb6b70eebc2c60dac640d439e94a8f59b",
         "V14 archive",
     )
-    decisions = v14_trial.joint(json.loads((folder / names[1]).read_bytes()), folder)
+    decisions = v14_trial.joint(json.loads((folder / names[1]).read_bytes()), folder, archived=True)
     for case, decision in decisions.items():
         key = "pp45/v14/" + case
         check(rows[key] == {"status": "unchanged", "evidence": ["history.json"]}, key)
@@ -887,7 +887,9 @@ def summary(folder=RESULTS):
         and hashes[names[1]] == "1ce658dfeecd8c123c3804c8d31537fe4aeb5d5c9deee5acb530e8266dc882d7",
         "V14 column archive",
     )
-    dispatch = v14_column_trial.joint(json.loads((folder / names[1]).read_bytes()), folder)
+    dispatch = v14_column_trial.joint(
+        json.loads((folder / names[1]).read_bytes()), folder, archived=True
+    )
     for case, decision in dispatch.items():
         row = rows["pp45/v14/" + case]
         row["evidence"].extend(names)

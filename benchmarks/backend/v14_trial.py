@@ -8,6 +8,7 @@ from pathlib import Path
 
 from benchmarks.backend.danzero_trial import digest, positive, verify_times
 from benchmarks.backend.doudizhu import require
+from benchmarks.backend.evidence import archived_sources
 from benchmarks.backend.inventory import PP, ROOT
 from benchmarks.backend.v14_replay import CASES, DEALS, RESULTS, baseline, images, prepare, sha
 
@@ -153,12 +154,13 @@ def controls(folder=RESULTS):
     return refs, originals
 
 
-def joint(report, folder=RESULTS):
+def joint(report, folder=RESULTS, *, archived=False):
     refs, builds = controls(folder)
+    expected = archived_sources("pp45-v14-trial.json") if archived else sources()
     require(
         set(report) == {"schema", "sources", "library_sha256", "workers"}
         and report["schema"] == "playlemma.v14/v1"
-        and report["sources"] == sources(),
+        and report["sources"] == expected,
         "V14 sources",
     )
     library = report["library_sha256"]

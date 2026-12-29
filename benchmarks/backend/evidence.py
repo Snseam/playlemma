@@ -13,6 +13,13 @@ DDZ_FILES = "b6ba6e3f7ee2b84cf65b073b4470999d1c85dc29640faf7e33bdb0946298811e"
 FROZEN = json.loads(Path(__file__).with_name("results.sha256.json").read_bytes())
 
 
+def archived_sources(name):
+    """Read the source manifest of the recorded run, independent of today's checkout."""
+    raw = (Path(__file__).with_name("results") / name).read_bytes()
+    require(sha256(raw).hexdigest() == FROZEN[name], "historical report drift " + name)
+    return json.loads(raw)["sources"]
+
+
 def samples(stats, count, label):
     values = stats["samples_ns"]
     require(
