@@ -20,7 +20,7 @@ RULES = {"pp45": "qsai2_pp45_v1", "guandan": "GD108-v1", "doudizhu": "DDZ54-call
 # The paired release came after the 135-policy replay. The DDZ profiles reuse
 # names, but their old implementations are now fallbacks when V9 is unavailable.
 RELEASE_ROUTES = {
-    "pp45": {"p3": "pp45/p3/default"},
+    "pp45": {"p3": "pp45/p3/default", "p8": "pp45/p8/default"},
     "guandan": {"omni": "guandan/v12/omni"},
     "doudizhu": {"standard": "doudizhu/v9/standard", "fast": "doudizhu/v9/fast"},
 }

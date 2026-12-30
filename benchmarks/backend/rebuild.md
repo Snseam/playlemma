@@ -18,10 +18,11 @@
 
 ## 当前服务与历史样本
 
-[主线 4df9f44](https://github.com/Snseam/playlemma/commit/4df9f444f1ac99725c556d50463cd8c601a43790) 引入了[同牌换座发布](../paired-release.md)。在仓库根目录执行 `python3.12 -BS -m benchmarks.backend.inventory` 时，`registries` 用于还原历史清单，`current_service_profiles` 列出当前 11 个可选入口（含条件入口），`service_routes_outside_replay` 单列下表四条尚无 Chalkstub 实测的路径。分派测试使用替身隔离模型，不提供加速证据。
+[主线 4df9f44](https://github.com/Snseam/playlemma/commit/4df9f444f1ac99725c556d50463cd8c601a43790) 引入了[同牌换座发布](../paired-release.md)。在仓库根目录执行 `python3.12 -BS -m benchmarks.backend.inventory` 时，`registries` 用于还原历史清单，`current_service_profiles` 列出当前 12 个可选入口（含条件入口），`service_routes_outside_replay` 单列下表五条尚无 Chalkstub 实测的路径。分派测试使用替身隔离模型，不提供加速证据。
 
 | 游戏 | 新入口 | 路径与回退 |
 | --- | --- | --- |
+| 跑得快 | p8 | 可选 P8，使用两套续打策略复核分差 |
 | 跑得快 | p3 | 可选 P3，standard 仍走 V12 deep |
 | 掼蛋 | omni | 有 clang++ 时列出。单副走 V12 Omni，进贡或抗贡走 V2 |
 | 斗地主 | standard、fast | 原生可用时分别走 V9 搜索和快棋。不可用时分别回退到 V4.1 和 V1 |

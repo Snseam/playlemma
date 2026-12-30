@@ -89,6 +89,8 @@ def public_support(v):
 
 
 class Player:
+    signals = staticmethod(signals)
+
     def __init__(self):
         self.spec, self.agent, *_ = tools()
         network()
@@ -118,7 +120,7 @@ class Player:
             hh, c = public_support(v)
             if not hh:
                 return ids[0], "no_worlds"
-            x = signals(v, hh)
+            x = self.signals(v, hh)
             new = normalise(c, 0.92 * score(x).astype(float), 0.035)
             ref = normalise(c, 0.88 * x[:, -1].astype(float), 0.12)
             w = (0.91 * new + 0.09 * ref) if small else (0.64 * new + 0.36 * ref)

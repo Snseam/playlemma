@@ -46,6 +46,7 @@ build:
 	if [ -d $(PP45) ]; then (cd $(PP45) && "$(PYTHON)" -B -c "from v12.player import build; build()"); fi
 	if [ -f engines/guandan/omni/weights.json ]; then "$(PYTHON)" -B -c "from engines.guandan.omni import prepare; prepare()"; fi
 	if [ -f engines/pp45/p3/p3.bin ]; then PYTHONPATH=$(PP45) "$(PYTHON)" -B -c "from engines.pp45.p3 import prepare; prepare()"; fi
+	if [ -f engines/pp45/p8/p5.bin ]; then PYTHONPATH=$(PP45) "$(PYTHON)" -B -c "from engines.pp45.p8 import prepare; prepare()"; fi
 	if [ -f engines/doudizhu/v9.py ] && [ -f engines/doudizhu/v9_weights.bin ]; then "$(PYTHON)" -B -c "from engines.doudizhu.v9 import build; build()"; fi
 demo: build
 	"$(PYTHON)" -B arena/pp45_match.py $(ARGS)
