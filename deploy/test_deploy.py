@@ -292,6 +292,8 @@ class Deployment(unittest.TestCase):
             self.assertTrue(extra <= names)
             self.assertFalse(any("/v14" in n and n not in extra for n in names))
             self.assertIn("engines/pp45/p3/p3.bin", names)
+            for leaf in ("__init__.py", "payoff.cpp", "payoff.py", "p4.bin", "p5.bin"):
+                self.assertIn("engines/pp45/p8/" + leaf, names)
             inputs = [n for n in names - extra if n.startswith(artifacts.PP45) and not n.endswith(artifacts.NATIVE)]
             self.assertEqual(sorted(inputs), sorted(artifacts.PP45 + n for n in artifacts.PP45_DATA))
             self.assertEqual(sum(archive.getmember(n).size for n in inputs), 749032)

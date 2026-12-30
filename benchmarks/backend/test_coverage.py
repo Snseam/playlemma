@@ -33,7 +33,8 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(sum(report["counts"].values()), report["total"])
         self.assertEqual(report["production_replacements"], 0)
         outside = report["service_routes_outside_replay"]
-        self.assertEqual(len(outside), 4)
+        self.assertIn("pp45/p8/default", outside)
+        self.assertEqual(len(outside), 5)
         self.assertTrue(set(outside).isdisjoint(report["policies"]))
         self.assertEqual(report["counts"]["compact_replay"], 2)
         self.assertEqual(report["counts"]["root_scores"], 9)

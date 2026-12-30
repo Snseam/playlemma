@@ -125,6 +125,9 @@ def validate(root, key, files):
             raise ValueError(f"缺少 projects/{key}/ 下的游戏源码")
         if key == "pp45":
             required += [PP45 + n for n in PP45_DATA]
+            if "engines/pp45/p8/__init__.py" in files:
+                required += ["engines/pp45/p8/" + n for n in ("p4.bin", "p5.bin", "payoff.py", "payoff.cpp")]
+                required.append("engines/pp45/p3/__init__.py")
             if "engines/pp45/p3/__init__.py" in files:
                 required += [PP45 + n for n in P3_FILES] + ["engines/pp45/p3/p3.bin"]
             required += ["academy/pp45/data/" + leaf for leaf in

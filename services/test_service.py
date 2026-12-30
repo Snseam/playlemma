@@ -92,6 +92,24 @@ class ServiceTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 pp45.analyze(state, "win", value)
 
+    def test_pp45_payoff_profile_is_opt_in(self):
+        from engines.pp45 import p8
+        from v12 import deep
+        from pp45.player import View
+
+        state = pp45.new_game(9310000000)
+        view = View.from_state(state)
+        self.assertEqual(pp45.info()["profiles"][0], "standard")
+        self.assertIn("p8", pp45.info()["profile_names"])
+        original = deep.choose(view)
+        with patch.object(p8, "choose", wraps=p8.choose) as actor:
+            self.assertIn(pp45.choose(state, "p8"), range(len(view.actions)))
+            actor.assert_called_once_with(view)
+            self.assertEqual(pp45.choose(state, "standard"), original)
+            self.assertEqual(actor.call_count, 1)
+        with self.assertRaises(ValueError):
+            p8.payoff.read("p5.bin", "0" * 64)
+
     def test_mixed_pp45_sessions_match_serial_inference(self):
         with patch("services.app.secrets.randbits", return_value=873000001):
             jobs = []

@@ -203,6 +203,7 @@ class RebuildTests(unittest.TestCase):
         arena = regs["arena/pp45_match.py:PLAYERS"]
         service = live["pp45"]
         factories = {
+            "engines.pp45.p8": SimpleNamespace(choose=lambda v: "pp45/p8/default"),
             "engines.pp45.p3": SimpleNamespace(choose=lambda v: "pp45/p3/default"),
             "v11.player": SimpleNamespace(choose=lambda v: "pp45/v11/selected"),
             "v12.deep": SimpleNamespace(choose=lambda v: "pp45/v12/deep"),
