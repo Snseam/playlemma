@@ -1,0 +1,24 @@
+{
+  "version": "GD108-V11",
+  "rules": "GD108-v1",
+  "parameters": {
+    "anchor": 0.45,
+    "bonus": 2.0,
+    "disagreement": 0.14,
+    "minimum": 0.01,
+    "baseSamples": 40,
+    "earlySamples": 0,
+    "lateSamples": 88,
+    "beta": 0.55,
+    "searchPriorW": 0.45,
+    "searchValW": 0.15,
+    "sePenalty": 0.30,
+    "switchBias": 0.03,
+    "searchWinBonus": 1.2,
+    "skipGap": 1.25,
+    "candCut": 1.40,
+    "maxSearchK": 5,
+    "chainLen": 3,
+    "useEndgame": 1
+  }
+}

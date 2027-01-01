@@ -1,0 +1,105 @@
+{
+  "protocol": "48acba1936ad1d8e4722791dbc388c748edbf7daab2f73546b6df31ae171e472",
+  "arms": {
+    "direct": {
+      "deals": 6500,
+      "games": 13000,
+      "wins": 6888,
+      "total_net": 1422,
+      "sweeps": 921,
+      "swept": 533,
+      "splits": 5046,
+      "decisions": [
+        541615,
+        548098
+      ],
+      "net_histogram": {
+        "1": 2347,
+        "3": 3187,
+        "2": 1354,
+        "-3": 2921,
+        "-2": 1240,
+        "-1": 1951
+      },
+      "report": "e27f52c0b15b18df4386986aa6de01a50e613319ac6db02d3cddbf94eb40de94",
+      "games_per_level": 1000,
+      "sign_p": 1.7880742195923897e-24,
+      "mean_win": 0.5298461538461539,
+      "mean_net": 0.10938461538461539,
+      "policy_us_per_action": [
+        88.49771280891409,
+        90.75257905155647
+      ]
+    },
+    "partner": {
+      "deals": 3120,
+      "games": 6240,
+      "wins": 3203,
+      "total_net": 233,
+      "sweeps": 370,
+      "swept": 287,
+      "splits": 2463,
+      "decisions": [
+        269628,
+        269600
+      ],
+      "net_histogram": {
+        "2": 1237,
+        "-2": 1126,
+        "1": 1487,
+        "-1": 1410,
+        "3": 479,
+        "-3": 501
+      },
+      "report": "bdb06c76c7c0cb5347e13f252c824ffa461f4ece5db9dfcad907abf631a10ff8",
+      "games_per_level": 480,
+      "sign_p": 0.0013605463509489108,
+      "mean_win": 0.513301282051282,
+      "mean_net": 0.03733974358974359,
+      "policy_us_per_action": [
+        40.97239061595977,
+        40.60237409124629
+      ],
+      "first_by_lineup": [
+        {
+          "model": 3076,
+          "reserve": 127
+        },
+        {
+          "model": 2939,
+          "reserve": 98
+        }
+      ]
+    },
+    "DanLM": {
+      "deals": 650,
+      "games": 1300,
+      "wins": 751,
+      "total_net": 421,
+      "sweeps": 157,
+      "swept": 56,
+      "splits": 437,
+      "decisions": [
+        54646,
+        57468
+      ],
+      "net_histogram": {
+        "-1": 172,
+        "-3": 268,
+        "3": 361,
+        "1": 248,
+        "-2": 109,
+        "2": 142
+      },
+      "report": "9b317b6fb0ed69e626ffa131f37f7289f8ed5c009fb930d8f0a33cdf6ccd842f",
+      "games_per_level": 100,
+      "sign_p": 2.8257212916586587e-12,
+      "mean_win": 0.5776923076923077,
+      "mean_net": 0.32384615384615384,
+      "policy_us_per_action": [
+        153.7979263807049,
+        8377.707890182362
+      ]
+    }
+  }
+}

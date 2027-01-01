@@ -1,0 +1,135 @@
+{
+  "utc": "2026-12-27T14:58:24.809200+00:00",
+  "definition": {
+    "rules": "GD108-v1",
+    "challenger": "V10 team, fixed two-member feed-forward policy, no search",
+    "reference": "V9 frozen ensemble, no search",
+    "arms": {
+      "direct": {
+        "pair": "V10-V9",
+        "start": 101700001,
+        "deals": 6500
+      },
+      "partner": {
+        "pair": "V10+R-V9+R",
+        "start": 101800001,
+        "deals": 3120
+      },
+      "DanLM": {
+        "pair": "V10-DanLM",
+        "start": 101900001,
+        "deals": 650
+      }
+    },
+    "pairing": "Same deal, opener and level (2 + offset % 13), each side 0 then 1.",
+    "primary": "Direct vs V9. Both paired 95% lower bounds above parity: team first > 0.5 AND mean signed level > 0.",
+    "secondary": "Partner is exploratory. DanLM v1 is a non-commercial external regression test with the same two thresholds. No pooling or cross-arm multiplicity claim.",
+    "partner": "Reserve policy on both sides at seats with seat // 2 == (offset // 13) % 2. Fixed across the two games. Reverse the two model seats.",
+    "bootstrap": {
+      "seed": 91500001,
+      "replicates": 16000,
+      "method": "percentile per arm, resampling whole deals"
+    },
+    "extra": "Bonferroni marginal 97.5% intervals within each arm, two-sided sign test on sweeps. No interim choices or sample extension.",
+    "audit": "Replay all actions. Independently rerun both policies on offsets 0,1,2 and multiples of 100 for both assignments in each arm.",
+    "operating_point": {
+      "name": "team",
+      "parameters": [
+        0.55,
+        2.0,
+        0.12,
+        0.01
+      ],
+      "members": [
+        "one",
+        "two"
+      ],
+      "selection": "Best team first-out rate and mean signed levels on the same 780 development deals. No new training after selection.",
+      "columns": [
+        "prior",
+        "win_bonus",
+        "disagreement",
+        "threshold"
+      ]
+    },
+    "files": {
+      "benchmarks/guandan/opponent.py": "c8785869bdbc5ead2627d9590227299b7f2229c1c69cbcbf825cf10b4d8d7f4d",
+      "benchmarks/guandan/v10/dev-direct-101500001.json": "339bfc19ef208e6f4338c5e8364e7ba40fe22001b566a3b1f4b525a30ad55ab2",
+      "benchmarks/guandan/v10/dev-direct-101500001.jsonl": "1bcdc54e8679f3af32cf55690d4d5d55c20aadbdcf05ad4faa5548348afc26df",
+      "benchmarks/guandan/v10/dev-guarded-101500001.json": "bb1dcfffd1bc9b518ed54cf58a2fd106eb0e72a35c5e319a0b7dfb71f3a694eb",
+      "benchmarks/guandan/v10/dev-guarded-101500001.jsonl": "b4ca85fbe39408f31e8d94f156362b630034f212de7b4fa5acfcf3b37dbfe048",
+      "benchmarks/guandan/v10/dev-selective-101500001.json": "cfdf0b195a634262cd21f8c3562efe3b25150dea0880d0c041e11a5ab12bb792",
+      "benchmarks/guandan/v10/dev-selective-101500001.jsonl": "e3ea013c79267eecc7aa3391fd2e08eda7e1f397072e6c54393fd4cd3d78515c",
+      "benchmarks/guandan/v10/dev-team-101500001.json": "a05b2db9caca039d4a698268352eeef76661e6f234c10c42bed77a2e9841890e",
+      "benchmarks/guandan/v10/dev-team-101500001.jsonl": "fb8308cf089731827b6d353d8b6a58e508fb085f722388852f7bde301ae2de94",
+      "benchmarks/guandan/v10/dev.py": "861d1464111474c7fc038f407da264398829bcb1ac681ad19de107e10ab3b057",
+      "benchmarks/guandan/v10/diagnose.py": "338929c74cecd2f4c4582213a9d03efbc4980eae0aba41cf885a7b40d9e447c2",
+      "benchmarks/guandan/v10/forecast.json": "28890558b5aac08be5d4c301d3601011ab2b513d22e5d57e1182b0b143bab8bf",
+      "benchmarks/guandan/v10/match.py": "5eaac32e544b4996db318c5b64fc20d0fd88ee81b4a66326ece2d48c343cd487",
+      "benchmarks/guandan/v10/one/log.jsonl": "c6204aaf3ddc0ae18acb885c0a4c899aae3e022cd6e68174c921e33efe27c5f7",
+      "benchmarks/guandan/v10/one/network.bin": "30c76fa20aec3b482b2f0f082a02cc54bdcd08c13e1904b0de4d6580d1d81d8a",
+      "benchmarks/guandan/v10/one/plan.json": "00604b9f33737abec04b7712c19828770c74811e77858b3329eab8111c9c4ef7",
+      "benchmarks/guandan/v10/one/selected.json": "3ec4da8debfbceb60ec0774b4c9a78912d5f6e87a8ee761a9f8657b3e7777cad",
+      "benchmarks/guandan/v10/settings.json": "9e6f5768a26a48e94108b2c1fc23edeb7c183628bdb049db7b50c308459210ac",
+      "benchmarks/guandan/v10/test_player.py": "59a31406621ca5a276ec0b8cd4ac5df56d40c9984b2595b31d8056aef2dc193a",
+      "benchmarks/guandan/v10/tests.txt": "0f7de4813dad07522483e63a699898abbdf4e71ff4d9a14cfe99a9ecd84ca0e4",
+      "benchmarks/guandan/v10/two/log.jsonl": "73146439763174594914ec6d92bae0de6364bc5a6e12fc21a9d805fa27ce0238",
+      "benchmarks/guandan/v10/two/network.bin": "6e68524b779aabd25b11c6797958b56d18335eee69cebc2b68bcc61b0a92b78c",
+      "benchmarks/guandan/v10/two/plan.json": "b67451a30ef7111b6bbf35f266a07e76bb9e4c577964879644cb675669af71ae",
+      "benchmarks/guandan/v10/two/selected.json": "1223cda7a3ad875845f4cb37e23fe5fd04ba0b2abb6438f9a47e6c63ccdfe7fd",
+      "benchmarks/guandan/v9/match.py": "116c8c3b291f7402f39da7e160cab27749cd011343d924f1e3e407f1dea30f87",
+      "benchmarks/guandan/v9/protocol.json": "dbdece8537d2d7ae37583c7a0f484b4aee43fd1d470d9fa0ff7331c5ca5ef508",
+      "research/guandan/v10/build.py": "3459449f27cf43e507c2687f79881eecde92a1d61e393c5a1b882e9351e85b76",
+      "research/guandan/v10/collect.cpp": "23381a4a3695c234f3eb98953650c7d43a5530cdcead2164a36c54b8c8907860",
+      "research/guandan/v10/data.py": "0b33398808b3bb4d14e0d64efd6b427c72c291bb15cb5a665781e7b57f5408fa",
+      "research/guandan/v10/encode.hpp": "7c5e89fbe58cd6d761ca1eb8b125b773b2f5c27abd2a2e4e09361a280d88812a",
+      "research/guandan/v10/extract.cpp": "8b592ce95500ac6fd3f75eb0546cce86d38eaf1ec353a8f74c20d52626cf5ad4",
+      "research/guandan/v10/generate.py": "9f1fa1978f600e7d05fa24b8223a39d3a86f9abf39473627353105b19fa42eaf",
+      "research/guandan/v10/player.cpp": "26f8c38cf06b157b26560bd8f52139f40c0396cff66f10a123c80127236347cb",
+      "research/guandan/v10/policy.py": "a20c948404d564447427ca2eaace5e08512ed2edec0306deebaf753177b954f6",
+      "research/guandan/v10/sample.hpp": "f337a2984cad0433f67fcd11b57cd706b3a246b51a442315278e3551a4493a54",
+      "research/guandan/v10/shared.hpp": "5ab0100678fccffb46e7519aedafb0944f93e6e5959c7ac9f410b9f6e1151d0d",
+      "research/guandan/v10/train.py": "6f6c82345eb3b9c91c0ed02d06addb135d56e2814289b984280c4c8431060eb5"
+    },
+    "external": {
+      "lm/LICENSE": "b13d119e611ea2f65e71d9fd67897c64e405214fd0a0f522a688ac7c604d83b3",
+      "lm/model.py": "17065b8df972332b83f74b721c9c386cf91e86548889e6aa58b8c7ae76c3000b",
+      "lm/encoder.py": "b047657ddbed7ef97d9ca9dfc295bee88d5857329cfbdb621b1280236fba22de",
+      "lm/reference.json": "a4430fad195fdd8d3f8004d97705747b1c9c4dc9c2ce4bda3a457b5a1e903a17",
+      "lm/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244"
+    }
+  },
+  "danlm_fixtures": {
+    "decisions": 63,
+    "max_abs_error": 1.9669532775878906e-06,
+    "hands": 7,
+    "candidate_differences": [
+      [
+        "cand_wild_pair_fh",
+        0,
+        12
+      ],
+      [
+        "cand_wild_variants",
+        0,
+        12
+      ],
+      [
+        "cand_level_tube",
+        0,
+        12
+      ],
+      [
+        "cand_level_straight_flush",
+        0,
+        12
+      ]
+    ]
+  },
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.11",
+    "numpy": "2.3.0",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.5.3.3)"
+  }
+}
